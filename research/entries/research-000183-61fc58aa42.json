@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000183-61fc58aa42",
+  "title": "A/B testing",
+  "role": "adversarial-reviewer",
+  "createdAt": "2026-11-28T17:24:42.443Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "A/B testing is a randomized controlled experiment comparing two variants (A and B) to determine which performs better on a single variable. Users are randomly assigned to view different versions, and outcomes such as click-through or conversion rates are measured. Statistical hypothesis testing evaluates whether observed differences are significant or due to chance. Segmentation can reveal variant effectiveness within specific user groups, but requires balanced distribution of attributes to avoid bias. Tests require sufficient sample size to reduce error, though variance-reduction techniques can minimize needed participants.",
+  "mechanisms": [
+    {
+      "title": "Randomized assignment and variant comparison",
+      "explanation": "Users are randomly split into groups, each seeing a different version of the tested variable. Responses are collected and compared using appropriate statistical tests to identify which variant yields the desired outcome more often.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "Segmentation and targeted application",
+      "explanation": "Test results may vary across user subgroups. If a variant underperforms overall but excels in a specific segment, future deployment can target that segment with the superior variant, provided the original test balanced key attributes across groups.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Exact sample size needed for significance in low-traffic contexts",
+    "Long-term effects of deploying a winning variant beyond the test period",
+    "Interaction effects between multiple simultaneous variables",
+    "Potential carryover or learning effects when users experience multiple variants"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "A/B testing",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383222547",
+      "revision": "1383222547",
+      "observedAt": "2026-11-22T09:15:12.278Z",
+      "sourceTimestamp": "2026-11-01T16:55:07Z",
+      "sha256": "d910b9663809050dd7dac8c8c2a9d67413ec972067e405c4fd4a6494efe76457",
+      "excerptSha256": "c080f025d544f4f0df3e44e70fc8afe140609d6140bc192adf3615981d170e0b",
+      "inspectedCharacters": 14000,
+      "totalCharacters": 29894,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition of A/B testing as randomized controlled experiment comparing variants",
+      "Mechanisms correctly describe randomized assignment, statistical comparison, and segmentation with balanced attribute distribution",
+      "Unknowns appropriately identify limitations not addressed in source (sample size specifics, long-term effects, interaction effects, carryover effects)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'may' and 'can' preserved appropriately from source language"
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-ceb0cc3b-ae78-4d50-a3df-d228040de1bf",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4205,
+      "outputTokens": 322
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-90222970-1913-4f10-aa16-99580a4cb6b9",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4509,
+      "outputTokens": 101
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "cae4403b65b3282923ba3e5f3a8b2c07e91a8313a23ab0359edc184316e62a48",
+    "artifactDigest": "da533ce176ed4a42278407776fdb2ef2cba063ff8891a14d4544584d48ba24a8",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000183-61fc58aa42.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}
