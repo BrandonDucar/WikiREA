@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000184-2694caccae-review-8a640bd3d9",
+  "parentJobId": "research-000184-2694caccae",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "1fd2758bc1a28871e6e7d1406aae0b49fdadeba1e7d899c04d87541038b5d2b7",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Back pressure",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1352049482",
+    "revision": "1352049482",
+    "observedAt": "2026-11-22T10:13:33.726Z",
+    "sourceTimestamp": "2026-05-01T18:35:23Z",
+    "sha256": "b4ce9fb012e8fd941f95ae4804b6959df4f466fb615d4b44fc8ae753eea3885c",
+    "excerptSha256": "b4ce9fb012e8fd941f95ae4804b6959df4f466fb615d4b44fc8ae753eea3885c",
+    "inspectedCharacters": 6313,
+    "totalCharacters": 6313,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on fluid resistance and data flow regulation",
+      "Mechanisms correctly capture physical fluid resistance via friction loss/pressure drop and data flow regulation in distributed systems",
+      "Source IDs properly reference the single source document for both mechanisms",
+      "Unknowns appropriately identify gaps not covered in source (implementation details, variable geometry effects, precise particle size relationships, timing mechanisms)",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-3d30d07c-5d09-4776-a49d-267b3f030820",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2271,
+    "outputTokens": 101
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
