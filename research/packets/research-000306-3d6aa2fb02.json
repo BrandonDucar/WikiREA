@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000306-3d6aa2fb02",
+  "topic": "ACDSee",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ACDSee is a proprietary image organizer, viewer, and editor for Windows, macOS, and iOS, originally released in 1994 as a 16-bit Windows 3.1 application. It evolved from a basic viewer into a Digital Asset Management tool with RAW editing, batch processing, metadata editing, geotagging, and facial recognition (Ultimate editions). The software uses a tree-view navigation interface with cached thumbnails stored in a database, and features keyboard-driven access to most functions. A tiered product structure exists: a consumer version, a Pro version targeting professionals with additional editing capabilities, and a Free version limited to common format viewing without RAW support or a thumbnail browser. Development continues with recent 2027 releases across branches.",
+    "mechanisms": [
+      {
+        "title": "Cached thumbnail database",
+        "explanation": "ACDSee generates and stores thumbnails as a cache on disk within a database structure. This allows rapid image browsing without regenerating thumbnails each time the application launches, supporting the tree-view navigation and folder selection interface.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Database import/export and backup",
+        "explanation": "The application's database, which stores thumbnails and organizational data, can be backed up, and exported or imported as XML or binary files. Individual database and thumbnail entities can also be saved separately from one another.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal data structure of the thumbnail cache database",
+      "Details of the facial recognition algorithm implementation in Ultimate editions",
+      "Mechanism for one-click zoom toggling between 100% and fit screen",
+      "Specifics of how RAW image decoding is accelerated beyond standard decoding"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ACDSee",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376890904",
+    "revision": "1376890904",
+    "observedAt": "2026-11-28T13:13:18.043Z",
+    "sourceTimestamp": "2026-09-26T20:31:21Z",
+    "sha256": "7e3db0e9788641496c361f7c6cc2e7dd76f7899facd50dfbbdeb6129f84f5256",
+    "excerptSha256": "7e3db0e9788641496c361f7c6cc2e7dd76f7899facd50dfbbdeb6129f84f5256",
+    "inspectedCharacters": 8145,
+    "totalCharacters": 8145,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-086047f4-69ea-4cd7-982c-2d6c7cba0f41",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2849,
+    "outputTokens": 388
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "6fc92bed9689381635285c91acf426ae3e0e86db8cfcacbd89068e8be2209ec7",
+  "artifactDigest": "c0c0196cb5dd87b4a04170ffb44ad0b622ef96625b051ed690d24f8c9143a10f"
+}

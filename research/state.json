@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T13:13:16.030Z",
+  "updatedAt": "2026-11-28T13:13:20.467Z",
   "sequence": 306,
   "jobs": [
     {
@@ -13936,13 +13936,44 @@
       "topic": "ACDSee",
       "day": "2026-11-28",
       "runId": "46148514828",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-28T13:13:16.030Z",
       "expiresAt": "2026-11-28T13:28:16.030Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ACDSee",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1376890904",
+        "revision": "1376890904",
+        "observedAt": "2026-11-28T13:13:18.043Z",
+        "sourceTimestamp": "2026-09-26T20:31:21Z",
+        "sha256": "7e3db0e9788641496c361f7c6cc2e7dd76f7899facd50dfbbdeb6129f84f5256",
+        "excerptSha256": "7e3db0e9788641496c361f7c6cc2e7dd76f7899facd50dfbbdeb6129f84f5256",
+        "inspectedCharacters": 8145,
+        "totalCharacters": 8145,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-086047f4-69ea-4cd7-982c-2d6c7cba0f41",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2849,
+        "outputTokens": 388
+      },
+      "packet": "research/packets/research-000306-3d6aa2fb02.json",
+      "packetDigest": "c0c0196cb5dd87b4a04170ffb44ad0b622ef96625b051ed690d24f8c9143a10f",
+      "finishedAt": "2026-11-28T13:13:20.467Z"
     }
   ],
   "discovered": [
@@ -14880,11 +14911,6 @@
       "title": "Address geocoding",
       "role": "source-curator",
       "discoveredFrom": "research-000075-35dfb2a4a7"
-    },
-    {
-      "title": "ACDSee",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000076-83a6537129"
     },
     {
       "title": "AMD",
@@ -20457,11 +20483,6 @@
       "discoveredFrom": "research-000278-881f64781f"
     },
     {
-      "title": "ACDSee",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000278-881f64781f"
-    },
-    {
       "title": "AVX2",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000278-881f64781f"
@@ -21365,6 +21386,46 @@
       "title": "Software",
       "role": "source-curator",
       "discoveredFrom": "research-000305-f73ef2519f"
+    },
+    {
+      "title": "16-bit application",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000306-3d6aa2fb02"
+    },
+    {
+      "title": "32-bit application",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000306-3d6aa2fb02"
+    },
+    {
+      "title": "64-bit",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000306-3d6aa2fb02"
+    },
+    {
+      "title": "ACD Systems",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000306-3d6aa2fb02"
+    },
+    {
+      "title": "BMP file format",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000306-3d6aa2fb02"
+    },
+    {
+      "title": "Binary file",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000306-3d6aa2fb02"
+    },
+    {
+      "title": "Cache (computing)",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000306-3d6aa2fb02"
+    },
+    {
+      "title": "Comparison of image viewers",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000306-3d6aa2fb02"
     }
   ],
   "reviewJobs": [
