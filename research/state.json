@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T14:13:29.285Z",
-  "sequence": 307,
+  "updatedAt": "2026-11-28T15:13:35.619Z",
+  "sequence": 308,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14023,6 +14023,20 @@
       "packet": "research/packets/research-000307-96f801410b.json",
       "packetDigest": "138355b457ba1136821aced40b582254bff586459494e514f583b92168a9d9d0",
       "finishedAt": "2026-11-28T14:13:29.285Z"
+    },
+    {
+      "id": "research-000308-178fb632b8",
+      "role": "game-mechanic-researcher",
+      "topic": "3-D computer graphics software",
+      "day": "2026-11-28",
+      "runId": "46158721994",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T15:13:35.619Z",
+      "expiresAt": "2026-11-28T15:28:35.619Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
