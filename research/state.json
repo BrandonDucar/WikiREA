@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T21:12:55.877Z",
+  "updatedAt": "2026-11-28T21:13:03.274Z",
   "sequence": 313,
   "jobs": [
     {
@@ -14267,13 +14267,44 @@
       "topic": "Algebra (Lang)",
       "day": "2026-11-28",
       "runId": "46190420868",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-28T21:12:55.877Z",
       "expiresAt": "2026-11-28T21:27:55.877Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Algebra (book)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384507708",
+        "revision": "1384507708",
+        "observedAt": "2026-11-28T21:13:01.235Z",
+        "sourceTimestamp": "2026-11-08T15:57:33Z",
+        "sha256": "19e3c81f065960d7f3b06e86d38367ab6d232c3a60da1d90389c7cfcaae270a4",
+        "excerptSha256": "19e3c81f065960d7f3b06e86d38367ab6d232c3a60da1d90389c7cfcaae270a4",
+        "inspectedCharacters": 3966,
+        "totalCharacters": 3966,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a9c16749-ddba-410d-84fa-79bc03884c01",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1497,
+        "outputTokens": 366
+      },
+      "packet": "research/packets/research-000313-35a783e3f7.json",
+      "packetDigest": "4f9fa67b2ef253567188beec716d0c12b9833a28f0d2f267441d029c2adbb981",
+      "finishedAt": "2026-11-28T21:13:03.274Z"
     }
   ],
   "discovered": [
@@ -15331,11 +15362,6 @@
       "title": "Comparison of free software for audio",
       "role": "music-events",
       "discoveredFrom": "research-000082-3295e49fa9"
-    },
-    {
-      "title": "Algebra (Lang)",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000083-ece4b38be5"
     },
     {
       "title": "American English",
@@ -21891,6 +21917,41 @@
       "title": "Chief executive officer",
       "role": "music-events",
       "discoveredFrom": "research-000312-a9c5ba1086"
+    },
+    {
+      "title": "Algebra (disambiguation)",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000313-35a783e3f7"
+    },
+    {
+      "title": "Field (mathematics)",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000313-35a783e3f7"
+    },
+    {
+      "title": "George Bergman",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000313-35a783e3f7"
+    },
+    {
+      "title": "Graduate Texts in Mathematics",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000313-35a783e3f7"
+    },
+    {
+      "title": "Group (mathematics)",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000313-35a783e3f7"
+    },
+    {
+      "title": "Homological algebra",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000313-35a783e3f7"
+    },
+    {
+      "title": "Homology (mathematics)",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000313-35a783e3f7"
     }
   ],
   "reviewJobs": [

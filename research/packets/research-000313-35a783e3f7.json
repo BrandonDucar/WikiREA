@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000313-35a783e3f7",
+  "topic": "Algebra (Lang)",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Lang's \"Algebra\" is a graduate-level textbook on abstract algebra designed for readers with prior undergraduate algebra experience. The third edition organizes content into four parts: basic algebraic structures (groups, rings, modules, polynomials), field theory and Noetherian concepts, linear algebra and representations (tensor products, semi-simplicity), and homological algebra (general homology and finite free resolutions). The Mathematical Association of America recommends it for undergraduate mathematics libraries, and it has been reviewed in The Mathematical Gazette and used as the basis for companion course notes.",
+    "mechanisms": [
+      {
+        "title": "Structured Part-Based Organization",
+        "explanation": "The textbook's content is divided into four thematic parts, each targeting a core area of abstract algebra. This structure guides the reader from foundational objects through field theory, linear representations, and finally homological methods, reflecting a deliberate pedagogical progression.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Audience-Targeted Coverage",
+        "explanation": "The text is explicitly written for graduate students and readers who have completed undergraduate algebra courses. Reviews and institutional recommendations confirm its suitability for advanced study, and companion notes have been developed for classroom use.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The specific pedagogical decisions Lang made regarding the selection or omission of topics within each part",
+      "The detailed content of reviews published in The Mathematical Gazette and their critical reception",
+      "How the tensor product and semi-simplicity chapters are sequenced or balanced within the linear algebra section",
+      "The extent to which the book's organization maps onto standard graduate algebra curricula versus Lang's personal preferences"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Algebra (book)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384507708",
+    "revision": "1384507708",
+    "observedAt": "2026-11-28T21:13:01.235Z",
+    "sourceTimestamp": "2026-11-08T15:57:33Z",
+    "sha256": "19e3c81f065960d7f3b06e86d38367ab6d232c3a60da1d90389c7cfcaae270a4",
+    "excerptSha256": "19e3c81f065960d7f3b06e86d38367ab6d232c3a60da1d90389c7cfcaae270a4",
+    "inspectedCharacters": 3966,
+    "totalCharacters": 3966,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a9c16749-ddba-410d-84fa-79bc03884c01",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1497,
+    "outputTokens": 366
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "67286cb135a5a588625a311dd480d55ee3f7d8bc9a48779258ef9174794c4566",
+  "artifactDigest": "4f9fa67b2ef253567188beec716d0c12b9833a28f0d2f267441d029c2adbb981"
+}
