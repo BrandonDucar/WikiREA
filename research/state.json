@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T20:14:03.046Z",
+  "updatedAt": "2026-11-28T20:14:07.678Z",
   "sequence": 312,
   "jobs": [
     {
@@ -14222,13 +14222,44 @@
       "topic": "Ableton",
       "day": "2026-11-28",
       "runId": "46185295200",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-28T20:14:03.046Z",
       "expiresAt": "2026-11-28T20:29:03.046Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Ableton",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378920882",
+        "revision": "1378920882",
+        "observedAt": "2026-11-28T20:14:05.061Z",
+        "sourceTimestamp": "2026-10-06T22:52:38Z",
+        "sha256": "b641d2ccd3aa1cb356399e646b0c4bbabac7c705f1e5102438f6a1f0027662c6",
+        "excerptSha256": "b641d2ccd3aa1cb356399e646b0c4bbabac7c705f1e5102438f6a1f0027662c6",
+        "inspectedCharacters": 11939,
+        "totalCharacters": 11939,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0f0a9ac7-1518-4920-93d5-fc86ebfbea35",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3795,
+        "outputTokens": 404
+      },
+      "packet": "research/packets/research-000312-a9c5ba1086.json",
+      "packetDigest": "fceefd57bfa39f246eb1db9361e3e24e1edd8443a4d7014037dea29e21fe3535",
+      "finishedAt": "2026-11-28T20:14:07.678Z"
     }
   ],
   "discovered": [
@@ -14331,11 +14362,6 @@
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
-    {
-      "title": "Ableton",
-      "role": "music-events",
-      "discoveredFrom": "research-000036-e4eff9f5fb"
     },
     {
       "title": "Akai",
@@ -21816,6 +21842,41 @@
       "title": "Akan names",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000311-7ce13ac8d1"
+    },
+    {
+      "title": "Ableton Move",
+      "role": "music-events",
+      "discoveredFrom": "research-000312-a9c5ba1086"
+    },
+    {
+      "title": "Ableton Note",
+      "role": "music-events",
+      "discoveredFrom": "research-000312-a9c5ba1086"
+    },
+    {
+      "title": "Additive synthesis",
+      "role": "music-events",
+      "discoveredFrom": "research-000312-a9c5ba1086"
+    },
+    {
+      "title": "Aktiengesellschaft",
+      "role": "music-events",
+      "discoveredFrom": "research-000312-a9c5ba1086"
+    },
+    {
+      "title": "Berlin",
+      "role": "music-events",
+      "discoveredFrom": "research-000312-a9c5ba1086"
+    },
+    {
+      "title": "California",
+      "role": "music-events",
+      "discoveredFrom": "research-000312-a9c5ba1086"
+    },
+    {
+      "title": "Chief executive officer",
+      "role": "music-events",
+      "discoveredFrom": "research-000312-a9c5ba1086"
     }
   ],
   "reviewJobs": [

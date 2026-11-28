@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000312-a9c5ba1086",
+  "topic": "Ableton",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Ableton AG is a German music software company founded in 1999, best known for Ableton Live, a digital audio workstation designed for music creation and performance. The company produces related hardware controllers like Ableton Push and portable devices like Ableton Move, and offers the mobile app Ableton Note. Ableton Live is available in Standard, Suite, and Intro editions, with Suite including Max for Live integration. The company also develops software instruments such as Operator, a hybrid FM, subtractive, and additive synthesizer. Ableton provides certified trainer programs and educational resources, though its documentation focuses on general music production rather than software internals.",
+    "mechanisms": [
+      {
+        "title": "Digital audio workstation architecture",
+        "explanation": "Ableton Live functions as a digital audio workstation designed for music performance and creation. It supports MIDI and USB controllers, enabling note playback, melodic sequencing, and clip triggering via pad matrices. The software is modular, with editions ranging from Intro to Suite, where Suite adds Max for Live integration and an expanded library of instruments, effects, and samples.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Hardware controller integration",
+        "explanation": "Ableton Push serves as a hardware controller that provides access to performing elements within Live, including a 64-pad matrix for note sequencing and clip triggering. Later iterations (Push 2, Push 3) added onboard displays and standalone computing capabilities, with Push 3 capable of running Live internally or acting as a USB controller.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Internal signal flow and audio engine design",
+      "Proprietary synthesis algorithms beyond documented FM/subtractive/additive hybrid",
+      "Real-time performance optimization techniques",
+      "Detailed integration mechanisms between Live and Max for Live patches"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Ableton",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378920882",
+    "revision": "1378920882",
+    "observedAt": "2026-11-28T20:14:05.061Z",
+    "sourceTimestamp": "2026-10-06T22:52:38Z",
+    "sha256": "b641d2ccd3aa1cb356399e646b0c4bbabac7c705f1e5102438f6a1f0027662c6",
+    "excerptSha256": "b641d2ccd3aa1cb356399e646b0c4bbabac7c705f1e5102438f6a1f0027662c6",
+    "inspectedCharacters": 11939,
+    "totalCharacters": 11939,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0f0a9ac7-1518-4920-93d5-fc86ebfbea35",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3795,
+    "outputTokens": 404
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "98c36a822e2345e42f00e894e0b72721e6248e6dc1d5bd649983ae21aa0ccf1e",
+  "artifactDigest": "fceefd57bfa39f246eb1db9361e3e24e1edd8443a4d7014037dea29e21fe3535"
+}
