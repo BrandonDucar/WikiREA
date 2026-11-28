@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T22:13:03.954Z",
+  "updatedAt": "2026-11-28T22:13:08.062Z",
   "sequence": 314,
   "jobs": [
     {
@@ -14316,13 +14316,44 @@
       "topic": "Architectural pattern",
       "day": "2026-11-28",
       "runId": "46195520305",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-28T22:13:03.954Z",
       "expiresAt": "2026-11-28T22:28:03.954Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Software architecture",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386783293",
+        "revision": "1386783293",
+        "observedAt": "2026-11-28T22:13:06.422Z",
+        "sourceTimestamp": "2026-11-20T15:34:12Z",
+        "sha256": "ac3fa8fa8f29d72ced6c2a4d92c45c143eb75dad1bd1871d215751895d1e8164",
+        "excerptSha256": "ab3d058a9a1bef93f3a5570cf4f878e5653703743f7f30f766d391397a285677",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 53799,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a6d1b4f4-19ea-41db-ab1b-86105c34c867",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3540,
+        "outputTokens": 273
+      },
+      "packet": "research/packets/research-000314-179151f9f4.json",
+      "packetDigest": "3762f67e35292261a3ec5dd088fc640da136162ad9cbb8597900f7e36032f3ab",
+      "finishedAt": "2026-11-28T22:13:08.062Z"
     }
   ],
   "discovered": [
@@ -15390,11 +15421,6 @@
       "title": "Average",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000083-ece4b38be5"
-    },
-    {
-      "title": "Architectural pattern",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000084-e3f4a4ce2e"
     },
     {
       "title": "AI",
@@ -21970,6 +21996,41 @@
       "title": "Homology (mathematics)",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000313-35a783e3f7"
+    },
+    {
+      "title": "4+1 architectural view model",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000314-179151f9f4"
+    },
+    {
+      "title": "ACM SIGSOFT Software Engineering Notes",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000314-179151f9f4"
+    },
+    {
+      "title": "ATAM",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000314-179151f9f4"
+    },
+    {
+      "title": "Acceptance test-driven development",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000314-179151f9f4"
+    },
+    {
+      "title": "Adaptive software development",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000314-179151f9f4"
+    },
+    {
+      "title": "Addison-Wesley Professional",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000314-179151f9f4"
+    },
+    {
+      "title": "Agile development",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000314-179151f9f4"
     }
   ],
   "reviewJobs": [

@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000314-179151f9f4",
+  "topic": "Architectural pattern",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Software architecture defines the high-level structures and choices that form a system's skeleton, functioning as blueprints for development. It addresses fundamental, costly-to-change decisions and balances stakeholder concerns through separation of concerns and quality-driven design. Patterns and styles provide reusable solutions and organizational frameworks, while anti-patterns warn against common decision-making pitfalls.",
+    "mechanisms": [
+      {
+        "title": "Structural choice framework",
+        "explanation": "Architecture involves making fundamental structural choices early in the lifecycle that are costly to change later. These choices balance competing stakeholder concerns and define the system's overall organization through separation of concerns and quality attribute targeting.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Pattern and style application",
+        "explanation": "Recurring architectural patterns and styles offer proven solutions to system-level challenges, addressing component interactions and quality attributes. These higher-level abstractions distinguish architectural solutions from lower-level design patterns.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact cost implications of architectural decisions post-implementation",
+      "Specific trade-off quantification methods for stakeholder concerns",
+      "Detailed mechanisms of architectural decision record maintenance",
+      "Precise boundaries between architecture and design engineering practices"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Software architecture",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386783293",
+    "revision": "1386783293",
+    "observedAt": "2026-11-28T22:13:06.422Z",
+    "sourceTimestamp": "2026-11-20T15:34:12Z",
+    "sha256": "ac3fa8fa8f29d72ced6c2a4d92c45c143eb75dad1bd1871d215751895d1e8164",
+    "excerptSha256": "ab3d058a9a1bef93f3a5570cf4f878e5653703743f7f30f766d391397a285677",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 53799,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a6d1b4f4-19ea-41db-ab1b-86105c34c867",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3540,
+    "outputTokens": 273
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "bd81ed409016f6cde7eef283fa19e1465ab8524850ae279ee2a081f3ac475b8e",
+  "artifactDigest": "3762f67e35292261a3ec5dd088fc640da136162ad9cbb8597900f7e36032f3ab"
+}
