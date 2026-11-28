@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T19:11:58.147Z",
+  "updatedAt": "2026-11-28T19:12:05.203Z",
   "sequence": 311,
   "jobs": [
     {
@@ -14173,13 +14173,44 @@
       "topic": "Code (metadata)",
       "day": "2026-11-28",
       "runId": "46179899672",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-28T19:11:58.147Z",
       "expiresAt": "2026-11-28T19:26:58.147Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Identifier",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383996421",
+        "revision": "1383996421",
+        "observedAt": "2026-11-28T19:12:02.762Z",
+        "sourceTimestamp": "2026-11-06T01:47:25Z",
+        "sha256": "85264f59a9abcf3a8f35fe1b5568f7bb7984152c6beaaf75e8c9d2fa3a04cd12",
+        "excerptSha256": "85264f59a9abcf3a8f35fe1b5568f7bb7984152c6beaaf75e8c9d2fa3a04cd12",
+        "inspectedCharacters": 13238,
+        "totalCharacters": 13238,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-1ae8d513-cb36-4238-a683-73bb0c460b60",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3475,
+        "outputTokens": 347
+      },
+      "packet": "research/packets/research-000311-7ce13ac8d1.json",
+      "packetDigest": "150f8a1f5971b8ccdc8aed945d25999c2442e543e932bf8b5f2e86b95cfb63ee",
+      "finishedAt": "2026-11-28T19:12:05.203Z"
     }
   ],
   "discovered": [
@@ -15212,11 +15243,6 @@
       "title": "ASIC",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000080-0033b77269"
-    },
-    {
-      "title": "Code (metadata)",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000081-ee73a932d9"
     },
     {
       "title": "ALSA (Linux)",
@@ -21732,6 +21758,46 @@
       "title": "Aft pressure bulkhead",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000310-7f93ab0150"
+    },
+    {
+      "title": "-onym",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000311-7ce13ac8d1"
+    },
+    {
+      "title": "Academic degree",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000311-7ce13ac8d1"
+    },
+    {
+      "title": "Academic ranks",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000311-7ce13ac8d1"
+    },
+    {
+      "title": "Acronym",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000311-7ce13ac8d1"
+    },
+    {
+      "title": "Afghan name",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000311-7ce13ac8d1"
+    },
+    {
+      "title": "African-American names",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000311-7ce13ac8d1"
+    },
+    {
+      "title": "Agnomen",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000311-7ce13ac8d1"
+    },
+    {
+      "title": "Akan names",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000311-7ce13ac8d1"
     }
   ],
   "reviewJobs": [

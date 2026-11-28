@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000311-7ce13ac8d1",
+  "topic": "Code (metadata)",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "In metadata and computing, a code is a system of valid symbols that substitute for longer values, serving as a language-independent label or token to identify objects within an identification scheme. Codes may inherently carry metadata, encoding details like dates, manufacturers, or production sequences, whereas arbitrary identifiers convey identity alone without inherent meaning. The distinction between codes and arbitrary IDs hinges on whether the symbol system follows an encoding standard that reveals structured information beyond simple identification.",
+    "mechanisms": [
+      {
+        "title": "Encoded symbol substitution",
+        "explanation": "A code functions as a system of valid symbols that stand in for longer values, allowing concise representation of complex data. When an identifier follows an encoding system, parts of the identifier represent specific ideas or longer names, enabling the embedded metadata extraction if the decoding scheme is known.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Metadata carriage within symbol systems",
+        "explanation": "Codes can inherently carry metadata by structuring symbols to convey ancillary information. For example, a food package identifier may encode packaging date, manufacturer number, plant location, production sequence, and inspection details, transforming a simple ID into a rich data point when the decoding scheme is understood.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How specific encoding schemes are documented or registered outside proprietary systems",
+      "Whether all codes carry metadata by design or only when explicitly structured to do so",
+      "The extent to which arbitrary identifiers may inadvertently leak information through pattern analysis",
+      "The practical limits of namespace scalability when shifting from coded to universal identifier systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Identifier",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383996421",
+    "revision": "1383996421",
+    "observedAt": "2026-11-28T19:12:02.762Z",
+    "sourceTimestamp": "2026-11-06T01:47:25Z",
+    "sha256": "85264f59a9abcf3a8f35fe1b5568f7bb7984152c6beaaf75e8c9d2fa3a04cd12",
+    "excerptSha256": "85264f59a9abcf3a8f35fe1b5568f7bb7984152c6beaaf75e8c9d2fa3a04cd12",
+    "inspectedCharacters": 13238,
+    "totalCharacters": 13238,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-1ae8d513-cb36-4238-a683-73bb0c460b60",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3475,
+    "outputTokens": 347
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "f5626633653418c25db7a541db09a5239772eb67b252ef99e6912e5521b4a261",
+  "artifactDigest": "150f8a1f5971b8ccdc8aed945d25999c2442e543e932bf8b5f2e86b95cfb63ee"
+}
