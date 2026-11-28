@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T17:24:42.444Z",
-  "sequence": 309,
+  "updatedAt": "2026-11-28T18:16:33.948Z",
+  "sequence": 310,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14121,6 +14121,20 @@
       "packet": "research/packets/research-000309-c6ce1d0f2e.json",
       "packetDigest": "682b17fdbef6d31f71debab9de1b04b2e3159c17fc360470c410e84026aa35b3",
       "finishedAt": "2026-11-28T16:15:20.260Z"
+    },
+    {
+      "id": "research-000310-7f93ab0150",
+      "role": "hardware-interoperability-scout",
+      "topic": "Airframe",
+      "day": "2026-11-28",
+      "runId": "46174949102",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T18:16:33.948Z",
+      "expiresAt": "2026-11-28T18:31:33.948Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
