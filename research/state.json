@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T12:19:39.222Z",
-  "sequence": 305,
+  "updatedAt": "2026-11-28T13:13:16.030Z",
+  "sequence": 306,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -13929,6 +13929,20 @@
       "packet": "research/packets/research-000305-f73ef2519f.json",
       "packetDigest": "9fb1833606e592f9addaf99176e370e24c8105bb96ae74f814552202e3c15bd1",
       "finishedAt": "2026-11-28T12:19:39.222Z"
+    },
+    {
+      "id": "research-000306-3d6aa2fb02",
+      "role": "application-tracer",
+      "topic": "ACDSee",
+      "day": "2026-11-28",
+      "runId": "46148514828",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T13:13:16.030Z",
+      "expiresAt": "2026-11-28T13:28:16.030Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
