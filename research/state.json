@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T10:13:43.218Z",
-  "sequence": 304,
+  "updatedAt": "2026-11-28T12:19:34.617Z",
+  "sequence": 305,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -13884,6 +13884,20 @@
       "packet": "research/packets/research-000304-267ecaf73f.json",
       "packetDigest": "75735cdf900fc96cd08c4adeb3400eed39cf10c4c7d03a56275f8c50dae4be14",
       "finishedAt": "2026-11-28T10:13:43.218Z"
+    },
+    {
+      "id": "research-000305-f73ef2519f",
+      "role": "source-curator",
+      "topic": "Chain of trust",
+      "day": "2026-11-28",
+      "runId": "46144077309",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T12:19:34.617Z",
+      "expiresAt": "2026-11-28T12:34:34.617Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
