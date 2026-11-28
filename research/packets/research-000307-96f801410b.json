@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000307-96f801410b",
+  "topic": "Blocking (computing)",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "In computing, a process becomes blocked when it waits for an event such as a resource becoming available or an I/O operation to finish. Once that event occurs, the process transitions from a blocked state to a runnable state. In multitasking systems, tasks share resources like the CPU and memory. Mutual exclusion techniques prevent concurrent access, and when a task holds a resource, others waiting for it become blocked. Programming languages and scheduling algorithms aim to minimize blocking's overall effect, as a blocking process can halt local work-tasks. However, scheduling can continue independently across separate processes, and passive waiting without polling is inherent to certain constructs like channels, which can support reactive systems when correctly engineered.",
+    "mechanisms": [
+      {
+        "title": "Event-driven blocking and state transition",
+        "explanation": "A process enters a blocked state while waiting for a specific event, such as resource availability or I/O completion. Upon the event's occurrence, the process state advances to a runnable or imminent state, allowing scheduling to proceed.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Resource contention and mutual exclusion",
+        "explanation": "In multitasking environments, shared resources like the CPU, memory, and disk are managed through mutual exclusion. When one task uses a resource, others requiring it are blocked until the resource is released, preventing concurrent access.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Precise scheduling algorithms used to resolve blocked process queues",
+      "Details of operating system implementation for state transitions",
+      "Specific mechanisms for channel-based passive waiting without polling",
+      "Methods for avoiding deadlock in blocked process interactions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Blocking (computing)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1330516487",
+    "revision": "1330516487",
+    "observedAt": "2026-11-28T14:13:26.800Z",
+    "sourceTimestamp": "2025-12-31T22:19:58Z",
+    "sha256": "3ac9fa8edbbcc1597f3ea1990711d38a199ae22cc216738302a961da3e34e976",
+    "excerptSha256": "3ac9fa8edbbcc1597f3ea1990711d38a199ae22cc216738302a961da3e34e976",
+    "inspectedCharacters": 3025,
+    "totalCharacters": 3025,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a7f22561-d807-4583-909b-f639710647f8",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1002,
+    "outputTokens": 365
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "40c185ebba1b30e6c5a9798c6dca7d7328198b300804e21de343049483e4fee3",
+  "artifactDigest": "138355b457ba1136821aced40b582254bff586459494e514f583b92168a9d9d0"
+}

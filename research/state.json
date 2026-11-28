@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T14:13:23.629Z",
+  "updatedAt": "2026-11-28T14:13:29.285Z",
   "sequence": 307,
   "jobs": [
     {
@@ -13985,13 +13985,44 @@
       "topic": "Blocking (computing)",
       "day": "2026-11-28",
       "runId": "46153532310",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-28T14:13:23.629Z",
       "expiresAt": "2026-11-28T14:28:23.629Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Blocking (computing)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1330516487",
+        "revision": "1330516487",
+        "observedAt": "2026-11-28T14:13:26.800Z",
+        "sourceTimestamp": "2025-12-31T22:19:58Z",
+        "sha256": "3ac9fa8edbbcc1597f3ea1990711d38a199ae22cc216738302a961da3e34e976",
+        "excerptSha256": "3ac9fa8edbbcc1597f3ea1990711d38a199ae22cc216738302a961da3e34e976",
+        "inspectedCharacters": 3025,
+        "totalCharacters": 3025,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a7f22561-d807-4583-909b-f639710647f8",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1002,
+        "outputTokens": 365
+      },
+      "packet": "research/packets/research-000307-96f801410b.json",
+      "packetDigest": "138355b457ba1136821aced40b582254bff586459494e514f583b92168a9d9d0",
+      "finishedAt": "2026-11-28T14:13:29.285Z"
     }
   ],
   "discovered": [
@@ -15159,11 +15190,6 @@
       "title": "Crowdfunding",
       "role": "application-tracer",
       "discoveredFrom": "research-000086-074bf12801"
-    },
-    {
-      "title": "Blocking (computing)",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000087-564644db83"
     },
     {
       "title": "CPU bound",
@@ -21444,6 +21470,46 @@
       "title": "Comparison of image viewers",
       "role": "application-tracer",
       "discoveredFrom": "research-000306-3d6aa2fb02"
+    },
+    {
+      "title": "Busy waiting",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000307-96f801410b"
+    },
+    {
+      "title": "Channel (programming)",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000307-96f801410b"
+    },
+    {
+      "title": "Computer multitasking",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000307-96f801410b"
+    },
+    {
+      "title": "Computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000307-96f801410b"
+    },
+    {
+      "title": "Concurrent computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000307-96f801410b"
+    },
+    {
+      "title": "Data dependency",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000307-96f801410b"
+    },
+    {
+      "title": "Deadlock (computer science)",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000307-96f801410b"
+    },
+    {
+      "title": "Event (computing)",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000307-96f801410b"
     }
   ],
   "reviewJobs": [
