@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T20:14:07.678Z",
-  "sequence": 312,
+  "updatedAt": "2026-11-28T21:12:55.877Z",
+  "sequence": 313,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14260,6 +14260,20 @@
       "packet": "research/packets/research-000312-a9c5ba1086.json",
       "packetDigest": "fceefd57bfa39f246eb1db9361e3e24e1edd8443a4d7014037dea29e21fe3535",
       "finishedAt": "2026-11-28T20:14:07.678Z"
+    },
+    {
+      "id": "research-000313-35a783e3f7",
+      "role": "adversarial-reviewer",
+      "topic": "Algebra (Lang)",
+      "day": "2026-11-28",
+      "runId": "46190420868",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T21:12:55.877Z",
+      "expiresAt": "2026-11-28T21:27:55.877Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
