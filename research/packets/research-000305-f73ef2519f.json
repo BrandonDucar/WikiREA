@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000305-f73ef2519f",
+  "topic": "Chain of trust",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A chain of trust establishes confidence in hardware and software by validating components sequentially from the end entity upward toward a root certificate. It allows flexibility by enabling intermediate layers to be replaced without reverifying all the way back to the trust anchor. The trustworthiness of each layer is guaranteed by the one preceding it, ultimately relying on a root certificate authority as the trust anchor.",
+    "mechanisms": [
+      {
+        "title": "Layered signature validation",
+        "explanation": "Hardware initially only boots software that is digitally signed. The signing authority only signs boot programs that enforce further security rules, such as only running programs that are themselves signed. This creates successive layers where each layer's trust is guaranteed by the one before it, back to the trust anchor.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Certificate hierarchy verification",
+        "explanation": "Digital certificates are verified using an ordered list that includes an end-user subscriber certificate and intermediate certificates. The validity and trustworthiness of a given certificate is determined by the corresponding validity of the certificate that signed it, moving up the hierarchy to the root certificate authority.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How individual hardware components enforce signature checks during the boot process",
+      "The specific cryptographic algorithms used to sign bootloaders and certificates",
+      "Whether intermediate layers can be dynamically replaced without system restart",
+      "The exact method by which the root certificate authority establishes initial trust"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Chain of trust",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1347902033",
+    "revision": "1347902033",
+    "observedAt": "2026-11-28T12:19:37.366Z",
+    "sourceTimestamp": "2026-04-09T14:20:07Z",
+    "sha256": "a925831c0ac4aa2d8ac7308eab0ceff1d550521e5ef9526bfd4402005bf354a3",
+    "excerptSha256": "a925831c0ac4aa2d8ac7308eab0ceff1d550521e5ef9526bfd4402005bf354a3",
+    "inspectedCharacters": 3842,
+    "totalCharacters": 3842,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-56aa53ae-c985-460c-8bbb-576400caa750",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1042,
+    "outputTokens": 322
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "d8acb7694bdb42a509785807f14a2c35eb7a9aa6c7c92d6951be023765f80692",
+  "artifactDigest": "9fb1833606e592f9addaf99176e370e24c8105bb96ae74f814552202e3c15bd1"
+}

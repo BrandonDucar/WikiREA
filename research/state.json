@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T12:19:34.617Z",
+  "updatedAt": "2026-11-28T12:19:39.222Z",
   "sequence": 305,
   "jobs": [
     {
@@ -13891,13 +13891,44 @@
       "topic": "Chain of trust",
       "day": "2026-11-28",
       "runId": "46144077309",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-28T12:19:34.617Z",
       "expiresAt": "2026-11-28T12:34:34.617Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Chain of trust",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1347902033",
+        "revision": "1347902033",
+        "observedAt": "2026-11-28T12:19:37.366Z",
+        "sourceTimestamp": "2026-04-09T14:20:07Z",
+        "sha256": "a925831c0ac4aa2d8ac7308eab0ceff1d550521e5ef9526bfd4402005bf354a3",
+        "excerptSha256": "a925831c0ac4aa2d8ac7308eab0ceff1d550521e5ef9526bfd4402005bf354a3",
+        "inspectedCharacters": 3842,
+        "totalCharacters": 3842,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-56aa53ae-c985-460c-8bbb-576400caa750",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1042,
+        "outputTokens": 322
+      },
+      "packet": "research/packets/research-000305-f73ef2519f.json",
+      "packetDigest": "9fb1833606e592f9addaf99176e370e24c8105bb96ae74f814552202e3c15bd1",
+      "finishedAt": "2026-11-28T12:19:39.222Z"
     }
   ],
   "discovered": [
@@ -14690,11 +14721,6 @@
       "title": "Data type",
       "role": "music-events",
       "discoveredFrom": "research-000062-4539c21763"
-    },
-    {
-      "title": "Chain of trust",
-      "role": "source-curator",
-      "discoveredFrom": "research-000065-e0e23685a6"
     },
     {
       "title": "API",
@@ -21285,6 +21311,46 @@
       "title": "Apache Apex",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000304-267ecaf73f"
+    },
+    {
+      "title": "Bootloader",
+      "role": "source-curator",
+      "discoveredFrom": "research-000305-f73ef2519f"
+    },
+    {
+      "title": "Certificate authority",
+      "role": "source-curator",
+      "discoveredFrom": "research-000305-f73ef2519f"
+    },
+    {
+      "title": "Computer hardware",
+      "role": "source-curator",
+      "discoveredFrom": "research-000305-f73ef2519f"
+    },
+    {
+      "title": "Digital signature",
+      "role": "source-curator",
+      "discoveredFrom": "research-000305-f73ef2519f"
+    },
+    {
+      "title": "Intermediate certificate authority",
+      "role": "source-curator",
+      "discoveredFrom": "research-000305-f73ef2519f"
+    },
+    {
+      "title": "Root certificate",
+      "role": "source-curator",
+      "discoveredFrom": "research-000305-f73ef2519f"
+    },
+    {
+      "title": "Root of trust",
+      "role": "source-curator",
+      "discoveredFrom": "research-000305-f73ef2519f"
+    },
+    {
+      "title": "Software",
+      "role": "source-curator",
+      "discoveredFrom": "research-000305-f73ef2519f"
     }
   ],
   "reviewJobs": [
