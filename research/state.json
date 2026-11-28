@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T19:24:41.541Z",
-  "sequence": 311,
+  "updatedAt": "2026-11-28T20:14:03.046Z",
+  "sequence": 312,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14215,6 +14215,20 @@
       "packet": "research/packets/research-000311-7ce13ac8d1.json",
       "packetDigest": "150f8a1f5971b8ccdc8aed945d25999c2442e543e932bf8b5f2e86b95cfb63ee",
       "finishedAt": "2026-11-28T19:12:05.203Z"
+    },
+    {
+      "id": "research-000312-a9c5ba1086",
+      "role": "music-events",
+      "topic": "Ableton",
+      "day": "2026-11-28",
+      "runId": "46185295200",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T20:14:03.046Z",
+      "expiresAt": "2026-11-28T20:29:03.046Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
