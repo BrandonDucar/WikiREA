@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T18:16:40.558Z",
-  "sequence": 310,
+  "updatedAt": "2026-11-28T19:11:58.147Z",
+  "sequence": 311,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14166,6 +14166,20 @@
       "packet": "research/packets/research-000310-7f93ab0150.json",
       "packetDigest": "07a3cddc444ee120e646b57c2d80fdfc852606ae4c71e9192d7a128cdf9901b1",
       "finishedAt": "2026-11-28T18:16:40.558Z"
+    },
+    {
+      "id": "research-000311-7ce13ac8d1",
+      "role": "market-data-researcher",
+      "topic": "Code (metadata)",
+      "day": "2026-11-28",
+      "runId": "46179899672",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T19:11:58.147Z",
+      "expiresAt": "2026-11-28T19:26:58.147Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
