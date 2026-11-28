@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T13:24:48.758Z",
-  "sequence": 306,
+  "updatedAt": "2026-11-28T14:13:23.629Z",
+  "sequence": 307,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -13978,6 +13978,20 @@
       "packet": "research/packets/research-000306-3d6aa2fb02.json",
       "packetDigest": "c0c0196cb5dd87b4a04170ffb44ad0b622ef96625b051ed690d24f8c9143a10f",
       "finishedAt": "2026-11-28T13:13:20.467Z"
+    },
+    {
+      "id": "research-000307-96f801410b",
+      "role": "runtime-researcher",
+      "topic": "Blocking (computing)",
+      "day": "2026-11-28",
+      "runId": "46153532310",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T14:13:23.629Z",
+      "expiresAt": "2026-11-28T14:28:23.629Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
