@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T15:24:39.669Z",
-  "sequence": 308,
+  "updatedAt": "2026-11-28T16:15:15.744Z",
+  "sequence": 309,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14072,6 +14072,20 @@
       "packet": "research/packets/research-000308-178fb632b8.json",
       "packetDigest": "fcf7c899a99601a569c36ddec56ae9907d75e26f6df00c4e3e70a201e22119ef",
       "finishedAt": "2026-11-28T15:13:40.713Z"
+    },
+    {
+      "id": "research-000309-c6ce1d0f2e",
+      "role": "simulation-researcher",
+      "topic": "Bible",
+      "day": "2026-11-28",
+      "runId": "46164133423",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T16:15:15.744Z",
+      "expiresAt": "2026-11-28T16:30:15.744Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
