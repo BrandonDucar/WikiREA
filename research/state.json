@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T18:16:33.948Z",
+  "updatedAt": "2026-11-28T18:16:40.558Z",
   "sequence": 310,
   "jobs": [
     {
@@ -14128,13 +14128,44 @@
       "topic": "Airframe",
       "day": "2026-11-28",
       "runId": "46174949102",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-28T18:16:33.948Z",
       "expiresAt": "2026-11-28T18:31:33.948Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Airframe",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384534254",
+        "revision": "1384534254",
+        "observedAt": "2026-11-28T18:16:38.543Z",
+        "sourceTimestamp": "2026-11-08T18:56:36Z",
+        "sha256": "8932b5a7da67043bc68e9e96a3d23fe4d48665a00e33c651e6141af1314c8c89",
+        "excerptSha256": "97197997a2f0154278f57dd49e4f1592b91557bfb04c654906fecad2991c3f6c",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 31168,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-7a6f3760-7842-4d2b-a865-dff2bd15ad03",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4334,
+        "outputTokens": 340
+      },
+      "packet": "research/packets/research-000310-7f93ab0150.json",
+      "packetDigest": "07a3cddc444ee120e646b57c2d80fdfc852606ae4c71e9192d7a128cdf9901b1",
+      "finishedAt": "2026-11-28T18:16:40.558Z"
     }
   ],
   "discovered": [
@@ -14142,11 +14173,6 @@
       "title": "Black start",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000030-5a4bfec956"
-    },
-    {
-      "title": "Airframe",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000031-03dd95243d"
     },
     {
       "title": "Alfred Wilm",
@@ -21667,6 +21693,31 @@
       "title": "2 John",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000309-c6ce1d0f2e"
+    },
+    {
+      "title": "Adhesive",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000310-7f93ab0150"
+    },
+    {
+      "title": "Adhesive bonding",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000310-7f93ab0150"
+    },
+    {
+      "title": "Aerospace engineering",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000310-7f93ab0150"
+    },
+    {
+      "title": "Aerostructure",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000310-7f93ab0150"
+    },
+    {
+      "title": "Aft pressure bulkhead",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000310-7f93ab0150"
     }
   ],
   "reviewJobs": [
