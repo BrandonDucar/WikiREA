@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T21:24:28.422Z",
-  "sequence": 313,
+  "updatedAt": "2026-11-28T22:13:03.954Z",
+  "sequence": 314,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14309,6 +14309,20 @@
       "packet": "research/packets/research-000313-35a783e3f7.json",
       "packetDigest": "4f9fa67b2ef253567188beec716d0c12b9833a28f0d2f267441d029c2adbb981",
       "finishedAt": "2026-11-28T21:13:03.274Z"
+    },
+    {
+      "id": "research-000314-179151f9f4",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Architectural pattern",
+      "day": "2026-11-28",
+      "runId": "46195520305",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-28T22:13:03.954Z",
+      "expiresAt": "2026-11-28T22:28:03.954Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
