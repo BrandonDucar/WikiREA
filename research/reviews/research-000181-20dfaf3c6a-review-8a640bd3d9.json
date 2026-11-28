@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000181-20dfaf3c6a-review-8a640bd3d9",
+  "parentJobId": "research-000181-20dfaf3c6a",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "31a611b38ccefba36064a3197738f884d5158775845b34512d96de091f8ccf61",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Accumulation/distribution index",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371642893",
+    "revision": "1371642893",
+    "observedAt": "2026-11-22T07:15:21.607Z",
+    "sourceTimestamp": "2026-08-27T16:07:15Z",
+    "sha256": "74e61e1a1f64701a5e8846db8de6d46c1408922d895e7e921835293c6181cfe8",
+    "excerptSha256": "74e61e1a1f64701a5e8846db8de6d46c1408922d895e7e921835293c6181cfe8",
+    "inspectedCharacters": 2747,
+    "totalCharacters": 2747,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source description of indicator purpose and calculation",
+      "Mechanisms correctly describe CLV formula and cumulative volume accumulation from source",
+      "Unknowns appropriately identify gaps not addressed in source material",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'supposedly' and 'intended to' from source are preserved in draft tone"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-39bad9e1-a084-4b17-8003-db360121756a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1256,
+    "outputTokens": 85
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
