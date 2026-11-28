@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T15:13:35.619Z",
+  "updatedAt": "2026-11-28T15:13:40.713Z",
   "sequence": 308,
   "jobs": [
     {
@@ -14030,13 +14030,44 @@
       "topic": "3-D computer graphics software",
       "day": "2026-11-28",
       "runId": "46158721994",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-28T15:13:35.619Z",
       "expiresAt": "2026-11-28T15:28:35.619Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "3D computer graphics",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383142832",
+        "revision": "1383142832",
+        "observedAt": "2026-11-28T15:13:38.787Z",
+        "sourceTimestamp": "2026-11-01T05:29:17Z",
+        "sha256": "73b075c4eff4c8a35107d62269b5052ed4280a6f7c39373e26c356794e48100a",
+        "excerptSha256": "78ede8003fcdaa7529e955593fac379306cc18cf9075114e0335286f9ece70e1",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 50193,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-b688439c-20cd-45b9-845b-bf7866b0c4eb",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4188,
+        "outputTokens": 289
+      },
+      "packet": "research/packets/research-000308-178fb632b8.json",
+      "packetDigest": "fcf7c899a99601a569c36ddec56ae9907d75e26f6df00c4e3e70a201e22119ef",
+      "finishedAt": "2026-11-28T15:13:40.713Z"
     }
   ],
   "discovered": [
@@ -14064,11 +14095,6 @@
       "title": "Allotropes of iron",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000031-03dd95243d"
-    },
-    {
-      "title": "3-D computer graphics software",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000033-a2037c0afa"
     },
     {
       "title": "3-D scanning",
@@ -18536,11 +18562,6 @@
       "discoveredFrom": "research-000205-870b6638dc"
     },
     {
-      "title": "3-D computer graphics software",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000206-e8bfdd2f7a"
-    },
-    {
       "title": "3-D scanning",
       "role": "application-tracer",
       "discoveredFrom": "research-000206-e8bfdd2f7a"
@@ -21524,6 +21545,26 @@
       "title": "Event (computing)",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000307-96f801410b"
+    },
+    {
+      "title": "3D data acquisition and object reconstruction",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000308-178fb632b8"
+    },
+    {
+      "title": "3D image",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000308-178fb632b8"
+    },
+    {
+      "title": "3D model",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000308-178fb632b8"
+    },
+    {
+      "title": "3D modeling tool",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000308-178fb632b8"
     }
   ],
   "reviewJobs": [
