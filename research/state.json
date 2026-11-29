@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T03:28:53.052Z",
-  "sequence": 318,
+  "updatedAt": "2026-11-29T04:18:01.450Z",
+  "sequence": 319,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14542,6 +14542,20 @@
       "packet": "research/packets/research-000318-a79ef9787d.json",
       "packetDigest": "900c5b6f526df9631c32aa22182e1f2a72b39aae69db6728fd0714e0be48320e",
       "finishedAt": "2026-11-29T03:18:09.907Z"
+    },
+    {
+      "id": "research-000319-39d20f11c8",
+      "role": "simulation-researcher",
+      "topic": "Black start",
+      "day": "2026-11-29",
+      "runId": "46224170813",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T04:18:01.450Z",
+      "expiresAt": "2026-11-29T04:33:01.450Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
