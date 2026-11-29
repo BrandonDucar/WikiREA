@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000192-28ec315b3a-review-8a640bd3d9",
+  "parentJobId": "research-000192-28ec315b3a",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "d69ce92be44b537ea5f91f6aeabec9947d09a51a32aa3836dae001f2b7011524",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adobe Soundbooth",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382484289",
+    "revision": "1382484289",
+    "observedAt": "2026-11-22T20:14:42.108Z",
+    "sourceTimestamp": "2026-10-28T22:56:10Z",
+    "sha256": "f0c572798ee9ef22911a9ea8ee8547fd748e0a9537fcea1801093940b99dea89",
+    "excerptSha256": "f0c572798ee9ef22911a9ea8ee8547fd748e0a9537fcea1801093940b99dea89",
+    "inspectedCharacters": 6556,
+    "totalCharacters": 6556,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on positioning, features, limitations, and discontinuation",
+      "Mechanisms correctly describe dynamic linking and Sound Document functionality with proper source attribution",
+      "Unknowns appropriately identify gaps in source information about interface design rationale, feature omissions, and discontinuation factors",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'intended to save users time' properly reflect source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-da2f1186-add1-486a-be5e-a2d77a52333c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2316,
+    "outputTokens": 94
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
