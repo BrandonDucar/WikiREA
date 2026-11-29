@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000328-b171aea35d",
+  "topic": "3D Gaussian splatting",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "3D Gaussian splatting is a rasterization-based technique that represents photorealistic 3D scenes from sparse 2D images. It models each scene element as an anisotropic 3D Gaussian defined by position, opacity, and view-dependent color via spherical harmonics. A differentiable optimization process, using camera poses from structure-from-motion and a loss combining L1 and D-SSIM, grows an initial sparse point cloud into a dense set of Gaussians. A tile-based rasterizer then projects and blends these Gaussians for real-time novel-view rendering, achieving quality comparable to neural radiance fields but with drastically reduced training time and instant inference.",
+    "mechanisms": [
+      {
+        "title": "Anisotropic 3D Gaussian representation",
+        "explanation": "Each scene point is modeled as a 3D Gaussian with a mean, covariance matrix, and opacity. The covariance matrix encodes ellipsoid shape via scaling and rotation, enabling anisotropic modeling of radiance fields and view-dependent appearance using spherical harmonics.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Differentiable tile-based rasterization",
+        "explanation": "A fast, differentiable rasterizer performs tile-based sorting and backward-pass blending of Gaussian components. Gradients for all parameters are derived explicitly to support stochastic gradient descent optimization, enabling rapid convergence and real-time rendering from the resulting Gaussian set.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact mathematical formulation of gradient derivation for all Gaussian parameters",
+      "Details of hyperparameter tuning requirements for very large scenes",
+      "Mechanisms behind occasional popping artifacts from large optimized Gaussians",
+      "Specific compression or culling approaches needed to reduce peak GPU memory during training"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Gaussian splatting",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386286040",
+    "revision": "1386286040",
+    "observedAt": "2026-11-29T15:13:09.835Z",
+    "sourceTimestamp": "2026-11-17T18:47:22Z",
+    "sha256": "0bb0ba6ad0079f01dce40406d6de272d3a5698aad5fbbdf6d92ccbf010e72417",
+    "excerptSha256": "b724519be1433e1cab8883ab4e0770c127c37e07722de639cf0882ead9ee4bec",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 16106,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-d1f0c6d3-079f-4f23-bc01-c59cd000de14",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4549,
+    "outputTokens": 380
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "054a6e992a0e8c6b3923e8ece1c7cf12d90f81ff9569faebeb6fb3bd337de2eb",
+  "artifactDigest": "ad101dec770df4ce0e5a2665e5bd4f2162454fdf9e2350ed9f520c8dc9d2a900"
+}
