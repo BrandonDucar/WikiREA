@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T08:18:08.523Z",
-  "sequence": 322,
+  "updatedAt": "2026-11-29T09:15:20.742Z",
+  "sequence": 323,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14730,6 +14730,20 @@
       "packet": "research/packets/research-000322-6e72ea3f85.json",
       "packetDigest": "38e11b74fae0366e9d61aa33ba5700c51d48245bffca205ca02d70693b60d4ec",
       "finishedAt": "2026-11-29T08:18:08.523Z"
+    },
+    {
+      "id": "research-000323-4a9b54b9db",
+      "role": "adversarial-reviewer",
+      "topic": "American English",
+      "day": "2026-11-29",
+      "runId": "46246477378",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T09:15:20.742Z",
+      "expiresAt": "2026-11-29T09:30:20.742Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
