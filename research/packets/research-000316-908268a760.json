@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000316-908268a760",
+  "topic": "AMD",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Advanced Micro Devices, Inc. (AMD) is an American multinational semiconductor company headquartered in Santa Clara, California, that designs CPUs, GPUs, FPGAs, and SoCs for PCs, gaming, data centers, and embedded systems. Founded in 1969 by Jerry Sanders and Fairchild colleagues, AMD initially produced memory chips and second-sourced Intel 8080 microprocessors. After outsourcing manufacturing following the 2009 spin-off of GlobalFoundries, AMD expanded via the 2022 Xilinx acquisition to offer FPGA products. In the late 2010s under CEO Lisa Su, AMD regained market share through a penetration pricing strategy for Ryzen processors, offering competitive performance at lower cost than Intel, and by 2022 surpassed Intel by market capitalization for the first time.",
+    "mechanisms": [
+      {
+        "title": "Penetration pricing for Ryzen processors",
+        "explanation": "AMD regained market share in the late 2010s by offering Ryzen processors at competitive performance and lower cost than Intel microprocessors, using a penetration pricing strategy under CEO Lisa Su.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Xilinx acquisition for FPGA product expansion",
+        "explanation": "Through its 2022 acquisition of Xilinx, AMD offers field-programmable gate array (FPGA) products, expanding beyond its traditional CPU and GPU lines.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Full details of AMD's internal microarchitecture development processes",
+      "Specific engineering decisions behind the cross-license agreement with Intel",
+      "Complete technical roadmap for future FPGA integration",
+      "Exact mechanisms of AMD's manufacturing outsourcing transition after 2009"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AMD",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388318958",
+    "revision": "1388318958",
+    "observedAt": "2026-11-29T01:16:39.210Z",
+    "sourceTimestamp": "2026-11-27T15:42:51Z",
+    "sha256": "282e6a2dcaa623fc852de40b563c41706a271ed2bab90be1eccaa27093d08e5a",
+    "excerptSha256": "00721299edafa63c16c18ea16265907a2a098e337013ffa9f88b23f0a7ca528b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 200015,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-63da1e6e-08ae-4c93-b34c-ac18a33eaadb",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4757,
+    "outputTokens": 405
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "d1105e22a947db05d4e5398c9a95c3e62284297b28302583a022502197f1dcc5",
+  "artifactDigest": "ecee4faad62e700e83d8921428e21e8360ff05ccb0bc836ca096446a6278587a"
+}

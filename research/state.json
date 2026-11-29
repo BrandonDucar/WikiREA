@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T01:16:36.805Z",
+  "updatedAt": "2026-11-29T01:16:41.248Z",
   "sequence": 316,
   "jobs": [
     {
@@ -14406,13 +14406,44 @@
       "topic": "AMD",
       "day": "2026-11-29",
       "runId": "46210404936",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T01:16:36.805Z",
       "expiresAt": "2026-11-29T01:31:36.805Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AMD",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388318958",
+        "revision": "1388318958",
+        "observedAt": "2026-11-29T01:16:39.210Z",
+        "sourceTimestamp": "2026-11-27T15:42:51Z",
+        "sha256": "282e6a2dcaa623fc852de40b563c41706a271ed2bab90be1eccaa27093d08e5a",
+        "excerptSha256": "00721299edafa63c16c18ea16265907a2a098e337013ffa9f88b23f0a7ca528b",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 200015,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-63da1e6e-08ae-4c93-b34c-ac18a33eaadb",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4757,
+        "outputTokens": 405
+      },
+      "packet": "research/packets/research-000316-908268a760.json",
+      "packetDigest": "ecee4faad62e700e83d8921428e21e8360ff05ccb0bc836ca096446a6278587a",
+      "finishedAt": "2026-11-29T01:16:41.248Z"
     }
   ],
   "discovered": [
@@ -15325,11 +15356,6 @@
       "title": "Address geocoding",
       "role": "source-curator",
       "discoveredFrom": "research-000075-35dfb2a4a7"
-    },
-    {
-      "title": "AMD",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000076-83a6537129"
     },
     {
       "title": "Ability Office",
@@ -17808,11 +17834,6 @@
     },
     {
       "title": "3dfx",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000167-ba1b2e15e6"
-    },
-    {
-      "title": "AMD",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000167-ba1b2e15e6"
     },
@@ -20612,11 +20633,6 @@
       "discoveredFrom": "research-000269-d9e08b014d"
     },
     {
-      "title": "AMD",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000269-d9e08b014d"
-    },
-    {
       "title": "APEXC",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000269-d9e08b014d"
@@ -22125,6 +22141,41 @@
       "title": "1804 Haiti massacre",
       "role": "source-curator",
       "discoveredFrom": "research-000315-dea7937f2b"
+    },
+    {
+      "title": "2005 German Grand Prix",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000316-908268a760"
+    },
+    {
+      "title": "22 nm",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000316-908268a760"
+    },
+    {
+      "title": "2D accelerator",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000316-908268a760"
+    },
+    {
+      "title": "32 nm",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000316-908268a760"
+    },
+    {
+      "title": "3D accelerator",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000316-908268a760"
+    },
+    {
+      "title": "3M",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000316-908268a760"
+    },
+    {
+      "title": "3dfx",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000316-908268a760"
     }
   ],
   "reviewJobs": [
