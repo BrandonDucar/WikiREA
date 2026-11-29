@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000327-a59fcf3255",
+  "topic": "Cocoa (API)",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Cocoa is Apple's native object-oriented API for macOS, built on the Foundation, Application Kit, and Core Data frameworks. It evolved from NeXTSTEP/OpenStep frameworks after Apple's 1996 acquisition, inheriting the 'NS' class prefix. Cocoa provides integrated UI elements, graphics rendering via Quartz, and Model-View-Controller architecture with NSController and Core Data support for data persistence and binding. Memory management relies on reference counting, now largely automated via ARC. Applications are typically authored in Objective-C or Swift using Xcode and Interface Builder.",
+    "mechanisms": [
+      {
+        "title": "Reference counting and ARC",
+        "explanation": "Objects derived from NSObject maintain a retain count via retain and release messages. Since Objective-C 2.0, Automatic Reference Counting (ARC) performs static analysis to insert retain/release messages as needed, turning manual reference counting into no-ops. Manual retainCount invocation is discouraged.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Model-View-Controller architecture",
+        "explanation": "Cocoa applies MVC principles where Model classes manage domain data, View classes render UI via AppKit, and Controller classes mediate between them. NSController families and Cocoa Bindings automate synchronization through Key-Value Observing and Key-Value Binding, while Core Data standardizes change tracking and persistence in the model layer.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact runtime implementation of retain/release under ARC",
+      "Whether dealloc is always invoked when retain count reaches zero",
+      "Full extent of private internal optimizations in the Objective-C runtime",
+      "Precise details of Core Data's persistent store coordination mechanics"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Cocoa (API)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388531096",
+    "revision": "1388531096",
+    "observedAt": "2026-11-29T14:13:58.232Z",
+    "sourceTimestamp": "2026-11-28T17:09:45Z",
+    "sha256": "d0657b76f1ab515f97951c8cbea0faf20042fcc119b442b83c4443cf91f4d4e0",
+    "excerptSha256": "06efc0f2879d81266e06b769d3b1c6d36970967aaecfb148820e139165bd1aee",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 25652,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-6b2a370b-45dc-4dc2-ac05-ba1c7fc7836b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3705,
+    "outputTokens": 380
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "c680c75870d5bd09b05a17ea28a32c360eb5d3a27b4f7bd63118b00b923c6c25",
+  "artifactDigest": "3d22ab61028d715dfb13ebb0bbd41374f1daf22734e40cd8a87139467aefe051"
+}

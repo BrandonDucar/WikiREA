@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T14:13:55.349Z",
+  "updatedAt": "2026-11-29T14:14:00.895Z",
   "sequence": 327,
   "jobs": [
     {
@@ -14925,13 +14925,44 @@
       "topic": "Cocoa (API)",
       "day": "2026-11-29",
       "runId": "46271666324",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T14:13:55.349Z",
       "expiresAt": "2026-11-29T14:28:55.349Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Cocoa (API)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388531096",
+        "revision": "1388531096",
+        "observedAt": "2026-11-29T14:13:58.232Z",
+        "sourceTimestamp": "2026-11-28T17:09:45Z",
+        "sha256": "d0657b76f1ab515f97951c8cbea0faf20042fcc119b442b83c4443cf91f4d4e0",
+        "excerptSha256": "06efc0f2879d81266e06b769d3b1c6d36970967aaecfb148820e139165bd1aee",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 25652,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-6b2a370b-45dc-4dc2-ac05-ba1c7fc7836b",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3705,
+        "outputTokens": 380
+      },
+      "packet": "research/packets/research-000327-a59fcf3255.json",
+      "packetDigest": "3d22ab61028d715dfb13ebb0bbd41374f1daf22734e40cd8a87139467aefe051",
+      "finishedAt": "2026-11-29T14:14:00.895Z"
     }
   ],
   "discovered": [
@@ -16004,11 +16035,6 @@
       "title": "Crowdfunding",
       "role": "application-tracer",
       "discoveredFrom": "research-000086-074bf12801"
-    },
-    {
-      "title": "Cocoa (API)",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000087-564644db83"
     },
     {
       "title": "Command-line interface",
@@ -22944,6 +22970,36 @@
       "title": "Microsoft Foundation Class Library",
       "role": "application-tracer",
       "discoveredFrom": "research-000326-1bff22c7a9"
+    },
+    {
+      "title": "AVFoundation",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000327-a59fcf3255"
+    },
+    {
+      "title": "Aaron Hillegass",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000327-a59fcf3255"
+    },
+    {
+      "title": "Abstract Window Toolkit",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000327-a59fcf3255"
+    },
+    {
+      "title": "Active Template Library",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000327-a59fcf3255"
+    },
+    {
+      "title": "AirDrop",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000327-a59fcf3255"
+    },
+    {
+      "title": "Allegro Common Lisp",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000327-a59fcf3255"
     }
   ],
   "reviewJobs": [
