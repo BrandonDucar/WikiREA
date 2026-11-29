@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T13:25:25.581Z",
-  "sequence": 326,
+  "updatedAt": "2026-11-29T14:13:55.349Z",
+  "sequence": 327,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14918,6 +14918,20 @@
       "packet": "research/packets/research-000326-1bff22c7a9.json",
       "packetDigest": "41c8d1b707ba6e3764e6c2f6ebe5c1e25b7a48e043b45ac757679d9df62a73d5",
       "finishedAt": "2026-11-29T13:13:22.471Z"
+    },
+    {
+      "id": "research-000327-a59fcf3255",
+      "role": "runtime-researcher",
+      "topic": "Cocoa (API)",
+      "day": "2026-11-29",
+      "runId": "46271666324",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T14:13:55.349Z",
+      "expiresAt": "2026-11-29T14:28:55.349Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
