@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T13:13:17.804Z",
+  "updatedAt": "2026-11-29T13:13:22.471Z",
   "sequence": 326,
   "jobs": [
     {
@@ -14876,13 +14876,44 @@
       "topic": "Ability Office",
       "day": "2026-11-29",
       "runId": "46266293350",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T13:13:17.804Z",
       "expiresAt": "2026-11-29T13:28:17.804Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Ability Office",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388560962",
+        "revision": "1388560962",
+        "observedAt": "2026-11-29T13:13:19.652Z",
+        "sourceTimestamp": "2026-11-28T20:15:21Z",
+        "sha256": "3955d85c664c9776f64c721e87a0231c3c142b0bb5400fdb4a15e9982c34468d",
+        "excerptSha256": "3955d85c664c9776f64c721e87a0231c3c142b0bb5400fdb4a15e9982c34468d",
+        "inspectedCharacters": 3578,
+        "totalCharacters": 3578,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-afed6c69-8f98-415a-833b-3a4c9199a380",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1231,
+        "outputTokens": 316
+      },
+      "packet": "research/packets/research-000326-1bff22c7a9.json",
+      "packetDigest": "41c8d1b707ba6e3764e6c2f6ebe5c1e25b7a48e043b45ac757679d9df62a73d5",
+      "finishedAt": "2026-11-29T13:13:22.471Z"
     }
   ],
   "discovered": [
@@ -15760,11 +15791,6 @@
       "title": "Address geocoding",
       "role": "source-curator",
       "discoveredFrom": "research-000075-35dfb2a4a7"
-    },
-    {
-      "title": "Ability Office",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000076-83a6537129"
     },
     {
       "title": "Academic Free License",
@@ -21257,11 +21283,6 @@
       "discoveredFrom": "research-000278-881f64781f"
     },
     {
-      "title": "Ability Office",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000278-881f64781f"
-    },
-    {
       "title": "Acorn (software)",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000278-881f64781f"
@@ -22865,6 +22886,46 @@
       "title": "1868 Ecuador earthquakes",
       "role": "source-curator",
       "discoveredFrom": "research-000325-6381b4e3a3"
+    },
+    {
+      "title": "Ability Plus",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000326-1bff22c7a9"
+    },
+    {
+      "title": "Comparison of office suites",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000326-1bff22c7a9"
+    },
+    {
+      "title": "Corel Office",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000326-1bff22c7a9"
+    },
+    {
+      "title": "Database",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000326-1bff22c7a9"
+    },
+    {
+      "title": "Image organizer",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000326-1bff22c7a9"
+    },
+    {
+      "title": "Jet Database Engine",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000326-1bff22c7a9"
+    },
+    {
+      "title": "List of office suites",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000326-1bff22c7a9"
+    },
+    {
+      "title": "Microsoft Foundation Class Library",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000326-1bff22c7a9"
     }
   ],
   "reviewJobs": [

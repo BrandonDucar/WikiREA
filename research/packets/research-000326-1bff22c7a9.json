@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000326-1bff22c7a9",
+  "topic": "Ability Office",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Ability Office is a proprietary office suite for Microsoft Windows, originally released in 1996 and evolving from an integrated DOS package. Its framework transitioned from Borland OWL to Microsoft MFC for improved performance, and the database was re-written to use the Jet Database Engine. Modules such as word processing, spreadsheet, database, presentation, image editing, and a photo/organizer were added incrementally since the late 1990s. A fully Unicode version was adopted in 2008. The suite is also known through OEM rebranding, notably as Tesco Complete Office and as the foundation for Corel Home Office.",
+    "mechanisms": [
+      {
+        "title": "Framework migration and performance improvement",
+        "explanation": "The suite's underlying framework was migrated from Borland Object Windows Library to Microsoft Foundation Class Library, which resulted in better performance.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Database engine replacement",
+        "explanation": "The database module was re-written to use the Jet Database Engine, replacing the previous architecture.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The specific programming languages used in the suite's implementation",
+      "Detailed internal module interactions beyond the documented framework migration",
+      "The exact technical reasons for the incremental addition of modules over time",
+      "Whether the current architecture retains any components from the original DOS-based package"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Ability Office",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388560962",
+    "revision": "1388560962",
+    "observedAt": "2026-11-29T13:13:19.652Z",
+    "sourceTimestamp": "2026-11-28T20:15:21Z",
+    "sha256": "3955d85c664c9776f64c721e87a0231c3c142b0bb5400fdb4a15e9982c34468d",
+    "excerptSha256": "3955d85c664c9776f64c721e87a0231c3c142b0bb5400fdb4a15e9982c34468d",
+    "inspectedCharacters": 3578,
+    "totalCharacters": 3578,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-afed6c69-8f98-415a-833b-3a4c9199a380",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1231,
+    "outputTokens": 316
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "dd81530bb8e076760cae2f1710fdf4643ca3ded6e20eb54597e38b249a024a55",
+  "artifactDigest": "41c8d1b707ba6e3764e6c2f6ebe5c1e25b7a48e043b45ac757679d9df62a73d5"
+}
