@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000325-6381b4e3a3",
+  "topic": "2016 Ecuador earthquake",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "On April 16, 2016, a moment magnitude 7.8 thrust earthquake struck coastal Ecuador near Muisne, centered 27 km from Pedernales and 170 km from Quito, at a depth of 20.6 km. The event ruptured a part of the Nazca-South American plate boundary that previously slipped in 1942, within a destructive plate boundary zone. Severe shaking (Mercalli VIII) caused widespread structural damage, particularly in Manta, Pedernales, and Portoviejo, where over 75 percent of casualties occurred. A magnitude 4.8 foreshock preceded the mainshock by eleven minutes, and over 1,000 aftershocks were recorded in the following days. Official counts reported 676 killed, 8 missing, and 27,732 injured, with the majority of deaths in Ecuador and additional fatalities among Colombian, Canadian, and other nationalities. A tsunami up to 1.11 m was recorded, and President Rafael Correa declared a state of emergency, deploying 13,500 military and police personnel for recovery.",
+    "mechanisms": [
+      {
+        "title": "Thrust faulting at destructive plate boundary",
+        "explanation": "The earthquake resulted from rupture along the subduction interface where the Nazca plate converges beneath the South American plate at approximately 61 mm/year. Finite fault modeling indicates a rupture area of 140 by 145 km, with a high-slip zone of 80 by 60 km at depths between 15 and 44 km. Maximum slip was estimated at 2.5 m, while average slip across the rupture was 0.7 m. The rupture ceased about 60 km from the trench and did not propagate to the surface.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Rupture of a previously broken segment",
+        "explanation": "The 2016 event ruptured a portion of the plate boundary that last slipped in the 1942 magnitude 7.8 earthquake. Geophysical analysis shows similar aftershock distribution and rupture characteristics, suggesting this was a quasi-repeat of the 1942 event. This segment is part of a longer supercycle that began with the 1906 rupture (at least 400 km northeast) and includes the 1958 and 1979 events; the 2016 quake did not break the entire boundary, leaving sections unruptured.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact distribution of slip across the 140×145 km rupture area beyond the identified high-slip patch",
+      "Why rupture ceased approximately 60 km from the trench rather than propagating to the surface",
+      "Detailed mechanical factors controlling the segmentation of the Nazca-South American supercycle",
+      "Long-term aftershock productivity and potential for delayed triggered events in the region"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "2016 Ecuador earthquake",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388110451",
+    "revision": "1388110451",
+    "observedAt": "2026-11-29T12:20:05.734Z",
+    "sourceTimestamp": "2026-11-26T17:14:20Z",
+    "sha256": "f07ae81f2029ebfc7619c8e40b43e9ffc31938103e004e9d3af030ff70d93592",
+    "excerptSha256": "a7972468d2177ef539b65a456fa0caac9025f3289df076d43ad0e52e9e579726",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 24991,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-59f84847-4dba-448d-a6f9-c825820095ad",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5239,
+    "outputTokens": 665
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b1e450b252e00bb087631f0180e614495419d0a122ebb99555622338f264cb22",
+  "artifactDigest": "70a1dd43432523718ec1f6ac3328334dcb5d6a9fb9311a3f4502cd7f08407ff1"
+}

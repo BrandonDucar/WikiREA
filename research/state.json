@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T12:20:03.070Z",
+  "updatedAt": "2026-11-29T12:20:10.730Z",
   "sequence": 325,
   "jobs": [
     {
@@ -14831,13 +14831,44 @@
       "topic": "2016 Ecuador earthquake",
       "day": "2026-11-29",
       "runId": "46261694996",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T12:20:03.070Z",
       "expiresAt": "2026-11-29T12:35:03.070Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "2016 Ecuador earthquake",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388110451",
+        "revision": "1388110451",
+        "observedAt": "2026-11-29T12:20:05.734Z",
+        "sourceTimestamp": "2026-11-26T17:14:20Z",
+        "sha256": "f07ae81f2029ebfc7619c8e40b43e9ffc31938103e004e9d3af030ff70d93592",
+        "excerptSha256": "a7972468d2177ef539b65a456fa0caac9025f3289df076d43ad0e52e9e579726",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 24991,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-59f84847-4dba-448d-a6f9-c825820095ad",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5239,
+        "outputTokens": 665
+      },
+      "packet": "research/packets/research-000325-6381b4e3a3.json",
+      "packetDigest": "70a1dd43432523718ec1f6ac3328334dcb5d6a9fb9311a3f4502cd7f08407ff1",
+      "finishedAt": "2026-11-29T12:20:10.730Z"
     }
   ],
   "discovered": [
@@ -15685,11 +15716,6 @@
       "title": "BSD licenses",
       "role": "music-events",
       "discoveredFrom": "research-000072-2f715e698c"
-    },
-    {
-      "title": "2016 Ecuador earthquake",
-      "role": "source-curator",
-      "discoveredFrom": "research-000075-35dfb2a4a7"
     },
     {
       "title": "2016 Kumamoto earthquakes",
@@ -22785,6 +22811,46 @@
       "title": "ASCII",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000324-4125e9e78f"
+    },
+    {
+      "title": "1646 Muzo earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000325-6381b4e3a3"
+    },
+    {
+      "title": "1698 Ambato earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000325-6381b4e3a3"
+    },
+    {
+      "title": "1743 Chingaza earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000325-6381b4e3a3"
+    },
+    {
+      "title": "1785 Viceroyalty of New Granada earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000325-6381b4e3a3"
+    },
+    {
+      "title": "1797 Riobamba earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000325-6381b4e3a3"
+    },
+    {
+      "title": "1827 Timaná earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000325-6381b4e3a3"
+    },
+    {
+      "title": "1834 Sibundoy earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000325-6381b4e3a3"
+    },
+    {
+      "title": "1868 Ecuador earthquakes",
+      "role": "source-curator",
+      "discoveredFrom": "research-000325-6381b4e3a3"
     }
   ],
   "reviewJobs": [
