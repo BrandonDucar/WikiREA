@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T12:20:10.730Z",
-  "sequence": 325,
+  "updatedAt": "2026-11-29T13:13:17.804Z",
+  "sequence": 326,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14869,6 +14869,20 @@
       "packet": "research/packets/research-000325-6381b4e3a3.json",
       "packetDigest": "70a1dd43432523718ec1f6ac3328334dcb5d6a9fb9311a3f4502cd7f08407ff1",
       "finishedAt": "2026-11-29T12:20:10.730Z"
+    },
+    {
+      "id": "research-000326-1bff22c7a9",
+      "role": "application-tracer",
+      "topic": "Ability Office",
+      "day": "2026-11-29",
+      "runId": "46266293350",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T13:13:17.804Z",
+      "expiresAt": "2026-11-29T13:28:17.804Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
