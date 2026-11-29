@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T21:24:41.968Z",
-  "sequence": 333,
+  "updatedAt": "2026-11-29T22:14:01.944Z",
+  "sequence": 334,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15249,6 +15249,20 @@
       "packet": "research/packets/research-000333-10434f5ece.json",
       "packetDigest": "19fdee21543b26d7ff06a40e5b3c5a57eb19fef3ebd3ac1a1e739c17290091fd",
       "finishedAt": "2026-11-29T21:13:45.502Z"
+    },
+    {
+      "id": "research-000334-6adaaf508c",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Block diagram",
+      "day": "2026-11-29",
+      "runId": "46316611788",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T22:14:01.944Z",
+      "expiresAt": "2026-11-29T22:29:01.944Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
