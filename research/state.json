@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T01:24:53.770Z",
-  "sequence": 316,
+  "updatedAt": "2026-11-29T02:20:47.312Z",
+  "sequence": 317,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14448,6 +14448,20 @@
       "packet": "research/packets/research-000316-908268a760.json",
       "packetDigest": "ecee4faad62e700e83d8921428e21e8360ff05ccb0bc836ca096446a6278587a",
       "finishedAt": "2026-11-29T01:16:41.248Z"
+    },
+    {
+      "id": "research-000317-8321aa3ca6",
+      "role": "runtime-researcher",
+      "topic": "CPU bound",
+      "day": "2026-11-29",
+      "runId": "46215346605",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T02:20:47.312Z",
+      "expiresAt": "2026-11-29T02:35:47.312Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
