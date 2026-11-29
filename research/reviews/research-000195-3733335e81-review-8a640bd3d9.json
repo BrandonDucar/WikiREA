@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000195-3733335e81-review-8a640bd3d9",
+  "parentJobId": "research-000195-3733335e81",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "959eea451b34a0a1a7beaf1b5699689532504b7f61a9d3dc47200825217539fd",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Algorithmic efficiency",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382281894",
+    "revision": "1382281894",
+    "observedAt": "2026-11-23T00:38:39.252Z",
+    "sourceTimestamp": "2026-10-27T19:38:38Z",
+    "sha256": "134ee1c05ecec07665667f0bcb5d8125bc1470d3f8dbb2c1d649260ccefa8d99",
+    "excerptSha256": "b66f42cf3829599c314144a01122310b53d2987e3ae88c65a2a6ab2c1661cda3",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 29262,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition of algorithmic efficiency as resource usage property with time/space trade-offs",
+      "Mechanisms correctly capture asymptotic complexity estimation (Big O) and resource trade-off management from source examples like cycle sort vs Timsort",
+      "Unknowns properly identify gaps in source regarding implementation specifics, hardware factors, historical thresholds, and AI-generated code performance",
+      "No unsupported mechanisms or invented execution details introduced",
+      "Preserves qualifiers like 'often depends' and 'may be misleading' from source text"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-903db545-2071-4037-b182-3bbe1630adec",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4009,
+    "outputTokens": 115
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
