@@ -2617,6 +2617,11 @@
       "sha256": "fec15849596402edc96a69c6e999e45904b4760d90a81d4371d97ccf195d74db"
     },
     {
+      "path": "research/packets/research-000334-6adaaf508c.json",
+      "sizeBytes": 4212,
+      "sha256": "ff62d04c84584b8b31288effd7132832f11d568cb2c02dd73dbd3c3c1f52f923"
+    },
+    {
       "path": "research/reviews/research-000010-cbc69b31c5-review-8a640bd3d9.json",
       "sizeBytes": 2286,
       "sha256": "7572daece90396131eff0118dcc45d67238ee885221cba87c03f44d90764be6d"
@@ -3483,8 +3488,8 @@
     },
     {
       "path": "research/state.json",
-      "sizeBytes": 1029126,
-      "sha256": "7805ec78a39c00b9f4c7d5d0df27afbde49cbef672f216af129cb84c68701d99"
+      "sizeBytes": 1031730,
+      "sha256": "22a6e7acbbdada1274c70434d96570ee9b420f648fa10e841ebfafd4515b612e"
     },
     {
       "path": "scripts/build-site.mjs",

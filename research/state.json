@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T22:14:01.944Z",
+  "updatedAt": "2026-11-29T22:14:06.894Z",
   "sequence": 334,
   "jobs": [
     {
@@ -15256,13 +15256,44 @@
       "topic": "Block diagram",
       "day": "2026-11-29",
       "runId": "46316611788",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T22:14:01.944Z",
       "expiresAt": "2026-11-29T22:29:01.944Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Block diagram",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379837938",
+        "revision": "1379837938",
+        "observedAt": "2026-11-29T22:14:04.359Z",
+        "sourceTimestamp": "2026-10-12T05:18:25Z",
+        "sha256": "41d25ea9c1bc71e427d952785c1ccc2aa1b1ba9158b0cd999a108f78de63382c",
+        "excerptSha256": "41d25ea9c1bc71e427d952785c1ccc2aa1b1ba9158b0cd999a108f78de63382c",
+        "inspectedCharacters": 6058,
+        "totalCharacters": 6058,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-6fa26cb5-9b7d-427c-9d94-b1ed098d787c",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1604,
+        "outputTokens": 382
+      },
+      "packet": "research/packets/research-000334-6adaaf508c.json",
+      "packetDigest": "6b052d0f324d7f01087ed8b46a3c3c982b2cc5d8cfa95e6395151ff868c9d291",
+      "finishedAt": "2026-11-29T22:14:06.894Z"
     }
   ],
   "discovered": [
@@ -16505,11 +16536,6 @@
       "title": "BiiN",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000093-3fcc2d58de"
-    },
-    {
-      "title": "Block diagram",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000094-4e2bfd8f89"
     },
     {
       "title": "British Standards Institution",
@@ -23475,6 +23501,46 @@
       "title": "Analysis of covariance",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000333-10434f5ece"
+    },
+    {
+      "title": "Adaptive control",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000334-6adaaf508c"
+    },
+    {
+      "title": "American Radio Relay League",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000334-6adaaf508c"
+    },
+    {
+      "title": "Artificial neural network",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000334-6adaaf508c"
+    },
+    {
+      "title": "Automation and Remote Control",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000334-6adaaf508c"
+    },
+    {
+      "title": "Biotechnology",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000334-6adaaf508c"
+    },
+    {
+      "title": "Black box",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000334-6adaaf508c"
+    },
+    {
+      "title": "Bode plot",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000334-6adaaf508c"
+    },
+    {
+      "title": "Bond graph",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000334-6adaaf508c"
     }
   ],
   "reviewJobs": [

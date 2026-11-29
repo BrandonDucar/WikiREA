@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000334-6adaaf508c",
+  "topic": "Block diagram",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A block diagram is a graphical system analysis method that represents principal parts or functions as blocks connected by lines showing their relationships. Used across engineering and scientific disciplines, it provides high-level conceptual clarification rather than implementation details. The diagram relies on the black box principle, where internal processes are hidden while inputs and outputs are known. Shapes and connecting lines indicate association and direction, with geometric forms carrying discipline-specific meanings. The method progresses from high-level overviews to detailed implementations through top-down design, serving as a valuable tool for concept building, education, and troubleshooting complex systems where minor connections are intentionally omitted to focus on overall function.",
+    "mechanisms": [
+      {
+        "title": "Block Representation and Connection",
+        "explanation": "Principal parts or functions are depicted as blocks linked by lines that illustrate relationships between components. Geometric shapes specific to each engineering discipline aid interpretation and clarify process meaning. Lines indicate association and the direction or order of traversal through the system.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Black Box Principle and High-Level Abstraction",
+        "explanation": "Block diagrams operate on the black box concept where internal contents are concealed to prevent distraction or because details are unknown. Only inputs and outputs are known while the internal process remains unseen. This allows progression from high-level concepts to detailed implementations through top-down design, with each stage potentially becoming sufficiently detailed to serve as a schematic diagram.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal process details within black box blocks",
+      "Specific geometric shape meanings across all engineering disciplines",
+      "Formal building rules for all block diagram variants beyond IEC 61131-3",
+      "Complete implementation pathway from abstract diagram to physical construction"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Block diagram",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379837938",
+    "revision": "1379837938",
+    "observedAt": "2026-11-29T22:14:04.359Z",
+    "sourceTimestamp": "2026-10-12T05:18:25Z",
+    "sha256": "41d25ea9c1bc71e427d952785c1ccc2aa1b1ba9158b0cd999a108f78de63382c",
+    "excerptSha256": "41d25ea9c1bc71e427d952785c1ccc2aa1b1ba9158b0cd999a108f78de63382c",
+    "inspectedCharacters": 6058,
+    "totalCharacters": 6058,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-6fa26cb5-9b7d-427c-9d94-b1ed098d787c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1604,
+    "outputTokens": 382
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "42ae790d8962b321add38180accc602cc9995d4ed9618efe95e6fe1a6a4734f5",
+  "artifactDigest": "6b052d0f324d7f01087ed8b46a3c3c982b2cc5d8cfa95e6395151ff868c9d291"
+}
