@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000188-0648763024-review-8a640bd3d9",
+  "parentJobId": "research-000188-0648763024",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "41f7285a330704c3e47e854455ae2c714ad31272a505872a18953859dc8477f5",
+  "sourcePin": {
+    "id": "S1",
+    "title": "2D geometric model",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1287064856",
+    "revision": "1287064856",
+    "observedAt": "2026-11-22T15:13:12.318Z",
+    "sourceTimestamp": "2025-04-23T19:30:15Z",
+    "sha256": "b513f4f4d4c682eee88b684747c39d0b6daafda250d893a445d8e3ac3f554712",
+    "excerptSha256": "b513f4f4d4c682eee88b684747c39d0b6daafda250d893a445d8e3ac3f554712",
+    "inspectedCharacters": 2188,
+    "totalCharacters": 2188,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on 2D geometric models as planar figures for flat objects and components in 3D graphics",
+      "Mechanisms correctly capture planar representation and integration in graphics/rendering as described in source",
+      "Unknowns appropriately identify gaps not covered in source (algorithms, implementation details, fabrication methods)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'often adequate' and 'frequently used' preserved from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-389f850f-abec-469f-a423-7c486bce8f7f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1109,
+    "outputTokens": 107
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
