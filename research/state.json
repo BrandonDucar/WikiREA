@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T19:24:53.611Z",
-  "sequence": 331,
+  "updatedAt": "2026-11-29T20:15:20.272Z",
+  "sequence": 332,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15155,6 +15155,20 @@
       "packet": "research/packets/research-000331-86a1f3fa33.json",
       "packetDigest": "8c70cde05e591142c5119cc92f2f59af33a7a59a50b6a03d98e50fa732f41d29",
       "finishedAt": "2026-11-29T19:12:44.323Z"
+    },
+    {
+      "id": "research-000332-4bb26a3856",
+      "role": "music-events",
+      "topic": "Amplifier",
+      "day": "2026-11-29",
+      "runId": "46305440425",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T20:15:20.272Z",
+      "expiresAt": "2026-11-29T20:30:20.272Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
