@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000193-428d9b4755-review-8a640bd3d9",
+  "parentJobId": "research-000193-428d9b4755",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "a8bf5f3b5f9efa069ee9733b663c3dddc220ebbc1fa9c6b32decea1ab5b703bf",
+  "sourcePin": {
+    "id": "S1",
+    "title": "American Fuzzy Lop (software)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375239935",
+    "revision": "1375239935",
+    "observedAt": "2026-11-22T21:13:23.765Z",
+    "sourceTimestamp": "2026-09-16T16:45:54Z",
+    "sha256": "4508058ac30411f2aaa56311bb03f33e1820f938a2ca062a6de6f3e214b79e21",
+    "excerptSha256": "e62bbb3e03bf96c38738b3ce5b2a9dab090e580b7358bd856591330806e4f971",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 24756,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects AFL's purpose, workflow, and key techniques as described in source",
+      "Mechanism descriptions correctly capture deterministic/havoc mutation stages and binned hitcount coverage metric with specific bin boundaries",
+      "Source IDs properly reference the single source document for all claims",
+      "Unknowns section appropriately identifies gaps not addressed in source text",
+      "No unsupported mechanisms, invented execution details, or copied passages detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-201ab292-2da9-404c-ac91-b384ade53a32",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5078,
+    "outputTokens": 95
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
