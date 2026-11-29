@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T06:22:56.570Z",
+  "updatedAt": "2026-11-29T06:23:01.795Z",
   "sequence": 320,
   "jobs": [
     {
@@ -14598,21 +14598,47 @@
       "topic": "Alfred Wilm",
       "day": "2026-11-29",
       "runId": "46233212339",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T06:22:56.570Z",
       "expiresAt": "2026-11-29T06:37:56.570Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Alfred Wilm",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1326332068",
+        "revision": "1326332068",
+        "observedAt": "2026-11-29T06:22:59.025Z",
+        "sourceTimestamp": "2025-12-08T11:20:23Z",
+        "sha256": "7575bfe77437b4d91f50bd3a5ee1130002fa2e702219d6f8f8a152dd312a3393",
+        "excerptSha256": "7575bfe77437b4d91f50bd3a5ee1130002fa2e702219d6f8f8a152dd312a3393",
+        "inspectedCharacters": 3304,
+        "totalCharacters": 3304,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-d842a121-7aac-4bd1-b86b-a01499a859c6",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1313,
+        "outputTokens": 387
+      },
+      "packet": "research/packets/research-000320-3712b84d19.json",
+      "packetDigest": "97213079d93341876cb55a4e9e09ba031a00dbbd2a000dad02d874049f354bd0",
+      "finishedAt": "2026-11-29T06:23:01.795Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Alfred Wilm",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000031-03dd95243d"
-    },
     {
       "title": "Allotropes of iron",
       "role": "hardware-interoperability-scout",
@@ -22417,6 +22443,36 @@
       "title": "Bootstrapping",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000319-39d20f11c8"
+    },
+    {
+      "title": "Age hardening",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000320-3712b84d19"
+    },
+    {
+      "title": "Al-Cu alloy",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000320-3712b84d19"
+    },
+    {
+      "title": "Duralumin",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000320-3712b84d19"
+    },
+    {
+      "title": "Hardness",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000320-3712b84d19"
+    },
+    {
+      "title": "Metallurgy",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000320-3712b84d19"
+    },
+    {
+      "title": "Neubabelsberg",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000320-3712b84d19"
     }
   ],
   "reviewJobs": [

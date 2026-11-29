@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000320-3712b84d19",
+  "topic": "Alfred Wilm",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Alfred Wilm (1869–1937) was a German metallurgist who discovered age hardening while measuring aluminium alloys at his military-industrial research laboratory. After a weekend interruption, he observed that Al-Cu alloy specimens had increased in hardness upon his return. By 1906 he had patented an Al-(3.5–5.5%)Cu-Mg-Mn alloy (with Mg and Mn each under 1%), which was later marketed as Duralumin for aircraft construction. Wilm did not publish his first article on the phenomenon until 1911. Later in life he attempted to protect his patent rights but ultimately retired to farming, where he died in 1937.",
+    "mechanisms": [
+      {
+        "title": "Age hardening discovery",
+        "explanation": "Wilm observed that Al-Cu alloy specimens increased in hardness after a weekend interruption, indicating that hardness continues to develop at room temperature over time.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Alloy development and patenting",
+        "explanation": "By 1906 Wilm had developed and patented an Al-(3.5–5.5%)Cu-Mg-Mn alloy (Mg and Mn each under 1%), which became the basis for the Duralumin alloy used in aircraft.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The precise atomic-scale mechanism behind the hardness increase observed by Wilm",
+      "Why Wilm delayed publishing his findings on age hardening until 1911",
+      "The specific reasons for Wilm's inability to protect his patent rights against widespread infringement",
+      "The exact composition and processing details of the Duralumin alloy as marketed versus Wilm's original patent"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alfred Wilm",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1326332068",
+    "revision": "1326332068",
+    "observedAt": "2026-11-29T06:22:59.025Z",
+    "sourceTimestamp": "2025-12-08T11:20:23Z",
+    "sha256": "7575bfe77437b4d91f50bd3a5ee1130002fa2e702219d6f8f8a152dd312a3393",
+    "excerptSha256": "7575bfe77437b4d91f50bd3a5ee1130002fa2e702219d6f8f8a152dd312a3393",
+    "inspectedCharacters": 3304,
+    "totalCharacters": 3304,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-d842a121-7aac-4bd1-b86b-a01499a859c6",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1313,
+    "outputTokens": 387
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "6dc8e89248a91e40a7320aad3cbdc6ee58dc0947efdad3903495f0ea31b243a7",
+  "artifactDigest": "97213079d93341876cb55a4e9e09ba031a00dbbd2a000dad02d874049f354bd0"
+}
