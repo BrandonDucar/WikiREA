@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000187-721aeb0bd1-review-8a640bd3d9",
+  "parentJobId": "research-000187-721aeb0bd1",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "b5ac908bd7552efde20686c1ecb4bbf82de909730ee8957c8f058916a3184ecd",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Abstraction layer",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376530207",
+    "revision": "1376530207",
+    "observedAt": "2026-11-22T14:13:34.757Z",
+    "sourceTimestamp": "2026-09-24T18:41:58Z",
+    "sha256": "df71b26dc752e971227dbb0e45af47cd3a3afd1e9cad5c1631df8166d34120d1",
+    "excerptSha256": "df71b26dc752e971227dbb0e45af47cd3a3afd1e9cad5c1631df8166d34120d1",
+    "inspectedCharacters": 6536,
+    "totalCharacters": 6536,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition and examples (OSI model, OpenGL, graphics libraries)",
+      "Mechanisms correctly capture generalization from broad similarities and dependency-based layering with hierarchy composition",
+      "Unknowns properly identify gaps in source regarding graphics translation specifics, firmware variation, abstraction layer criteria, and OS byte-stream mediation details",
+      "No unsupported mechanisms or invented execution details present",
+      "Preserves qualifiers like 'often', 'frequently', 'sometimes' from source text"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-4985ef69-0dd1-4f63-9529-bf9d38319457",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2110,
+    "outputTokens": 108
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
