@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T05:25:24.122Z",
-  "sequence": 319,
+  "updatedAt": "2026-11-29T06:22:56.570Z",
+  "sequence": 320,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14591,6 +14591,20 @@
       "packet": "research/packets/research-000319-39d20f11c8.json",
       "packetDigest": "1401874884a04985ac1a1745674e4301016307a79acd90b2a86e27c21154b15c",
       "finishedAt": "2026-11-29T04:18:06.320Z"
+    },
+    {
+      "id": "research-000320-3712b84d19",
+      "role": "hardware-interoperability-scout",
+      "topic": "Alfred Wilm",
+      "day": "2026-11-29",
+      "runId": "46233212339",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T06:22:56.570Z",
+      "expiresAt": "2026-11-29T06:37:56.570Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
