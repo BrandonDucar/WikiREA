@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000331-86a1f3fa33",
+  "topic": "AT&T",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "AT&T Inc. is a U.S.-based multinational telecommunications holding company headquartered in Dallas, Texas. It ranks as the world's third-largest telecom by revenue and the third-largest U.S. wireless carrier behind T-Mobile and Verizon. The company serves over 240 million subscribers through two segments: Communications (wireless, broadband, business solutions) and Latin America (wireless networking in Mexico). Its operations trace to the 1885 Bell System breakup, with the modern entity formed in 2005 when SBC Communications acquired AT&T Corporation and adopted its branding. AT&T reported $125.65 billion in revenue and $24.16 billion operating income for fiscal year 2025, with 133,030 employees. On the NYSE it trades as 'T' with a market capitalization of $186.83 billion.",
+    "mechanisms": [
+      {
+        "title": "Revenue and subscriber scale",
+        "explanation": "AT&T generates revenue primarily through wireless services, broadband internet, and business solutions across its Communications and Latin America segments. With over 240 million subscribers worldwide, the company leverages network infrastructure and product bundling to maintain market position, reporting $125.65 billion in revenue and $24.16 billion operating income for fiscal year 2025.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Corporate restructuring and branding",
+        "explanation": "The modern AT&T was formed through a series of acquisitions and name changes beginning with the 1984 Bell System breakup. SBC Communications, the smallest 'Baby Bell', acquired Pacific Telesis and Ameritech, then purchased AT&T Corporation in 2005, adopting its branding and stock symbol 'T'. Subsequent acquisitions included BellSouth and Cingular Wireless, which became AT&T Mobility.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical architecture of network infrastructure and routing protocols",
+      "Detailed financial breakdown of segment-level profitability and capital expenditure allocation",
+      "Specific terms and conditions of customer service agreements and pricing structures",
+      "Future strategic direction beyond currently reported fiscal year 2025 metrics"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AT&T",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388640907",
+    "revision": "1388640907",
+    "observedAt": "2026-11-29T19:12:39.174Z",
+    "sourceTimestamp": "2026-11-29T04:17:30Z",
+    "sha256": "6652910480658ae3673085b66580cbcf3ded43a1543752ae6b2bb177a32efa55",
+    "excerptSha256": "89d300830ba0c9ab0db106175e1cec2768761fbc6974e9a7d281176ce9b29603",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 165153,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-d64653cc-82d8-4117-9e87-06ad12480edc",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4789,
+    "outputTokens": 499
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "e6fa82736b30ef08ea96f27d03aeb8fdd22c6061abe1f4b99c63203b4cef84f4",
+  "artifactDigest": "8c70cde05e591142c5119cc92f2f59af33a7a59a50b6a03d98e50fa732f41d29"
+}

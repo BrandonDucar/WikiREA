@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T19:12:37.076Z",
+  "updatedAt": "2026-11-29T19:12:44.323Z",
   "sequence": 331,
   "jobs": [
     {
@@ -15113,13 +15113,44 @@
       "topic": "AT&T",
       "day": "2026-11-29",
       "runId": "46299588396",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T19:12:37.076Z",
       "expiresAt": "2026-11-29T19:27:37.076Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AT&T",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388640907",
+        "revision": "1388640907",
+        "observedAt": "2026-11-29T19:12:39.174Z",
+        "sourceTimestamp": "2026-11-29T04:17:30Z",
+        "sha256": "6652910480658ae3673085b66580cbcf3ded43a1543752ae6b2bb177a32efa55",
+        "excerptSha256": "89d300830ba0c9ab0db106175e1cec2768761fbc6974e9a7d281176ce9b29603",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 165153,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-d64653cc-82d8-4117-9e87-06ad12480edc",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4789,
+        "outputTokens": 499
+      },
+      "packet": "research/packets/research-000331-86a1f3fa33.json",
+      "packetDigest": "8c70cde05e591142c5119cc92f2f59af33a7a59a50b6a03d98e50fa732f41d29",
+      "finishedAt": "2026-11-29T19:12:44.323Z"
     }
   ],
   "discovered": [
@@ -16272,11 +16303,6 @@
       "title": "Accelerated Graphics Port",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000090-2e103f58c7"
-    },
-    {
-      "title": "AT&T",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000091-1fa1cc3535"
     },
     {
       "title": "Abductive logic programming",
@@ -18102,11 +18128,6 @@
       "title": "Anjuta",
       "role": "application-tracer",
       "discoveredFrom": "research-000156-1ede42270e"
-    },
-    {
-      "title": "AT&T",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000157-eba06105bd"
     },
     {
       "title": "Agora (web browser)",
@@ -23247,6 +23268,46 @@
       "title": "Body-centered cubic",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000330-8a76b915e0"
+    },
+    {
+      "title": "100 Thieves",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000331-86a1f3fa33"
+    },
+    {
+      "title": "195 Broadway",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000331-86a1f3fa33"
+    },
+    {
+      "title": "2009 MLS All-Star Game",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000331-86a1f3fa33"
+    },
+    {
+      "title": "2024 U.S. internet service provider hack",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000331-86a1f3fa33"
+    },
+    {
+      "title": "2026 FIFA World Cup",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000331-86a1f3fa33"
+    },
+    {
+      "title": "32 Avenue of the Americas",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000331-86a1f3fa33"
+    },
+    {
+      "title": "33 Thomas Street",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000331-86a1f3fa33"
+    },
+    {
+      "title": "3M",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000331-86a1f3fa33"
     }
   ],
   "reviewJobs": [
