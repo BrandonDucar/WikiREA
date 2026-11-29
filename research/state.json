@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T21:13:40.051Z",
+  "updatedAt": "2026-11-29T21:13:45.502Z",
   "sequence": 333,
   "jobs": [
     {
@@ -15207,13 +15207,44 @@
       "topic": "Average",
       "day": "2026-11-29",
       "runId": "46310935078",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T21:13:40.051Z",
       "expiresAt": "2026-11-29T21:28:40.051Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Average",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387539632",
+        "revision": "1387539632",
+        "observedAt": "2026-11-29T21:13:42.314Z",
+        "sourceTimestamp": "2026-11-24T12:14:26Z",
+        "sha256": "ea78226c7424f380811992ab559c5d4b84c0c878f32bd519394b071e818914a5",
+        "excerptSha256": "9c536b949ab2f8b67a8c23c70c6a211bb6826d5f40b5282f63efca1921121527",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 63947,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a6e2ca24-baef-48d7-82b1-4b0a6eaa7485",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4692,
+        "outputTokens": 340
+      },
+      "packet": "research/packets/research-000333-10434f5ece.json",
+      "packetDigest": "19fdee21543b26d7ff06a40e5b3c5a57eb19fef3ebd3ac1a1e739c17290091fd",
+      "finishedAt": "2026-11-29T21:13:45.502Z"
     }
   ],
   "discovered": [
@@ -16196,11 +16227,6 @@
       "title": "Comparison of free software for audio",
       "role": "music-events",
       "discoveredFrom": "research-000082-3295e49fa9"
-    },
-    {
-      "title": "Average",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000083-ece4b38be5"
     },
     {
       "title": "AI",
@@ -23406,6 +23432,31 @@
       "title": "Amplidyne",
       "role": "music-events",
       "discoveredFrom": "research-000332-4bb26a3856"
+    },
+    {
+      "title": "AM–GM inequality",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000333-10434f5ece"
+    },
+    {
+      "title": "Academia.edu",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000333-10434f5ece"
+    },
+    {
+      "title": "Akaike information criterion",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000333-10434f5ece"
+    },
+    {
+      "title": "Altitude (triangle)",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000333-10434f5ece"
+    },
+    {
+      "title": "Analysis of covariance",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000333-10434f5ece"
     }
   ],
   "reviewJobs": [

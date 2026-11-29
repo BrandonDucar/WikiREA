@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000333-10434f5ece",
+  "topic": "Average",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Average describes a central or typical value summarizing a dataset. While the arithmetic mean is the most common definition, the term may also refer to the median, mode, or other measures of central tendency. The appropriate measure depends on data context: the mean uses all values, the median focuses on the middle value to resist skew, and the mode identifies the most frequent value. Each serves to illustrate the magnitude and sign of the dataset, but their usefulness varies with distribution shape and purpose.",
+    "mechanisms": [
+      {
+        "title": "Arithmetic mean as default average",
+        "explanation": "The arithmetic mean calculates the sum of values divided by count, serving as the most commonly used definition of average. It represents the overall position of a group but can be influenced by extreme values or outliers in the dataset.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Median for skewed or outlier-prone data",
+        "explanation": "The median identifies the central value after sorting the group. It is typically used when data is skewed or contains outliers, as it focuses on the main part of the group rather than being pulled by extreme values, such as in reporting median personal income.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How different average measures interact when applied to the same dataset",
+      "Why the arithmetic mean is preferred over other measures in general contexts",
+      "The conditions under which mode is the most appropriate average for categorical data",
+      "How historical definitions of 'average' evolved into the modern mathematical concept"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Average",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387539632",
+    "revision": "1387539632",
+    "observedAt": "2026-11-29T21:13:42.314Z",
+    "sourceTimestamp": "2026-11-24T12:14:26Z",
+    "sha256": "ea78226c7424f380811992ab559c5d4b84c0c878f32bd519394b071e818914a5",
+    "excerptSha256": "9c536b949ab2f8b67a8c23c70c6a211bb6826d5f40b5282f63efca1921121527",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 63947,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a6e2ca24-baef-48d7-82b1-4b0a6eaa7485",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4692,
+    "outputTokens": 340
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "74cb7c0437b719bc68947f1a9e35f5108ada786204f6f9f4f73395be3dd06d22",
+  "artifactDigest": "19fdee21543b26d7ff06a40e5b3c5a57eb19fef3ebd3ac1a1e739c17290091fd"
+}
