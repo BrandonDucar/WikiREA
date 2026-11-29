@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T17:24:53.550Z",
-  "sequence": 329,
+  "updatedAt": "2026-11-29T18:17:24.657Z",
+  "sequence": 330,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15061,6 +15061,20 @@
       "packet": "research/packets/research-000329-e77cf9e499.json",
       "packetDigest": "7bd61f9eb5f5da160695525cf458e876fec00828c9c9077ae13fdbca41d6d650",
       "finishedAt": "2026-11-29T16:15:43.158Z"
+    },
+    {
+      "id": "research-000330-8a76b915e0",
+      "role": "hardware-interoperability-scout",
+      "topic": "Allotropes of iron",
+      "day": "2026-11-29",
+      "runId": "46294351510",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T18:17:24.657Z",
+      "expiresAt": "2026-11-29T18:32:24.657Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
