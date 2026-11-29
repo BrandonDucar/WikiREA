@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000196-1a87923a11-review-8a640bd3d9",
+  "parentJobId": "research-000196-1a87923a11",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "718f2637c0d581f2e99b4ff5ffcf8f81302bdcbe06d73d7a68b2848a80a1ddd4",
+  "sourcePin": {
+    "id": "S1",
+    "title": "3D Movie Maker",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383700146",
+    "revision": "1383700146",
+    "observedAt": "2026-11-23T01:17:36.348Z",
+    "sourceTimestamp": "2026-11-04T06:39:36Z",
+    "sha256": "11641800dbeabc631da2cae35190bbb91f84a930bfa3a3430299f113f4ec7769",
+    "excerptSha256": "6feb3c7a504efd3c4d18a5e34aa204e15bc74192d7879c33eb00843c2a31c6fd",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 14434,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content including developer, release year, core functionality, file format, interface structure, rendering technique, frame rate cap, and open-sourcing timeline.",
+      "Mechanism descriptions correctly capture pre-rendered background occlusion via depth buffer comparison and frame-position storage with destructive editing paradigm as described in source.",
+      "Unknowns list appropriately identifies gaps not covered in source: exact file format internals, runtime interpolation details, BRender source-to-binary mapping, and third-party conversion process.",
+      "No unsupported mechanisms, invented execution details, or copied passages detected; all claims trace to source text.",
+      "Qualifiers like 'depending on system performance' and 'creating the illusion' preserve source nuance."
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-e14a72f4-13c3-413f-ac07-0a1ea28afc4f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4580,
+    "outputTokens": 155
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
