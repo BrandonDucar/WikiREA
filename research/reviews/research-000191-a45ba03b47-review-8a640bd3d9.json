@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000191-a45ba03b47-review-8a640bd3d9",
+  "parentJobId": "research-000191-a45ba03b47",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "dcff6b05e6e5d444653bd27df0f70c34be7191cad7ac769b617d4633ca93724e",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Advance–decline line",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356713339",
+    "revision": "1356713339",
+    "observedAt": "2026-11-22T19:11:59.919Z",
+    "sourceTimestamp": "2026-05-29T11:05:29Z",
+    "sha256": "ef155decaefd500a5b2313d4cce362f934f1e3b26711e796971409585d8d6bc7",
+    "excerptSha256": "ef155decaefd500a5b2313d4cce362f934f1e3b26711e796971409585d8d6bc7",
+    "inspectedCharacters": 6224,
+    "totalCharacters": 6224,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition and purpose of ADL as cumulative breadth indicator",
+      "Mechanism 1 correctly describes formula: ADL = today's advancing - declining + yesterday's ADL value",
+      "Mechanism 2 properly characterizes divergence with documented historical examples from source (Dot-com bubble, Roaring Twenties, 2008 crisis)",
+      "Unknowns appropriately identify gaps not addressed in source (weighting schemes, signal thresholds, volume vs price differences, data availability)",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-bbfd1dbf-db9a-4528-9172-6097175ba9cb",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2159,
+    "outputTokens": 124
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
