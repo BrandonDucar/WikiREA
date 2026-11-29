@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000317-8321aa3ca6",
+  "topic": "CPU bound",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A CPU-bound task's completion time is determined primarily by processor speed. When running such workloads, processor utilization remains high, often at 100% for extended periods, and peripheral interrupts may be processed slowly or delayed. These jobs spend most execution time on computation rather than waiting for peripherals, and can benefit from parallelization techniques like multithreading if the algorithm permits distribution across multiple cores. The concept originated in early computers with simpler component data paths, but modern systems with parallel processing and decentralized loads make identifying a single bottleneck less likely, as bottlenecks shift between components. Upgrading the CPU does not always dramatically improve performance due to task-specific component emphasis.",
+    "mechanisms": [
+      {
+        "title": "Processor speed determines completion time",
+        "explanation": "The time for a task to complete is determined principally by the speed of the central processor, with high utilization often sustained at 100% for many seconds or minutes.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Parallelization through multithreading",
+        "explanation": "CPU-bound jobs can benefit from distributing workload among multiple CPU cores via multithreading, limited by multi-core rather than single-core performance when the underlying algorithm is amenable.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact threshold of CPU utilization that defines CPU-bound versus I/O-bound states",
+      "Specific algorithm characteristics that permit effective multithreading distribution",
+      "Long-term performance impact of bottleneck shifting in modern multiprocessor systems",
+      "Quantitative effect of CPU upgrading on overall computer performance across diverse task types"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "CPU-bound",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1317968932",
+    "revision": "1317968932",
+    "observedAt": "2026-11-29T02:20:49.141Z",
+    "sourceTimestamp": "2025-10-21T03:28:03Z",
+    "sha256": "5206fdbb1a908d26b5c10a51ab49f5dc009c0a699396806e2f7a43427b11c7ad",
+    "excerptSha256": "5206fdbb1a908d26b5c10a51ab49f5dc009c0a699396806e2f7a43427b11c7ad",
+    "inspectedCharacters": 3535,
+    "totalCharacters": 3535,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-33838000-f833-4c08-a809-bd3011e1ae1b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1059,
+    "outputTokens": 353
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "cc2bc26c59fa634b2c1781b96c6bfbf81a75c91bc5a1406db6f0e2c4e485baa8",
+  "artifactDigest": "36e7a247b7cf7a9facd5fa90b123db972ecaea9cea79d747d6f28125a2189ba4"
+}

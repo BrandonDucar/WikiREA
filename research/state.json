@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T02:20:47.312Z",
+  "updatedAt": "2026-11-29T02:20:50.940Z",
   "sequence": 317,
   "jobs": [
     {
@@ -14455,13 +14455,44 @@
       "topic": "CPU bound",
       "day": "2026-11-29",
       "runId": "46215346605",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T02:20:47.312Z",
       "expiresAt": "2026-11-29T02:35:47.312Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "CPU-bound",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1317968932",
+        "revision": "1317968932",
+        "observedAt": "2026-11-29T02:20:49.141Z",
+        "sourceTimestamp": "2025-10-21T03:28:03Z",
+        "sha256": "5206fdbb1a908d26b5c10a51ab49f5dc009c0a699396806e2f7a43427b11c7ad",
+        "excerptSha256": "5206fdbb1a908d26b5c10a51ab49f5dc009c0a699396806e2f7a43427b11c7ad",
+        "inspectedCharacters": 3535,
+        "totalCharacters": 3535,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-33838000-f833-4c08-a809-bd3011e1ae1b",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1059,
+        "outputTokens": 353
+      },
+      "packet": "research/packets/research-000317-8321aa3ca6.json",
+      "packetDigest": "36e7a247b7cf7a9facd5fa90b123db972ecaea9cea79d747d6f28125a2189ba4",
+      "finishedAt": "2026-11-29T02:20:50.940Z"
     }
   ],
   "discovered": [
@@ -15584,11 +15615,6 @@
       "title": "Crowdfunding",
       "role": "application-tracer",
       "discoveredFrom": "research-000086-074bf12801"
-    },
-    {
-      "title": "CPU bound",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000087-564644db83"
     },
     {
       "title": "Cocoa (API)",
@@ -22194,6 +22220,41 @@
       "title": "3dfx",
       "role": "application-tracer",
       "discoveredFrom": "research-000316-908268a760"
+    },
+    {
+      "title": "Bottleneck (engineering)",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000317-8321aa3ca6"
+    },
+    {
+      "title": "CPU core",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000317-8321aa3ca6"
+    },
+    {
+      "title": "Central processing unit",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000317-8321aa3ca6"
+    },
+    {
+      "title": "Computer",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000317-8321aa3ca6"
+    },
+    {
+      "title": "Computer data storage",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000317-8321aa3ca6"
+    },
+    {
+      "title": "Graphics cards",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000317-8321aa3ca6"
+    },
+    {
+      "title": "I/O bound",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000317-8321aa3ca6"
     }
   ],
   "reviewJobs": [
