@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T07:15:21.162Z",
+  "updatedAt": "2026-11-29T07:15:26.316Z",
   "sequence": 321,
   "jobs": [
     {
@@ -14643,13 +14643,44 @@
       "topic": "API",
       "day": "2026-11-29",
       "runId": "46237122004",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T07:15:21.162Z",
       "expiresAt": "2026-11-29T07:30:21.162Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "API",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387947495",
+        "revision": "1387947495",
+        "observedAt": "2026-11-29T07:15:23.571Z",
+        "sourceTimestamp": "2026-11-26T03:30:18Z",
+        "sha256": "003c04e33fe397ce971cb8ca7d926ba2ba2408181ae1055a31ecf0cb390c99de",
+        "excerptSha256": "e6c5faff23328a30d7c7060ede23f973f67f4fc4774d39b1de8130d76fc3a956",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 50196,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-f101d9a6-03ff-4944-9af2-86d4c3ba7341",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4207,
+        "outputTokens": 317
+      },
+      "packet": "research/packets/research-000321-2a69fe8f80.json",
+      "packetDigest": "e615408f876e8ba41535da4a1cd9e9a5bf55645a7c4ea90649af6d52e03307f7",
+      "finishedAt": "2026-11-29T07:15:26.316Z"
     }
   ],
   "discovered": [
@@ -15409,11 +15440,6 @@
       "discoveredFrom": "research-000062-4539c21763"
     },
     {
-      "title": "API",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000068-e1044edf96"
-    },
-    {
       "title": "AoS and SoA",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000068-e1044edf96"
@@ -15477,11 +15503,6 @@
       "title": "ADAT Lightpipe",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000070-adbb730263"
-    },
-    {
-      "title": "API",
-      "role": "music-events",
-      "discoveredFrom": "research-000072-2f715e698c"
     },
     {
       "title": "Apple Inc.",
@@ -15602,11 +15623,6 @@
       "title": "Aperiodic finite state automaton",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000078-38b0e718c3"
-    },
-    {
-      "title": "API",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000079-2fd46267fc"
     },
     {
       "title": "Bootstrapped",
@@ -15857,11 +15873,6 @@
       "title": "Accelerated Graphics Port",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000090-2e103f58c7"
-    },
-    {
-      "title": "API",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000091-1fa1cc3535"
     },
     {
       "title": "AT&T",
@@ -20424,11 +20435,6 @@
       "discoveredFrom": "research-000256-1de3764e7d"
     },
     {
-      "title": "API",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000257-dc8e56be15"
-    },
-    {
       "title": "ActionScript Virtual Machine 2",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000257-dc8e56be15"
@@ -22487,6 +22493,46 @@
       "title": "Neubabelsberg",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000320-3712b84d19"
+    },
+    {
+      "title": "AFIPS",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000321-2a69fe8f80"
+    },
+    {
+      "title": "ANSI-SPARC Architecture",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000321-2a69fe8f80"
+    },
+    {
+      "title": "API (disambiguation)",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000321-2a69fe8f80"
+    },
+    {
+      "title": "API writer",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000321-2a69fe8f80"
+    },
+    {
+      "title": "Abstraction (software engineering)",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000321-2a69fe8f80"
+    },
+    {
+      "title": "Advanced SCSI programming interface",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000321-2a69fe8f80"
+    },
+    {
+      "title": "Akamai",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000321-2a69fe8f80"
+    },
+    {
+      "title": "Apple Inc.",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000321-2a69fe8f80"
     }
   ],
   "reviewJobs": [

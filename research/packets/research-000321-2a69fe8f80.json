@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000321-2a69fe8f80",
+  "topic": "API",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An API is a software interface that enables computer-to-computer communication by exposing defined operations while concealing internal system details. It serves as a contract between service providers and developers, allowing software systems to interact through mutually agreed signals, typically without direct human interaction. APIs originated in the 1960s, evolved through remote procedure calls and web standards, and now power diverse domains including web services, operating systems, and hardware control, forming the foundation for machine-to-machine data exchange across networks.",
+    "mechanisms": [
+      {
+        "title": "Defined Call-Response Interface",
+        "explanation": "APIs expose a specification of calls, methods, or endpoints that software can invoke to request functionality. The specification defines how to use these calls, enabling one program to request services from another across a boundary using mutually agreed signals.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Abstraction and Consistency Guarantee",
+        "explanation": "A primary purpose of APIs is to hide internal system details, exposing only useful parts and maintaining consistency even when internal details change. This abstraction simplifies programming by providing a stable contract between provider and consumer.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Implementation-specific behavior beyond the published specification",
+      "Guarantees of backward compatibility when APIs evolve",
+      "Performance characteristics of specific API deployments",
+      "Security and authentication mechanisms for API access"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "API",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387947495",
+    "revision": "1387947495",
+    "observedAt": "2026-11-29T07:15:23.571Z",
+    "sourceTimestamp": "2026-11-26T03:30:18Z",
+    "sha256": "003c04e33fe397ce971cb8ca7d926ba2ba2408181ae1055a31ecf0cb390c99de",
+    "excerptSha256": "e6c5faff23328a30d7c7060ede23f973f67f4fc4774d39b1de8130d76fc3a956",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 50196,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-f101d9a6-03ff-4944-9af2-86d4c3ba7341",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4207,
+    "outputTokens": 317
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "40313f50e296ec3193a6a0f9bf90eff6a13bf0260f37e65913dca8f5e6a4330b",
+  "artifactDigest": "e615408f876e8ba41535da4a1cd9e9a5bf55645a7c4ea90649af6d52e03307f7"
+}
