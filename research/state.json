@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T18:17:24.657Z",
+  "updatedAt": "2026-11-29T18:17:30.091Z",
   "sequence": 330,
   "jobs": [
     {
@@ -15068,21 +15068,47 @@
       "topic": "Allotropes of iron",
       "day": "2026-11-29",
       "runId": "46294351510",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T18:17:24.657Z",
       "expiresAt": "2026-11-29T18:32:24.657Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Allotropes of iron",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1380038139",
+        "revision": "1380038139",
+        "observedAt": "2026-11-29T18:17:27.138Z",
+        "sourceTimestamp": "2026-10-13T11:53:22Z",
+        "sha256": "49ee835d04df26dd6b6650f52c5a4ec205dbc59ca9f1b2799a2bfecc25e837db",
+        "excerptSha256": "50415f0dd5e44c43670033fe7aa49619882f1b3529ef169d2f23b95fd3865e3c",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 15054,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-046ae526-b74e-44d0-877f-fc850f26f16a",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4705,
+        "outputTokens": 411
+      },
+      "packet": "research/packets/research-000330-8a76b915e0.json",
+      "packetDigest": "66e3133617ce437201fa1b5f9896a04b57c6a91b78759145dd7400614a85d1f3",
+      "finishedAt": "2026-11-29T18:17:30.091Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Allotropes of iron",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000031-03dd95243d"
-    },
     {
       "title": "Aad van der Vaart",
       "role": "simulation-researcher",
@@ -23167,6 +23193,46 @@
       "title": "Thomas MaCurdy",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000329-e77cf9e499"
+    },
+    {
+      "title": "Allotropy",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000330-8a76b915e0"
+    },
+    {
+      "title": "Antiferromagnetism",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000330-8a76b915e0"
+    },
+    {
+      "title": "Atmospheric pressure",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000330-8a76b915e0"
+    },
+    {
+      "title": "Atomic nucleus",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000330-8a76b915e0"
+    },
+    {
+      "title": "Austenite",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000330-8a76b915e0"
+    },
+    {
+      "title": "Austenitic stainless steel",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000330-8a76b915e0"
+    },
+    {
+      "title": "Bainite",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000330-8a76b915e0"
+    },
+    {
+      "title": "Body-centered cubic",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000330-8a76b915e0"
     }
   ],
   "reviewJobs": [
