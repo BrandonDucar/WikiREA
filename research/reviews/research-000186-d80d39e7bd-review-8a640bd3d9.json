@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000186-d80d39e7bd-review-8a640bd3d9",
+  "parentJobId": "research-000186-d80d39e7bd",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "d8326d522bdeebab2377916970d493d9447cf65846bf388507f5f8cc5989edd6",
+  "sourcePin": {
+    "id": "S1",
+    "title": "3D-Coat",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379682662",
+    "revision": "1379682662",
+    "observedAt": "2026-11-22T13:13:34.321Z",
+    "sourceTimestamp": "2026-10-11T08:43:05Z",
+    "sha256": "d6399b3899e91cdedf27796daac8eb138be736b01d048133f2c38b0bd1c3e13c",
+    "excerptSha256": "d6399b3899e91cdedf27796daac8eb138be736b01d048133f2c38b0bd1c3e13c",
+    "inspectedCharacters": 2812,
+    "totalCharacters": 2812,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content about voxel/polygonal workflows, Applinks, PBR textures, and auto-retopology",
+      "Mechanisms correctly describe dynamic patch tessellation and auto-retopology as stated in source with proper qualifiers",
+      "Unknowns appropriately identify proprietary algorithm details and technical specifications not disclosed in source",
+      "No unsupported mechanisms or invented execution details present",
+      "Draft preserves may/often qualifiers and distinguishes unknowns from factual claims"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-2cb31500-c8e0-4d12-86cc-a39059693e9b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1274,
+    "outputTokens": 107
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
