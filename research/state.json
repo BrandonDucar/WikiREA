@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T00:38:56.588Z",
+  "updatedAt": "2026-11-29T00:39:02.796Z",
   "sequence": 315,
   "jobs": [
     {
@@ -14361,13 +14361,44 @@
       "topic": "2010 Haiti earthquake",
       "day": "2026-11-29",
       "runId": "46207374645",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T00:38:56.588Z",
       "expiresAt": "2026-11-29T00:53:56.588Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "2010 Haiti earthquake",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388574991",
+        "revision": "1388574991",
+        "observedAt": "2026-11-29T00:38:59.356Z",
+        "sourceTimestamp": "2026-11-28T21:48:23Z",
+        "sha256": "90607a03f623f3ecbd37a632c65de3ce614a4fcd90b8f5ccb9e82201d5f08e9a",
+        "excerptSha256": "f70412c88719d72a711c492b7f943f4f7ca7c316b858e6b4a1300b0f9b808794",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 200985,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-7f99e3f5-d989-4435-83dc-3b54545a5a38",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4859,
+        "outputTokens": 455
+      },
+      "packet": "research/packets/research-000315-dea7937f2b.json",
+      "packetDigest": "e336b092fef7b8a61d3475e0374e42419d00c291aa23010ab446d722383d284d",
+      "finishedAt": "2026-11-29T00:39:02.796Z"
     }
   ],
   "discovered": [
@@ -15245,11 +15276,6 @@
       "title": "BSD licenses",
       "role": "music-events",
       "discoveredFrom": "research-000072-2f715e698c"
-    },
-    {
-      "title": "2010 Haiti earthquake",
-      "role": "source-curator",
-      "discoveredFrom": "research-000075-35dfb2a4a7"
     },
     {
       "title": "2016 Ecuador earthquake",
@@ -22045,6 +22071,46 @@
       "title": "Agile development",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000314-179151f9f4"
+    },
+    {
+      "title": "1641 Caracas earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000315-dea7937f2b"
+    },
+    {
+      "title": "1692 Jamaica earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000315-dea7937f2b"
+    },
+    {
+      "title": "1751 Port-au-Prince earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000315-dea7937f2b"
+    },
+    {
+      "title": "1766 Southeastern Caribbean earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000315-dea7937f2b"
+    },
+    {
+      "title": "1770 Port-au-Prince earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000315-dea7937f2b"
+    },
+    {
+      "title": "1787 Boricua earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000315-dea7937f2b"
+    },
+    {
+      "title": "1791 slave rebellion",
+      "role": "source-curator",
+      "discoveredFrom": "research-000315-dea7937f2b"
+    },
+    {
+      "title": "1804 Haiti massacre",
+      "role": "source-curator",
+      "discoveredFrom": "research-000315-dea7937f2b"
     }
   ],
   "reviewJobs": [

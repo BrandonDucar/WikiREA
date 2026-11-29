@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000315-dea7937f2b",
+  "topic": "2010 Haiti earthquake",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "On 12 January 2010, a magnitude 7.0 Mw earthquake struck near Léogâne, Haiti, causing widespread collapse of residential and commercial structures in Port-au-Prince and surrounding areas. The event produced at least 52 aftershocks of magnitude 4.5 or greater and resulted in an estimated 100,000 to 160,000 deaths, though government and other estimates ranged higher and are disputed. The disaster exacerbated pre-existing poverty and poor housing conditions, overwhelming morgues and necessitating mass burials. International humanitarian aid was mobilized, but logistical challenges hampered distribution.",
+    "mechanisms": [
+      {
+        "title": "Blind thrust faulting on the Enriquillo–Plantain Garden fault zone",
+        "explanation": "The earthquake occurred inland on blind thrust faults associated with the Enriquillo–Plantain Garden fault zone, with an epicenter west of Port-au-Prince at a depth of 13 km. This shallow crustal faulting produced strong ground motion that caused extensive structural damage.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Liquefaction and soil amplification in Port-au-Prince",
+        "explanation": "The earthquake's shallow depth and proximity to the capital amplified shaking effects, contributing to the collapse of notable buildings including the National Palace and UN headquarters. Soil conditions in the urban area likely contributed to amplification of seismic waves.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Precise death toll, as government estimates ranging from 220,000 to 316,000 are widely disputed and a 2010 University of Michigan study suggested about 160,000",
+      "Extent of liquefaction and soil amplification effects specific to Port-au-Prince's geology",
+      "Detailed breakdown of structural failures versus non-structural causes of death and injury",
+      "Full assessment of how pre-existing poverty and housing conditions interacted with seismic forces to determine casualty counts"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "2010 Haiti earthquake",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388574991",
+    "revision": "1388574991",
+    "observedAt": "2026-11-29T00:38:59.356Z",
+    "sourceTimestamp": "2026-11-28T21:48:23Z",
+    "sha256": "90607a03f623f3ecbd37a632c65de3ce614a4fcd90b8f5ccb9e82201d5f08e9a",
+    "excerptSha256": "f70412c88719d72a711c492b7f943f4f7ca7c316b858e6b4a1300b0f9b808794",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 200985,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-7f99e3f5-d989-4435-83dc-3b54545a5a38",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4859,
+    "outputTokens": 455
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "a65b5cc3ab84f91a9ce648f819eebaa3de06f2d781e4461df06c572f4cc9b24b",
+  "artifactDigest": "e336b092fef7b8a61d3475e0374e42419d00c291aa23010ab446d722383d284d"
+}
