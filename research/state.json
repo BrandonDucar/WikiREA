@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T03:18:00.253Z",
+  "updatedAt": "2026-11-29T03:18:09.907Z",
   "sequence": 318,
   "jobs": [
     {
@@ -14500,13 +14500,44 @@
       "topic": "3-D scanning",
       "day": "2026-11-29",
       "runId": "46219707507",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T03:18:00.253Z",
       "expiresAt": "2026-11-29T03:33:00.253Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "3D scanning",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379953508",
+        "revision": "1379953508",
+        "observedAt": "2026-11-29T03:18:04.016Z",
+        "sourceTimestamp": "2026-10-12T22:25:11Z",
+        "sha256": "11f301d806d3ece7eb8803166e6347e774f4d72b71d97a9803332937f16426c8",
+        "excerptSha256": "e4f70a6a62d9bb16b8629ad14c420a2c4f8d7ed26607d15f06f065247a99ac05",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 86612,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-993eeab3-38bd-4a3b-8f5a-abe500571e79",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4399,
+        "outputTokens": 366
+      },
+      "packet": "research/packets/research-000318-a79ef9787d.json",
+      "packetDigest": "900c5b6f526df9631c32aa22182e1f2a72b39aae69db6728fd0714e0be48320e",
+      "finishedAt": "2026-11-29T03:18:09.907Z"
     }
   ],
   "discovered": [
@@ -14524,11 +14555,6 @@
       "title": "Allotropes of iron",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000031-03dd95243d"
-    },
-    {
-      "title": "3-D scanning",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000033-a2037c0afa"
     },
     {
       "title": "3D Gaussian splatting",
@@ -18951,11 +18977,6 @@
       "discoveredFrom": "research-000205-870b6638dc"
     },
     {
-      "title": "3-D scanning",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000206-e8bfdd2f7a"
-    },
-    {
       "title": "3D Gaussian splatting",
       "role": "application-tracer",
       "discoveredFrom": "research-000206-e8bfdd2f7a"
@@ -22269,6 +22290,31 @@
       "title": "I/O bound",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000317-8321aa3ca6"
+    },
+    {
+      "title": "3DF Zephyr",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000318-a79ef9787d"
+    },
+    {
+      "title": "3D printing marketplace",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000318-a79ef9787d"
+    },
+    {
+      "title": "3D printing processes",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000318-a79ef9787d"
+    },
+    {
+      "title": "3D reconstruction from multiple images",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000318-a79ef9787d"
+    },
+    {
+      "title": "3D selfie",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000318-a79ef9787d"
     }
   ],
   "reviewJobs": [
