@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T15:24:37.136Z",
-  "sequence": 328,
+  "updatedAt": "2026-11-29T16:15:38.639Z",
+  "sequence": 329,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15012,6 +15012,20 @@
       "packet": "research/packets/research-000328-b171aea35d.json",
       "packetDigest": "ad101dec770df4ce0e5a2665e5bd4f2162454fdf9e2350ed9f520c8dc9d2a900",
       "finishedAt": "2026-11-29T15:13:18.628Z"
+    },
+    {
+      "id": "research-000329-e77cf9e499",
+      "role": "simulation-researcher",
+      "topic": "A. Colin Cameron",
+      "day": "2026-11-29",
+      "runId": "46282983247",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T16:15:38.639Z",
+      "expiresAt": "2026-11-29T16:30:38.639Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
