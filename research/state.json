@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T10:13:53.446Z",
+  "updatedAt": "2026-11-29T10:13:58.324Z",
   "sequence": 324,
   "jobs": [
     {
@@ -14786,13 +14786,44 @@
       "topic": "ANSI",
       "day": "2026-11-29",
       "runId": "46251273957",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T10:13:53.446Z",
       "expiresAt": "2026-11-29T10:28:53.446Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "American National Standards Institute",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387522411",
+        "revision": "1387522411",
+        "observedAt": "2026-11-29T10:13:55.363Z",
+        "sourceTimestamp": "2026-11-24T09:53:12Z",
+        "sha256": "df609c4140f85b526d3db00c136078ffcbe5240927a1cf2f3c880a909c57a8f2",
+        "excerptSha256": "41a3ade7396ecd50b65de57285836554f1f21ddbdf04a34e0312e054668b93c8",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 19038,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-31273fe5-4f18-4d97-929b-ba0349f01c76",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3698,
+        "outputTokens": 378
+      },
+      "packet": "research/packets/research-000324-4125e9e78f.json",
+      "packetDigest": "1c3c608befdd65c9d7e7910f4042c66c37502bb94719b79a233d01b00f1564a8",
+      "finishedAt": "2026-11-29T10:13:58.324Z"
     }
   ],
   "discovered": [
@@ -16080,11 +16111,6 @@
       "title": "BiiN",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000093-3fcc2d58de"
-    },
-    {
-      "title": "ANSI",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000094-4e2bfd8f89"
     },
     {
       "title": "Block diagram",
@@ -22710,6 +22736,41 @@
       "title": "Adobe",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000323-4a9b54b9db"
+    },
+    {
+      "title": "501(c)(3) organization",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000324-4125e9e78f"
+    },
+    {
+      "title": "AFNOR",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000324-4125e9e78f"
+    },
+    {
+      "title": "ANSI (disambiguation)",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000324-4125e9e78f"
+    },
+    {
+      "title": "ANSI ASC X12",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000324-4125e9e78f"
+    },
+    {
+      "title": "ANSI ASC X9",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000324-4125e9e78f"
+    },
+    {
+      "title": "ASA film speed",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000324-4125e9e78f"
+    },
+    {
+      "title": "ASCII",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000324-4125e9e78f"
     }
   ],
   "reviewJobs": [

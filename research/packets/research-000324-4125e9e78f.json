@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000324-4125e9e78f",
+  "topic": "ANSI",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ANSI is a private U.S. nonprofit that oversees voluntary consensus standards for products, services, and processes. It accredits standards developing organizations and certification bodies, ensuring consistent characteristics, terminology, and testing methods. ANSI designates American National Standards when development meets equity, accessibility, and stakeholder responsiveness criteria. Its annual budget comes from publication sales, membership dues, accreditation fees, and international programs. Many federal regulations incorporate ANSI specifications by reference, though ANSI charges for access and claims copyright protection. The organization facilitates U.S. participation in international bodies ISO and IEC, helping U.S. standards gain global adoption.",
+    "mechanisms": [
+      {
+        "title": "Accreditation of standards development procedures",
+        "explanation": "ANSI does not develop standards itself but accredits the procedures of standards developing organizations. Accreditation signifies that procedures meet ANSI's requirements for openness, balance, consensus, and due process, thereby ensuring voluntary consensus standards are produced through equitable and transparent methods.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Designation of American National Standards",
+        "explanation": "ANSI designates specific standards as American National Standards (ANS) when it determines they were developed in an environment that is equitable, accessible, and responsive to various stakeholders. This designation signals that the standard meets defined principles of consensus and public participation.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Whether ANSI directly enforces compliance with accredited standards in the marketplace",
+      "The extent of ANSI's internal governance structure beyond stated membership and leadership",
+      "How ANSI's copyright claims on incorporated-by-reference standards interact with public access laws",
+      "The specific technical processes used by accredited standards developing organizations to achieve consensus"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "American National Standards Institute",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387522411",
+    "revision": "1387522411",
+    "observedAt": "2026-11-29T10:13:55.363Z",
+    "sourceTimestamp": "2026-11-24T09:53:12Z",
+    "sha256": "df609c4140f85b526d3db00c136078ffcbe5240927a1cf2f3c880a909c57a8f2",
+    "excerptSha256": "41a3ade7396ecd50b65de57285836554f1f21ddbdf04a34e0312e054668b93c8",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19038,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-31273fe5-4f18-4d97-929b-ba0349f01c76",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3698,
+    "outputTokens": 378
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "790c970f765358a991934ed26ccea6c484390a842b548eedd90b2fd468c0b92e",
+  "artifactDigest": "1c3c608befdd65c9d7e7910f4042c66c37502bb94719b79a233d01b00f1564a8"
+}
