@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T10:13:58.324Z",
-  "sequence": 324,
+  "updatedAt": "2026-11-29T12:20:03.070Z",
+  "sequence": 325,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14824,6 +14824,20 @@
       "packet": "research/packets/research-000324-4125e9e78f.json",
       "packetDigest": "1c3c608befdd65c9d7e7910f4042c66c37502bb94719b79a233d01b00f1564a8",
       "finishedAt": "2026-11-29T10:13:58.324Z"
+    },
+    {
+      "id": "research-000325-6381b4e3a3",
+      "role": "source-curator",
+      "topic": "2016 Ecuador earthquake",
+      "day": "2026-11-29",
+      "runId": "46261694996",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T12:20:03.070Z",
+      "expiresAt": "2026-11-29T12:35:03.070Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
