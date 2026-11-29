@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-28T22:13:08.062Z",
-  "sequence": 314,
+  "updatedAt": "2026-11-29T00:38:56.588Z",
+  "sequence": 315,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14354,6 +14354,20 @@
       "packet": "research/packets/research-000314-179151f9f4.json",
       "packetDigest": "3762f67e35292261a3ec5dd088fc640da136162ad9cbb8597900f7e36032f3ab",
       "finishedAt": "2026-11-28T22:13:08.062Z"
+    },
+    {
+      "id": "research-000315-dea7937f2b",
+      "role": "source-curator",
+      "topic": "2010 Haiti earthquake",
+      "day": "2026-11-29",
+      "runId": "46207374645",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T00:38:56.588Z",
+      "expiresAt": "2026-11-29T00:53:56.588Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
