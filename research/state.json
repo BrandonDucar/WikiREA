@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T18:17:30.091Z",
-  "sequence": 330,
+  "updatedAt": "2026-11-29T19:12:37.076Z",
+  "sequence": 331,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15106,6 +15106,20 @@
       "packet": "research/packets/research-000330-8a76b915e0.json",
       "packetDigest": "66e3133617ce437201fa1b5f9896a04b57c6a91b78759145dd7400614a85d1f3",
       "finishedAt": "2026-11-29T18:17:30.091Z"
+    },
+    {
+      "id": "research-000331-86a1f3fa33",
+      "role": "market-data-researcher",
+      "topic": "AT&T",
+      "day": "2026-11-29",
+      "runId": "46299588396",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T19:12:37.076Z",
+      "expiresAt": "2026-11-29T19:27:37.076Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
