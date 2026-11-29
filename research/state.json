@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T09:15:20.742Z",
+  "updatedAt": "2026-11-29T09:15:27.103Z",
   "sequence": 323,
   "jobs": [
     {
@@ -14737,13 +14737,44 @@
       "topic": "American English",
       "day": "2026-11-29",
       "runId": "46246477378",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T09:15:20.742Z",
       "expiresAt": "2026-11-29T09:30:20.742Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "American English",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387719376",
+        "revision": "1387719376",
+        "observedAt": "2026-11-29T09:15:22.996Z",
+        "sourceTimestamp": "2026-11-25T05:44:19Z",
+        "sha256": "d22fafa658f57b89bc717967f0c094120387fd552fee4650e2b708a31261f038",
+        "excerptSha256": "de33cd0a78462538033b55dc38b14d7433d7b7a4de599d2f72286dcaae83739f",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 61462,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-9e25050c-c29a-4d2b-a11f-db1d1084395e",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4364,
+        "outputTokens": 447
+      },
+      "packet": "research/packets/research-000323-4a9b54b9db.json",
+      "packetDigest": "6c2aaa717d5f1a36c14428aed156f55ba61423b82f61a0e2fe5bae5547a5d0b1",
+      "finishedAt": "2026-11-29T09:15:27.103Z"
     }
   ],
   "discovered": [
@@ -15756,11 +15787,6 @@
       "title": "Comparison of free software for audio",
       "role": "music-events",
       "discoveredFrom": "research-000082-3295e49fa9"
-    },
-    {
-      "title": "American English",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000083-ece4b38be5"
     },
     {
       "title": "Average",
@@ -19633,11 +19659,6 @@
       "discoveredFrom": "research-000222-c9e45bb968"
     },
     {
-      "title": "American English",
-      "role": "music-events",
-      "discoveredFrom": "research-000222-c9e45bb968"
-    },
-    {
       "title": "Acronym",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000224-3f5844a747"
@@ -22631,6 +22652,46 @@
       "title": "Air conditioners",
       "role": "music-events",
       "discoveredFrom": "research-000322-6e72ea3f85"
+    },
+    {
+      "title": "/æ/ tensing",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000323-4a9b54b9db"
+    },
+    {
+      "title": "24/7",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000323-4a9b54b9db"
+    },
+    {
+      "title": "Abercraf English",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000323-4a9b54b9db"
+    },
+    {
+      "title": "Abortion in the United States",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000323-4a9b54b9db"
+    },
+    {
+      "title": "Accent (sociolinguistics)",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000323-4a9b54b9db"
+    },
+    {
+      "title": "Accent leveling",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000323-4a9b54b9db"
+    },
+    {
+      "title": "Achumawi language",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000323-4a9b54b9db"
+    },
+    {
+      "title": "Adobe",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000323-4a9b54b9db"
     }
   ],
   "reviewJobs": [

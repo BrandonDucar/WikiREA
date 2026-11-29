@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000323-4a9b54b9db",
+  "topic": "American English",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "American English is a set of English varieties native to the United States, unified nationwide in pronunciation, vocabulary, grammar, and spelling but distinct from other global English forms. It evolved from British colonization, undergoing dialect leveling and koineization in the colonies. While often perceived as lacking regional or ethnic markers, historical and linguistic evidence does not support a single mainstream accent. Most accents fall under General American, a spectrum associated with formal, highly educated speech, though younger speakers are increasingly adopting this nationwide norm, and regional accents continue to evolve. Key phonological features include rhoticity, T and D flapping, velarization of L, yod-dropping, and vowel mergers before /r/. Vowel systems exhibit mergers such as Mary–marry–merry, weak vowel merger, and the LOT–PALM and LOT–THOUGHT mergers, with roughly half of Americans merging cot and caught. The sound system continues to evolve, with new features spreading across the nation.",
+    "mechanisms": [
+      {
+        "title": "Dialect leveling and koineization during colonial formation",
+        "explanation": "English varieties across the Thirteen Colonies became more homogeneous through extensive mixing and leveling, resulting in a unified national variety distinct from British Isles dialects.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "General American as a nationwide norm spreading among younger speakers",
+        "explanation": "General American, perceived as lacking regional, ethnic, or socioeconomic markers, is increasingly adopted by younger Americans in formal contexts, gradually ousting regional accents in urban areas despite not representing a single mainstream accent.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact mechanisms driving the evolution of new vowel features in speakers born since the late 20th century",
+      "Full extent to which General American will ultimately replace regional accents nationwide",
+      "Precise role of mass media versus education in propagating General American features",
+      "Details of ongoing vowel shifts such as the low-back-merger shift across all regional groups"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "American English",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387719376",
+    "revision": "1387719376",
+    "observedAt": "2026-11-29T09:15:22.996Z",
+    "sourceTimestamp": "2026-11-25T05:44:19Z",
+    "sha256": "d22fafa658f57b89bc717967f0c094120387fd552fee4650e2b708a31261f038",
+    "excerptSha256": "de33cd0a78462538033b55dc38b14d7433d7b7a4de599d2f72286dcaae83739f",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 61462,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-9e25050c-c29a-4d2b-a11f-db1d1084395e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4364,
+    "outputTokens": 447
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "bc2a1baa47f598cf288126fd92e8ef22f2e7e83be9977ad204513ddcc14e436b",
+  "artifactDigest": "6c2aaa717d5f1a36c14428aed156f55ba61423b82f61a0e2fe5bae5547a5d0b1"
+}
