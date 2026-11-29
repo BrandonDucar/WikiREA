@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T00:39:02.796Z",
-  "sequence": 315,
+  "updatedAt": "2026-11-29T01:16:36.805Z",
+  "sequence": 316,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14399,6 +14399,20 @@
       "packet": "research/packets/research-000315-dea7937f2b.json",
       "packetDigest": "e336b092fef7b8a61d3475e0374e42419d00c291aa23010ab446d722383d284d",
       "finishedAt": "2026-11-29T00:39:02.796Z"
+    },
+    {
+      "id": "research-000316-908268a760",
+      "role": "application-tracer",
+      "topic": "AMD",
+      "day": "2026-11-29",
+      "runId": "46210404936",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T01:16:36.805Z",
+      "expiresAt": "2026-11-29T01:31:36.805Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
