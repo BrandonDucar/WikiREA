@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000332-4bb26a3856",
+  "topic": "Amplifier",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An amplifier is an electronic two-port circuit that uses power from a supply to increase the magnitude of a time-varying voltage or current signal at its input, producing a proportionally greater signal at its output. The amount of amplification is measured by gain, defined as the ratio of output to input voltage, current, or power. Amplifiers are fundamental to modern electronics and are used in almost all electronic equipment. They are categorized by the frequency of the signal they handle, such as audio amplifiers for signals below 20 kHz, radio frequency amplifiers for 20 kHz to 300 GHz, and low-frequency or direct current amplifiers. They are also categorized by placement in the signal chain, such as preamplifiers that precede other processing stages and power amplifiers that provide output for final use. The first practical amplifying device was the triode vacuum tube invented by Lee de Forest in 1906, which led to the first amplifiers around 1912. Vacuum tubes dominated amplifier design until the 1960s–1970s when transistors replaced them. Today, most amplifiers use transistors, though vacuum tubes remain in some high-power applications. Amplification technology enabled long-distance telephone lines, public address systems, radio broadcasting, talking motion pictures, audio recording, radar, television, and early computers.",
+    "mechanisms": [
+      {
+        "title": "Power supply-driven signal magnitude increase",
+        "explanation": "An amplifier uses electric power from a power supply to increase the amplitude (magnitude of voltage or current) of an input signal, producing a proportionally greater output signal. The device is defined as a circuit with power gain greater than one.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Gain as the ratio of output to input",
+        "explanation": "The amount of amplification provided by an amplifier is measured by its gain, which is the ratio of output voltage, current, or power to input. Gain quantifies how much the amplifier increases the signal magnitude.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal circuit design of specific amplifier models",
+      "Physical implementation details of transistor versus vacuum tube amplification",
+      "Long-term reliability and performance characteristics of modern amplifier designs",
+      "Specific historical development details beyond the general timeline provided"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Amplifier",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381035130",
+    "revision": "1381035130",
+    "observedAt": "2026-11-29T20:15:22.745Z",
+    "sourceTimestamp": "2026-10-19T16:11:31Z",
+    "sha256": "c7ca86fb9f9be9a94ae1161d18854df0c060b81a5b4de6fee20684bc73a9c273",
+    "excerptSha256": "a7f473d51cf6a8345e1cdef6f41e04a21a8141e4c6f73fc64248ae07473d45cf",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 63468,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-69ed86db-3dcc-442b-b967-d37f266e175c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4397,
+    "outputTokens": 499
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b5f7dcaeccdb7205b109f2efe0920ac5800f52f0028215dd92fba204b134f2c7",
+  "artifactDigest": "89badf08448c3f62e9eeec5a4cce74c2286fa8156002886f2024113c13da066b"
+}

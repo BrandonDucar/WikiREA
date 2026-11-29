@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T20:15:20.272Z",
+  "updatedAt": "2026-11-29T20:15:27.230Z",
   "sequence": 332,
   "jobs": [
     {
@@ -15162,13 +15162,44 @@
       "topic": "Amplifier",
       "day": "2026-11-29",
       "runId": "46305440425",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T20:15:20.272Z",
       "expiresAt": "2026-11-29T20:30:20.272Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Amplifier",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381035130",
+        "revision": "1381035130",
+        "observedAt": "2026-11-29T20:15:22.745Z",
+        "sourceTimestamp": "2026-10-19T16:11:31Z",
+        "sha256": "c7ca86fb9f9be9a94ae1161d18854df0c060b81a5b4de6fee20684bc73a9c273",
+        "excerptSha256": "a7f473d51cf6a8345e1cdef6f41e04a21a8141e4c6f73fc64248ae07473d45cf",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 63468,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-69ed86db-3dcc-442b-b967-d37f266e175c",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4397,
+        "outputTokens": 499
+      },
+      "packet": "research/packets/research-000332-4bb26a3856.json",
+      "packetDigest": "89badf08448c3f62e9eeec5a4cce74c2286fa8156002886f2024113c13da066b",
+      "finishedAt": "2026-11-29T20:15:27.230Z"
     }
   ],
   "discovered": [
@@ -15241,11 +15272,6 @@
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
-    {
-      "title": "Amplifier",
-      "role": "music-events",
-      "discoveredFrom": "research-000036-e4eff9f5fb"
     },
     {
       "title": "Analog recording",
@@ -23326,6 +23352,46 @@
       "title": "3M",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000331-86a1f3fa33"
+    },
+    {
+      "title": "AC power plugs and sockets",
+      "role": "music-events",
+      "discoveredFrom": "research-000332-4bb26a3856"
+    },
+    {
+      "title": "Acorn tube",
+      "role": "music-events",
+      "discoveredFrom": "research-000332-4bb26a3856"
+    },
+    {
+      "title": "Active device",
+      "role": "music-events",
+      "discoveredFrom": "research-000332-4bb26a3856"
+    },
+    {
+      "title": "Active filter",
+      "role": "music-events",
+      "discoveredFrom": "research-000332-4bb26a3856"
+    },
+    {
+      "title": "Additron tube",
+      "role": "music-events",
+      "discoveredFrom": "research-000332-4bb26a3856"
+    },
+    {
+      "title": "Alloy-junction transistor",
+      "role": "music-events",
+      "discoveredFrom": "research-000332-4bb26a3856"
+    },
+    {
+      "title": "American Telephone and Telegraph Company",
+      "role": "music-events",
+      "discoveredFrom": "research-000332-4bb26a3856"
+    },
+    {
+      "title": "Amplidyne",
+      "role": "music-events",
+      "discoveredFrom": "research-000332-4bb26a3856"
     }
   ],
   "reviewJobs": [
