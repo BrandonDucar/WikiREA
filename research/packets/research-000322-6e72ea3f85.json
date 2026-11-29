@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000322-6e72ea3f85",
+  "topic": "Akai",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Akai was a Japanese electronics manufacturer founded in 1929, historically known for tape recorders and later for music-production equipment under the Akai Professional division. After bankruptcy in 2000, the brand was acquired by Grande Holdings and applied to a range of consumer electronics developed through third-party collaborations. The Akai Professional division was spun off in 1999 and is now owned by inMusic Brands, operating independently of the main Akai brand.",
+    "mechanisms": [
+      {
+        "title": "Tape-recorder innovation and magnetic-head evolution",
+        "explanation": "Around 1980, Akai adopted Tandberg's cross-field recording technology using an extra tape head to enhance high-frequency response, later switching to Glass and Crystal ferrite heads in the GX series. These mechanisms improved audio fidelity in reel-to-reel and cassette decks.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Akai Professional division formation and product lineage",
+        "explanation": "In 1984, a new division was formed to focus on electronic instruments, releasing the MG1212 recorder using a VHS-like cartridge with dbx noise reduction and automatic punch-in/out. Early analog synthesizers such as the AX80, AX60, and AX73 used voltage-controlled oscillators and proprietary 13-pin DIN interfaces for sampler integration.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact timeline and validity of founding date versus 1946 establishment claims",
+      "Details of the internal reorganization that led to the 1991 audio-industry exit",
+      "Specific technical design choices behind the on-screen display and I-HQ picture-quality circuitry in VCRs",
+      "Nature and extent of Grande Holdings' ownership transition and James Ting's role in the 2000 collapse"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Akai",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385757152",
+    "revision": "1385757152",
+    "observedAt": "2026-11-29T08:18:04.917Z",
+    "sourceTimestamp": "2026-11-15T02:24:58Z",
+    "sha256": "eb354bf107d594001a5b0a5c45ba8eff846078ebf677f2ca221bfe0b88694eb6",
+    "excerptSha256": "2131c095c096633edd48475baca094ee991bca54ffb88e8cbdaff2c72f4efab8",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 43227,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-198dcd6d-669b-4cea-ad74-be797e04c6f8",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4447,
+    "outputTokens": 414
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "0a409a95504b57bc9010f2e364fb45290a05e2cbc88f54b6cfab5ae30dff7ef6",
+  "artifactDigest": "38e11b74fae0366e9d61aa33ba5700c51d48245bffca205ca02d70693b60d4ec"
+}
