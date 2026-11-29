@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T14:14:00.895Z",
-  "sequence": 327,
+  "updatedAt": "2026-11-29T15:13:07.563Z",
+  "sequence": 328,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14963,6 +14963,20 @@
       "packet": "research/packets/research-000327-a59fcf3255.json",
       "packetDigest": "3d22ab61028d715dfb13ebb0bbd41374f1daf22734e40cd8a87139467aefe051",
       "finishedAt": "2026-11-29T14:14:00.895Z"
+    },
+    {
+      "id": "research-000328-b171aea35d",
+      "role": "game-mechanic-researcher",
+      "topic": "3D Gaussian splatting",
+      "day": "2026-11-29",
+      "runId": "46277142206",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T15:13:07.563Z",
+      "expiresAt": "2026-11-29T15:28:07.563Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
