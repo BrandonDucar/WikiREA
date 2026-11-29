@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T07:25:21.730Z",
-  "sequence": 321,
+  "updatedAt": "2026-11-29T08:18:02.235Z",
+  "sequence": 322,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -14685,6 +14685,20 @@
       "packet": "research/packets/research-000321-2a69fe8f80.json",
       "packetDigest": "e615408f876e8ba41535da4a1cd9e9a5bf55645a7c4ea90649af6d52e03307f7",
       "finishedAt": "2026-11-29T07:15:26.316Z"
+    },
+    {
+      "id": "research-000322-6e72ea3f85",
+      "role": "music-events",
+      "topic": "Akai",
+      "day": "2026-11-29",
+      "runId": "46241927771",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-29T08:18:02.235Z",
+      "expiresAt": "2026-11-29T08:33:02.235Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
