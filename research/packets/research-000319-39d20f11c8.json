@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000319-39d20f11c8",
+  "topic": "Black start",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A black start restores a power station or grid section without external transmission power. It typically uses on-site standby diesel generators or tie-lines from other plants to bootstrap larger units. Hydroelectric plants are often preferred black-start sources due to low initial power needs and fast ramp rates. The process follows a sequence: small diesel or battery starts a generator, which energizes transmission lines to start base-load plants, eventually restoring the distribution network. Multiple strategies—single island, multiple islands, anchor island, or backbone island—may be used in larger grids. Procurement methods vary by region, including cost-of-service, flat-rate, and competitive market bidding.",
+    "mechanisms": [
+      {
+        "title": "On-site standby generation",
+        "explanation": "Small on-site diesel generators, often called black start diesel generators, start larger plant generators. These provide the initial station service power needed to restart main units when the external grid is unavailable.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Hydroelectric bootstrap priority",
+        "explanation": "Hydroelectric plants are frequently designated as black-start sources because they require minimal initial power (just intake gates and generator excitation) and can quickly connect a large block of power to restart fossil or nuclear stations.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact cost-of-service tariff calculations for black start procurement",
+      "Real-time coordination dynamics during multi-island grid reconnection",
+      "Performance limits of battery-based black start for combined-cycle gas turbines",
+      "Detailed control logic for step-change load acceptance during grid synchronization"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Black start",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366678495",
+    "revision": "1366678495",
+    "observedAt": "2026-11-29T04:18:03.342Z",
+    "sourceTimestamp": "2026-07-29T13:39:04Z",
+    "sha256": "522c8e3417206f1b7a070afcb9c2c61383d7cc5f7e1bec273ba7ed6ddbd94b23",
+    "excerptSha256": "d6372f9abb7f745ac3a31fdcad5a93aa9ea804ead8268bb41beffc3311772143",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 23356,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-26658867-db51-4b62-b6de-250f2470f8f1",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3998,
+    "outputTokens": 351
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "e196d6f35cd3e2d0412b23eb1023d016dc6a10f6bf9d741509cf0db402bd0b62",
+  "artifactDigest": "1401874884a04985ac1a1745674e4301016307a79acd90b2a86e27c21154b15c"
+}

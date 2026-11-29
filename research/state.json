@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T04:18:01.450Z",
+  "updatedAt": "2026-11-29T04:18:06.320Z",
   "sequence": 319,
   "jobs": [
     {
@@ -14549,21 +14549,47 @@
       "topic": "Black start",
       "day": "2026-11-29",
       "runId": "46224170813",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-29T04:18:01.450Z",
       "expiresAt": "2026-11-29T04:33:01.450Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Black start",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1366678495",
+        "revision": "1366678495",
+        "observedAt": "2026-11-29T04:18:03.342Z",
+        "sourceTimestamp": "2026-07-29T13:39:04Z",
+        "sha256": "522c8e3417206f1b7a070afcb9c2c61383d7cc5f7e1bec273ba7ed6ddbd94b23",
+        "excerptSha256": "d6372f9abb7f745ac3a31fdcad5a93aa9ea804ead8268bb41beffc3311772143",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 23356,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-26658867-db51-4b62-b6de-250f2470f8f1",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3998,
+        "outputTokens": 351
+      },
+      "packet": "research/packets/research-000319-39d20f11c8.json",
+      "packetDigest": "1401874884a04985ac1a1745674e4301016307a79acd90b2a86e27c21154b15c",
+      "finishedAt": "2026-11-29T04:18:06.320Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Black start",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000030-5a4bfec956"
-    },
     {
       "title": "Alfred Wilm",
       "role": "hardware-interoperability-scout",
@@ -22333,6 +22359,46 @@
       "title": "3D selfie",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000318-a79ef9787d"
+    },
+    {
+      "title": "2025 Iberian Peninsula blackout",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000319-39d20f11c8"
+    },
+    {
+      "title": "Alberta Electric System Operator",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000319-39d20f11c8"
+    },
+    {
+      "title": "Base load power plant",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000319-39d20f11c8"
+    },
+    {
+      "title": "Battery (electricity)",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000319-39d20f11c8"
+    },
+    {
+      "title": "Blackstart",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000319-39d20f11c8"
+    },
+    {
+      "title": "Blade pitch",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000319-39d20f11c8"
+    },
+    {
+      "title": "Boiler feedwater pump",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000319-39d20f11c8"
+    },
+    {
+      "title": "Bootstrapping",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000319-39d20f11c8"
     }
   ],
   "reviewJobs": [
