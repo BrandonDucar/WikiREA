@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T09:25:21.276Z",
+  "updatedAt": "2026-11-29T09:25:25.593Z",
   "sequence": 323,
   "jobs": [
     {
@@ -8945,7 +8945,11 @@
       },
       "packet": "research/packets/research-000190-9b7c3cf173.json",
       "packetDigest": "de03f6bafb108971a05acccbc1b2abd52a69b84fd243441f8d3a3f970cabf7e8",
-      "finishedAt": "2026-11-22T18:16:24.096Z"
+      "finishedAt": "2026-11-22T18:16:24.096Z",
+      "publication": {
+        "entry": "research/entries/research-000190-9b7c3cf173.json",
+        "reviewId": "research-000190-9b7c3cf173-review-8a640bd3d9"
+      }
     },
     {
       "id": "research-000191-a45ba03b47",
@@ -25441,8 +25445,11 @@
       "runId": "46247313788",
       "reservedAt": "2026-11-29T09:25:21.276Z",
       "expiresAt": "2026-11-29T09:40:21.276Z",
-      "status": "RESERVED",
-      "callsAttempted": 0
+      "status": "COMPLETED",
+      "callsAttempted": 1,
+      "artifact": "research/reviews/research-000190-9b7c3cf173-review-8a640bd3d9.json",
+      "entry": "research/entries/research-000190-9b7c3cf173.json",
+      "finishedAt": "2026-11-29T09:25:25.593Z"
     }
   ],
   "providerHold": {

@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000190-9b7c3cf173-review-8a640bd3d9",
+  "parentJobId": "research-000190-9b7c3cf173",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "de03f6bafb108971a05acccbc1b2abd52a69b84fd243441f8d3a3f970cabf7e8",
+  "sourcePin": {
+    "id": "S1",
+    "title": "ASHRAE",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383306500",
+    "revision": "1383306500",
+    "observedAt": "2026-11-22T18:16:22.376Z",
+    "sourceTimestamp": "2026-11-02T01:11:51Z",
+    "sha256": "3eb71b1ce68bc3efa5aa38f31c96e5ffc9a25234132630604b7f79f7959c3e9f",
+    "excerptSha256": "64559a32bffbbd27d06cf29d39e790ca7db79b861598bc18acbe075e31081f95",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 15359,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on founding, membership, publications, and headquarters case studies",
+      "Mechanisms correctly describe consensus standard development and research/education programs as stated in source",
+      "Unknowns appropriately identify gaps not covered in source material",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'frequently referenced' and 'aimed at improving' match source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-857dcb27-ca8a-4d3a-b914-3ccec34cc32a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4686,
+    "outputTokens": 92
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
