@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T10:17:08.579Z",
-  "sequence": 344,
+  "updatedAt": "2026-11-30T12:21:52.848Z",
+  "sequence": 345,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15760,6 +15760,20 @@
       "packet": "research/packets/research-000344-42129f02c3.json",
       "packetDigest": "2e0551a77d14aad2b0bdc551d7b2137fa96f2e6a016abf0e572cabd56072e350",
       "finishedAt": "2026-11-30T10:17:08.579Z"
+    },
+    {
+      "id": "research-000345-b6e0ea4ef6",
+      "role": "source-curator",
+      "topic": "AOL",
+      "day": "2026-11-30",
+      "runId": "46417890555",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T12:21:52.848Z",
+      "expiresAt": "2026-11-30T12:36:52.848Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
