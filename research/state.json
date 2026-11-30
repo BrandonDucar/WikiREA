@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T19:24:24.213Z",
-  "sequence": 351,
+  "updatedAt": "2026-11-30T20:15:51.305Z",
+  "sequence": 352,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16091,6 +16091,20 @@
       "packet": "research/packets/research-000351-f26ee4be9d.json",
       "packetDigest": "b5d658fcd5c18273dd653fd190fcbde646bbcf8cf0ff5df77dff86ff2d5a0dbc",
       "finishedAt": "2026-11-30T19:13:50.714Z"
+    },
+    {
+      "id": "research-000352-3643aac572",
+      "role": "music-events",
+      "topic": "Analog synthesizer",
+      "day": "2026-11-30",
+      "runId": "46504189847",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T20:15:51.305Z",
+      "expiresAt": "2026-11-30T20:30:51.305Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
