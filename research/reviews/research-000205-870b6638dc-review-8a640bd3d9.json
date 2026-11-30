@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000205-870b6638dc-review-8a640bd3d9",
+  "parentJobId": "research-000205-870b6638dc",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "c19a18fc4c8b404fee550ee693a5a3e070f29f0673e259c77572a69c150301e6",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Analysis of algorithms",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1365706079",
+    "revision": "1365706079",
+    "observedAt": "2026-11-23T12:22:29.089Z",
+    "sourceTimestamp": "2026-07-24T00:03:55Z",
+    "sha256": "113ba8e760c84352c460a6fcfe48b58f5ced145d7ac2b3bf82f8dd1a91b66534",
+    "excerptSha256": "8adc6f902dc17288f27670b7a5ad79c310cb20a67a399ca0ea9aa780fa5ab262",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 25878,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on computational complexity, asymptotic notation, and cost models",
+      "Mechanisms correctly capture asymptotic complexity estimation and cost model selection with proper source attribution",
+      "Unknowns appropriately identify practical limitations not covered by theoretical analysis",
+      "No unsupported mechanisms or invented execution details present",
+      "Preserves qualifiers like 'typically' and 'usually' from source text"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-558e42bd-180f-4623-ae9c-19c153963fbc",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4533,
+    "outputTokens": 87
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
