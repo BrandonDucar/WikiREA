@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T18:19:56.952Z",
-  "sequence": 350,
+  "updatedAt": "2026-11-30T19:13:45.672Z",
+  "sequence": 351,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16042,6 +16042,20 @@
       "packet": "research/packets/research-000350-53cee1a723.json",
       "packetDigest": "ec872a64926acac3c2293269abf40a7f77555a56673daf982b6471597e9e059e",
       "finishedAt": "2026-11-30T18:19:56.952Z"
+    },
+    {
+      "id": "research-000351-f26ee4be9d",
+      "role": "market-data-researcher",
+      "topic": "AccelerEyes",
+      "day": "2026-11-30",
+      "runId": "46492881670",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T19:13:45.672Z",
+      "expiresAt": "2026-11-30T19:28:45.672Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
