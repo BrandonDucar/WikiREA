@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000198-35ca16db72-review-8a640bd3d9",
+  "parentJobId": "research-000198-35ca16db72",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "cabb919df0f208a8566e57ba2c2f9384b44419dc0b737e3eae7250a3abd493cd",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Geometric primitive",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386096222",
+    "revision": "1386096222",
+    "observedAt": "2026-11-23T03:19:45.826Z",
+    "sourceTimestamp": "2026-11-16T22:26:49Z",
+    "sha256": "b22509f7da03d7ab6a43ac969d1d8f1ac966e505d407c393250259a582fa9e85",
+    "excerptSha256": "b22509f7da03d7ab6a43ac969d1d8f1ac966e505d407c393250259a582fa9e85",
+    "inspectedCharacters": 10844,
+    "totalCharacters": 10844,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on 2D primitives, polygons, triangles, and GIS dimensional generalization",
+      "Mechanisms correctly describe point/line primitives and polygon/triangle construction with proper qualifiers",
+      "Unknowns identify genuine gaps not resolved in source (interpolation algorithm selection, triangle primitive status, curve storage, dimensional generalization enforcement)",
+      "No unsupported mechanisms or invented execution details present",
+      "Source citations (S1) align with referenced Wikipedia article content"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-812f15c9-190e-4b9a-a17f-196740ef38b4",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3153,
+    "outputTokens": 105
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
