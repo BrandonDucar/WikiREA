@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T13:27:28.715Z",
-  "sequence": 346,
+  "updatedAt": "2026-11-30T14:17:43.473Z",
+  "sequence": 347,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15854,6 +15854,20 @@
       "packet": "research/packets/research-000346-bce5982fdb.json",
       "packetDigest": "003042f7ebfe6a0621a2e0592ac99b8e0127b7ded7cd2e28f49a433bfc483fba",
       "finishedAt": "2026-11-30T13:18:04.296Z"
+    },
+    {
+      "id": "research-000347-e869e898b0",
+      "role": "runtime-researcher",
+      "topic": ".NET Micro Framework",
+      "day": "2026-11-30",
+      "runId": "46437329625",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T14:17:43.473Z",
+      "expiresAt": "2026-11-30T14:32:43.473Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
