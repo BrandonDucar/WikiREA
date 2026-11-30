@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000197-93c0e81731-review-8a640bd3d9",
+  "parentJobId": "research-000197-93c0e81731",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "3886efa81cb77c90657c97aac216d5c568149dd757bc2272e58e93ae13d4abfb",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adaptive optimization",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384596557",
+    "revision": "1384596557",
+    "observedAt": "2026-11-23T02:22:12.270Z",
+    "sourceTimestamp": "2026-11-09T01:47:07Z",
+    "sha256": "31bcfe738c3d58521e589a121bb76711d21ff65b411ecb6cc433836ba581ada8",
+    "excerptSha256": "31bcfe738c3d58521e589a121bb76711d21ff65b411ecb6cc433836ba581ada8",
+    "inspectedCharacters": 2819,
+    "totalCharacters": 2819,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on dynamic recompilation, JIT/interpretation trade-offs, and inline expansion",
+      "Mechanisms correctly capture profile-based recompilation and assumption-based optimization with deoptimization as described in source",
+      "Examples (HotSpot, Dynamo) match source references",
+      "Unknowns appropriately identify practical details not specified in source (recompilation thresholds, heuristics, universal reversible execution support, inline cost measurement)",
+      "No unsupported mechanisms, copied passages, or invented execution details detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-d73497ab-e1d6-49df-938b-7f5ed527c372",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1169,
+    "outputTokens": 113
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
