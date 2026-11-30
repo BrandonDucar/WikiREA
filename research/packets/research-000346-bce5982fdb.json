@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000346-bce5982fdb",
+  "topic": "Accessibility Toolkit",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ATK is an open source software library within the GNOME project that supplies APIs for implementing computer accessibility support in applications. It typically follows a client-server model where assistive technologies act as clients and applications as servers, communicating via platform IPC. GNOME maintains two distinct APIs: ATK for the server-side and AT-SPI for the client-side, a division rooted in historical technology choices. Developers can achieve accessibility by using GUI toolkit widgets that implement ATK headers, though custom widgets require manual exposure of accessible information. GAIL, the former GTK+ accessibility implementation, was merged into GTK+ starting with GNOME 3.2, rendering it deprecated. ATK's development has been driven by the GNOME community since Oracle reduced funding for full-time accessibility developers. A successor is being integrated into GTK to implement WAI-ARIA standards.",
+    "mechanisms": [
+      {
+        "title": "Client-Server Accessibility Framework",
+        "explanation": "Assistive technologies function as clients and applications as servers, communicating through platform IPC. The framework exposes this communication transparently to both sides.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "API Provision for Widget Accessibility",
+        "explanation": "Using GUI toolkit widgets that implement ATK headers allows developers to more easily make applications accessible. Custom widgets require manual exposure of accessible information.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact mechanics of how the two distinct GNOME APIs (ATK and AT-SPI) are synchronized in practice",
+      "Details of how custom widget developers expose accessible information beyond the header files",
+      "The specific reasons for the historical divergence between client-side and server-side APIs",
+      "Implementation specifics of the successor's integration of WAI-ARIA into GTK"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Accessibility Toolkit",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388542473",
+    "revision": "1388542473",
+    "observedAt": "2026-11-30T13:18:01.123Z",
+    "sourceTimestamp": "2026-11-28T18:14:08Z",
+    "sha256": "a48a0bf0afa64cf7aef7c10cf3a8143617158baedeb4b6b74e0f3b281be8ed6f",
+    "excerptSha256": "a48a0bf0afa64cf7aef7c10cf3a8143617158baedeb4b6b74e0f3b281be8ed6f",
+    "inspectedCharacters": 8241,
+    "totalCharacters": 8241,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-cb0537f9-7432-4138-91e2-0a8e95e9f94a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2578,
+    "outputTokens": 400
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "963372a2e014a5fa52550a31b18fca59f244be054a87de356f21b82dbbab3da2",
+  "artifactDigest": "003042f7ebfe6a0621a2e0592ac99b8e0127b7ded7cd2e28f49a433bfc483fba"
+}
