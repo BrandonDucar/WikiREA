@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000200-a62225c1d0-review-8a640bd3d9",
+  "parentJobId": "research-000200-a62225c1d0",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "0face7ed0dc495def2706deacaa9eb0e3276cfa08517e9b39bacf4bcd79daa3a",
+  "sourcePin": {
+    "id": "S1",
+    "title": "ASHRAE Handbook",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1324399282",
+    "revision": "1324399282",
+    "observedAt": "2026-11-23T06:33:32.550Z",
+    "sourceTimestamp": "2025-11-27T10:42:41Z",
+    "sha256": "381f8015ec2af6f0c511631694c2a70e78cc2760688fc3bb967739f708edd376",
+    "excerptSha256": "381f8015ec2af6f0c511631694c2a70e78cc2760688fc3bb967739f708edd376",
+    "inspectedCharacters": 7030,
+    "totalCharacters": 7030,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects the source description of the ASHRAE Handbook as a four-volume authoritative HVAC&R reference published by ASHRAE.",
+      "Mechanisms correctly capture volunteer-driven technical committee authorship and the four-year publication cycle with annual volume release as described in the source.",
+      "Unknowns appropriately identify gaps in the source regarding internal review workflows, online commenting system usage, chapter acceptance criteria, and full scope of electronic version content.",
+      "No unsupported mechanisms or invented execution details are present in the draft.",
+      "All claims in the draft are directly supported by the provided source text."
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-9d65cb57-fd8f-4b6f-b1f0-ca0535426361",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2438,
+    "outputTokens": 131
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
