@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000343-51beb6110a",
+  "topic": "ACM Computing Surveys",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ACM Computing Surveys is a peer-reviewed quarterly journal published by the Association for Computing Machinery since 1969. It disseminates survey articles and tutorials across computer science. The journal holds a 2023 impact factor of 23.8 and maintains a top ranking (A*) in computer science journal evaluations. Its editorial leadership includes Albert Y. Zomaya as editor-in-chief.",
+    "mechanisms": [
+      {
+        "title": "Survey and tutorial publication model",
+        "explanation": "The journal functions as a review venue that aggregates and evaluates existing research, providing synthesized overviews rather than presenting original primary research results.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Editorial quality and ranking metrics",
+        "explanation": "The journal employs peer review and is evaluated through impact factor and ranking systems (A* designation, 2023 impact factor 23.8), indicating rigorous selection and community recognition.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Mechanisms for handling adversarial or low-quality submissions beyond standard peer review criteria",
+      "Specific internal editorial processes for conflict of interest or reviewer selection",
+      "Detailed workflow for how survey topics are selected and assigned to authors",
+      "Procedures for addressing disputed reviews or appeals within the review cycle"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ACM Computing Surveys",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369939508",
+    "revision": "1369939508",
+    "observedAt": "2026-11-30T09:22:04.794Z",
+    "sourceTimestamp": "2026-08-18T03:28:39Z",
+    "sha256": "deadcb54d64eed9842484e36d3575287cd75da652fda6782da51c9db148de9dc",
+    "excerptSha256": "deadcb54d64eed9842484e36d3575287cd75da652fda6782da51c9db148de9dc",
+    "inspectedCharacters": 2822,
+    "totalCharacters": 2822,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-7417a9bd-e6ed-4230-ac63-b82421c6f6ad",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1106,
+    "outputTokens": 300
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3c1ff2fa5e8d23aac115a6905d70740b7365a2192c6a8334aa1a77e0e265c501",
+  "artifactDigest": "aefb16109faf1ef7763687d01c396ca961e0cda0a02d6cb61faa4a1377759d21"
+}
