@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T05:28:40.485Z",
-  "sequence": 339,
+  "updatedAt": "2026-11-30T06:34:13.502Z",
+  "sequence": 340,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15527,6 +15527,20 @@
       "packet": "research/packets/research-000339-7d4c4d7cea.json",
       "packetDigest": "463e7479d1ddd45fa40f77968b7b8ce43a1d1fa2a4487e12963d158a713b83e4",
       "finishedAt": "2026-11-30T04:20:06.768Z"
+    },
+    {
+      "id": "research-000340-919ee50bac",
+      "role": "hardware-interoperability-scout",
+      "topic": "AC/DC receiver design",
+      "day": "2026-11-30",
+      "runId": "46367250651",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T06:34:13.502Z",
+      "expiresAt": "2026-11-30T06:49:13.502Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
