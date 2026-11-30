@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T06:34:20.788Z",
-  "sequence": 340,
+  "updatedAt": "2026-11-30T07:21:23.862Z",
+  "sequence": 341,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15572,6 +15572,20 @@
       "packet": "research/packets/research-000340-919ee50bac.json",
       "packetDigest": "ff01a965029f783cc00f12ece7a13f0d5e101206b36cbd2573d8b6890c875ed1",
       "finishedAt": "2026-11-30T06:34:20.788Z"
+    },
+    {
+      "id": "research-000341-24c5e0c7d9",
+      "role": "market-data-researcher",
+      "topic": "Abductive logic programming",
+      "day": "2026-11-30",
+      "runId": "46373068903",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T07:21:23.862Z",
+      "expiresAt": "2026-11-30T07:36:23.862Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
