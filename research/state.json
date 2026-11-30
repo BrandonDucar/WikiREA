@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T08:23:08.551Z",
-  "sequence": 342,
+  "updatedAt": "2026-11-30T09:22:02.743Z",
+  "sequence": 343,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15666,6 +15666,20 @@
       "packet": "research/packets/research-000342-a49b874917.json",
       "packetDigest": "3bf75faed9c276b4f332f8e4c53620fb466849c473ebfaf6d97c135589173fab",
       "finishedAt": "2026-11-30T08:23:08.551Z"
+    },
+    {
+      "id": "research-000343-51beb6110a",
+      "role": "adversarial-reviewer",
+      "topic": "ACM Computing Surveys",
+      "day": "2026-11-30",
+      "runId": "46389810593",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T09:22:02.743Z",
+      "expiresAt": "2026-11-30T09:37:02.743Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
