@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T00:39:29.993Z",
+  "updatedAt": "2026-11-30T00:39:36.902Z",
   "sequence": 335,
   "jobs": [
     {
@@ -15301,13 +15301,44 @@
       "topic": "2016 Kumamoto earthquakes",
       "day": "2026-11-30",
       "runId": "46330191384",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T00:39:29.993Z",
       "expiresAt": "2026-11-30T00:54:29.993Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "2016 Kumamoto earthquakes",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387284057",
+        "revision": "1387284057",
+        "observedAt": "2026-11-30T00:39:32.580Z",
+        "sourceTimestamp": "2026-11-23T07:59:01Z",
+        "sha256": "11b7600f6ee4ac81643cf69951b1a6823c711c8e1e98c3b4f0c37e845ef0c5b7",
+        "excerptSha256": "569d35ce767a55a8386172fb10caac79cec1d8a48f94c8987007e1556029e44a",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 35719,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-e4b40e77-a2d6-4ab9-b06a-0fcef5c061f9",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5255,
+        "outputTokens": 481
+      },
+      "packet": "research/packets/research-000335-0d68e0f427.json",
+      "packetDigest": "8ac13382c0c5f208cca49e876d7b7b61e0ac7ba11ac18860efd81c204aa4f39f",
+      "finishedAt": "2026-11-30T00:39:36.902Z"
     }
   ],
   "discovered": [
@@ -16135,11 +16166,6 @@
       "title": "BSD licenses",
       "role": "music-events",
       "discoveredFrom": "research-000072-2f715e698c"
-    },
-    {
-      "title": "2016 Kumamoto earthquakes",
-      "role": "source-curator",
-      "discoveredFrom": "research-000075-35dfb2a4a7"
     },
     {
       "title": "AOL",
@@ -23555,6 +23581,46 @@
       "title": "Bond graph",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000334-6adaaf508c"
+    },
+    {
+      "title": "1026 Manju tsunami",
+      "role": "source-curator",
+      "discoveredFrom": "research-000335-0d68e0f427"
+    },
+    {
+      "title": "1096 Eicho earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000335-0d68e0f427"
+    },
+    {
+      "title": "1293 Kamakura earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000335-0d68e0f427"
+    },
+    {
+      "title": "1361 Shōhei earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000335-0d68e0f427"
+    },
+    {
+      "title": "1498 Meiō earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000335-0d68e0f427"
+    },
+    {
+      "title": "1586 Tenshō earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000335-0d68e0f427"
+    },
+    {
+      "title": "1596 Keichō–Fushimi earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000335-0d68e0f427"
+    },
+    {
+      "title": "1605 Keichō earthquake",
+      "role": "source-curator",
+      "discoveredFrom": "research-000335-0d68e0f427"
     }
   ],
   "reviewJobs": [

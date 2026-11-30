@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000335-0d68e0f427",
+  "topic": "2016 Kumamoto earthquakes",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The 2016 Kumamoto earthquakes were a sequence of destructive events in Japan, beginning with a Mw 6.2 foreshock on April 14 and culminating in a Mw 7.0 mainshock on April 16. The mainshock ruptured the Futagawa and Hinagu faults, causing severe damage in Kumamoto and Ōita Prefectures. The event resulted in 277 deaths, 2,809 injuries, and over 44,000 evacuations. It was the deadliest Japanese earthquake since 2011, with many casualties classified as disaster-related due to injury aggravation or illness during evacuation. Mount Aso experienced a small unrelated eruption following the mainshock.",
+    "mechanisms": [
+      {
+        "title": "Fault rupture of Hinagu and Futagawa Faults",
+        "explanation": "The mainshock ruptured the 81-km-long Hinagu Fault and the 64-km-long Futagawa Fault, with a 27-km section of the Futagawa Fault sliding 3.5 meters. This strike-slip faulting occurred along the Japan Median Tectonic Line system at the southern end of Kyushu.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Seismic sequence propagation from west to east",
+        "explanation": "Epicentres migrated from west to east over time, starting with the April 14 foreshock near Mount Kinpu and progressing to the April 16 mainshock beneath Kumamoto City. The sequence involved interaction with the Beppu-Haneyama Fault Zone and the broader Beppu–Shimabara graben system.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact contribution of Beppu-Haneyama Fault Zone interaction to mainshock rupture",
+      "Detailed mechanism behind disaster-related deaths classification (injury/illness aggravation during evacuation)",
+      "Specific causal link between Mount Aso's pre-existing activity and the earthquake sequence",
+      "Complete breakdown of indirect versus direct fatalities beyond the 50 direct, 218 disaster-related, and 5 rain-related categories"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "2016 Kumamoto earthquakes",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387284057",
+    "revision": "1387284057",
+    "observedAt": "2026-11-30T00:39:32.580Z",
+    "sourceTimestamp": "2026-11-23T07:59:01Z",
+    "sha256": "11b7600f6ee4ac81643cf69951b1a6823c711c8e1e98c3b4f0c37e845ef0c5b7",
+    "excerptSha256": "569d35ce767a55a8386172fb10caac79cec1d8a48f94c8987007e1556029e44a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 35719,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e4b40e77-a2d6-4ab9-b06a-0fcef5c061f9",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5255,
+    "outputTokens": 481
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "5b10e16274ba1fd80fc598f4b3608c073a805d6561f47e8ed18467ad53f69739",
+  "artifactDigest": "8ac13382c0c5f208cca49e876d7b7b61e0ac7ba11ac18860efd81c204aa4f39f"
+}
