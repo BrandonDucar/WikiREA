@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T12:22:00.328Z",
-  "sequence": 345,
+  "updatedAt": "2026-11-30T13:17:58.115Z",
+  "sequence": 346,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15805,6 +15805,20 @@
       "packet": "research/packets/research-000345-b6e0ea4ef6.json",
       "packetDigest": "cf3088e215378d799eabe4ccf71d6fac00482cf51f427c6be1cdf721e3a3a267",
       "finishedAt": "2026-11-30T12:22:00.328Z"
+    },
+    {
+      "id": "research-000346-bce5982fdb",
+      "role": "application-tracer",
+      "topic": "Accessibility Toolkit",
+      "day": "2026-11-30",
+      "runId": "46426959907",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T13:17:58.115Z",
+      "expiresAt": "2026-11-30T13:32:58.115Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
