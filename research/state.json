@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T08:23:03.904Z",
+  "updatedAt": "2026-11-30T08:23:08.551Z",
   "sequence": 342,
   "jobs": [
     {
@@ -15628,13 +15628,44 @@
       "topic": "Analog recording",
       "day": "2026-11-30",
       "runId": "46381193819",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T08:23:03.904Z",
       "expiresAt": "2026-11-30T08:38:03.904Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Analog recording",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1296549052",
+        "revision": "1296549052",
+        "observedAt": "2026-11-30T08:23:06.097Z",
+        "sourceTimestamp": "2025-06-20T17:15:32Z",
+        "sha256": "8599a477485d0b7fbb74a9a7523ca71293fd51f83663ea4c643ecc5692e8d2af",
+        "excerptSha256": "8599a477485d0b7fbb74a9a7523ca71293fd51f83663ea4c643ecc5692e8d2af",
+        "inspectedCharacters": 3329,
+        "totalCharacters": 3329,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-749338df-95b7-4695-b307-89588ce74b09",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1196,
+        "outputTokens": 278
+      },
+      "packet": "research/packets/research-000342-a49b874917.json",
+      "packetDigest": "3bf75faed9c276b4f332f8e4c53620fb466849c473ebfaf6d97c135589173fab",
+      "finishedAt": "2026-11-30T08:23:08.551Z"
     }
   ],
   "discovered": [
@@ -15697,11 +15728,6 @@
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
-    {
-      "title": "Analog recording",
-      "role": "music-events",
-      "discoveredFrom": "research-000036-e4eff9f5fb"
     },
     {
       "title": "Analog synthesizer",
@@ -24072,6 +24098,31 @@
       "title": "Answer set programming",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000341-24c5e0c7d9"
+    },
+    {
+      "title": "AM broadcasting",
+      "role": "music-events",
+      "discoveredFrom": "research-000342-a49b874917"
+    },
+    {
+      "title": "AM expanded band",
+      "role": "music-events",
+      "discoveredFrom": "research-000342-a49b874917"
+    },
+    {
+      "title": "AM stereo",
+      "role": "music-events",
+      "discoveredFrom": "research-000342-a49b874917"
+    },
+    {
+      "title": "Amplitude modulation",
+      "role": "music-events",
+      "discoveredFrom": "research-000342-a49b874917"
+    },
+    {
+      "title": "Amplitude modulation signalling system",
+      "role": "music-events",
+      "discoveredFrom": "research-000342-a49b874917"
     }
   ],
   "reviewJobs": [

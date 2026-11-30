@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000342-a49b874917",
+  "topic": "Analog recording",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Analog recording captures continuous physical representations of sound waves for later playback. Early mechanical systems like the phonautograph and phonograph inscribed sound onto surfaces. Later, electronic methods including wire and tape recording stored signals as physical textures or magnetic fluctuations on media. These techniques differ from digital recording, which converts analog signals into discrete numbers via sampling and quantization.",
+    "mechanisms": [
+      {
+        "title": "Mechanical inscription",
+        "explanation": "Early analog recording used mechanical systems such as the phonautograph and phonograph to inscribe sound waves as physical textures onto surfaces, enabling later playback of the recorded analog audio.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Magnetic and wire storage",
+        "explanation": "Later electronic techniques such as wire recording and tape recording stored analog signals as fluctuations in field strength on magnetic media or as physical textures on wire, allowing continuous playback of the recorded sound.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact physical mechanisms of later electronic signal conversion in wire and tape systems",
+      "Complete reverse engineering of proprietary recording hardware internals",
+      "Private implementation details of specific recording device models",
+      "Causal relationships between distinct recording format features not documented in the source"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Analog recording",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1296549052",
+    "revision": "1296549052",
+    "observedAt": "2026-11-30T08:23:06.097Z",
+    "sourceTimestamp": "2025-06-20T17:15:32Z",
+    "sha256": "8599a477485d0b7fbb74a9a7523ca71293fd51f83663ea4c643ecc5692e8d2af",
+    "excerptSha256": "8599a477485d0b7fbb74a9a7523ca71293fd51f83663ea4c643ecc5692e8d2af",
+    "inspectedCharacters": 3329,
+    "totalCharacters": 3329,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-749338df-95b7-4695-b307-89588ce74b09",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1196,
+    "outputTokens": 278
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "fbe4c93397fcbf49bdca5d98a55dbc0008d3dd8411cd79ed8c75aae3e5e8c8c9",
+  "artifactDigest": "3bf75faed9c276b4f332f8e4c53620fb466849c473ebfaf6d97c135589173fab"
+}
