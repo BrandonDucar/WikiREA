@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T01:17:59.549Z",
+  "updatedAt": "2026-11-30T01:18:05.255Z",
   "sequence": 336,
   "jobs": [
     {
@@ -15346,13 +15346,44 @@
       "topic": "Academic Free License",
       "day": "2026-11-30",
       "runId": "46334033153",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T01:17:59.549Z",
       "expiresAt": "2026-11-30T01:32:59.549Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Academic Free License",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1360210688",
+        "revision": "1360210688",
+        "observedAt": "2026-11-30T01:18:01.849Z",
+        "sourceTimestamp": "2026-06-19T23:21:39Z",
+        "sha256": "714fd02ffa13d2a09b926b9fed3307c1ef0222c26e959b3962fb4c3d7a5972cc",
+        "excerptSha256": "714fd02ffa13d2a09b926b9fed3307c1ef0222c26e959b3962fb4c3d7a5972cc",
+        "inspectedCharacters": 3810,
+        "totalCharacters": 3810,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-2d38667a-99d8-4ed0-88c9-dc86fe382097",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1342,
+        "outputTokens": 424
+      },
+      "packet": "research/packets/research-000336-0b79aaa56c.json",
+      "packetDigest": "f297a265347a4dca8fdb3914641273fa6b2db864a5610745bd5c32ea62fd39d2",
+      "finishedAt": "2026-11-30T01:18:05.255Z"
     }
   ],
   "discovered": [
@@ -16207,11 +16238,6 @@
       "discoveredFrom": "research-000075-35dfb2a4a7"
     },
     {
-      "title": "Academic Free License",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000076-83a6537129"
-    },
-    {
       "title": "Accessibility Toolkit",
       "role": "application-tracer",
       "discoveredFrom": "research-000076-83a6537129"
@@ -16785,11 +16811,6 @@
       "title": "Altium Designer",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000100-879454f0e1"
-    },
-    {
-      "title": "Academic Free License",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000101-1aadab0ced"
     },
     {
       "title": "Alternative terms for free software",
@@ -20135,11 +20156,6 @@
       "title": "1979 oil crisis",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000221-f0bca61ced"
-    },
-    {
-      "title": "Academic Free License",
-      "role": "music-events",
-      "discoveredFrom": "research-000222-c9e45bb968"
     },
     {
       "title": "Adaptive Multi-Rate audio codec",
@@ -23635,6 +23651,46 @@
       "title": "1605 Keichō earthquake",
       "role": "source-curator",
       "discoveredFrom": "research-000335-0d68e0f427"
+    },
+    {
+      "title": "Alternative terms for free software",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000336-0b79aaa56c"
+    },
+    {
+      "title": "Apache License",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000336-0b79aaa56c"
+    },
+    {
+      "title": "Apache Software License",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000336-0b79aaa56c"
+    },
+    {
+      "title": "Apple Public Source License",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000336-0b79aaa56c"
+    },
+    {
+      "title": "Artistic License",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000336-0b79aaa56c"
+    },
+    {
+      "title": "BSD license",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000336-0b79aaa56c"
+    },
+    {
+      "title": "BSD licenses",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000336-0b79aaa56c"
+    },
+    {
+      "title": "Binary blob",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000336-0b79aaa56c"
     }
   ],
   "reviewJobs": [
