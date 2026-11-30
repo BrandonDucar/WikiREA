@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000341-24c5e0c7d9",
+  "topic": "Abductive logic programming",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Abductive logic programming (ALP) is a knowledge-representation framework that extends normal logic programming by allowing certain predicates to be incompletely defined as abducibles. Problem solving occurs by deriving hypotheses on these abducibles to explain observations or achieve goals. Derived hypotheses must satisfy integrity constraints that restrict the problem domain. Computation combines backwards reasoning with integrity checking. ALP has been applied to diagnosis, planning, natural language processing, and machine learning, and can simulate negation as failure and default reasoning.",
+    "mechanisms": [
+      {
+        "title": "Abducible predicate hypothesis generation",
+        "explanation": "Problem solving in ALP involves deriving positive ground instances of abducible predicates that, when added to the logic program, satisfy both the problem goal and integrity constraints. These hypotheses extend the program with partial or full definitions of previously incompletely defined predicates.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Integrity constraint satisfaction checking",
+        "explanation": "Any proposed abductive explanation must be consistent with a set of first-order classical formulae (integrity constraints). Constraints often take the form of denials prohibiting certain combinations of literals. Solutions violating constraints are rejected, and quality criteria may prefer one valid explanation over another.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The specific underlying logic programming semantics (completion, stable, or well-founded) used to interpret entailment and consistency in a given ALP framework",
+      "How quality criteria for preferring one abductive explanation over another are formally specified and computed in practice",
+      "Whether the restriction that logic program P contains no clauses with abducible predicates in the head can always be maintained without loss of generality across all problem domains",
+      "The extent to which ALP can handle non-ground abducible predicates or dynamic abducible sets during computation"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Abductive logic programming",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375136435",
+    "revision": "1375136435",
+    "observedAt": "2026-11-30T07:21:25.938Z",
+    "sourceTimestamp": "2026-09-16T01:46:43Z",
+    "sha256": "f8578101237d0ff846cab182603cc5e2f0d8664e16628803ba798099cf0a9a6a",
+    "excerptSha256": "e35e79966d0b79a89eb2245396bf9f824c1615416d1366f630eaa50dc3c37896",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 18744,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a1dd2bc0-e8d7-4b72-a4f3-04f065e0db1b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3645,
+    "outputTokens": 400
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3625ebcc3b4b77476813c77481f94a16e896d9a8d4f5a7a7c71f931ed34976e7",
+  "artifactDigest": "134b09f7fa986dedece319ec8e4d6863fc8c8322f0b276c42052d03d795aedaf"
+}
