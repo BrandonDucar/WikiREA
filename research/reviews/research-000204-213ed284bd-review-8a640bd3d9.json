@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000204-213ed284bd-review-8a640bd3d9",
+  "parentJobId": "research-000204-213ed284bd",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "fe780e389da1b4f35fdbc070c12053990f0743e8f56972760e1796d580163fc9",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Drift plus penalty",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1312061186",
+    "revision": "1312061186",
+    "observedAt": "2026-11-23T10:16:05.564Z",
+    "sourceTimestamp": "2025-09-18T12:46:09Z",
+    "sha256": "39e33d385beef533f0674d09e3f4346c707d6cb44035e329710a3d9eb4b5e6c0",
+    "excerptSha256": "2808ce080d198ad0de65e033ca2d5cf74d9bb6a52d40e4b5c1aa3d0638b5e5a0",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 40560,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on drift-plus-penalty method, Lyapunov function, V parameter trade-off, backpressure routing reduction, virtual queues, and distribution-free property.",
+      "Mechanisms correctly describe Lyapunov drift minimization and drift-plus-penalty expression optimization with proper source attribution.",
+      "Unknowns appropriately identify unspecified probability distributions, function assumptions, convergence rates, and implementation details beyond stated applications.",
+      "No unsupported mechanisms, copied passages, or invented execution detected.",
+      "All claims are grounded in the provided source text."
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-ad1f2e6a-fbba-455b-9ddc-ab21e3db990d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4740,
+    "outputTokens": 119
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}

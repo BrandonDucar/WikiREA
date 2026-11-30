@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000204-213ed284bd",
+  "title": "Drift plus penalty",
+  "role": "glossary-and-mechanics-editor",
+  "createdAt": "2026-11-30T17:25:18.054Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "The drift-plus-penalty method stabilizes queueing networks while minimizing the time average of a penalty function. It defines a Lyapunov function based on queue backlogs and greedily minimizes a drift-plus-penalty expression each time slot. A non-negative weight V controls the trade-off between penalty minimization and average queue size. When V=0, the method reduces to backpressure routing. The technique uses virtual queues to enforce time-average constraints and can optimize diverse objectives like power, throughput, and reward metrics without requiring knowledge of arrival distributions.",
+  "mechanisms": [
+    {
+      "title": "Lyapunov drift minimization",
+      "explanation": "Each time slot observes the current queue state and selects control actions to greedily minimize an upper bound on the Lyapunov drift, defined as the difference between the Lyapunov function at time t+1 and time t, typically based on squared queue sizes.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "Drift-plus-penalty expression optimization",
+      "explanation": "Control actions are chosen to minimize the sum of the Lyapunov drift and V times the penalty function p(t). The weight V can be tuned to make the time average of p(t) arbitrarily close to optimal, at the expense of larger average queue sizes.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Exact probability distributions of random events and control action outcomes",
+    "Convexity or continuity assumptions for the penalty and constraint functions",
+    "Specific convergence rates for queue backlog stabilization under arbitrary V values",
+    "Detailed implementation steps for non-queueing stochastic systems beyond the stated applications"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Drift plus penalty",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1312061186",
+      "revision": "1312061186",
+      "observedAt": "2026-11-23T10:16:05.564Z",
+      "sourceTimestamp": "2025-09-18T12:46:09Z",
+      "sha256": "39e33d385beef533f0674d09e3f4346c707d6cb44035e329710a3d9eb4b5e6c0",
+      "excerptSha256": "2808ce080d198ad0de65e033ca2d5cf74d9bb6a52d40e4b5c1aa3d0638b5e5a0",
+      "inspectedCharacters": 14000,
+      "totalCharacters": 40560,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on drift-plus-penalty method, Lyapunov function, V parameter trade-off, backpressure routing reduction, virtual queues, and distribution-free property.",
+      "Mechanisms correctly describe Lyapunov drift minimization and drift-plus-penalty expression optimization with proper source attribution.",
+      "Unknowns appropriately identify unspecified probability distributions, function assumptions, convergence rates, and implementation details beyond stated applications.",
+      "No unsupported mechanisms, copied passages, or invented execution detected.",
+      "All claims are grounded in the provided source text."
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-cbf08254-ba15-43e4-b29e-f5a17bcd6b69",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4269,
+      "outputTokens": 363
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-ad1f2e6a-fbba-455b-9ddc-ab21e3db990d",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4740,
+      "outputTokens": 119
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "9a5dcbbb02b7ad7d91a7de14d8ed67770bddd72dc9b94da5ffe540353b039c9c",
+    "artifactDigest": "fe780e389da1b4f35fdbc070c12053990f0743e8f56972760e1796d580163fc9",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000204-213ed284bd.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}
