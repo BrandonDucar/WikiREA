@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000206-e8bfdd2f7a-review-8a640bd3d9",
+  "parentJobId": "research-000206-e8bfdd2f7a",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "6a837d106b5bc70b4ec295c7eabbaace28c656a3d0a73990ae548cc82dfbc677",
+  "sourcePin": {
+    "id": "S1",
+    "title": "3D computer graphics",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383142832",
+    "revision": "1383142832",
+    "observedAt": "2026-11-23T13:17:05.240Z",
+    "sourceTimestamp": "2026-11-01T05:29:17Z",
+    "sha256": "73b075c4eff4c8a35107d62269b5052ed4280a6f7c39373e26c356794e48100a",
+    "excerptSha256": "78ede8003fcdaa7529e955593fac379306cc18cf9075114e0335286f9ece70e1",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 50193,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects the three-phase workflow (modeling, layout/animation, rendering) described in the source",
+      "Mechanisms correctly capture polygonal modeling from vertices/polygons and rendering light transport techniques (ray tracing, rasterization, path tracing) mentioned in the source",
+      "Unknowns appropriately identify gaps not covered in the source (commercial software internals, procedural methods beyond source, real-time optimizations, physical simulation details)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'typically' and 'such as' preserved appropriately"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-67079534-b399-4747-b6d8-97dfebfb85fd",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4481,
+    "outputTokens": 127
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
