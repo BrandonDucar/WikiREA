@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T21:14:52.673Z",
+  "updatedAt": "2026-11-30T21:14:59.168Z",
   "sequence": 353,
   "jobs": [
     {
@@ -16143,13 +16143,44 @@
       "topic": "AS/400",
       "day": "2026-11-30",
       "runId": "46514656357",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T21:14:52.673Z",
       "expiresAt": "2026-11-30T21:29:52.673Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "IBM AS/400",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387601672",
+        "revision": "1387601672",
+        "observedAt": "2026-11-30T21:14:55.028Z",
+        "sourceTimestamp": "2026-11-24T19:34:23Z",
+        "sha256": "834506c50dbcc221f6aa849413c623c58c1a075ab68d07ed8c2f1d67449ecf85",
+        "excerptSha256": "0f851fc0019e60abdccfc3460a27fba42c43d3f4962dc7f2898ac86a61b850e2",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 35663,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0458c429-eb8a-41af-b8ac-8b0f0027c5dd",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4693,
+        "outputTokens": 521
+      },
+      "packet": "research/packets/research-000353-2de7964d58.json",
+      "packetDigest": "f5a7d29c5790d392c949687de1804eaa498fa8c6fbfde33df23b4501654f204e",
+      "finishedAt": "2026-11-30T21:14:59.168Z"
     }
   ],
   "discovered": [
@@ -17272,11 +17303,6 @@
       "title": "Analog electronics",
       "role": "music-events",
       "discoveredFrom": "research-000092-ae38ab61a5"
-    },
-    {
-      "title": "AS/400",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000093-3fcc2d58de"
     },
     {
       "title": "Access-control list",
@@ -24857,6 +24883,46 @@
       "title": "Audio engineering",
       "role": "music-events",
       "discoveredFrom": "research-000352-3643aac572"
+    },
+    {
+      "title": "48-bit computing",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000353-2de7964d58"
+    },
+    {
+      "title": "AIX",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000353-2de7964d58"
+    },
+    {
+      "title": "Advanced/36",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000353-2de7964d58"
+    },
+    {
+      "title": "Bill Gates",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000353-2de7964d58"
+    },
+    {
+      "title": "Binary translation",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000353-2de7964d58"
+    },
+    {
+      "title": "BladeCenter",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000353-2de7964d58"
+    },
+    {
+      "title": "Block-oriented terminal",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000353-2de7964d58"
+    },
+    {
+      "title": "Calcomp",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000353-2de7964d58"
     }
   ],
   "reviewJobs": [
