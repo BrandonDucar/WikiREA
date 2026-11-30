@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000345-b6e0ea4ef6",
+  "topic": "AOL",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "AOL began as Control Video Corporation in 1983, offering GameLine for Atari 2600. It became Quantum Computer Services in 1985, then America Online in 1989, growing to become the largest online service ahead of CompuServe and Prodigy. AOL pioneered dial-up internet access, chat rooms, and AIM instant messaging. It purchased Netscape in 1998 and Time Warner in 2001, then was spun off and acquired by Verizon in 2015. In 2021, Verizon sold AOL to Apollo Global Management, and in 2026 it was sold to Bending Spoons. AOL's decline was driven by the shift from dial-up to broadband internet access.",
+    "mechanisms": [
+      {
+        "title": "Online service evolution and user growth",
+        "explanation": "AOL evolved from Control Video Corporation to Quantum Computer Services to America Online, expanding from a GameLine service to a mass-market online service. It grew to become the largest online service by attracting millions of active users through a fixed-price service tailored for home users and by promoting itself as the online service for people unfamiliar with computers.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Pioneering internet features and services",
+        "explanation": "AOL pioneered dial-up internet access for millions of Americans, chat rooms, and instant messaging via AOL Instant Messenger (AIM). It also pioneered graphical chat environments, online interactive fiction, and play-by-mail games, integrating many classic and casual games into its platform.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical architecture of the Quantum Link software licensed from PlayNET",
+      "Details of the internal strategy shift when Jim Kimsey became CEO in 1991",
+      "Specific mechanisms behind AOL's rapid shrinkage after its 2000 peak",
+      "Internal operations of AOL's media brands and advertising technologies investments under Tim Armstrong"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AOL",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388530305",
+    "revision": "1388530305",
+    "observedAt": "2026-11-30T12:21:55.602Z",
+    "sourceTimestamp": "2026-11-28T17:04:16Z",
+    "sha256": "21f3baa64884cbbc3af730a9ac7e0409e6672a4b45e24b9aeb53d8fac5a329d2",
+    "excerptSha256": "636549323d90c222f405a6b874fba5bbb0ede5c15a02786a61b17bcdedd0f173",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 131622,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a3f92a59-fbf8-4959-a912-50dd13018c0a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4874,
+    "outputTokens": 450
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "d193fb5c25ab384fe3634e18d1be4af668b68fc598808d9bc0185572d9cadf9e",
+  "artifactDigest": "cf3088e215378d799eabe4ccf71d6fac00482cf51f427c6be1cdf721e3a3a267"
+}

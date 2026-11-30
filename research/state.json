@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T12:21:52.848Z",
+  "updatedAt": "2026-11-30T12:22:00.328Z",
   "sequence": 345,
   "jobs": [
     {
@@ -15767,13 +15767,44 @@
       "topic": "AOL",
       "day": "2026-11-30",
       "runId": "46417890555",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T12:21:52.848Z",
       "expiresAt": "2026-11-30T12:36:52.848Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AOL",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388530305",
+        "revision": "1388530305",
+        "observedAt": "2026-11-30T12:21:55.602Z",
+        "sourceTimestamp": "2026-11-28T17:04:16Z",
+        "sha256": "21f3baa64884cbbc3af730a9ac7e0409e6672a4b45e24b9aeb53d8fac5a329d2",
+        "excerptSha256": "636549323d90c222f405a6b874fba5bbb0ede5c15a02786a61b17bcdedd0f173",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 131622,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a3f92a59-fbf8-4959-a912-50dd13018c0a",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4874,
+        "outputTokens": 450
+      },
+      "packet": "research/packets/research-000345-b6e0ea4ef6.json",
+      "packetDigest": "cf3088e215378d799eabe4ccf71d6fac00482cf51f427c6be1cdf721e3a3a267",
+      "finishedAt": "2026-11-30T12:22:00.328Z"
     }
   ],
   "discovered": [
@@ -16581,11 +16612,6 @@
       "title": "BSD licenses",
       "role": "music-events",
       "discoveredFrom": "research-000072-2f715e698c"
-    },
-    {
-      "title": "AOL",
-      "role": "source-curator",
-      "discoveredFrom": "research-000075-35dfb2a4a7"
     },
     {
       "title": "Accenture",
@@ -18409,11 +18435,6 @@
     },
     {
       "title": "AIM (software)",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000147-ed7aca690a"
-    },
-    {
-      "title": "AOL",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000147-ed7aca690a"
     },
@@ -21653,11 +21674,6 @@
       "discoveredFrom": "research-000266-6843d88746"
     },
     {
-      "title": "AOL",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000266-6843d88746"
-    },
-    {
       "title": "AOLpress",
       "role": "application-tracer",
       "discoveredFrom": "research-000266-6843d88746"
@@ -24276,6 +24292,46 @@
       "title": "Badan Standardisasi Nasional",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000344-42129f02c3"
+    },
+    {
+      "title": "770 Broadway",
+      "role": "source-curator",
+      "discoveredFrom": "research-000345-b6e0ea4ef6"
+    },
+    {
+      "title": "AIM (software)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000345-b6e0ea4ef6"
+    },
+    {
+      "title": "AOHell",
+      "role": "source-curator",
+      "discoveredFrom": "research-000345-b6e0ea4ef6"
+    },
+    {
+      "title": "AOL, Inc.",
+      "role": "source-curator",
+      "discoveredFrom": "research-000345-b6e0ea4ef6"
+    },
+    {
+      "title": "AOL (disambiguation)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000345-b6e0ea4ef6"
+    },
+    {
+      "title": "AOL Active Virus Shield",
+      "role": "source-curator",
+      "discoveredFrom": "research-000345-b6e0ea4ef6"
+    },
+    {
+      "title": "AOL Broadband",
+      "role": "source-curator",
+      "discoveredFrom": "research-000345-b6e0ea4ef6"
+    },
+    {
+      "title": "AOL Community Leader Program",
+      "role": "source-curator",
+      "discoveredFrom": "research-000345-b6e0ea4ef6"
     }
   ],
   "reviewJobs": [
