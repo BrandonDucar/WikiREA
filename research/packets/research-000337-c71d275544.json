@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000337-c71d275544",
+  "topic": "Command-line interface",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A command-line interface (CLI) is a text-based means of interacting with software by entering commands as lines of text. It evolved from physical switches and punched cards through teleprinters and time-sharing systems, enabling direct control and automation via scripts. CLIs require fewer system resources than graphical interfaces and allow experienced users to access options efficiently. While often used by advanced users for administration and programming, they remain an alternative interface alongside GUIs, menus, and keyboard shortcuts.",
+    "mechanisms": [
+      {
+        "title": "Text-based command entry and interpreter",
+        "explanation": "Users input commands as text lines, which a command-line interpreter (or shell) parses and executes. This mechanism transitioned from hardware terminals to software programs that handle multiple users via time-sharing, allowing direct execution of functions such as LOGIN or PRINT.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Scripting and automation via stored command sequences",
+        "explanation": "Commands can be saved in script files and executed as a group, enabling repetitive task automation. This mechanism allows line editing, command history recall, and the use of parameters and variables, forming a programmable environment for system management and software development.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Physical hardware implementation details of early terminals",
+      "Exact internal parsing algorithms of specific command interpreters",
+      "Complete lineage of all CLI variants across proprietary systems",
+      "Long-term stability and future evolution of CLI standards"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Command-line interface",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387232499",
+    "revision": "1387232499",
+    "observedAt": "2026-11-30T02:22:00.024Z",
+    "sourceTimestamp": "2026-11-23T02:47:29Z",
+    "sha256": "35135426dc2253dfd1112fd9343c909c3e2eab616b50bb67313723a580d92f56",
+    "excerptSha256": "7ecebb66da22f7ea2dc3416513d3566bf7599c9890fc6cfd52ff6860ac8b2922",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 86812,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-fb60779c-717f-46c4-a56c-d5b3b894318d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3788,
+    "outputTokens": 331
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "a32bd5e5e1a22baf1ae3d23c68ae8ee34af8e25d18631190a9c299e5d56c83c0",
+  "artifactDigest": "c556791acb13f4921d7cf1aa0591a7efa1f07d55a56fdcb9322d96ba64db2616"
+}
