@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000344-42129f02c3",
+  "topic": "British Standards Institution",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The British Standards Institution (BSI) is the United Kingdom's national standards body, operating as a non-profit incorporated entity under a Royal Charter. Founded in 1901, it produces technical standards and related services for a wide range of products and industries. BSI operates globally across 195+ countries and offers certification for management systems, product testing via its Kitemark, and assessment against international standards. While its core activity is standards development, the majority of its revenue derives from management systems assessment and certification work. The organization has undergone numerous acquisitions since 1998 to expand its international footprint and service offerings.",
+    "mechanisms": [
+      {
+        "title": "Standards Development and Publication",
+        "explanation": "BSI produces British Standards and, as the UK National Standards Body, publishes international and European standards as identical British Standards (prefixed BS EN). It may also adopt and publish international standards under the BS ISO or BS IEC prefixes. Commissioned products such as Publicly Available Specifications (PASs) are created for specific organizational needs with shorter lead times than formal standards.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Management Systems Certification",
+        "explanation": "BSI audits and certifies companies implementing management systems standards. With 80,000 clients globally, it is one of the world's largest certification bodies. Certification covers diverse standards including ISO 9001 (quality), ISO 14001 (environment), ISO 45001 (safety), and industry-specific schemes like AS 9100 (aviation) and ISO 13485 (medical devices). BSI holds Notified Body status for 15 EU Directives, enabling it to conduct conformity assessments for CE marking.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The exact internal governance structure following the 1998 Royal Charter revision",
+      "Whether BSI develops original standards independently or primarily adopts existing international/European standards",
+      "The specific criteria and processes for commissioning Private Standards and Business Information Publications",
+      "The detailed testing protocols and pass/fail thresholds used in BSI's product certification schemes"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "BSI Group",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383845930",
+    "revision": "1383845930",
+    "observedAt": "2026-11-30T10:16:55.662Z",
+    "sourceTimestamp": "2026-11-05T03:31:48Z",
+    "sha256": "2234dcc086d3322330b2c72079d07003069bbe9c2e822f61d2111445e2782c16",
+    "excerptSha256": "37db4eaee8d75c513104160a73d05d7ed54632d655947b6be9ad6c8896ef8af9",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 22129,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-207c7516-94a7-4448-9be4-0a7b20902c29",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4057,
+    "outputTokens": 484
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "795f968eedef846560e73155cc4d6ab3601e4ebfc913c49389c0c9fc6e780442",
+  "artifactDigest": "2e0551a77d14aad2b0bdc551d7b2137fa96f2e6a016abf0e572cabd56072e350"
+}
