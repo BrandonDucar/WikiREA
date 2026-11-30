@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T06:34:13.502Z",
+  "updatedAt": "2026-11-30T06:34:20.788Z",
   "sequence": 340,
   "jobs": [
     {
@@ -15534,13 +15534,44 @@
       "topic": "AC/DC receiver design",
       "day": "2026-11-30",
       "runId": "46367250651",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T06:34:13.502Z",
       "expiresAt": "2026-11-30T06:49:13.502Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AC/DC receiver design",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1380864443",
+        "revision": "1380864443",
+        "observedAt": "2026-11-30T06:34:16.251Z",
+        "sourceTimestamp": "2026-10-18T12:27:31Z",
+        "sha256": "f9ca42f9e766be18204669edb66b437bc6d60902e546a3d6285eea380d1975c5",
+        "excerptSha256": "ddf3a8c18a3075bae2e6f073f5b8281babf26b56ae5eefb1a267236cb6d6b1b6",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 17897,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0352f032-873b-4983-a0b3-89ef9eff48be",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3925,
+        "outputTokens": 486
+      },
+      "packet": "research/packets/research-000340-919ee50bac.json",
+      "packetDigest": "ff01a965029f783cc00f12ece7a13f0d5e101206b36cbd2573d8b6890c875ed1",
+      "finishedAt": "2026-11-30T06:34:20.788Z"
     }
   ],
   "discovered": [
@@ -15568,11 +15599,6 @@
       "title": "Adèr, H. J.",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000034-548d2aa514"
-    },
-    {
-      "title": "AC/DC receiver design",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000035-f2e7ee10e7"
     },
     {
       "title": "AC motor",
@@ -23928,6 +23954,46 @@
       "title": "European Research Council",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000339-7d4c4d7cea"
+    },
+    {
+      "title": "Alexandra Palace television station",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000340-919ee50bac"
+    },
+    {
+      "title": "All American Five",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000340-919ee50bac"
+    },
+    {
+      "title": "Astor Radio Corporation",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000340-919ee50bac"
+    },
+    {
+      "title": "BBC",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000340-919ee50bac"
+    },
+    {
+      "title": "Battery (vacuum tube)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000340-919ee50bac"
+    },
+    {
+      "title": "Cathode ray tube",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000340-919ee50bac"
+    },
+    {
+      "title": "Chassis",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000340-919ee50bac"
+    },
+    {
+      "title": "Composite video input",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000340-919ee50bac"
     }
   ],
   "reviewJobs": [

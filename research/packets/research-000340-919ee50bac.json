@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000340-919ee50bac",
+  "topic": "AC/DC receiver design",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "AC/DC receiver design is a transformerless power supply style for vacuum tube radios and televisions that eliminates the bulky AC-only mains transformer. It enables operation from either AC or DC mains by connecting tube heaters in series and using a rectifier to supply the required DC voltages. The design's primary advantage is lower cost, lighter weight, and smaller size, which kept it popular long after AC power became universal, though it introduced safety hazards due to 'hot chassis' construction where the device casing can be connected to the mains. The design was especially practical in 220-240V regions and allowed manufacturers to offer 'Universal' or multi-voltage models, though it was ultimately phased out when vacuum tubes were replaced by low-voltage solid-state electronics.",
+    "mechanisms": [
+      {
+        "title": "Series heater connection",
+        "explanation": "In AC/DC equipment, the heaters of all vacuum tubes are connected in series to match the supply voltage. All tubes share the same operating current (typically 100, 150, 300, or 450 mA) but receive different voltages based on their heating power requirements. Additional resistance, such as ballast tubes, power resistors, or the resistive mains lead itself, is added to ensure the specified current flows when mains voltage is applied across the heater chain.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Rectifier-based AC/DC conversion",
+        "explanation": "An AC/DC receiver uses a rectifier connected directly to the mains. When operating on AC mains, the rectifier converts alternating current to the direct current required by the tube circuits. When connected to a DC supply, the rectifier stage effectively acts as a conductor, though the available voltage is reduced by the rectifier's voltage drop. This allows a single model to function on either AC or DC mains, with the rectifier performing no active function when DC is supplied.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact voltage tapping arrangements for multi-voltage 'Universal' models",
+      "Long-term reliability of resistive power cords as intentional circuit components",
+      "Specific design choices for ballast resistor replacement in field service",
+      "Detailed thermal management strategies for hot chassis constructions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AC/DC receiver design",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380864443",
+    "revision": "1380864443",
+    "observedAt": "2026-11-30T06:34:16.251Z",
+    "sourceTimestamp": "2026-10-18T12:27:31Z",
+    "sha256": "f9ca42f9e766be18204669edb66b437bc6d60902e546a3d6285eea380d1975c5",
+    "excerptSha256": "ddf3a8c18a3075bae2e6f073f5b8281babf26b56ae5eefb1a267236cb6d6b1b6",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 17897,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0352f032-873b-4983-a0b3-89ef9eff48be",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3925,
+    "outputTokens": 486
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "29b29a187407de6e8cd017ef3b2db03f011317d01305a7a6498e31545edf17eb",
+  "artifactDigest": "ff01a965029f783cc00f12ece7a13f0d5e101206b36cbd2573d8b6890c875ed1"
+}
