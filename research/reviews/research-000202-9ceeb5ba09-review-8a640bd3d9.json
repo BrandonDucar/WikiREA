@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000202-9ceeb5ba09-review-8a640bd3d9",
+  "parentJobId": "research-000202-9ceeb5ba09",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "36804896ccca674bc84e823660fdd7c51bfcbd1d25a3ab835b3c247a311e06b6",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Anvil Studio",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1306363476",
+    "revision": "1306363476",
+    "observedAt": "2026-11-23T08:22:36.682Z",
+    "sourceTimestamp": "2025-08-17T10:02:36Z",
+    "sha256": "11cc5ce35c908937f2eb9ed3a785952f465fc17b7b18c0653f1190c6373d9461",
+    "excerptSha256": "11cc5ce35c908937f2eb9ed3a785952f465fc17b7b18c0653f1190c6373d9461",
+    "inspectedCharacters": 11800,
+    "totalCharacters": 11800,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source description of Anvil Studio as Windows-only freemium DAW with MIDI/audio editing",
+      "Mechanisms correctly capture track editing interfaces and playback routing with driver support from source",
+      "Unknowns appropriately identify internal architecture details not specified in source",
+      "No unsupported mechanisms or invented execution details present",
+      "Preserves qualifiers and distinguishes known features from unspecified internals"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-733ff9a3-6f17-4b3b-a590-0412e84a8030",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4596,
+    "outputTokens": 92
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
