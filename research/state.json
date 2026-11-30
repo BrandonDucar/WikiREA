@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T22:17:26.217Z",
+  "updatedAt": "2026-11-30T22:17:31.963Z",
   "sequence": 354,
   "jobs": [
     {
@@ -16192,13 +16192,44 @@
       "topic": "Closed-loop control",
       "day": "2026-11-30",
       "runId": "46525550054",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T22:17:26.217Z",
       "expiresAt": "2026-11-30T22:32:26.217Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Closed-loop controller",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1367494501",
+        "revision": "1367494501",
+        "observedAt": "2026-11-30T22:17:28.324Z",
+        "sourceTimestamp": "2026-08-03T11:52:03Z",
+        "sha256": "d57569cdbf262666719ad679e4cd7fdb12a598e2c20c61c386d16278b755316a",
+        "excerptSha256": "d57569cdbf262666719ad679e4cd7fdb12a598e2c20c61c386d16278b755316a",
+        "inspectedCharacters": 10681,
+        "totalCharacters": 10681,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-787b0b6c-eeac-412e-a9e8-438ab6eeaf61",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3237,
+        "outputTokens": 342
+      },
+      "packet": "research/packets/research-000354-7b194592af.json",
+      "packetDigest": "011c34ad24128e3ac3d89a6db5528cc31b33a6e22f23129b52c597efa69cd4cc",
+      "finishedAt": "2026-11-30T22:17:31.963Z"
     }
   ],
   "discovered": [
@@ -17351,11 +17382,6 @@
       "title": "BiiN",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000093-3fcc2d58de"
-    },
-    {
-      "title": "Closed-loop control",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000094-4e2bfd8f89"
     },
     {
       "title": "Closed-loop controller",
@@ -24941,6 +24967,21 @@
       "title": "Calcomp",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000353-2de7964d58"
+    },
+    {
+      "title": "Closed-loop transfer function",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000354-7b194592af"
+    },
+    {
+      "title": "Coefficient diagram method",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000354-7b194592af"
+    },
+    {
+      "title": "Control reconfiguration",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000354-7b194592af"
     }
   ],
   "reviewJobs": [

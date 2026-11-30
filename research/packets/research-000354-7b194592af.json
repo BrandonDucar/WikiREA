@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000354-7b194592af",
+  "topic": "Closed-loop control",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A closed-loop controller, also called a feedback controller, uses sensors to measure a system's output and feeds that information back to adjust the process input, closing the control loop. This mechanism allows the system to automatically correct deviations from a desired setpoint, unlike open-loop systems which run preset commands without feedback. Commonly implemented with a PID algorithm, the controller continuously calculates error as the difference between the target and measured values, then applies proportional, integral, and derivative terms to minimize that error and maintain the target output despite disturbances.",
+    "mechanisms": [
+      {
+        "title": "Feedback measurement and error correction",
+        "explanation": "Sensors continuously monitor the system's output and compare it to the desired setpoint. The resulting error signal drives the controller to adjust the process input, correcting deviations such as those caused by hills in cruise control.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "PID algorithm tuning",
+        "explanation": "The PID controller applies three corrective actions—proportional, integral, and derivative—on the error signal. Tuning adjusts these gains to achieve fast response, eliminate steady-state offset, and dampen oscillations, though derivative action is often limited by noise amplification.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact physical implementation details of sensor sampling and actuator timing",
+      "Specific parameter values required for stable operation in all plant types",
+      "How distributed-parameter or infinite-dimensional systems are discretized for digital control",
+      "Long-term stability guarantees when model uncertainties exceed nominal bounds"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Closed-loop controller",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1367494501",
+    "revision": "1367494501",
+    "observedAt": "2026-11-30T22:17:28.324Z",
+    "sourceTimestamp": "2026-08-03T11:52:03Z",
+    "sha256": "d57569cdbf262666719ad679e4cd7fdb12a598e2c20c61c386d16278b755316a",
+    "excerptSha256": "d57569cdbf262666719ad679e4cd7fdb12a598e2c20c61c386d16278b755316a",
+    "inspectedCharacters": 10681,
+    "totalCharacters": 10681,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-787b0b6c-eeac-412e-a9e8-438ab6eeaf61",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3237,
+    "outputTokens": 342
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "8f146949861b80ac36c678b5cce46980b2436e3380a1215a09fad8a0ec6bbf37",
+  "artifactDigest": "011c34ad24128e3ac3d89a6db5528cc31b33a6e22f23129b52c597efa69cd4cc"
+}
