@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000349-783671f1db",
+  "topic": "Accelerated failure time model",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Accelerated failure time (AFT) models are parametric survival models that assume covariates accelerate or decelerate the life course of an event by a constant factor, contrasting with proportional hazards models that multiply the hazard rate. AFT models express the log of survival time as a linear function of covariates plus noise, allowing straightforward interpretation: a coefficient value indicates how much faster or slower biological processes occur. While predominantly fully parametric, AFT models offer robustness to omitted covariates when frailty terms are included, and support various baseline distributions such as log-logistic and Weibull, the latter being the only family interpretable in both AFT and proportional frameworks.",
+    "mechanisms": [
+      {
+        "title": "Linear log-time regression structure",
+        "explanation": "The model reduces survival time analysis to regression by expressing log(T) as -log(theta) + epsilon, where -log(theta) represents fixed covariate effects and epsilon is distributed as the unmoderated baseline log-time. This allows the use of standard linear modeling techniques to estimate how covariates shift the life course distribution.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Covariate-driven acceleration factor",
+        "explanation": "The parameter theta, typically defined as exp(-[beta1X1 + ... + betapXp]), quantifies the joint effect of covariates. A theta value of 2, for instance, means all pre-stages in a disease life history progress twice as fast, reducing the expected time to clinical disease to half the baseline, though the hazard function need not be simply doubled as in proportional hazards models.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Technical challenges in estimating AFT models when the baseline lifetime distribution is unusual",
+      "Limited theoretical justification and lack of robustness for the semi-parametric Buckley-James AFT variant",
+      "Biological applicability constraints of the Weibull model due to its monotonic hazard function",
+      "Closed-form cumulative distribution function availability for less common baseline distributions like gamma or hypertabastic models"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Accelerated failure time model",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371778278",
+    "revision": "1371778278",
+    "observedAt": "2026-11-30T16:17:33.807Z",
+    "sourceTimestamp": "2026-08-28T11:27:37Z",
+    "sha256": "3f0ed41f7177b76d0972848b96efa4973dc10b7c0206e8737a97828605b9653f",
+    "excerptSha256": "3f0ed41f7177b76d0972848b96efa4973dc10b7c0206e8737a97828605b9653f",
+    "inspectedCharacters": 10957,
+    "totalCharacters": 10957,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-42c4cc1e-56cb-4c15-9483-f57bc86f913d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3332,
+    "outputTokens": 439
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "2b559adbf3b26bd8f92d22071a3cc60fd8b907f653d06162d2ba390d040ea55a",
+  "artifactDigest": "1a3f9ab266ea50b0f991b966d5826c91f96df429d354755dd694deba79f852b9"
+}

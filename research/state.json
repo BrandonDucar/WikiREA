@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T16:17:31.668Z",
+  "updatedAt": "2026-11-30T16:17:38.572Z",
   "sequence": 349,
   "jobs": [
     {
@@ -15955,21 +15955,47 @@
       "topic": "Accelerated failure time model",
       "day": "2026-11-30",
       "runId": "46460154604",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T16:17:31.668Z",
       "expiresAt": "2026-11-30T16:32:31.668Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Accelerated failure time model",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1371778278",
+        "revision": "1371778278",
+        "observedAt": "2026-11-30T16:17:33.807Z",
+        "sourceTimestamp": "2026-08-28T11:27:37Z",
+        "sha256": "3f0ed41f7177b76d0972848b96efa4973dc10b7c0206e8737a97828605b9653f",
+        "excerptSha256": "3f0ed41f7177b76d0972848b96efa4973dc10b7c0206e8737a97828605b9653f",
+        "inspectedCharacters": 10957,
+        "totalCharacters": 10957,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-42c4cc1e-56cb-4c15-9483-f57bc86f913d",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3332,
+        "outputTokens": 439
+      },
+      "packet": "research/packets/research-000349-783671f1db.json",
+      "packetDigest": "1a3f9ab266ea50b0f991b966d5826c91f96df429d354755dd694deba79f852b9",
+      "finishedAt": "2026-11-30T16:17:38.572Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Accelerated failure time model",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000034-548d2aa514"
-    },
     {
       "title": "Accuracy and precision",
       "role": "simulation-researcher",
@@ -19574,11 +19600,6 @@
       "title": "AudioDesk",
       "role": "music-events",
       "discoveredFrom": "research-000182-ef503cdb72"
-    },
-    {
-      "title": "Accelerated failure time model",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000183-61fc58aa42"
     },
     {
       "title": "Actuarial science",
@@ -24574,6 +24595,11 @@
       "title": "AWS Glue",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000348-a49a7480a3"
+    },
+    {
+      "title": "Arithmetic mean",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000349-783671f1db"
     }
   ],
   "reviewJobs": [
