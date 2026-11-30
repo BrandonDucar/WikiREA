@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000339-7d4c4d7cea",
+  "topic": "Aad van der Vaart",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Aad van der Vaart is a Dutch professor of Stochastics who earned his PhD in Mathematical Statistics from Leiden University in 1987. After academic positions at Vrije Universiteit Amsterdam and Leiden University, he moved to Delft University of Technology in 2021. He is a member of the Royal Netherlands Academy of Arts and Sciences, received a European Research Council Advanced Grant in 2012, and was awarded the Spinoza Prize in 2015 for his work on mathematical models tracking genes in cancer research. He has authored influential textbooks on weak convergence, empirical processes, and asymptotic statistics.",
+    "mechanisms": [
+      {
+        "title": "Mathematical modeling of stochastic processes",
+        "explanation": "Van der Vaart develops asymptotic theory and weak convergence frameworks for empirical processes, providing the mathematical foundation for statistical inference in large parameter spaces.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Gene-tracking models for cancer research",
+        "explanation": "His Spinoza Prize-winning research applies mathematical models to track genes, enabling the study of cancer-related genetic mechanisms.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Specific computational implementations of his stochastic models",
+      "Detailed internal methodology of his gene-tracking algorithms",
+      "Exact nature of his current research projects at Delft University of Technology",
+      "Private aspects of his academic advisory roles"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Aad van der Vaart",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1327351190",
+    "revision": "1327351190",
+    "observedAt": "2026-11-30T04:20:04.572Z",
+    "sourceTimestamp": "2025-12-13T23:55:48Z",
+    "sha256": "4cc8b297d5863e5f3cbe97de21845af35b8178734fee48b2383608c4a7ae0044",
+    "excerptSha256": "4cc8b297d5863e5f3cbe97de21845af35b8178734fee48b2383608c4a7ae0044",
+    "inspectedCharacters": 7898,
+    "totalCharacters": 7898,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e3bf1685-b765-4eeb-8006-0c8f27effc05",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2880,
+    "outputTokens": 317
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "6f024c8339ff217a70be8f7132b8afc405460dbbbc9f632642eae780a8892f50",
+  "artifactDigest": "463e7479d1ddd45fa40f77968b7b8ce43a1d1fa2a4487e12963d158a713b83e4"
+}

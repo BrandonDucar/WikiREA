@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T04:20:01.989Z",
+  "updatedAt": "2026-11-30T04:20:06.768Z",
   "sequence": 339,
   "jobs": [
     {
@@ -15489,21 +15489,47 @@
       "topic": "Aad van der Vaart",
       "day": "2026-11-30",
       "runId": "46352550380",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T04:20:01.989Z",
       "expiresAt": "2026-11-30T04:35:01.989Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Aad van der Vaart",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1327351190",
+        "revision": "1327351190",
+        "observedAt": "2026-11-30T04:20:04.572Z",
+        "sourceTimestamp": "2025-12-13T23:55:48Z",
+        "sha256": "4cc8b297d5863e5f3cbe97de21845af35b8178734fee48b2383608c4a7ae0044",
+        "excerptSha256": "4cc8b297d5863e5f3cbe97de21845af35b8178734fee48b2383608c4a7ae0044",
+        "inspectedCharacters": 7898,
+        "totalCharacters": 7898,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-e3bf1685-b765-4eeb-8006-0c8f27effc05",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2880,
+        "outputTokens": 317
+      },
+      "packet": "research/packets/research-000339-7d4c4d7cea.json",
+      "packetDigest": "463e7479d1ddd45fa40f77968b7b8ce43a1d1fa2a4487e12963d158a713b83e4",
+      "finishedAt": "2026-11-30T04:20:06.768Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Aad van der Vaart",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000034-548d2aa514"
-    },
     {
       "title": "Accelerated failure time model",
       "role": "simulation-researcher",
@@ -23853,6 +23879,41 @@
       "title": "Apogee Entertainment",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000338-24987eede0"
+    },
+    {
+      "title": "Candidate (degree)",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000339-7d4c4d7cea"
+    },
+    {
+      "title": "Centrum Wiskunde & Informatica",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000339-7d4c4d7cea"
+    },
+    {
+      "title": "Cum laude",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000339-7d4c4d7cea"
+    },
+    {
+      "title": "Delft University of Technology",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000339-7d4c4d7cea"
+    },
+    {
+      "title": "Doctor of Philosophy",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000339-7d4c4d7cea"
+    },
+    {
+      "title": "Dutch name",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000339-7d4c4d7cea"
+    },
+    {
+      "title": "European Research Council",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000339-7d4c4d7cea"
     }
   ],
   "reviewJobs": [
