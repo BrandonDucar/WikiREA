@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T03:31:56.088Z",
-  "sequence": 338,
+  "updatedAt": "2026-11-30T04:20:01.989Z",
+  "sequence": 339,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15482,6 +15482,20 @@
       "packet": "research/packets/research-000338-24987eede0.json",
       "packetDigest": "da25ae5df149b7fa7b88575a79bc8469b2e2d938d9dd9255020451bd37755e55",
       "finishedAt": "2026-11-30T03:20:36.600Z"
+    },
+    {
+      "id": "research-000339-7d4c4d7cea",
+      "role": "simulation-researcher",
+      "topic": "Aad van der Vaart",
+      "day": "2026-11-30",
+      "runId": "46352550380",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T04:20:01.989Z",
+      "expiresAt": "2026-11-30T04:35:01.989Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
