@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-29T22:14:06.894Z",
-  "sequence": 334,
+  "updatedAt": "2026-11-30T00:39:29.993Z",
+  "sequence": 335,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15294,6 +15294,20 @@
       "packet": "research/packets/research-000334-6adaaf508c.json",
       "packetDigest": "6b052d0f324d7f01087ed8b46a3c3c982b2cc5d8cfa95e6395151ff868c9d291",
       "finishedAt": "2026-11-29T22:14:06.894Z"
+    },
+    {
+      "id": "research-000335-0d68e0f427",
+      "role": "source-curator",
+      "topic": "2016 Kumamoto earthquakes",
+      "day": "2026-11-30",
+      "runId": "46330191384",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T00:39:29.993Z",
+      "expiresAt": "2026-11-30T00:54:29.993Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
