@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T07:30:36.585Z",
-  "sequence": 341,
+  "updatedAt": "2026-11-30T08:23:03.904Z",
+  "sequence": 342,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15621,6 +15621,20 @@
       "packet": "research/packets/research-000341-24c5e0c7d9.json",
       "packetDigest": "134b09f7fa986dedece319ec8e4d6863fc8c8322f0b276c42052d03d795aedaf",
       "finishedAt": "2026-11-30T07:21:37.211Z"
+    },
+    {
+      "id": "research-000342-a49b874917",
+      "role": "music-events",
+      "topic": "Analog recording",
+      "day": "2026-11-30",
+      "runId": "46381193819",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T08:23:03.904Z",
+      "expiresAt": "2026-11-30T08:38:03.904Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
