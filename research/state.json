@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T18:19:51.315Z",
+  "updatedAt": "2026-11-30T18:19:56.952Z",
   "sequence": 350,
   "jobs": [
     {
@@ -16004,13 +16004,44 @@
       "topic": "AC motor",
       "day": "2026-11-30",
       "runId": "46483069331",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T18:19:51.315Z",
       "expiresAt": "2026-11-30T18:34:51.315Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AC motor",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1380521287",
+        "revision": "1380521287",
+        "observedAt": "2026-11-30T18:19:53.564Z",
+        "sourceTimestamp": "2026-10-16T06:23:36Z",
+        "sha256": "e1f444896e83d6d21a9cc12e4aa56f696c475a0fc3c2f599689f092d466249cf",
+        "excerptSha256": "48eef04d5aa66604b8d15b6b0173a4c81854071fbd8be7ddf734d4f267b6fc62",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 46134,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-58adbc4e-1a6c-45e8-8cd3-4fd5bdac83ee",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4118,
+        "outputTokens": 388
+      },
+      "packet": "research/packets/research-000350-53cee1a723.json",
+      "packetDigest": "ec872a64926acac3c2293269abf40a7f77555a56673daf982b6471597e9e059e",
+      "finishedAt": "2026-11-30T18:19:56.952Z"
     }
   ],
   "discovered": [
@@ -16033,11 +16064,6 @@
       "title": "Adèr, H. J.",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000034-548d2aa514"
-    },
-    {
-      "title": "AC motor",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000035-f2e7ee10e7"
     },
     {
       "title": "AC power",
@@ -24618,6 +24644,46 @@
       "title": "Arithmetic mean",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000349-783671f1db"
+    },
+    {
+      "title": "AC-to-AC converter",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000350-53cee1a723"
+    },
+    {
+      "title": "AC generator",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000350-53cee1a723"
+    },
+    {
+      "title": "Air conditioner",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000350-53cee1a723"
+    },
+    {
+      "title": "Alternator",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000350-53cee1a723"
+    },
+    {
+      "title": "Amplidyne",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000350-53cee1a723"
+    },
+    {
+      "title": "Antonio Pacinotti",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000350-53cee1a723"
+    },
+    {
+      "title": "Armature (electrical)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000350-53cee1a723"
+    },
+    {
+      "title": "Arnold Heertje",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000350-53cee1a723"
     }
   ],
   "reviewJobs": [

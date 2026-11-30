@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000350-53cee1a723",
+  "topic": "AC motor",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An AC motor converts alternating current into mechanical rotation through electromagnetic interaction between stationary and rotating magnetic fields. The core assembly comprises a stator, which receives AC to generate a rotating magnetic field, and a rotor mounted on the output shaft, whose field is established by permanent magnets, reluctance saliency, or electrical windings. Two primary operating principles exist: induction motors require a speed difference, or slip, between the stator field and rotor to induce current and produce torque, while synchronous motors achieve torque at exact synchronous speed via permanent magnets, salient poles, or independently excited windings. Less common linear variants operate on similar principles but produce linear rather than rotary motion.",
+    "mechanisms": [
+      {
+        "title": "Induction via slip",
+        "explanation": "An induction motor produces torque only when a speed difference, called slip, exists between the stator's rotating magnetic field and the rotor. This slip induces current in the rotor winding, creating a secondary magnetic field that interacts with the stator field. Without slip, no induction occurs and torque ceases.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Synchronous operation",
+        "explanation": "A synchronous motor generates its rated torque at precisely synchronous speed, relying on permanent magnets, salient poles, or an independently excited rotor winding rather than slip-induction. It can operate at the supply frequency or at sub- to super-multiples of that frequency.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal construction details of rotor field production in all motor variants",
+      "Whether permanent magnet or reluctance-based designs always require auxiliary starting circuitry",
+      "Precise conditions under which brushless wound-rotor doubly fed systems transition between frequency modes",
+      "Long-term operational limits of linear AC motor configurations outside rotating designs"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AC motor",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380521287",
+    "revision": "1380521287",
+    "observedAt": "2026-11-30T18:19:53.564Z",
+    "sourceTimestamp": "2026-10-16T06:23:36Z",
+    "sha256": "e1f444896e83d6d21a9cc12e4aa56f696c475a0fc3c2f599689f092d466249cf",
+    "excerptSha256": "48eef04d5aa66604b8d15b6b0173a4c81854071fbd8be7ddf734d4f267b6fc62",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 46134,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-58adbc4e-1a6c-45e8-8cd3-4fd5bdac83ee",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4118,
+    "outputTokens": 388
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "39ddaadca319e3394c18948f452afda38a4e8ae01d68f08ce463ca0e5fbecc2f",
+  "artifactDigest": "ec872a64926acac3c2293269abf40a7f77555a56673daf982b6471597e9e059e"
+}
