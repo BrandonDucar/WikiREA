@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T09:30:50.374Z",
-  "sequence": 343,
+  "updatedAt": "2026-11-30T10:16:53.618Z",
+  "sequence": 344,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15715,6 +15715,20 @@
       "packet": "research/packets/research-000343-51beb6110a.json",
       "packetDigest": "aefb16109faf1ef7763687d01c396ca961e0cda0a02d6cb61faa4a1377759d21",
       "finishedAt": "2026-11-30T09:22:08.547Z"
+    },
+    {
+      "id": "research-000344-42129f02c3",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "British Standards Institution",
+      "day": "2026-11-30",
+      "runId": "46398490160",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T10:16:53.618Z",
+      "expiresAt": "2026-11-30T10:31:53.618Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
