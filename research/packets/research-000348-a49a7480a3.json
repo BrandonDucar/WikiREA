@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000348-a49a7480a3",
+  "topic": "Amazon Luna",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Amazon Luna is a cloud gaming platform that streams games from Windows Server-based Amazon Web Services infrastructure using Nvidia Tesla T4 GPUs. It operates on a monthly subscription model, offering access to a curated library of games through optional channels like Ubisoft+ and Epic Games. The service is accessible via web apps on Windows, macOS, ChromeOS, iOS, Android, and Fire TV devices, supporting a variety of third-party and first-party controllers through USB, Bluetooth, or Wi-Fi connections.",
+    "mechanisms": [
+      {
+        "title": "GPU-accelerated game streaming",
+        "explanation": "Luna runs games on Amazon Web Services servers running Windows Server with Nvidia Tesla T4 graphics cards. The GPU renders the game output, which is compressed and streamed to the user's device in real time.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Subscription-based content delivery",
+        "explanation": "Games and channels (such as Ubisoft+ and Epic Games) are accessed through a paid monthly subscription. Some titles are available the same day as release, while others require separate game purchases. The platform previously supported a \"Bring Your Own Library\" feature, which was later removed.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact server architecture and scaling limits beyond documented GPU usage",
+      "Details of the rebranding integration between Prime Gaming and Luna",
+      "Post-removal status of user libraries and purchased game access",
+      "Specific controller input latency or synchronization mechanisms"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Amazon Luna",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387787413",
+    "revision": "1387787413",
+    "observedAt": "2026-11-30T15:16:23.110Z",
+    "sourceTimestamp": "2026-11-25T12:47:16Z",
+    "sha256": "22f8e9a940a6048f24a2721edc644d3f63fd70ef36a1824c20dbd47c20fad432",
+    "excerptSha256": "1f8a02a0bd937be8eb1a94758ab5760a1d5326930e6b6d989b43d76ddee482cd",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 20862,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-52ef05b9-36a4-47f4-8541-e0304610471b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4422,
+    "outputTokens": 341
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "a7ec2dee5cadc0a297532545d9cd5bfde3d445c989a7fd4f8f835cbfd3bea238",
+  "artifactDigest": "6b4252af100425d9781987b7f1720ac89cebe3a90018a6953fee578d1777ccd9"
+}
