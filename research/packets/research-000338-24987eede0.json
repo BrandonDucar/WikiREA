@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000338-24987eede0",
+  "topic": "3D Realms",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "3D Realms Entertainment ApS, founded in 1987 by Scott Miller in Garland, Texas as Apogee Software Productions, pioneered a shareware distribution model where each game was split into three episodes, with the first given away free and the remaining two sold. The company rebranded to 3D Realms in 1996 to focus on 3D titles like Duke Nukem 3D, abandoned the shareware model in 1997, and largely ceased development to focus on long-delayed projects Prey and Duke Nukem Forever. After financial difficulties and staff layoffs in 2009, the company was acquired by SDN Invest in 2014, relaunched in Denmark, and later acquired by Saber Interactive in 2021. The Apogee brand and library were separately licensed and reborn as Apogee Entertainment in 2021.",
+    "mechanisms": [
+      {
+        "title": "Shareware episode model",
+        "explanation": "The company popularized a distribution model where each game consists of three episodes, with the first given away free as shareware and the other two available for purchase. Upon completion of the free episode, players were directed to contact the developer to buy the remaining episodes.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Brand reorientation toward 3D titles",
+        "explanation": "In 1994, Apogee created the 3D Realms brand for 3D games, and in 1996 rebranded the company itself to 3D Realms to focus on traditionally-published 3D titles, abandoning the shareware model in favor of traditional publishing.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact reasons for the 2009 staff layoffs beyond cited financial issues",
+      "Details of the internal development timeline for Duke Nukem Forever prior to 2009",
+      "Specific terms of the 2014 acquisition by SDN Invest and relaunch as 3D Realms Entertainment ApS",
+      "Nature of 3D Realms' ongoing relationship with Saber Interactive after the 2021 acquisition"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "3D Realms",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386091556",
+    "revision": "1386091556",
+    "observedAt": "2026-11-30T03:20:32.256Z",
+    "sourceTimestamp": "2026-11-16T21:51:13Z",
+    "sha256": "4d4aba138408cbd8fbd2c304e3831f2dda3f422f7cb2bf41abbcab91a40d4fc4",
+    "excerptSha256": "6bacd1f62c3d8439fafb499bb6355f80ca0ce1ca0f01d96a705f84219c9e6e1b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 38181,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a9e5d56f-de05-4be5-9d3f-6f356113a33b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4467,
+    "outputTokens": 495
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "1ab0a79e2dc10006cb5c9f01e0a072d9621c167b2f21b6a838a8134a1486d5e0",
+  "artifactDigest": "da25ae5df149b7fa7b88575a79bc8469b2e2d938d9dd9255020451bd37755e55"
+}

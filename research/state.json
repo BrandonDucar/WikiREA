@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T03:20:30.011Z",
+  "updatedAt": "2026-11-30T03:20:36.600Z",
   "sequence": 338,
   "jobs": [
     {
@@ -15440,13 +15440,44 @@
       "topic": "3D Realms",
       "day": "2026-11-30",
       "runId": "46346435040",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T03:20:30.011Z",
       "expiresAt": "2026-11-30T03:35:30.011Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "3D Realms",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386091556",
+        "revision": "1386091556",
+        "observedAt": "2026-11-30T03:20:32.256Z",
+        "sourceTimestamp": "2026-11-16T21:51:13Z",
+        "sha256": "4d4aba138408cbd8fbd2c304e3831f2dda3f422f7cb2bf41abbcab91a40d4fc4",
+        "excerptSha256": "6bacd1f62c3d8439fafb499bb6355f80ca0ce1ca0f01d96a705f84219c9e6e1b",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 38181,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a9e5d56f-de05-4be5-9d3f-6f356113a33b",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4467,
+        "outputTokens": 495
+      },
+      "packet": "research/packets/research-000338-24987eede0.json",
+      "packetDigest": "da25ae5df149b7fa7b88575a79bc8469b2e2d938d9dd9255020451bd37755e55",
+      "finishedAt": "2026-11-30T03:20:36.600Z"
     }
   ],
   "discovered": [
@@ -15529,11 +15560,6 @@
       "title": "Analog synthesizer",
       "role": "music-events",
       "discoveredFrom": "research-000036-e4eff9f5fb"
-    },
-    {
-      "title": "3D Realms",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000037-dee088a1a1"
     },
     {
       "title": "Amazon Luna",
@@ -23784,6 +23810,31 @@
       "title": "4690 OS",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000337-c71d275544"
+    },
+    {
+      "title": "1C Company",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000338-24987eede0"
+    },
+    {
+      "title": "4A Games",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000338-24987eede0"
+    },
+    {
+      "title": "Aalborg",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000338-24987eede0"
+    },
+    {
+      "title": "Amusement arcade",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000338-24987eede0"
+    },
+    {
+      "title": "Apogee Entertainment",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000338-24987eede0"
     }
   ],
   "reviewJobs": [
