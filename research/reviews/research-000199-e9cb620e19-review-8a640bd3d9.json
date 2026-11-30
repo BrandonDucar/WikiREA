@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000199-e9cb620e19-review-8a640bd3d9",
+  "parentJobId": "research-000199-e9cb620e19",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "e8738873be1b9af14849458742c537ef57c8dfffc1d7a9223a87e55d68781a76",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Additive process",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376833561",
+    "revision": "1376833561",
+    "observedAt": "2026-11-23T04:19:22.299Z",
+    "sourceTimestamp": "2026-09-26T14:27:12Z",
+    "sha256": "f50e2c4bbc53740804d400d820453d8634ef5e2d7251ac5338d1a23014dc3eff",
+    "excerptSha256": "bfb4306b086fde142b1c9f7a88c70c9408db7adeea615137020d083cf76e5708",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 16455,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": false,
+    "reasons": [
+      "Mechanism 'Independent Increments' explanation incorrectly states pairwise independence as the definition; source explicitly flags this as wrong and requires mutual independence for any finite number of disjoint intervals.",
+      "Mechanism 'Lévy–Khintchine Representation' claims the characteristic function is 'explicitly given by the Lévy–Khintchine formula' but the source only provides the formula for the characteristic function, not a proof or derivation of the representation itself.",
+      "Summary states 'cadlag stochastic process' but source defines additive process as cadlag AND continuous in probability; the draft omits the continuity in probability requirement from the summary definition.",
+      "Unknown 'Whether mutual independence of finite increments holds beyond pairwise independence' is not an unknown — the source explicitly states the pairwise definition is wrong and that mutual independence is required.",
+      "Draft includes 'Physical implementation details of jump simulation truncation thresholds in practical software' as unknown, but source only mentions Ziggurat algorithm as a speed-up technique without any implementation details, making this an invented concern rather than a genuine gap."
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-97e98ef4-5dc5-4460-a997-248c07db488a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5068,
+    "outputTokens": 225
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
