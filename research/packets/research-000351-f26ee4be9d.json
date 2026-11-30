@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000351-f26ee4be9d",
+  "topic": "AccelerEyes",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ArrayFire, originally developed as Jacket by AccelerEyes starting in 2007, is a private American software company that provides GPGPU extensions for MATLAB, C, C++, and Fortran to enable parallel computing on Nvidia GPUs. The tools are widely used in defense and high-performance computing sectors. Since version 3.4, the library is open source. The company's products are partially funded by DARPA and integrated into the Memex dark web search program.",
+    "mechanisms": [
+      {
+        "title": "Jacket MATLAB extension",
+        "explanation": "An library that extends MATLAB with GPGPU capabilities on CUDA-enabled Nvidia GPUs, allowing users to run parallel code within the MATLAB environment.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "ArrayFire language bindings",
+        "explanation": "A GPGPU extension for C, C++, and Fortran that provides parallel computing capabilities on GPU chipsets, serving as a successor to Jacket.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Proprietary internal architecture of the GPU extensions",
+      "Details of the transition from Jacket to ArrayFire",
+      "Specifics of DARPA funding and integration scope",
+      "Mechanisms of the open-source transition starting with version 3.4"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ArrayFire",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359334947",
+    "revision": "1359334947",
+    "observedAt": "2026-11-30T19:13:48.232Z",
+    "sourceTimestamp": "2026-06-14T17:46:55Z",
+    "sha256": "afe555cd02652b2b93e5bfb4199770cec819564548d5ca08f26e109c4ef8c62b",
+    "excerptSha256": "afe555cd02652b2b93e5bfb4199770cec819564548d5ca08f26e109c4ef8c62b",
+    "inspectedCharacters": 3213,
+    "totalCharacters": 3213,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-fb0070eb-81a9-4481-9062-e44c86c214ec",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1228,
+    "outputTokens": 301
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "17c917530522bfba8d14109d1bef1cbabc4379ccb882e9d3554a9361711ea9de",
+  "artifactDigest": "b5d658fcd5c18273dd653fd190fcbde646bbcf8cf0ff5df77dff86ff2d5a0dbc"
+}

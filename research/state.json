@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T19:13:45.672Z",
+  "updatedAt": "2026-11-30T19:13:50.714Z",
   "sequence": 351,
   "jobs": [
     {
@@ -16049,13 +16049,44 @@
       "topic": "AccelerEyes",
       "day": "2026-11-30",
       "runId": "46492881670",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T19:13:45.672Z",
       "expiresAt": "2026-11-30T19:28:45.672Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ArrayFire",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1359334947",
+        "revision": "1359334947",
+        "observedAt": "2026-11-30T19:13:48.232Z",
+        "sourceTimestamp": "2026-06-14T17:46:55Z",
+        "sha256": "afe555cd02652b2b93e5bfb4199770cec819564548d5ca08f26e109c4ef8c62b",
+        "excerptSha256": "afe555cd02652b2b93e5bfb4199770cec819564548d5ca08f26e109c4ef8c62b",
+        "inspectedCharacters": 3213,
+        "totalCharacters": 3213,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-fb0070eb-81a9-4481-9062-e44c86c214ec",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1228,
+        "outputTokens": 301
+      },
+      "packet": "research/packets/research-000351-f26ee4be9d.json",
+      "packetDigest": "b5d658fcd5c18273dd653fd190fcbde646bbcf8cf0ff5df77dff86ff2d5a0dbc",
+      "finishedAt": "2026-11-30T19:13:50.714Z"
     }
   ],
   "discovered": [
@@ -17133,11 +17164,6 @@
       "title": "Accelerated Graphics Port",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000090-2e103f58c7"
-    },
-    {
-      "title": "AccelerEyes",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000091-1fa1cc3535"
     },
     {
       "title": "Action language",
@@ -24698,6 +24724,41 @@
       "title": "Arnold Heertje",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000350-53cee1a723"
+    },
+    {
+      "title": "Atlanta, Georgia",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000351-f26ee4be9d"
+    },
+    {
+      "title": "CEO",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000351-f26ee4be9d"
+    },
+    {
+      "title": "CUDA",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000351-f26ee4be9d"
+    },
+    {
+      "title": "Computer graphics",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000351-f26ee4be9d"
+    },
+    {
+      "title": "DARPA",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000351-f26ee4be9d"
+    },
+    {
+      "title": "Dark web",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000351-f26ee4be9d"
+    },
+    {
+      "title": "Defense industry",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000351-f26ee4be9d"
     }
   ],
   "reviewJobs": [
