@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T15:25:28.899Z",
-  "sequence": 348,
+  "updatedAt": "2026-11-30T16:17:31.668Z",
+  "sequence": 349,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15948,6 +15948,20 @@
       "packet": "research/packets/research-000348-a49a7480a3.json",
       "packetDigest": "6b4252af100425d9781987b7f1720ac89cebe3a90018a6953fee578d1777ccd9",
       "finishedAt": "2026-11-30T15:16:26.773Z"
+    },
+    {
+      "id": "research-000349-783671f1db",
+      "role": "simulation-researcher",
+      "topic": "Accelerated failure time model",
+      "day": "2026-11-30",
+      "runId": "46460154604",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T16:17:31.668Z",
+      "expiresAt": "2026-11-30T16:32:31.668Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
