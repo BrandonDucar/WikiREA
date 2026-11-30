@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T14:17:43.473Z",
+  "updatedAt": "2026-11-30T14:17:52.332Z",
   "sequence": 347,
   "jobs": [
     {
@@ -15861,13 +15861,44 @@
       "topic": ".NET Micro Framework",
       "day": "2026-11-30",
       "runId": "46437329625",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T14:17:43.473Z",
       "expiresAt": "2026-11-30T14:32:43.473Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": ".NET Micro Framework",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388550163",
+        "revision": "1388550163",
+        "observedAt": "2026-11-30T14:17:46.562Z",
+        "sourceTimestamp": "2026-11-28T19:00:11Z",
+        "sha256": "dff6624786522913816205c068ced198501301643367eef8fe827623189b986b",
+        "excerptSha256": "3f7ae3a88651dad1c6436cf15808dd07c0b8f23a75acd369bd80cb38b29e182b",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 19682,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-5deda67b-fb19-42bd-b354-0c60df3ef571",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4342,
+        "outputTokens": 316
+      },
+      "packet": "research/packets/research-000347-e869e898b0.json",
+      "packetDigest": "785697002facea2bf4b0b69fec6a3582e22fced32e9673489c4abc449612ebd5",
+      "finishedAt": "2026-11-30T14:17:52.332Z"
     }
   ],
   "discovered": [
@@ -17157,22 +17188,12 @@
       "discoveredFrom": "research-000096-72085958da"
     },
     {
-      "title": ".NET Micro Framework",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000097-06e9d81ac9"
-    },
-    {
       "title": ".NET Reflector",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000097-06e9d81ac9"
     },
     {
       "title": ".NET Compact Framework controls",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000098-303e943099"
-    },
-    {
-      "title": ".NET Micro Framework",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000098-303e943099"
     },
@@ -19870,11 +19891,6 @@
       "title": "Application programming interface",
       "role": "source-curator",
       "discoveredFrom": "research-000195-3733335e81"
-    },
-    {
-      "title": ".NET Micro Framework",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000196-1a87923a11"
     },
     {
       "title": "2 Stupid Dogs",
@@ -24425,6 +24441,41 @@
       "title": "Asunder (software)",
       "role": "application-tracer",
       "discoveredFrom": "research-000346-bce5982fdb"
+    },
+    {
+      "title": ".NET Remoting",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000347-e869e898b0"
+    },
+    {
+      "title": "ADO.NET",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000347-e869e898b0"
+    },
+    {
+      "title": "ASP.NET",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000347-e869e898b0"
+    },
+    {
+      "title": "ASP.NET AJAX",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000347-e869e898b0"
+    },
+    {
+      "title": "ASP.NET Core",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000347-e869e898b0"
+    },
+    {
+      "title": "ASP.NET Dynamic Data",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000347-e869e898b0"
+    },
+    {
+      "title": "ASP.NET MVC",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000347-e869e898b0"
     }
   ],
   "reviewJobs": [
