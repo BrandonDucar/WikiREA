@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T00:39:36.902Z",
-  "sequence": 335,
+  "updatedAt": "2026-11-30T01:17:59.549Z",
+  "sequence": 336,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -15339,6 +15339,20 @@
       "packet": "research/packets/research-000335-0d68e0f427.json",
       "packetDigest": "8ac13382c0c5f208cca49e876d7b7b61e0ac7ba11ac18860efd81c204aa4f39f",
       "finishedAt": "2026-11-30T00:39:36.902Z"
+    },
+    {
+      "id": "research-000336-0b79aaa56c",
+      "role": "application-tracer",
+      "topic": "Academic Free License",
+      "day": "2026-11-30",
+      "runId": "46334033153",
+      "status": "RESERVED",
+      "reservedAt": "2026-11-30T01:17:59.549Z",
+      "expiresAt": "2026-11-30T01:32:59.549Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
