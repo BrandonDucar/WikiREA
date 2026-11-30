@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T20:15:51.305Z",
+  "updatedAt": "2026-11-30T20:15:58.611Z",
   "sequence": 352,
   "jobs": [
     {
@@ -16098,13 +16098,44 @@
       "topic": "Analog synthesizer",
       "day": "2026-11-30",
       "runId": "46504189847",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-11-30T20:15:51.305Z",
       "expiresAt": "2026-11-30T20:30:51.305Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Analog synthesizer",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1372118664",
+        "revision": "1372118664",
+        "observedAt": "2026-11-30T20:15:53.327Z",
+        "sourceTimestamp": "2026-08-30T12:05:10Z",
+        "sha256": "6f1c41fc09b9e8edb67d0fcf5699666db44f6df0da96402e384206c4b8cb42e0",
+        "excerptSha256": "e56deff93bb272025807397216a7c47f4781b7dd3bf16bd2a7e3a6ef74641b14",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 15865,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-09033c0b-4b93-43c9-acd6-233ee9be03e2",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3773,
+        "outputTokens": 381
+      },
+      "packet": "research/packets/research-000352-3643aac572.json",
+      "packetDigest": "959e7a8d301cadba7a71415633c8d2cc0bafb95ec584c3f2e845b528c6c4bb12",
+      "finishedAt": "2026-11-30T20:15:58.611Z"
     }
   ],
   "discovered": [
@@ -16157,11 +16188,6 @@
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
-    {
-      "title": "Analog synthesizer",
-      "role": "music-events",
-      "discoveredFrom": "research-000036-e4eff9f5fb"
     },
     {
       "title": "Anime Limited",
@@ -24777,6 +24803,46 @@
       "title": "Defense industry",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000351-f26ee4be9d"
+    },
+    {
+      "title": "ANS synthesizer",
+      "role": "music-events",
+      "discoveredFrom": "research-000352-3643aac572"
+    },
+    {
+      "title": "ARP 2500",
+      "role": "music-events",
+      "discoveredFrom": "research-000352-3643aac572"
+    },
+    {
+      "title": "ARP Instruments, Inc.",
+      "role": "music-events",
+      "discoveredFrom": "research-000352-3643aac572"
+    },
+    {
+      "title": "Alesis Andromeda",
+      "role": "music-events",
+      "discoveredFrom": "research-000352-3643aac572"
+    },
+    {
+      "title": "Analog modeling synthesizers",
+      "role": "music-events",
+      "discoveredFrom": "research-000352-3643aac572"
+    },
+    {
+      "title": "Analog signal",
+      "role": "music-events",
+      "discoveredFrom": "research-000352-3643aac572"
+    },
+    {
+      "title": "Analogue electronics",
+      "role": "music-events",
+      "discoveredFrom": "research-000352-3643aac572"
+    },
+    {
+      "title": "Audio engineering",
+      "role": "music-events",
+      "discoveredFrom": "research-000352-3643aac572"
     }
   ],
   "reviewJobs": [
