@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000201-23fcde4895-review-8a640bd3d9",
+  "parentJobId": "research-000201-23fcde4895",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "5a7aae229a11a9b6c079eaf0d32b709e70207ecd370913fa575593d2a09af813",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Average directional movement index",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382225286",
+    "revision": "1382225286",
+    "observedAt": "2026-11-23T07:19:12.459Z",
+    "sourceTimestamp": "2026-10-27T11:56:54Z",
+    "sha256": "a0e660b024de0051f3acc27df9506fe833c22042b55e16a2f51160d220d8ca3a",
+    "excerptSha256": "a0e660b024de0051f3acc27df9506fe833c22042b55e16a2f51160d220d8ca3a",
+    "inspectedCharacters": 6256,
+    "totalCharacters": 6256,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source: ADX developed 1978 by Wilder, measures trend strength 0-100, lagging indicator, thresholds 20/40",
+      "Mechanism 1 correctly describes directional movement calculation, Wilder smoothing, 14-period default, normalization by ATR",
+      "Mechanism 2 correctly describes DX formula (|DI+-DI-|/(DI++DI-)*100) and recursive ADX smoothing",
+      "Unknowns list genuine gaps not fully specified in source (initialization detail, zero denominator behavior, regime variations, alternative MA performance)",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-030b9c87-97e6-47ad-9514-9e0392cbb1b1",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2444,
+    "outputTokens": 149
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
