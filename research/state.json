@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T06:34:49.804Z",
+  "updatedAt": "2026-12-01T06:34:54.310Z",
   "sequence": 360,
   "jobs": [
     {
@@ -16474,13 +16474,44 @@
       "topic": "AC power",
       "day": "2026-12-01",
       "runId": "46591526976",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T06:34:49.804Z",
       "expiresAt": "2026-12-01T06:49:49.804Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AC power",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379522992",
+        "revision": "1379522992",
+        "observedAt": "2026-12-01T06:34:51.700Z",
+        "sourceTimestamp": "2026-10-10T13:36:07Z",
+        "sha256": "69d7d5ce072044620a1b4906e3dd0c26282361b9a17906afabb62f9fcdfc0351",
+        "excerptSha256": "0510c19dd3e7d210fac0544e0f9ec28d777dbbce286f26d0222b419c0b8e5333",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 27885,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-f702bc09-7433-4f53-b79e-6f28efb99451",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4099,
+        "outputTokens": 412
+      },
+      "packet": "research/packets/research-000360-f46ef8a341.json",
+      "packetDigest": "f03f91d1f4c6c27c1444cc9fffaf381c4014bc0bbb5f5d26d0dbcc447f7eac17",
+      "finishedAt": "2026-12-01T06:34:54.310Z"
     }
   ],
   "discovered": [
@@ -16498,11 +16529,6 @@
       "title": "Adèr, H. J.",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000034-548d2aa514"
-    },
-    {
-      "title": "AC power",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000035-f2e7ee10e7"
     },
     {
       "title": "AC power plugs and sockets",
@@ -25343,6 +25369,46 @@
       "title": "APL (programming language)",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000359-effdf636b8"
+    },
+    {
+      "title": "AC waveform",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000360-f46ef8a341"
+    },
+    {
+      "title": "Ancillary services",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000360-f46ef8a341"
+    },
+    {
+      "title": "Arc-fault circuit interrupter",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000360-f46ef8a341"
+    },
+    {
+      "title": "Automatic generation control",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000360-f46ef8a341"
+    },
+    {
+      "title": "Availability factor",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000360-f46ef8a341"
+    },
+    {
+      "title": "Backfeeding",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000360-f46ef8a341"
+    },
+    {
+      "title": "Balancing authority",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000360-f46ef8a341"
+    },
+    {
+      "title": "Base load",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000360-f46ef8a341"
     }
   ],
   "reviewJobs": [

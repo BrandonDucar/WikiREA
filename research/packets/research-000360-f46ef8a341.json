@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000360-f46ef8a341",
+  "topic": "AC power",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "AC power describes energy flow in circuits where voltage and current alternate sinusoidally. In steady-state systems with linear loads, both waveforms share the same frequency. The instantaneous power product reveals two components: active power, which performs net work over a cycle, and reactive power, which oscillates between source and load without net transfer. Apparent power combines both, governing the total current drawn from the source. Power factor, the ratio of active to apparent power, determines transmission efficiency. Reactive components like capacitors and inductors can cancel each other to manage power factor, though they introduce line losses.",
+    "mechanisms": [
+      {
+        "title": "Instantaneous power decomposition",
+        "explanation": "The product of sinusoidal voltage and current yields a time-varying power. When voltage and current are in phase (purely resistive load), power remains positive, transferring active energy. When they are 90 degrees out of phase (purely reactive load), power alternates sign each quarter-cycle, causing energy to oscillate between source and load as reactive power with no net transfer.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Apparent power and power factor",
+        "explanation": "Apparent power, the product of RMS voltage and current, represents the total current demand from the source. It includes both active and reactive components. Power factor, the cosine of the phase angle between voltage and current, quantifies the fraction of apparent power that performs useful work. A low power factor means higher circulating currents for the same active power, increasing losses in distribution infrastructure.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact phase relationship in nonlinear or time-varying loads",
+      "Detailed mechanisms of reactive power compensation in complex grid topologies",
+      "Physical causes of phase shift beyond ideal inductor/capacitor behavior",
+      "Threshold at which reactive power causes voltage collapse on specific grids"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AC power",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379522992",
+    "revision": "1379522992",
+    "observedAt": "2026-12-01T06:34:51.700Z",
+    "sourceTimestamp": "2026-10-10T13:36:07Z",
+    "sha256": "69d7d5ce072044620a1b4906e3dd0c26282361b9a17906afabb62f9fcdfc0351",
+    "excerptSha256": "0510c19dd3e7d210fac0544e0f9ec28d777dbbce286f26d0222b419c0b8e5333",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 27885,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-f702bc09-7433-4f53-b79e-6f28efb99451",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4099,
+    "outputTokens": 412
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "c2e9baa828d8ab12694e833b921c8967fd9cf383226131e1a5ec9d946bcafd15",
+  "artifactDigest": "f03f91d1f4c6c27c1444cc9fffaf381c4014bc0bbb5f5d26d0dbcc447f7eac17"
+}
