@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T03:39:02.966Z",
-  "sequence": 358,
+  "updatedAt": "2026-12-01T04:23:54.078Z",
+  "sequence": 359,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16418,6 +16418,20 @@
       "packet": "research/packets/research-000358-286daa136c.json",
       "packetDigest": "bf467e0f4749a0fd464c8827e0466bd7c19dc3d775bc5dfd9ed30b88cb364162",
       "finishedAt": "2026-12-01T03:25:53.571Z"
+    },
+    {
+      "id": "research-000359-effdf636b8",
+      "role": "simulation-researcher",
+      "topic": "Accuracy and precision",
+      "day": "2026-12-01",
+      "runId": "46575423515",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T04:23:54.078Z",
+      "expiresAt": "2026-12-01T04:38:54.078Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
