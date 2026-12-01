@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000370-7d531abd62",
+  "topic": "AC power plugs and sockets",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "AC power plugs and sockets connect devices to mains electricity via male plugs with protruding pins that mate with female socket receptacles. Plugs and sockets vary globally in voltage, current rating, shape, size, and connector type. Safety features include insulation on pins, recessed sockets, automatic shutters, and built-in fuses. A third earth ground pin protects against insulation failure, connecting before live pins in many designs. Polarized plugs preserve neutral/live distinctions. Multi-standard sockets allow multiple plug types but may violate safety standards. Adaptors and power strips extend socket reach and add surge or overcurrent protection.",
+    "mechanisms": [
+      {
+        "title": "Physical pin mating",
+        "explanation": "Plugs are male connectors with protruding pins that insert into female socket receptacles. The pins carry live/neutral current and, in earthed systems, a ground pin. Socket receptacles are fixed in walls and connect to AC circuits. Polarized designs, such as NEMA 1, use a slightly wider neutral blade to ensure unidirectional insertion, preserving the live/neutral distinction in connected equipment.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Safety isolation and shutters",
+        "explanation": "Sockets are often recessed, and plugs fit closely within the recess to reduce contact with live parts. Contact pins may be partially sheathed in insulation to limit exposure of energized metal during insertion/removal. Many sockets have automatic shutters that block foreign objects from entering energized contacts, and some include integrated covers or switches when not in use.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact mechanical design of multi-standard sockets that simultaneously accept incompatible plug types without safety compromise",
+      "Long-term reliability of automatic shutters under repeated use and foreign object insertion",
+      "Whether polarization benefits apply in wiring systems where both conductors have significant potential relative to earth",
+      "Manufacturer-specific voltage and current rating assignment methods for plugs and power cords"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AC power plugs and sockets",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388377120",
+    "revision": "1388377120",
+    "observedAt": "2026-12-01T18:24:34.873Z",
+    "sourceTimestamp": "2026-11-27T22:52:46Z",
+    "sha256": "f93f7a007fd0a3935074ca25d61739511497f210c0a5ccb50106039d704636ee",
+    "excerptSha256": "d119d9b196fd46cb9473e788798d4c5d38e83db46b349f2a83ebbe831e234d2a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 120033,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e84ad2df-40b6-4dd7-83e8-54be18a5700c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3806,
+    "outputTokens": 431
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b41f7c6edbe95536a3c4855c3bb2a3250c02ae35cd9b137166a668b86a690d94",
+  "artifactDigest": "ffe88e4dd6e304d158ddc051088baa8157c11075cb2c61b81205c78c71bee906"
+}
