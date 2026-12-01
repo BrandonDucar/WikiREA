@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000365-8c7f342f35",
+  "topic": "Active Asteroids (citizen science project)",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Active Asteroids is an NSF-funded NASA partner citizen science project hosted on Zooniverse that uses Dark Energy Camera images to discover active asteroids via volunteer classification. Volunteers identify tails around minor planets; a Convolutional Neural Network (TailNet) filters images and flags candidates since February 2024. Since launch in 2021, over 8,300 volunteers completed 6.7 million classifications of 430,000 images, increasing the known active asteroid count from ~60 to include 16 new discoveries spanning quasi-Hilda objects, main-belt comets, and Jupiter-family comets. The project's success led to the related initiative Rubin Comet Catchers.",
+    "mechanisms": [
+      {
+        "title": "Human classification pipeline",
+        "explanation": "Volunteers classify DECam images for asteroid activity tails. A CNN (TailNet) began filtering images and identifying high-likelihood candidates in February 2024, using volunteer labels for continuous improvement.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Orbital and physical follow-up",
+        "explanation": "Discovered objects are analyzed for orbit, activity type (sublimation-driven), and physical parameters. Studies use follow-up facilities (e.g., ZTF) to confirm activity onset distances and model volatile burial depth.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal workflow of TailNet model updates beyond volunteer-labeled training data",
+      "Whether all discovered activity is strictly due to sublimation or includes other mechanisms",
+      "Details of how CNN excludes images with no detection or poor asteroid detection",
+      "Complete list of physical processes governing activity onset at specific heliocentric distances"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Active Asteroids (citizen science project)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384682013",
+    "revision": "1384682013",
+    "observedAt": "2026-12-01T12:29:20.188Z",
+    "sourceTimestamp": "2026-11-09T15:19:12Z",
+    "sha256": "30593e65d27ffccc1ef13d66ce984eb6254507575ab291fd1661a5944f9044f8",
+    "excerptSha256": "0b0d21d5d032bc3f53c5480d46d88f1ed1d8d2d09b264db672381f0f2f5589cc",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 31949,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e06e8455-d8ca-44bd-8078-7cb20be30ca0",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5774,
+    "outputTokens": 389
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "363459d4355b27614daca2ad54c884e42588ba632d2ecbb3f67b69de7ec25a91",
+  "artifactDigest": "2e6c799c4d5c39f2cd687b808492768a641a5afeeb8c195a5d26464b0c3037cd"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T12:29:14.504Z",
+  "updatedAt": "2026-12-01T12:29:23.965Z",
   "sequence": 365,
   "jobs": [
     {
@@ -16707,13 +16707,44 @@
       "topic": "Active Asteroids (citizen science project)",
       "day": "2026-12-01",
       "runId": "46646580439",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T12:29:14.504Z",
       "expiresAt": "2026-12-01T12:44:14.504Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Active Asteroids (citizen science project)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384682013",
+        "revision": "1384682013",
+        "observedAt": "2026-12-01T12:29:20.188Z",
+        "sourceTimestamp": "2026-11-09T15:19:12Z",
+        "sha256": "30593e65d27ffccc1ef13d66ce984eb6254507575ab291fd1661a5944f9044f8",
+        "excerptSha256": "0b0d21d5d032bc3f53c5480d46d88f1ed1d8d2d09b264db672381f0f2f5589cc",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 31949,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-e06e8455-d8ca-44bd-8078-7cb20be30ca0",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5774,
+        "outputTokens": 389
+      },
+      "packet": "research/packets/research-000365-8c7f342f35.json",
+      "packetDigest": "2e6c799c4d5c39f2cd687b808492768a641a5afeeb8c195a5d26464b0c3037cd",
+      "finishedAt": "2026-12-01T12:29:23.965Z"
     }
   ],
   "discovered": [
@@ -17481,11 +17512,6 @@
       "title": "BSD licenses",
       "role": "music-events",
       "discoveredFrom": "research-000072-2f715e698c"
-    },
-    {
-      "title": "Active Asteroids (citizen science project)",
-      "role": "source-curator",
-      "discoveredFrom": "research-000075-35dfb2a4a7"
     },
     {
       "title": "ActivityPub",
@@ -25676,6 +25702,46 @@
       "title": "Confused deputy problem",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000363-1419652ae0"
+    },
+    {
+      "title": "(323137) 2003 BM80",
+      "role": "source-curator",
+      "discoveredFrom": "research-000365-8c7f342f35"
+    },
+    {
+      "title": "(410590) 2008 GB140",
+      "role": "source-curator",
+      "discoveredFrom": "research-000365-8c7f342f35"
+    },
+    {
+      "title": "(523822) 2012 DG61",
+      "role": "source-curator",
+      "discoveredFrom": "research-000365-8c7f342f35"
+    },
+    {
+      "title": "(551023) 2012 UQ192",
+      "role": "source-curator",
+      "discoveredFrom": "research-000365-8c7f342f35"
+    },
+    {
+      "title": "(588045) 2007 FZ18",
+      "role": "source-curator",
+      "discoveredFrom": "research-000365-8c7f342f35"
+    },
+    {
+      "title": "(62412) 2000 SY178",
+      "role": "source-curator",
+      "discoveredFrom": "research-000365-8c7f342f35"
+    },
+    {
+      "title": "2004 CV50",
+      "role": "source-curator",
+      "discoveredFrom": "research-000365-8c7f342f35"
+    },
+    {
+      "title": "2008 QZ44",
+      "role": "source-curator",
+      "discoveredFrom": "research-000365-8c7f342f35"
     }
   ],
   "reviewJobs": [
