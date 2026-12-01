@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T13:33:04.670Z",
-  "sequence": 366,
+  "updatedAt": "2026-12-01T14:20:07.392Z",
+  "sequence": 367,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16794,6 +16794,20 @@
       "packet": "research/packets/research-000366-c95c92f7c6.json",
       "packetDigest": "3a0e7ba039ed5abd6b25efb49cfc7164e46074d47fcd2786bd9a8c1055182553",
       "finishedAt": "2026-12-01T13:22:56.106Z"
+    },
+    {
+      "id": "research-000367-666c8e0d9b",
+      "role": "runtime-researcher",
+      "topic": "1-bit computing",
+      "day": "2026-12-01",
+      "runId": "46666152351",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T14:20:07.392Z",
+      "expiresAt": "2026-12-01T14:35:07.392Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
