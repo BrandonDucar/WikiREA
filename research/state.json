@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T01:38:55.317Z",
-  "sequence": 356,
+  "updatedAt": "2026-12-01T02:28:27.626Z",
+  "sequence": 357,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16324,6 +16324,20 @@
       "packet": "research/packets/research-000356-53b70cacda.json",
       "packetDigest": "77b4976c8a9eaca07960ef26c20f5921bb283d9cddb7850c7295f8b14b0a502c",
       "finishedAt": "2026-12-01T01:29:30.207Z"
+    },
+    {
+      "id": "research-000357-b8af5328e0",
+      "role": "runtime-researcher",
+      "topic": ".NET Reflector",
+      "day": "2026-12-01",
+      "runId": "46561303309",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T02:28:27.626Z",
+      "expiresAt": "2026-12-01T02:43:27.626Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
