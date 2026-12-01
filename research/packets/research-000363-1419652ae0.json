@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000363-1419652ae0",
+  "topic": "Access-control list",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An access-control list (ACL) is a list of permissions attached to a system resource, specifying which users or processes are granted access and what operations are allowed. ACLs are implemented across operating systems as tables of access-control entries (ACEs), where each entry maps a subject to specific operations like read, write, or execute. They appear in filesystem contexts (e.g., Windows NT, Linux, macOS), directory services (e.g., Active Directory extending LDAP), networking hardware (routers/switches using port or IP rules), and SQL/relational databases. Modern ACLs can express role-based access control patterns and may be encoded as schema-indexed indexes for efficiency in stateless systems.",
+    "mechanisms": [
+      {
+        "title": "Subject-to-operation mapping",
+        "explanation": "Each ACL entry maps a specific user or process (subject) to a set of allowed operations (e.g., read, write, execute) on a resource. The system checks these entries during access attempts to permit or deny the requested action.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Storage in extended attributes or tables",
+        "explanation": "ACLs are typically stored as data structures—tables in operating systems or extended attributes on files—containing identifiers that link resources to their permission entries. Implementations vary across Windows NT, POSIX, NFSv4, and Active Directory, but the core mechanism remains a lookup of subject-operation pairs.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact algorithmic details of how operating systems prioritize overlapping ACE entries",
+      "Whether all implementations support ACE-based ACL modification permissions",
+      "The full scope of NFSv4 ACL support across all Unix-like systems",
+      "How schema-indexed ACL models map to real-world access-checking logic"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Access-control list",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382984560",
+    "revision": "1382984560",
+    "observedAt": "2026-12-01T09:23:57.318Z",
+    "sourceTimestamp": "2026-10-31T10:22:52Z",
+    "sha256": "7092f43a067220e26684fe8b5eec6a79c551c5201f3ce29a37400965108f0fd5",
+    "excerptSha256": "9676171ef7b098ff9374e321cd0526ed08c5514af717dc2fb90243cc02aee130",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 16149,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3278d8b8-3d2a-49b5-bec9-1665f7bfb7bb",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4326,
+    "outputTokens": 399
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "45e9c1be3831cdf717284fcaf5e17518fe9519e98f4f9e4a44f5531dab9dd915",
+  "artifactDigest": "8bd1e6b79dad80a70a2fd25a6d3c5edb5626fe75848cdb28ad38c646799fd63e"
+}

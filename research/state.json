@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T09:23:54.964Z",
+  "updatedAt": "2026-12-01T09:24:00.756Z",
   "sequence": 363,
   "jobs": [
     {
@@ -16613,13 +16613,44 @@
       "topic": "Access-control list",
       "day": "2026-12-01",
       "runId": "46616018952",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T09:23:54.964Z",
       "expiresAt": "2026-12-01T09:38:54.964Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Access-control list",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1382984560",
+        "revision": "1382984560",
+        "observedAt": "2026-12-01T09:23:57.318Z",
+        "sourceTimestamp": "2026-10-31T10:22:52Z",
+        "sha256": "7092f43a067220e26684fe8b5eec6a79c551c5201f3ce29a37400965108f0fd5",
+        "excerptSha256": "9676171ef7b098ff9374e321cd0526ed08c5514af717dc2fb90243cc02aee130",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 16149,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-3278d8b8-3d2a-49b5-bec9-1665f7bfb7bb",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4326,
+        "outputTokens": 399
+      },
+      "packet": "research/packets/research-000363-1419652ae0.json",
+      "packetDigest": "8bd1e6b79dad80a70a2fd25a6d3c5edb5626fe75848cdb28ad38c646799fd63e",
+      "finishedAt": "2026-12-01T09:24:00.756Z"
     }
   ],
   "discovered": [
@@ -17709,11 +17740,6 @@
       "discoveredFrom": "research-000092-ae38ab61a5"
     },
     {
-      "title": "Access-control list",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000093-3fcc2d58de"
-    },
-    {
       "title": "Access control",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000093-3fcc2d58de"
@@ -18015,11 +18041,6 @@
     },
     {
       "title": "AXFS",
-      "role": "source-curator",
-      "discoveredFrom": "research-000105-df33de0d43"
-    },
-    {
-      "title": "Access-control list",
       "role": "source-curator",
       "discoveredFrom": "research-000105-df33de0d43"
     },
@@ -25562,6 +25583,41 @@
       "title": "AMD Dragon",
       "role": "music-events",
       "discoveredFrom": "research-000362-aa72a82682"
+    },
+    {
+      "title": "Access token manager",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000363-1419652ae0"
+    },
+    {
+      "title": "Active Directory",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000363-1419652ae0"
+    },
+    {
+      "title": "Attack surface",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000363-1419652ae0"
+    },
+    {
+      "title": "C-list (computer security)",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000363-1419652ae0"
+    },
+    {
+      "title": "Cacls",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000363-1419652ae0"
+    },
+    {
+      "title": "Computer security",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000363-1419652ae0"
+    },
+    {
+      "title": "Confused deputy problem",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000363-1419652ae0"
     }
   ],
   "reviewJobs": [
