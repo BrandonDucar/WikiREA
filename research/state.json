@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T10:21:24.234Z",
+  "updatedAt": "2026-12-01T10:21:29.382Z",
   "sequence": 364,
   "jobs": [
     {
@@ -16662,13 +16662,44 @@
       "topic": "Closed-loop controller",
       "day": "2026-12-01",
       "runId": "46625717165",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T10:21:24.234Z",
       "expiresAt": "2026-12-01T10:36:24.234Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Closed-loop controller",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1367494501",
+        "revision": "1367494501",
+        "observedAt": "2026-12-01T10:21:26.464Z",
+        "sourceTimestamp": "2026-08-03T11:52:03Z",
+        "sha256": "d57569cdbf262666719ad679e4cd7fdb12a598e2c20c61c386d16278b755316a",
+        "excerptSha256": "d57569cdbf262666719ad679e4cd7fdb12a598e2c20c61c386d16278b755316a",
+        "inspectedCharacters": 10681,
+        "totalCharacters": 10681,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-4e201b63-a628-4223-aa8c-b97d8418efb9",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3237,
+        "outputTokens": 377
+      },
+      "packet": "research/packets/research-000364-549f300aff.json",
+      "packetDigest": "366c8af1b0956f9da8394396975b154ce6e70fae5d0acc158dcd8863190e1a0f",
+      "finishedAt": "2026-12-01T10:21:29.382Z"
     }
   ],
   "discovered": [
@@ -17781,11 +17812,6 @@
       "title": "BiiN",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000093-3fcc2d58de"
-    },
-    {
-      "title": "Closed-loop controller",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000094-4e2bfd8f89"
     },
     {
       "title": "Control system",

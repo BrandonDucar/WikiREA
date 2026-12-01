@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000364-549f300aff",
+  "topic": "Closed-loop controller",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A closed-loop controller, also called a feedback controller, continuously measures a system's output and compares it to a desired setpoint. The resulting error drives a control algorithm that adjusts the system input, closing the information loop. This architecture enables disturbance rejection, stabilization of unstable processes, and improved reference tracking despite model uncertainties or parameter variations. A common implementation is the PID controller, which combines proportional, integral, and derivative actions to correct error. While the proportional term alone can often ensure stability, the integral term eliminates steady-state offset from disturbances, and the derivative term adds damping to shape the response. In practice, pure differentiation is avoided due to noise amplification, so compensating filters are typically employed.",
+    "mechanisms": [
+      {
+        "title": "Feedback error correction",
+        "explanation": "The controller computes the difference between the reference setpoint and the measured output. This error signal is processed through proportional, integral, and derivative terms to generate a control signal that adjusts the system input, driving the output toward the setpoint.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "PID tuning for desired dynamics",
+        "explanation": "The proportional, integral, and derivative gains are adjusted—often iteratively via tuning—to achieve target closed-loop behavior. The proportional term provides immediate corrective action, the integral term rejects step disturbances, and the derivative term adds damping. Practical implementations replace ideal differentiation with filtered approximations to limit noise sensitivity.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact physical implementation of sensor-to-controller signal conversion",
+      "Specific tuning methodology for arbitrary plant dynamics",
+      "Long-term stability boundaries under large parameter drift",
+      "Detailed behavior of MIMO systems beyond SISO assumptions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Closed-loop controller",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1367494501",
+    "revision": "1367494501",
+    "observedAt": "2026-12-01T10:21:26.464Z",
+    "sourceTimestamp": "2026-08-03T11:52:03Z",
+    "sha256": "d57569cdbf262666719ad679e4cd7fdb12a598e2c20c61c386d16278b755316a",
+    "excerptSha256": "d57569cdbf262666719ad679e4cd7fdb12a598e2c20c61c386d16278b755316a",
+    "inspectedCharacters": 10681,
+    "totalCharacters": 10681,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-4e201b63-a628-4223-aa8c-b97d8418efb9",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3237,
+    "outputTokens": 377
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "2737b08bc50752101472cff2e2e28a809c71cff40ae75561017d8c4eb6de58dc",
+  "artifactDigest": "366c8af1b0956f9da8394396975b154ce6e70fae5d0acc158dcd8863190e1a0f"
+}
