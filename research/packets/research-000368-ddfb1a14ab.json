@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000368-ddfb1a14ab",
+  "topic": "Arc Games",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Arc Games Inc. is an American video game publisher founded in 2008 as the North American arm of Perfect World. It publishes titles developed by its subsidiaries Cryptic Studios and Runic Games, as well as third-party games. The company has undergone several rebrandings: from Perfect World Entertainment to Gearbox Publishing San Francisco in 2022, and to Arc Games in April 2024. In November 2025, Embracer divested Arc Games and Cryptic Studios via a management buyout forming Project Golden Arc. In December 2025, XD Entertainment acquired the Torchlight IP assets.",
+    "mechanisms": [
+      {
+        "title": "Publisher-subsidiary game release pipeline",
+        "explanation": "Arc Games publishes titles developed by its owned studios Cryptic Studios and Runic Games, as well as third-party games. The subsidiary studios develop games that Arc Games then publishes across multiple platforms.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Corporate rebranding and divestment sequence",
+        "explanation": "The company rebranded from Perfect World Entertainment to Gearbox Publishing San Francisco after the 2021 Embracer Group acquisition, then to Arc Games in April 2024. In November 2025, Embracer divested Arc Games and Cryptic Studios through a management buyout creating Project Golden Arc. In December 2025, XD Entertainment acquired the Torchlight IP assets.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact financial terms of the Embracer Group acquisition and subsequent divestments",
+      "Details of internal publishing workflows and quality control processes",
+      "Specific criteria for third-party game selection and publishing decisions",
+      "Current operational structure following the Project Golden Arc management buyout"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Arc Games",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384256791",
+    "revision": "1384256791",
+    "observedAt": "2026-12-01T15:19:41.942Z",
+    "sourceTimestamp": "2026-11-07T10:23:27Z",
+    "sha256": "360e8f80a1a52716d48c3cb738d09ddd5566d4093d41f7a50fa31394416a16ed",
+    "excerptSha256": "360e8f80a1a52716d48c3cb738d09ddd5566d4093d41f7a50fa31394416a16ed",
+    "inspectedCharacters": 9575,
+    "totalCharacters": 9575,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e090459d-f9e6-4a43-bf5f-d068998441e4",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3416,
+    "outputTokens": 409
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "495242422e5152f3cfe8541253a9875ce8385db931bd8465ce4ac57f5377af75",
+  "artifactDigest": "e8a69eb9eef96aea9672443b517daaebb4fd4781e1e938a8827af85cbcd75ef2"
+}

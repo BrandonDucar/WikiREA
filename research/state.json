@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T15:19:39.941Z",
+  "updatedAt": "2026-12-01T15:19:46.573Z",
   "sequence": 368,
   "jobs": [
     {
@@ -16846,13 +16846,44 @@
       "topic": "Arc Games",
       "day": "2026-12-01",
       "runId": "46677708264",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T15:19:39.941Z",
       "expiresAt": "2026-12-01T15:34:39.941Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Arc Games",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384256791",
+        "revision": "1384256791",
+        "observedAt": "2026-12-01T15:19:41.942Z",
+        "sourceTimestamp": "2026-11-07T10:23:27Z",
+        "sha256": "360e8f80a1a52716d48c3cb738d09ddd5566d4093d41f7a50fa31394416a16ed",
+        "excerptSha256": "360e8f80a1a52716d48c3cb738d09ddd5566d4093d41f7a50fa31394416a16ed",
+        "inspectedCharacters": 9575,
+        "totalCharacters": 9575,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-e090459d-f9e6-4a43-bf5f-d068998441e4",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3416,
+        "outputTokens": 409
+      },
+      "packet": "research/packets/research-000368-ddfb1a14ab.json",
+      "packetDigest": "e8a69eb9eef96aea9672443b517daaebb4fd4781e1e938a8827af85cbcd75ef2",
+      "finishedAt": "2026-12-01T15:19:46.573Z"
     }
   ],
   "discovered": [
@@ -16895,11 +16926,6 @@
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
-    {
-      "title": "Arc Games",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000037-dee088a1a1"
     },
     {
       "title": "Arktika.1",
@@ -25875,6 +25901,26 @@
       "title": "36-bit computing",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000367-666c8e0d9b"
+    },
+    {
+      "title": "Atari, Inc. (1993–present)",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000368-ddfb1a14ab"
+    },
+    {
+      "title": "Battle of the Immortals",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000368-ddfb1a14ab"
+    },
+    {
+      "title": "Black Forest Games",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000368-ddfb1a14ab"
+    },
+    {
+      "title": "Blacklight: Retribution",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000368-ddfb1a14ab"
     }
   ],
   "reviewJobs": [
