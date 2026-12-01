@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T12:29:23.965Z",
-  "sequence": 365,
+  "updatedAt": "2026-12-01T13:22:49.490Z",
+  "sequence": 366,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16745,6 +16745,20 @@
       "packet": "research/packets/research-000365-8c7f342f35.json",
       "packetDigest": "2e6c799c4d5c39f2cd687b808492768a641a5afeeb8c195a5d26464b0c3037cd",
       "finishedAt": "2026-12-01T12:29:23.965Z"
+    },
+    {
+      "id": "research-000366-c95c92f7c6",
+      "role": "application-tracer",
+      "topic": "Age of Empires II: The Age of Kings",
+      "day": "2026-12-01",
+      "runId": "46655675991",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T13:22:49.490Z",
+      "expiresAt": "2026-12-01T13:37:49.490Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
