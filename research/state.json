@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T08:27:19.677Z",
+  "updatedAt": "2026-12-01T08:27:25.476Z",
   "sequence": 362,
   "jobs": [
     {
@@ -16568,13 +16568,44 @@
       "topic": "AMD Software",
       "day": "2026-12-01",
       "runId": "46607060030",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T08:27:19.677Z",
       "expiresAt": "2026-12-01T08:42:19.677Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AMD Software",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388555229",
+        "revision": "1388555229",
+        "observedAt": "2026-12-01T08:27:22.484Z",
+        "sourceTimestamp": "2026-11-28T19:35:34Z",
+        "sha256": "f64368fa77b0c18cee538b94aeb5095289c047b84db6f30a4f6d78559f0c75ec",
+        "excerptSha256": "0095cec7646523daa4fab9c1d462b403f37d4ee4c96618ad118367a85df5cb41",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 35829,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-af8cda2c-2b61-423b-ac38-67bc0cac7e0d",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4497,
+        "outputTokens": 412
+      },
+      "packet": "research/packets/research-000362-aa72a82682.json",
+      "packetDigest": "f5ca38035f581eb3209fc577e56dcfea3227874230e51c217df4867c2a9307b4",
+      "finishedAt": "2026-12-01T08:27:25.476Z"
     }
   ],
   "discovered": [
@@ -16802,11 +16833,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "AMD Software",
-      "role": "music-events",
-      "discoveredFrom": "research-000044-b7ded53b4d"
     },
     {
       "title": "Alan Cox (computer programmer)",
@@ -25482,6 +25508,46 @@
       "title": "Answer set program",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000361-e46afc1148"
+    },
+    {
+      "title": "3DNow!",
+      "role": "music-events",
+      "discoveredFrom": "research-000362-aa72a82682"
+    },
+    {
+      "title": "AES instruction set",
+      "role": "music-events",
+      "discoveredFrom": "research-000362-aa72a82682"
+    },
+    {
+      "title": "AGESA",
+      "role": "music-events",
+      "discoveredFrom": "research-000362-aa72a82682"
+    },
+    {
+      "title": "AMDGPU",
+      "role": "music-events",
+      "discoveredFrom": "research-000362-aa72a82682"
+    },
+    {
+      "title": "AMD APP SDK",
+      "role": "music-events",
+      "discoveredFrom": "research-000362-aa72a82682"
+    },
+    {
+      "title": "AMD Catalyst",
+      "role": "music-events",
+      "discoveredFrom": "research-000362-aa72a82682"
+    },
+    {
+      "title": "AMD CrossFire",
+      "role": "music-events",
+      "discoveredFrom": "research-000362-aa72a82682"
+    },
+    {
+      "title": "AMD Dragon",
+      "role": "music-events",
+      "discoveredFrom": "research-000362-aa72a82682"
     }
   ],
   "reviewJobs": [

@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000362-aa72a82682",
+  "topic": "AMD Software",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "AMD Software is a device driver and utility suite for AMD Radeon GPUs and APUs. It manages graphics rendering, performance features, and system integration. The interface is Qt-based and runs on 64-bit Windows and Linux. The software bundle includes game profile management, overclocking, performance monitoring, recording, streaming, and video capture tools. It also provides update notifications and an upgrade advisor. Historically, it evolved from AMD Catalyst and ATI Catalyst, dropping 32-bit support in 2018.",
+    "mechanisms": [
+      {
+        "title": "Feature enablement and configuration",
+        "explanation": "Users configure performance features such as Radeon Anti-Lag, Super Resolution, Boost, and AFMF2 through the AMD Software GUI. In supported games, HYPR-RX automatically applies these features according to user settings; otherwise, in-game configuration is required. HYPR-RX requires an RDNA3 or RDNA4 GPU.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Driver-level frame generation and upscaling",
+        "explanation": "AMD Fluid Motion Frames 2 (AFMF2) generates additional frames using AI at the driver level, working with all games without per-game customization. Radeon Super Resolution provides image upscaling compatible with thousands of games, though AMD recommends FSR when available. Radeon Boost uses upscaling selectively during rapid mouse movement to improve performance in action-heavy scenes.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal architecture of the Qt-based GUI and its interaction with the driver core",
+      "Per-game optimization logic for game profile management",
+      "Details of the large language model AI integration introduced in 2026",
+      "Mechanisms for remote streaming via AMD Link after its removal from releases since January 2024"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AMD Software",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388555229",
+    "revision": "1388555229",
+    "observedAt": "2026-12-01T08:27:22.484Z",
+    "sourceTimestamp": "2026-11-28T19:35:34Z",
+    "sha256": "f64368fa77b0c18cee538b94aeb5095289c047b84db6f30a4f6d78559f0c75ec",
+    "excerptSha256": "0095cec7646523daa4fab9c1d462b403f37d4ee4c96618ad118367a85df5cb41",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 35829,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-af8cda2c-2b61-423b-ac38-67bc0cac7e0d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4497,
+    "outputTokens": 412
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "70e8a2f6e43cc4b40bbc274d104f4e37aac9447b2a48269744761788a61b4beb",
+  "artifactDigest": "f5ca38035f581eb3209fc577e56dcfea3227874230e51c217df4867c2a9307b4"
+}
