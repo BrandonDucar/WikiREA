@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T00:50:55.421Z",
-  "sequence": 355,
+  "updatedAt": "2026-12-01T01:29:25.118Z",
+  "sequence": 356,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16275,6 +16275,20 @@
       "packet": "research/packets/research-000355-cdd196e825.json",
       "packetDigest": "b37ac6b0c52fdcf9f151d33a144b1264b76f7dc0abb4a3316afda3d505574876",
       "finishedAt": "2026-12-01T00:50:55.421Z"
+    },
+    {
+      "id": "research-000356-53b70cacda",
+      "role": "application-tracer",
+      "topic": "Acorn (software)",
+      "day": "2026-12-01",
+      "runId": "46553706499",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T01:29:25.118Z",
+      "expiresAt": "2026-12-01T01:44:25.118Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
