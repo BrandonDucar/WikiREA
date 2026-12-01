@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000374-0ed3d2ba27",
+  "topic": "Control system",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A control system manages the behavior of other devices or systems using control loops. It ranges from simple home heating controllers with thermostats to large industrial systems. The design process involves control engineering. Continuously modulated control uses feedback controllers that compare the process variable to a desired setpoint and apply a control signal to correct the output. Sequential and combinational logic is implemented using software in programmable logic controllers. On–off control switches abruptly between two states based on feedback. Logic controllers respond to switches and sensors to sequence mechanical operations. Physical implementations range from compact controllers to distributed control systems for large plants, often using programmable logic controllers or open-source hardware frameworks.",
+    "mechanisms": [
+      {
+        "title": "Feedback control loop",
+        "explanation": "A feedback controller continuously compares the process variable (PV) with the desired setpoint (SP) and applies the difference as a control signal to bring the plant output to the setpoint value.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Logic control via programmable controllers",
+        "explanation": "Sequential and combinational logic is implemented using software in programmable logic controllers, which respond to switches and sensors to sequence mechanical operations through actuators.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Precise internal algorithms of proprietary distributed control systems",
+      "Detailed physical implementation specifics of open-source hardware frameworks like BREAD",
+      "Exact translation methods from natural language rules to fuzzy logic arithmetic",
+      "Long-term reliability and scalability limits of fuzzy logic paradigms in large systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Control system",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380195685",
+    "revision": "1380195685",
+    "observedAt": "2026-12-01T22:20:08.453Z",
+    "sourceTimestamp": "2026-10-14T09:52:39Z",
+    "sha256": "23785038d8f90c6b815b89f10b7fb506b52f6ce36640361754282b28bf3417c0",
+    "excerptSha256": "23785038d8f90c6b815b89f10b7fb506b52f6ce36640361754282b28bf3417c0",
+    "inspectedCharacters": 9114,
+    "totalCharacters": 9114,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-21b3b26e-ff09-4fa9-9bcf-ee5c342181ab",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2436,
+    "outputTokens": 338
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "1199eb534904ecec2e9fd53447141c61c0d2592db67e56afe92bacb35475355e",
+  "artifactDigest": "d7caf07cd651f668a609120a0a66a26f9ba54519f93ce9dce8ef2559e5f0ef74"
+}

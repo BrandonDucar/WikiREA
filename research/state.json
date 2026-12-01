@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T22:20:05.725Z",
+  "updatedAt": "2026-12-01T22:20:11.388Z",
   "sequence": 374,
   "jobs": [
     {
@@ -17116,13 +17116,44 @@
       "topic": "Control system",
       "day": "2026-12-01",
       "runId": "46758533874",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T22:20:05.725Z",
       "expiresAt": "2026-12-01T22:35:05.725Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Control system",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1380195685",
+        "revision": "1380195685",
+        "observedAt": "2026-12-01T22:20:08.453Z",
+        "sourceTimestamp": "2026-10-14T09:52:39Z",
+        "sha256": "23785038d8f90c6b815b89f10b7fb506b52f6ce36640361754282b28bf3417c0",
+        "excerptSha256": "23785038d8f90c6b815b89f10b7fb506b52f6ce36640361754282b28bf3417c0",
+        "inspectedCharacters": 9114,
+        "totalCharacters": 9114,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-21b3b26e-ff09-4fa9-9bcf-ee5c342181ab",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2436,
+        "outputTokens": 338
+      },
+      "packet": "research/packets/research-000374-0ed3d2ba27.json",
+      "packetDigest": "d7caf07cd651f668a609120a0a66a26f9ba54519f93ce9dce8ef2559e5f0ef74",
+      "finishedAt": "2026-12-01T22:20:11.388Z"
     }
   ],
   "discovered": [
@@ -18190,11 +18221,6 @@
       "title": "BiiN",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000093-3fcc2d58de"
-    },
-    {
-      "title": "Control system",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000094-4e2bfd8f89"
     },
     {
       "title": "Cruise control",
@@ -26250,6 +26276,46 @@
       "title": "Admission control",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000373-92b35440ac"
+    },
+    {
+      "title": "Actuator",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000374-0ed3d2ba27"
+    },
+    {
+      "title": "Air conditioning",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000374-0ed3d2ba27"
+    },
+    {
+      "title": "Analogue electronics",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000374-0ed3d2ba27"
+    },
+    {
+      "title": "Atomtronics",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000374-0ed3d2ba27"
+    },
+    {
+      "title": "Audio equipment",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000374-0ed3d2ba27"
+    },
+    {
+      "title": "Automotive electronics",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000374-0ed3d2ba27"
+    },
+    {
+      "title": "Avionics",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000374-0ed3d2ba27"
+    },
+    {
+      "title": "Bang–bang control",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000374-0ed3d2ba27"
     }
   ],
   "reviewJobs": [
