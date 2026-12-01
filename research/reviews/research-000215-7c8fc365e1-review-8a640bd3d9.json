@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000215-7c8fc365e1-review-8a640bd3d9",
+  "parentJobId": "research-000215-7c8fc365e1",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "60d210298c4982ff9ca7454cfccd8ca145d6a0c4bcf6cfc5bcad3cee927e36fc",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Antivirus software",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386168739",
+    "revision": "1386168739",
+    "observedAt": "2026-11-24T00:33:18.597Z",
+    "sourceTimestamp": "2026-11-17T02:11:50Z",
+    "sha256": "040f259d41a05f17c29765a18611e5c121ad13e9e3c205aba1ea00502af53344",
+    "excerptSha256": "40c1bc88867aac87833f81bfb1f8ea966cdb26251032fb595164a924f98729a9",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 104325,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": false,
+    "reasons": [
+      "Draft claims 'Released as a de facto industry standard in 1987' for heuristic analysis, but source only states 'first two heuristic antivirus utilities were released' (Flushot Plus and UVK), not that heuristic analysis itself became an industry standard.",
+      "Draft states 'Modern products incorporate heuristic analysis and behavioral monitoring' but source does not mention behavioral monitoring at all.",
+      "Draft claims 'acknowledged impossibility of perfect detection' citing Cohen 1987, but source only says Cohen wrote 'there is no algorithm that can perfectly detect all possible computer viruses' — this is a theoretical claim, not an acknowledged industry consensus.",
+      "Draft says 'Early implementations relied on signature-based detection of executable files and boot sectors' but source does not use the term 'signature-based detection' or describe signature databases; it only says virus checkers 'had to check executable files and the boot sectors'.",
+      "Draft includes mechanisms with sourceIds ['S1'] but no source mapping is provided in the packet."
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-07e98c62-bb4c-46c7-a042-2f2b3ef1d7c0",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5152,
+    "outputTokens": 216
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
