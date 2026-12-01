@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T14:20:15.772Z",
-  "sequence": 367,
+  "updatedAt": "2026-12-01T15:19:39.941Z",
+  "sequence": 368,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16839,6 +16839,20 @@
       "packet": "research/packets/research-000367-666c8e0d9b.json",
       "packetDigest": "05d652ce308bbc800be1840bfa8655b3e9ca120b89091694e2e4eb4cbf38b707",
       "finishedAt": "2026-12-01T14:20:15.772Z"
+    },
+    {
+      "id": "research-000368-ddfb1a14ab",
+      "role": "game-mechanic-researcher",
+      "topic": "Arc Games",
+      "day": "2026-12-01",
+      "runId": "46677708264",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T15:19:39.941Z",
+      "expiresAt": "2026-12-01T15:34:39.941Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
