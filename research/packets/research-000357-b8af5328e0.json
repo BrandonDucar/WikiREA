@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000357-b8af5328e0",
+  "topic": ".NET Reflector",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Reflector is a proprietary class browser and decompiler for .NET Framework assemblies, originally created by Lutz Roeder and now maintained by Red Gate Software. It translates binary CLI assemblies into human-readable C#, VB.NET, C++/CLI, or F# code. The tool provides metadata, resource, and XML documentation browsing, a call tree to trace method invocations, and an inheritance browser. It supports add-ins for extended functionality such as dependency analysis, quality metrics, and cross-language conversion. Reflector can compare assembly versions and was historically available as freeware before transitioning to commercial licensing with a free legacy version maintained for existing users.",
+    "mechanisms": [
+      {
+        "title": "Binary-to-source translation",
+        "explanation": "Reflector parses compiled CLI assemblies and translates their binary information into high-level language representations such as C# or VB.NET, enabling human-readable inspection of code structure and logic.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Structural browsing and analysis",
+        "explanation": "The tool offers a call tree to drill into intermediate language methods and an inheritance browser to visualize class hierarchies, while also exposing metadata, resources, and embedded XML documentation for navigation and search.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal parsing algorithms used for decompilation",
+      "Whether add-in functionality is officially documented or undocumented",
+      "Mechanisms behind version comparison beyond surface-level differences",
+      "Details of add-in hosting architecture and extensibility model"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": ".NET Reflector",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388542173",
+    "revision": "1388542173",
+    "observedAt": "2026-12-01T02:28:30.191Z",
+    "sourceTimestamp": "2026-11-28T18:12:54Z",
+    "sha256": "c909bfb17215ef9989092d6ce89f802b3d364c13c8d079c43a3f7b7f807bd706",
+    "excerptSha256": "c909bfb17215ef9989092d6ce89f802b3d364c13c8d079c43a3f7b7f807bd706",
+    "inspectedCharacters": 8019,
+    "totalCharacters": 8019,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0173265f-c43b-465a-9651-73c22447e9d2",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2471,
+    "outputTokens": 341
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "c45f246b5f3f0e257bc6e780d0c638050b394ae790c24a8833e305a77f8d3af9",
+  "artifactDigest": "ee7a90cde5487f57b8e100a35b9c9d4da08b54c6bbc572fd3448b315542e7871"
+}

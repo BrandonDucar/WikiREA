@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T02:28:27.626Z",
+  "updatedAt": "2026-12-01T02:28:32.960Z",
   "sequence": 357,
   "jobs": [
     {
@@ -16331,13 +16331,44 @@
       "topic": ".NET Reflector",
       "day": "2026-12-01",
       "runId": "46561303309",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T02:28:27.626Z",
       "expiresAt": "2026-12-01T02:43:27.626Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": ".NET Reflector",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388542173",
+        "revision": "1388542173",
+        "observedAt": "2026-12-01T02:28:30.191Z",
+        "sourceTimestamp": "2026-11-28T18:12:54Z",
+        "sha256": "c909bfb17215ef9989092d6ce89f802b3d364c13c8d079c43a3f7b7f807bd706",
+        "excerptSha256": "c909bfb17215ef9989092d6ce89f802b3d364c13c8d079c43a3f7b7f807bd706",
+        "inspectedCharacters": 8019,
+        "totalCharacters": 8019,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0173265f-c43b-465a-9651-73c22447e9d2",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2471,
+        "outputTokens": 341
+      },
+      "packet": "research/packets/research-000357-b8af5328e0.json",
+      "packetDigest": "ee7a90cde5487f57b8e100a35b9c9d4da08b54c6bbc572fd3448b315542e7871",
+      "finishedAt": "2026-12-01T02:28:32.960Z"
     }
   ],
   "discovered": [
@@ -17582,17 +17613,7 @@
       "discoveredFrom": "research-000096-72085958da"
     },
     {
-      "title": ".NET Reflector",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000097-06e9d81ac9"
-    },
-    {
       "title": ".NET Compact Framework controls",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000098-303e943099"
-    },
-    {
-      "title": ".NET Reflector",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000098-303e943099"
     },
@@ -25150,6 +25171,11 @@
       "title": "Affinity Photo",
       "role": "application-tracer",
       "discoveredFrom": "research-000356-53b70cacda"
+    },
+    {
+      "title": ".NET Framework 4.7.2",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000357-b8af5328e0"
     }
   ],
   "reviewJobs": [
