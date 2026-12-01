@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T17:32:41.050Z",
-  "sequence": 369,
+  "updatedAt": "2026-12-01T18:24:30.851Z",
+  "sequence": 370,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16929,6 +16929,20 @@
       "packet": "research/packets/research-000369-d28dcfeefb.json",
       "packetDigest": "d3f819da0c062f37baa89892ed833b80adf3a02f79d6dcc812e18e13d6961e80",
       "finishedAt": "2026-12-01T16:22:46.106Z"
+    },
+    {
+      "id": "research-000370-7d531abd62",
+      "role": "hardware-interoperability-scout",
+      "topic": "AC power plugs and sockets",
+      "day": "2026-12-01",
+      "runId": "46714337674",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T18:24:30.851Z",
+      "expiresAt": "2026-12-01T18:39:30.851Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
