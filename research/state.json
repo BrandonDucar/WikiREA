@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T15:34:08.936Z",
-  "sequence": 368,
+  "updatedAt": "2026-12-01T16:22:39.721Z",
+  "sequence": 369,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16884,6 +16884,20 @@
       "packet": "research/packets/research-000368-ddfb1a14ab.json",
       "packetDigest": "e8a69eb9eef96aea9672443b517daaebb4fd4781e1e938a8827af85cbcd75ef2",
       "finishedAt": "2026-12-01T15:19:46.573Z"
+    },
+    {
+      "id": "research-000369-d28dcfeefb",
+      "role": "simulation-researcher",
+      "topic": "Actuarial science",
+      "day": "2026-12-01",
+      "runId": "46690388860",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T16:22:39.721Z",
+      "expiresAt": "2026-12-01T16:37:39.721Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
