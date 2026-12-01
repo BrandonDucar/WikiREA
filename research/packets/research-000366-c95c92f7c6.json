@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000366-c95c92f7c6",
+  "topic": "Age of Empires II: The Age of Kings",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Age of Empires II: The Age of Kings is a 1999 real-time strategy game where players guide one of 13 medieval civilizations from the Dark Age to the Imperial Age by gathering four resource types (food, wood, gold, stone) using civilian villagers. Progression through Ages unlocks new units and technologies, while combat, economic management, and scenario objectives (conquest, Wonder, relics, Deathmatch, regicide) determine victory. The HD and Definitive Editions later updated graphics and content.",
+    "mechanisms": [
+      {
+        "title": "Resource gathering and population management",
+        "explanation": "Civilian villagers gather food, wood, gold, and stone from the environment and deposit resources at designated buildings. A population limit, adjustable in 25-unit intervals, restricts the total number of units a player can control, preventing immediate use of full capacity.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Age progression and tech tree unlocking",
+        "explanation": "Players advance through four Ages (Dark, Feudal, Castle, Imperial) by constructing age-specific buildings and paying resource costs. Each Age unlocks new units, structures, and technologies, enabling access to more powerful military and economic options.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal logic of the Genie Engine's pathfinding and AI decision-making",
+      "Detailed implementation of trade unit economics and market price fluctuation algorithms",
+      "Precise mechanics behind campaign scripted events and guiding spirit behavior",
+      "Underlying code for population cap scaling and unit creation throttling"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Age of Empires II",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384536884",
+    "revision": "1384536884",
+    "observedAt": "2026-12-01T13:22:52.490Z",
+    "sourceTimestamp": "2026-11-08T19:19:07Z",
+    "sha256": "0ea1e9f5ae9480e72bcb5f6db1cee4a3d7d6069e9771b876e37648ce7c2e36a7",
+    "excerptSha256": "66bf8c5545b2637f8d06c20daca76c4fee9c689d9b82ad6bd2032aff79b7074a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 84519,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-c993689b-3b34-4bf3-a6ab-59d1dd126b33",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4469,
+    "outputTokens": 361
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "406eff3fee7c9e2c4de92942c5e71b36f684cf19f2517d6800b52d16cb4be7c0",
+  "artifactDigest": "3a0e7ba039ed5abd6b25efb49cfc7164e46074d47fcd2786bd9a8c1055182553"
+}

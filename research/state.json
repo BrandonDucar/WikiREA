@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T13:22:49.490Z",
+  "updatedAt": "2026-12-01T13:22:56.106Z",
   "sequence": 366,
   "jobs": [
     {
@@ -16752,13 +16752,44 @@
       "topic": "Age of Empires II: The Age of Kings",
       "day": "2026-12-01",
       "runId": "46655675991",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T13:22:49.490Z",
       "expiresAt": "2026-12-01T13:37:49.490Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Age of Empires II",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384536884",
+        "revision": "1384536884",
+        "observedAt": "2026-12-01T13:22:52.490Z",
+        "sourceTimestamp": "2026-11-08T19:19:07Z",
+        "sha256": "0ea1e9f5ae9480e72bcb5f6db1cee4a3d7d6069e9771b876e37648ce7c2e36a7",
+        "excerptSha256": "66bf8c5545b2637f8d06c20daca76c4fee9c689d9b82ad6bd2032aff79b7074a",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 84519,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-c993689b-3b34-4bf3-a6ab-59d1dd126b33",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4469,
+        "outputTokens": 361
+      },
+      "packet": "research/packets/research-000366-c95c92f7c6.json",
+      "packetDigest": "3a0e7ba039ed5abd6b25efb49cfc7164e46074d47fcd2786bd9a8c1055182553",
+      "finishedAt": "2026-12-01T13:22:56.106Z"
     }
   ],
   "discovered": [
@@ -17676,11 +17707,6 @@
       "title": "CD-ROMs",
       "role": "source-curator",
       "discoveredFrom": "research-000085-91860ed1ac"
-    },
-    {
-      "title": "Age of Empires II: The Age of Kings",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000086-074bf12801"
     },
     {
       "title": "Bdale Garbee",
@@ -25756,6 +25782,41 @@
       "title": "2008 QZ44",
       "role": "source-curator",
       "discoveredFrom": "research-000365-8c7f342f35"
+    },
+    {
+      "title": ".doc",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000366-c95c92f7c6"
+    },
+    {
+      "title": "3rd Annual Interactive Achievement Awards",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000366-c95c92f7c6"
+    },
+    {
+      "title": "Academy of Interactive Arts & Sciences",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000366-c95c92f7c6"
+    },
+    {
+      "title": "Age of Empires",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000366-c95c92f7c6"
+    },
+    {
+      "title": "Age of Empires: Castle Siege",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000366-c95c92f7c6"
+    },
+    {
+      "title": "Age of Empires: Mythologies",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000366-c95c92f7c6"
+    },
+    {
+      "title": "Age of Empires: The Age of Kings",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000366-c95c92f7c6"
     }
   ],
   "reviewJobs": [
