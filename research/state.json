@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T05:33:48.348Z",
-  "sequence": 359,
+  "updatedAt": "2026-12-01T06:34:49.804Z",
+  "sequence": 360,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16467,6 +16467,20 @@
       "packet": "research/packets/research-000359-effdf636b8.json",
       "packetDigest": "71a8965bf8c7ec752af6152645d27006fa1a4136bf8cf4a5af58d06700c3cc5d",
       "finishedAt": "2026-12-01T04:23:59.824Z"
+    },
+    {
+      "id": "research-000360-f46ef8a341",
+      "role": "hardware-interoperability-scout",
+      "topic": "AC power",
+      "day": "2026-12-01",
+      "runId": "46591526976",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T06:34:49.804Z",
+      "expiresAt": "2026-12-01T06:49:49.804Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
