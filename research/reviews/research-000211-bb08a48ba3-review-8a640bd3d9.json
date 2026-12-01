@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000211-bb08a48ba3-review-8a640bd3d9",
+  "parentJobId": "research-000211-bb08a48ba3",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "098cc653408453289fdd480479a0b07dfb8f6018adccd1cdaf4cc835625159e1",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Average true range",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359428659",
+    "revision": "1359428659",
+    "observedAt": "2026-11-23T19:12:20.317Z",
+    "sourceTimestamp": "2026-06-15T06:32:57Z",
+    "sha256": "67abdcea2900d0f08f17ff3573555360e26ea518510f023490e93c1689452d56",
+    "excerptSha256": "67abdcea2900d0f08f17ff3573555360e26ea518510f023490e93c1689452d56",
+    "inspectedCharacters": 4885,
+    "totalCharacters": 4885,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on ATR definition, calculation, and purpose",
+      "Mechanisms correctly describe true range calculation and SMMA smoothing with Wilder's 14-period recommendation",
+      "Unknowns appropriately identify gaps in source regarding smoothing constant details, EMA equivalence, position sizing conditions, and futures back-adjustment specifics",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'typically' and 'recommended' preserved from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-30e2b4d0-f692-4888-9f3e-850b3179785f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1898,
+    "outputTokens": 105
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
