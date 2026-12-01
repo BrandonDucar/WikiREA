@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T19:18:00.875Z",
+  "updatedAt": "2026-12-01T19:18:06.981Z",
   "sequence": 371,
   "jobs": [
     {
@@ -16981,13 +16981,44 @@
       "topic": "Actor model",
       "day": "2026-12-01",
       "runId": "46724687915",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T19:18:00.875Z",
       "expiresAt": "2026-12-01T19:33:00.875Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Actor model",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385950237",
+        "revision": "1385950237",
+        "observedAt": "2026-12-01T19:18:03.393Z",
+        "sourceTimestamp": "2026-11-16T02:30:41Z",
+        "sha256": "9704e272e09b2970be7831fb7cde12641fcb8b509c0bfc7d421365537e1b216f",
+        "excerptSha256": "4817e747834f784cbb3d4e11c68a58214a6ccf80961b2b897198938b3b7ebe97",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 82852,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-cfb4afad-712b-4d08-924d-06be0702ff80",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4027,
+        "outputTokens": 328
+      },
+      "packet": "research/packets/research-000371-da80b28407.json",
+      "packetDigest": "a6bbe30a53cdd76a9fa900a3fd0a9552fc15867305f4b5288adc185d650a6da8",
+      "finishedAt": "2026-12-01T19:18:06.981Z"
     }
   ],
   "discovered": [
@@ -17542,11 +17573,6 @@
       "discoveredFrom": "research-000059-1de4675969"
     },
     {
-      "title": "Actor model",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000059-1de4675969"
-    },
-    {
       "title": "Agent-based computational economics",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000059-1de4675969"
@@ -18005,11 +18031,6 @@
       "title": "Accelerated Graphics Port",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000090-2e103f58c7"
-    },
-    {
-      "title": "Actor model",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000091-1fa1cc3535"
     },
     {
       "title": "Agent-oriented programming",
@@ -22632,11 +22653,6 @@
       "discoveredFrom": "research-000264-207a547290"
     },
     {
-      "title": "Actor model",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000264-207a547290"
-    },
-    {
       "title": "ASCII",
       "role": "source-curator",
       "discoveredFrom": "research-000265-e39c64d38d"
@@ -23275,11 +23291,6 @@
       "title": "AirMosaic",
       "role": "application-tracer",
       "discoveredFrom": "research-000286-d919fc3e30"
-    },
-    {
-      "title": "Actor model",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000287-541467df9c"
     },
     {
       "title": "Alan L. Cox",
@@ -26045,6 +26056,41 @@
       "title": "Ampere",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000370-7d531abd62"
+    },
+    {
+      "title": "Actor-Based Concurrent Language",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000371-da80b28407"
+    },
+    {
+      "title": "Actor model and process calculi",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000371-da80b28407"
+    },
+    {
+      "title": "Actor model early history",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000371-da80b28407"
+    },
+    {
+      "title": "Actor model implementation",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000371-da80b28407"
+    },
+    {
+      "title": "Actor model later history",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000371-da80b28407"
+    },
+    {
+      "title": "Actor model theory",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000371-da80b28407"
+    },
+    {
+      "title": "Akka (toolkit)",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000371-da80b28407"
     }
   ],
   "reviewJobs": [

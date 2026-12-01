@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000371-da80b28407",
+  "topic": "Actor model",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The actor model treats actors as concurrent computational units that respond to messages by making local decisions, creating new actors, sending messages, and updating behavior. It eliminates lock-based synchronization through asynchronous message passing, where actors communicate only via addresses and cannot share memory directly. Originating in 1973, the model was inspired by physics and early programming languages, and has been revived by modern multi-core architectures. It serves as a framework for reasoning about concurrent systems, from email to web services and test notations.",
+    "mechanisms": [
+      {
+        "title": "Message-driven concurrency",
+        "explanation": "Actors process incoming messages to trigger local state changes, actor creation, or message sending. Computation occurs within actor isolation, and inter-actor communication is exclusively asynchronous and indirect, removing the need for lock-based synchronization.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Dynamic actor creation and addressing",
+        "explanation": "Actors can spawn new actors at runtime and pass their addresses within messages. An actor may only interact with others whose addresses it possesses, either from received messages or from its own prior creations, enabling decentralized system growth.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Precise runtime scheduling mechanism for message delivery order",
+      "Formal guarantee of message delivery in all implementation variants",
+      "Low-level memory layout and garbage collection strategy for actor heaps",
+      "Mapping of actor semantics to specific hardware parallel execution models"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Actor model",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385950237",
+    "revision": "1385950237",
+    "observedAt": "2026-12-01T19:18:03.393Z",
+    "sourceTimestamp": "2026-11-16T02:30:41Z",
+    "sha256": "9704e272e09b2970be7831fb7cde12641fcb8b509c0bfc7d421365537e1b216f",
+    "excerptSha256": "4817e747834f784cbb3d4e11c68a58214a6ccf80961b2b897198938b3b7ebe97",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 82852,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-cfb4afad-712b-4d08-924d-06be0702ff80",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4027,
+    "outputTokens": 328
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "4e7be2ebf99ca4d43a2e586e611bbdc26b833f50ecde6d9ff9591256daa11734",
+  "artifactDigest": "a6bbe30a53cdd76a9fa900a3fd0a9552fc15867305f4b5288adc185d650a6da8"
+}
