@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000356-53b70cacda",
+  "topic": "Acorn (software)",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Acorn is a raster graphics editor for macOS that combines bitmap editing with vector drawing tools. It primarily leverages Apple's Core Image framework for image processing and supports a wide array of features including layers, masks, filters, brush design, and RAW import. The application distinguishes itself as a Photoshop alternative with native Retina support, color profile management, and deep color image handling.",
+    "mechanisms": [
+      {
+        "title": "Core Image framework integration",
+        "explanation": "Acorn extensively uses Apple's Core Image framework for its image processing tasks, which provides optimized pipeline handling for filters and transformations on macOS.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Hybrid bitmap-vector editing architecture",
+        "explanation": "The software combines traditional raster editing capabilities with vector drawing tools, including Bézier pen tools, shape layers, and text tools, allowing mixed-media workflows within a single application.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal architecture of the application-tracer component",
+      "Specific implementation details of the Shape processor feature",
+      "Proprietary code-level design decisions regarding filter execution",
+      "Low-level integration mechanisms between Core Image and the application's editing pipeline"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Acorn (software)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388583291",
+    "revision": "1388583291",
+    "observedAt": "2026-12-01T01:29:28.208Z",
+    "sourceTimestamp": "2026-11-28T22:32:48Z",
+    "sha256": "961c880d260ddfa9326f0e48a2a56dcdb27d95e0170db25d792cc07fd93038b9",
+    "excerptSha256": "f786865882807a3bef0e43165bba3a486cb20e75692e775f0ba9a56e6bff6229",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 16597,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-8b453b44-cd9e-403d-b5c6-9cd2345737b5",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5256,
+    "outputTokens": 277
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3558923f58e7efe788bec78324da1f125cb5b5a0a0760a6c17c7b14e21786fb3",
+  "artifactDigest": "77b4976c8a9eaca07960ef26c20f5921bb283d9cddb7850c7295f8b14b0a502c"
+}
