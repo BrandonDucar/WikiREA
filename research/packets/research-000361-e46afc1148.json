@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000361-e46afc1148",
+  "topic": "Action language",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An action language is a computer science tool for specifying state transition systems, commonly used to model how actions affect system states over time in artificial intelligence and robotics. These languages are divided into description languages and query languages, with examples including STRIPS, PDDL, and various language extensions. They are often translated into answer set programs, leveraging Boolean SAT solving for efficiency. The formal definition requires a set of fluents, their possible values, and a mapping from states to fluent values.",
+    "mechanisms": [
+      {
+        "title": "State Transition Specification",
+        "explanation": "Action languages define the effects of actions on system states by describing fluents and their value mappings across states, forming the basis for modeling dynamic systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Translation to Answer Set Programs",
+        "explanation": "Action languages, particularly action language C, can be converted into answer set programs, enabling the use of Boolean SAT algorithms for rapid satisfiability checks.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact algorithms for converting arbitrary action languages to answer set programs",
+      "Complete classification of all possible fluent value mappings in complex systems",
+      "Details of how specific action language extensions handle indirect effects beyond documented extensions",
+      "Implementation-specific behaviors of modern answer-set solvers when processing action language encodings"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Action language",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380238577",
+    "revision": "1380238577",
+    "observedAt": "2026-12-01T07:26:56.883Z",
+    "sourceTimestamp": "2026-10-14T16:25:10Z",
+    "sha256": "4a2231ad1156713e22db1d3e0f679bc14280702a00b6fa4dee02e9c92f0298f4",
+    "excerptSha256": "4a2231ad1156713e22db1d3e0f679bc14280702a00b6fa4dee02e9c92f0298f4",
+    "inspectedCharacters": 2854,
+    "totalCharacters": 2854,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-fc7a8f62-c42e-4c92-998e-5d82acef2ada",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 949,
+    "outputTokens": 303
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "8a3538a397fceb0a268c1c7c74b6a1ba29c3739b40267c5547cae77b2cf6f5de",
+  "artifactDigest": "d98d794d9227d4e432cd873337a8c7994d96343742856b4f793e2baef6f2a66e"
+}

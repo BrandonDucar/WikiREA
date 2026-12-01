@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T07:26:54.900Z",
+  "updatedAt": "2026-12-01T07:27:05.125Z",
   "sequence": 361,
   "jobs": [
     {
@@ -16519,13 +16519,44 @@
       "topic": "Action language",
       "day": "2026-12-01",
       "runId": "46598407316",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T07:26:54.900Z",
       "expiresAt": "2026-12-01T07:41:54.900Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Action language",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1380238577",
+        "revision": "1380238577",
+        "observedAt": "2026-12-01T07:26:56.883Z",
+        "sourceTimestamp": "2026-10-14T16:25:10Z",
+        "sha256": "4a2231ad1156713e22db1d3e0f679bc14280702a00b6fa4dee02e9c92f0298f4",
+        "excerptSha256": "4a2231ad1156713e22db1d3e0f679bc14280702a00b6fa4dee02e9c92f0298f4",
+        "inspectedCharacters": 2854,
+        "totalCharacters": 2854,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-fc7a8f62-c42e-4c92-998e-5d82acef2ada",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 949,
+        "outputTokens": 303
+      },
+      "packet": "research/packets/research-000361-e46afc1148.json",
+      "packetDigest": "d98d794d9227d4e432cd873337a8c7994d96343742856b4f793e2baef6f2a66e",
+      "finishedAt": "2026-12-01T07:27:05.125Z"
     }
   ],
   "discovered": [
@@ -17573,11 +17604,6 @@
       "title": "Accelerated Graphics Port",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000090-2e103f58c7"
-    },
-    {
-      "title": "Action language",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000091-1fa1cc3535"
     },
     {
       "title": "Actor model",
@@ -25423,6 +25449,21 @@
       "title": "Base load",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000360-f46ef8a341"
+    },
+    {
+      "title": "Action! (programming language)",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000361-e46afc1148"
+    },
+    {
+      "title": "Action description language",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000361-e46afc1148"
+    },
+    {
+      "title": "Answer set program",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000361-e46afc1148"
     }
   ],
   "reviewJobs": [
