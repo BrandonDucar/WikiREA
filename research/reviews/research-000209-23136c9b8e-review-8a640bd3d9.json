@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000209-23136c9b8e-review-8a640bd3d9",
+  "parentJobId": "research-000209-23136c9b8e",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "ff762a12abf2f1c742b923c8d94d805eb9394105f4a1519f576febb58938ff06",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Airy process",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1306709002",
+    "revision": "1306709002",
+    "observedAt": "2026-11-23T16:16:18.362Z",
+    "sourceTimestamp": "2025-08-19T07:36:49Z",
+    "sha256": "e9a6fab16df6d85b1812370ea922ba33d9d0db1ebbfb24d888e8b8f5e4c95075",
+    "excerptSha256": "e9a6fab16df6d85b1812370ea922ba33d9d0db1ebbfb24d888e8b8f5e4c95075",
+    "inspectedCharacters": 6280,
+    "totalCharacters": 6280,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on Airy processes as universal KPZ limits, Airy_2 definition via Fredholm determinant with extended Airy kernel, and one-point marginal as Tracy-Widom GUE.",
+      "Mechanism 1 correctly describes finite-dimensional distribution formula, kernel structure, and reduction to Airy kernel at equal times, matching source equations and explanations.",
+      "Mechanism 2 properly captures conjectured universality, PNG droplet and TASEP connections, and Airy_1/Airy_2 distinction via initial conditions, with correct marginal distributions.",
+      "Unknowns list valid gaps: sample path construction beyond finite-dimensional distributions, extended Airy kernel time-ordering details beyond given integrals, continuity proof scope, and Airy_1/Airy_2 relationship depth.",
+      "No unsupported mechanisms, copied passages, or invented execution detected; all claims trace to source with appropriate qualifiers."
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-d70f876d-1e03-4d88-9282-c3233296a465",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3016,
+    "outputTokens": 193
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
