@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T14:20:07.392Z",
+  "updatedAt": "2026-12-01T14:20:15.772Z",
   "sequence": 367,
   "jobs": [
     {
@@ -16801,13 +16801,44 @@
       "topic": "1-bit computing",
       "day": "2026-12-01",
       "runId": "46666152351",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T14:20:07.392Z",
       "expiresAt": "2026-12-01T14:35:07.392Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "1-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1349576304",
+        "revision": "1349576304",
+        "observedAt": "2026-12-01T14:20:10.290Z",
+        "sourceTimestamp": "2026-04-17T23:41:49Z",
+        "sha256": "cc688184aa36fc94db6940e2ef6627624d90f7e9ed5bf5bd8e286de80a358599",
+        "excerptSha256": "cc688184aa36fc94db6940e2ef6627624d90f7e9ed5bf5bd8e286de80a358599",
+        "inspectedCharacters": 12996,
+        "totalCharacters": 12996,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-77ee21ee-4b4f-4549-8420-2d5ce6251830",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4452,
+        "outputTokens": 558
+      },
+      "packet": "research/packets/research-000367-666c8e0d9b.json",
+      "packetDigest": "05d652ce308bbc800be1840bfa8655b3e9ca120b89091694e2e4eb4cbf38b707",
+      "finishedAt": "2026-12-01T14:20:15.772Z"
     }
   ],
   "discovered": [
@@ -18212,11 +18243,6 @@
       "discoveredFrom": "research-000105-df33de0d43"
     },
     {
-      "title": "1-bit computing",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
       "title": "12-bit computing",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
@@ -18240,11 +18266,6 @@
       "title": "26-bit computing",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
-      "title": "1-bit computing",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000107-a83fc40ab1"
     },
     {
       "title": "12-bit computing",
@@ -19910,11 +19931,6 @@
       "title": "Asus",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000167-ba1b2e15e6"
-    },
-    {
-      "title": "1-bit computing",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000168-bf14467b91"
     },
     {
       "title": "12-bit computing",
@@ -25835,6 +25851,16 @@
       "title": "Age of Empires: The Age of Kings",
       "role": "application-tracer",
       "discoveredFrom": "research-000366-c95c92f7c6"
+    },
+    {
+      "title": "12-bit",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000367-666c8e0d9b"
+    },
+    {
+      "title": "36-bit computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000367-666c8e0d9b"
     }
   ],
   "reviewJobs": [

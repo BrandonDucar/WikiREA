@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000367-666c8e0d9b",
+  "topic": "1-bit computing",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "1-bit computing uses a single bit as the fundamental data width, processing information serially rather than in parallel. While no general-purpose computers exist that are exclusively 1-bit, specialized architectures like the Motorola MC14500B Industrial Control Unit and Wang 500 calculator demonstrate 1-bit ALU designs. These systems typically process data one bit at a time through serial logic, making them suitable for decision-based programs and ladder logic, though limited for arithmetic. The Motorola MC14500B uses chained 8-bit program counters and 512-word PROM memory, addressing 256 words at a time. Early massively parallel systems like the Connection Machine used 1-bit processors to maximize processor count with available chip technology, trading speed for parallelism. 1-bit serial communication remains in modern computers despite wider internal buses.",
+    "mechanisms": [
+      {
+        "title": "Serial Bit Processing",
+        "explanation": "Processes data one bit at a time through sequential logic operations. The Wang 500 calculator and Motorola MC14500B Industrial Control Unit exemplify 1-bit ALU designs where arithmetic and logical operations occur on single bits shifted through registers. Programs execute step-by-step: load input into 1-bit register, perform logic operation (e.g., OR), write result to output. This mechanism suits decision-based control programs and ladder logic, but restricts arithmetic capability due to the two-value limit of a single register.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Parallel Processor Arrays",
+        "explanation": "Uses many simple 1-bit processors in parallel to achieve computational throughput. Early massively parallel computers like the 1985 Connection Machine and May 1983 Goodyear MPP employed 1-bit architectures for individual processors. By using 1-bit processors, these systems could build very large arrays (65,536 processors in the Connection Machine) using then-available chip technology. The slow computation of individual 1-bit processors was traded off against the large number of processors working in parallel.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How 1-bit architectures handle multi-bit address calculation beyond chained counters",
+      "Whether any 1-bit system supports general-purpose operating systems or multitasking",
+      "The full range of logic operations natively supported in 1-bit ALU designs beyond basic disjunction",
+      "Long-term manufacturing status and evolution of specific 1-bit controller families like the MC14500B"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "1-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1349576304",
+    "revision": "1349576304",
+    "observedAt": "2026-12-01T14:20:10.290Z",
+    "sourceTimestamp": "2026-04-17T23:41:49Z",
+    "sha256": "cc688184aa36fc94db6940e2ef6627624d90f7e9ed5bf5bd8e286de80a358599",
+    "excerptSha256": "cc688184aa36fc94db6940e2ef6627624d90f7e9ed5bf5bd8e286de80a358599",
+    "inspectedCharacters": 12996,
+    "totalCharacters": 12996,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-77ee21ee-4b4f-4549-8420-2d5ce6251830",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4452,
+    "outputTokens": 558
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "872bc8c565dd167e2384951f6fde16aa745d7076a2012a9eb54759a3a8dfad8d",
+  "artifactDigest": "05d652ce308bbc800be1840bfa8655b3e9ca120b89091694e2e4eb4cbf38b707"
+}
