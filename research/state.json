@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T09:34:22.547Z",
-  "sequence": 363,
+  "updatedAt": "2026-12-01T10:21:24.234Z",
+  "sequence": 364,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16655,6 +16655,20 @@
       "packet": "research/packets/research-000363-1419652ae0.json",
       "packetDigest": "8bd1e6b79dad80a70a2fd25a6d3c5edb5626fe75848cdb28ad38c646799fd63e",
       "finishedAt": "2026-12-01T09:24:00.756Z"
+    },
+    {
+      "id": "research-000364-549f300aff",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Closed-loop controller",
+      "day": "2026-12-01",
+      "runId": "46625717165",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T10:21:24.234Z",
+      "expiresAt": "2026-12-01T10:36:24.234Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
