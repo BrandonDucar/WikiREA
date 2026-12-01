@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T07:37:54.209Z",
-  "sequence": 361,
+  "updatedAt": "2026-12-01T08:27:19.677Z",
+  "sequence": 362,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16561,6 +16561,20 @@
       "packet": "research/packets/research-000361-e46afc1148.json",
       "packetDigest": "d98d794d9227d4e432cd873337a8c7994d96343742856b4f793e2baef6f2a66e",
       "finishedAt": "2026-12-01T07:27:05.125Z"
+    },
+    {
+      "id": "research-000362-aa72a82682",
+      "role": "music-events",
+      "topic": "AMD Software",
+      "day": "2026-12-01",
+      "runId": "46607060030",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T08:27:19.677Z",
+      "expiresAt": "2026-12-01T08:42:19.677Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
