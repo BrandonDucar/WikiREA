@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000207-b6b3af50e8-review-8a640bd3d9",
+  "parentJobId": "research-000207-b6b3af50e8",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "134107ec1a7a5b6ff3a4141f5a835a40549e58918487499babfd930bcc434552",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Addison-Wesley",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384854146",
+    "revision": "1384854146",
+    "observedAt": "2026-11-23T14:16:49.347Z",
+    "sourceTimestamp": "2026-11-10T11:28:49Z",
+    "sha256": "0b224856c7be47b04c85c5b205b9e29f679a3d0d1bcff7e17f41ede82f13f09d",
+    "excerptSha256": "0b224856c7be47b04c85c5b205b9e29f679a3d0d1bcff7e17f41ede82f13f09d",
+    "inspectedCharacters": 6452,
+    "totalCharacters": 6452,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects imprint status, founding, and distribution model from source",
+      "Mechanisms correctly capture imprint/distribution model and corporate evolution with proper qualifiers",
+      "Unknowns appropriately identify gaps in executive leadership, financial details, editorial processes, and digital distribution specifics",
+      "No unsupported mechanisms or invented execution details present",
+      "Regional sales percentages (55% US, 22% Europe) properly attributed to Reuters source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-2f8dc99a-f260-4648-bfb9-82ad97b01723",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2456,
+    "outputTokens": 99
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
