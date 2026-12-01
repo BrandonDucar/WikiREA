@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000359-effdf636b8",
+  "topic": "Accuracy and precision",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Accuracy and precision describe measurement quality. Accuracy reflects how close measurements are to the true value, while precision reflects how closely repeated measurements agree. A system can be accurate but imprecise, precise but inaccurate, both, or neither. High accuracy requires both high trueness (closeness of the mean to the true value) and high precision (repeatability/reproducibility). In engineering, precision is often defined as three times the standard deviation, covering 99.73% of measurements. The terms are contrasted in the scientific method, where bias represents inaccuracy and variability represents imprecision.",
+    "mechanisms": [
+      {
+        "title": "Precision as statistical variability",
+        "explanation": "Precision describes the degree to which repeated measurements under unchanged conditions produce the same results. It is influenced by random errors and is quantified by the standard deviation of the measurement process. In engineering practice, precision is often taken as three times the standard deviation, representing the range within which 99.73% of measurements fall.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Accuracy as closeness to true value",
+        "explanation": "Accuracy describes how close a given set of measurements is to the true or accepted reference value. It has two aspects: trueness, which is the closeness of the mean of multiple test results to the true value, and a combined measure accounting for both random and systematic error. Accuracy is independent of precision; a dataset can be accurate without being precise and vice versa.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How individual measurement systems internally compute accuracy metrics",
+      "The specific algorithms used to distinguish between trueness and precision in practical instrumentation",
+      "Whether precision thresholds (e.g., three-sigma rules) apply uniformly across all scientific domains",
+      "The exact relationship between measurement resolution and reported accuracy in all contexts"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Accuracy and precision",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373730938",
+    "revision": "1373730938",
+    "observedAt": "2026-12-01T04:23:56.325Z",
+    "sourceTimestamp": "2026-09-07T16:42:38Z",
+    "sha256": "a788f6e797981de42be22d974f03d78bdc99616eef4b65a60afdc6825a7d3836",
+    "excerptSha256": "c86344af0e57421c04422c4e17e21f3004070fec8302c57ebdfb34c3a71f3c75",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 25135,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-c5474d0f-0339-449d-b50e-be8c71a0300c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3966,
+    "outputTokens": 412
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "36c5ddd01aec280fc1bf9c8db4ca01efa178c6cf83e9ee6972257b86024e3d88",
+  "artifactDigest": "71a8965bf8c7ec752af6152645d27006fa1a4136bf8cf4a5af58d06700c3cc5d"
+}

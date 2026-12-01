@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T04:23:54.078Z",
+  "updatedAt": "2026-12-01T04:23:59.824Z",
   "sequence": 359,
   "jobs": [
     {
@@ -16425,21 +16425,47 @@
       "topic": "Accuracy and precision",
       "day": "2026-12-01",
       "runId": "46575423515",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T04:23:54.078Z",
       "expiresAt": "2026-12-01T04:38:54.078Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Accuracy and precision",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373730938",
+        "revision": "1373730938",
+        "observedAt": "2026-12-01T04:23:56.325Z",
+        "sourceTimestamp": "2026-09-07T16:42:38Z",
+        "sha256": "a788f6e797981de42be22d974f03d78bdc99616eef4b65a60afdc6825a7d3836",
+        "excerptSha256": "c86344af0e57421c04422c4e17e21f3004070fec8302c57ebdfb34c3a71f3c75",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 25135,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-c5474d0f-0339-449d-b50e-be8c71a0300c",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3966,
+        "outputTokens": 412
+      },
+      "packet": "research/packets/research-000359-effdf636b8.json",
+      "packetDigest": "71a8965bf8c7ec752af6152645d27006fa1a4136bf8cf4a5af58d06700c3cc5d",
+      "finishedAt": "2026-12-01T04:23:59.824Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Accuracy and precision",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000034-548d2aa514"
-    },
     {
       "title": "Actuarial science",
       "role": "simulation-researcher",
@@ -19182,11 +19208,6 @@
     },
     {
       "title": "Academy Awards",
-      "role": "source-curator",
-      "discoveredFrom": "research-000155-e0d42dc021"
-    },
-    {
-      "title": "Accuracy and precision",
       "role": "source-curator",
       "discoveredFrom": "research-000155-e0d42dc021"
     },
@@ -25264,6 +25285,46 @@
       "title": "Anime News Network",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000358-286daa136c"
+    },
+    {
+      "title": "110 film",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000359-effdf636b8"
+    },
+    {
+      "title": "126 film",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000359-effdf636b8"
+    },
+    {
+      "title": "135 film",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000359-effdf636b8"
+    },
+    {
+      "title": "A440 (pitch standard)",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000359-effdf636b8"
+    },
+    {
+      "title": "ALGOL 60",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000359-effdf636b8"
+    },
+    {
+      "title": "ANSI C",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000359-effdf636b8"
+    },
+    {
+      "title": "ANSI escape code",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000359-effdf636b8"
+    },
+    {
+      "title": "APL (programming language)",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000359-effdf636b8"
     }
   ],
   "reviewJobs": [
