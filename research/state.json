@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T02:28:32.960Z",
-  "sequence": 357,
+  "updatedAt": "2026-12-01T03:25:48.193Z",
+  "sequence": 358,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16369,6 +16369,20 @@
       "packet": "research/packets/research-000357-b8af5328e0.json",
       "packetDigest": "ee7a90cde5487f57b8e100a35b9c9d4da08b54c6bbc572fd3448b315542e7871",
       "finishedAt": "2026-12-01T02:28:32.960Z"
+    },
+    {
+      "id": "research-000358-286daa136c",
+      "role": "game-mechanic-researcher",
+      "topic": "Anime Limited",
+      "day": "2026-12-01",
+      "runId": "46568427302",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T03:25:48.193Z",
+      "expiresAt": "2026-12-01T03:40:48.193Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
