@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T20:21:30.691Z",
+  "updatedAt": "2026-12-01T20:21:38.266Z",
   "sequence": 372,
   "jobs": [
     {
@@ -17026,13 +17026,44 @@
       "topic": "Alan Cox (computer programmer)",
       "day": "2026-12-01",
       "runId": "46736765491",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T20:21:30.691Z",
       "expiresAt": "2026-12-01T20:36:30.691Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Alan Cox (computer programmer)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386168177",
+        "revision": "1386168177",
+        "observedAt": "2026-12-01T20:21:32.801Z",
+        "sourceTimestamp": "2026-11-17T02:07:46Z",
+        "sha256": "ab08ee6b02c4c90d46caa29a546a4269f3551731e04c9c841ed57d822e1e262c",
+        "excerptSha256": "f46e72576afb587b1676d704cbbd3ece330709071e41cd45d37e825ae5f74b68",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 16995,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-4e3c5ce6-93d6-4fc1-9230-fcfcfbff23c9",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4883,
+        "outputTokens": 330
+      },
+      "packet": "research/packets/research-000372-2df458ded6.json",
+      "packetDigest": "e39c8d3faf1106f883ebda620e112c508001bb1b71d47fee09666af4f2b19578",
+      "finishedAt": "2026-12-01T20:21:38.266Z"
     }
   ],
   "discovered": [
@@ -17245,11 +17276,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "Alan Cox (computer programmer)",
-      "role": "music-events",
-      "discoveredFrom": "research-000044-b7ded53b4d"
     },
     {
       "title": "Alsamixer",
@@ -26105,6 +26131,31 @@
       "title": "Akka (toolkit)",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000371-da80b28407"
+    },
+    {
+      "title": "A Rape in Cyberspace",
+      "role": "music-events",
+      "discoveredFrom": "research-000372-2df458ded6"
+    },
+    {
+      "title": "AberMUD",
+      "role": "music-events",
+      "discoveredFrom": "research-000372-2df458ded6"
+    },
+    {
+      "title": "Aberystwyth University",
+      "role": "music-events",
+      "discoveredFrom": "research-000372-2df458ded6"
+    },
+    {
+      "title": "Allison Randal",
+      "role": "music-events",
+      "discoveredFrom": "research-000372-2df458ded6"
+    },
+    {
+      "title": "Alternate character",
+      "role": "music-events",
+      "discoveredFrom": "research-000372-2df458ded6"
     }
   ],
   "reviewJobs": [

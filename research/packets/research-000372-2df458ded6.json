@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000372-2df458ded6",
+  "topic": "Alan Cox (computer programmer)",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Alan Cox is a British computer programmer and key figure in Linux kernel development, known for maintaining the 2.2 and 2.4 kernel branches and rewriting the networking subsystem. He worked at Red Hat and Intel, stepped back to care for his wife, and later returned before early retirement. Outside kernel work, he developed video games, model trains, and advocated for programming freedom.",
+    "mechanisms": [
+      {
+        "title": "Kernel maintenance and networking rewrites",
+        "explanation": "Cox maintained the 2.2 and 2.4 Linux kernel branches, marked with \"ac\" suffixes, and rewrote much of the networking subsystem after identifying bugs in university network code.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Employer transitions and family care",
+        "explanation": "He worked at Red Hat (1999–2009) and Intel (2011–2013, 2013–2019), temporarily leaving Linux development to provide full-time care for his wife during her critical medical treatment.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Details of his specific contributions to GNOME and X.Org projects",
+      "The full scope of his video game development beyond Blizzard Pass",
+      "Precise reasons for his 2013 sabbatical beyond family care claims",
+      "Technical specifics of his Fuzix OS kernel design"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alan Cox (computer programmer)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386168177",
+    "revision": "1386168177",
+    "observedAt": "2026-12-01T20:21:32.801Z",
+    "sourceTimestamp": "2026-11-17T02:07:46Z",
+    "sha256": "ab08ee6b02c4c90d46caa29a546a4269f3551731e04c9c841ed57d822e1e262c",
+    "excerptSha256": "f46e72576afb587b1676d704cbbd3ece330709071e41cd45d37e825ae5f74b68",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 16995,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-4e3c5ce6-93d6-4fc1-9230-fcfcfbff23c9",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4883,
+    "outputTokens": 330
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "9a63a86176216fc96c7e5c114c9adcbb448efc85225781498444214770f22f1f",
+  "artifactDigest": "e39c8d3faf1106f883ebda620e112c508001bb1b71d47fee09666af4f2b19578"
+}
