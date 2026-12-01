@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T16:22:39.721Z",
+  "updatedAt": "2026-12-01T16:22:46.106Z",
   "sequence": 369,
   "jobs": [
     {
@@ -16891,21 +16891,47 @@
       "topic": "Actuarial science",
       "day": "2026-12-01",
       "runId": "46690388860",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T16:22:39.721Z",
       "expiresAt": "2026-12-01T16:37:39.721Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Actuarial science",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381043142",
+        "revision": "1381043142",
+        "observedAt": "2026-12-01T16:22:42.143Z",
+        "sourceTimestamp": "2026-10-19T17:15:57Z",
+        "sha256": "bbc5ce4ac4a6ea9c40bfd1e0662acfcb0dad36e63d9fe35806400d275b655883",
+        "excerptSha256": "1f0a87b0577c8f60b1baf7a18c5db602d7d8a63c8a53a67fdb430c3123e61b89",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 35161,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-085ed501-1c6c-486c-b905-63b87f182a84",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3216,
+        "outputTokens": 421
+      },
+      "packet": "research/packets/research-000369-d28dcfeefb.json",
+      "packetDigest": "d3f819da0c062f37baa89892ed833b80adf3a02f79d6dcc812e18e13d6961e80",
+      "finishedAt": "2026-12-01T16:22:46.106Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Actuarial science",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000034-548d2aa514"
-    },
     {
       "title": "Adaptive clinical trial",
       "role": "simulation-researcher",
@@ -20385,11 +20411,6 @@
       "title": "AudioDesk",
       "role": "music-events",
       "discoveredFrom": "research-000182-ef503cdb72"
-    },
-    {
-      "title": "Actuarial science",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000183-61fc58aa42"
     },
     {
       "title": "Adaptive clinical trial",
@@ -25935,6 +25956,11 @@
       "title": "Blacklight: Retribution",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000368-ddfb1a14ab"
+    },
+    {
+      "title": "Actuarial notation",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000369-d28dcfeefb"
     }
   ],
   "reviewJobs": [

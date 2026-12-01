@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000369-d28dcfeefb",
+  "topic": "Actuarial science",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Actuarial science applies mathematical and statistical methods to assess risk across insurance, pensions, finance, and other fields. Actuaries use probability theory, compound interest, and financial modeling to estimate future contingent events and determine premiums or funding requirements. The discipline evolved from deterministic models to stochastic methods integrated with modern financial theory, particularly after the 1980s. It now incorporates computer science and addresses diverse risks from mortality and morbidity to catastrophic events and criminal recidivism, though traditional assumption-dependent concepts like discount rates remain prevalent in some regions.",
+    "mechanisms": [
+      {
+        "title": "Probabilistic risk assessment and pricing",
+        "explanation": "Actuaries employ probability theory and statistical modeling to estimate the likelihood of future events such as mortality, morbidity, or disability. These estimates, combined with compound interest calculations, inform the pricing of life insurance, annuities, and pension obligations. The discipline traditionally uses life tables and discounted cash flow methods to project contingent benefit payments over time.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Stochastic modeling and financial theory integration",
+        "explanation": "Since the 1980s, actuarial science has incorporated stochastic models and modern financial theory to address the limitations of deterministic approaches. This integration allows for more sophisticated modeling of investment risk, liability cash flows, and funding strategies, reflecting the combined use of loss models, financial theory, and computer-based simulation rather than relying solely on fixed assumptions.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The precise interaction between traditional assumption-dependent concepts and modern stochastic methods in current practice",
+      "How specific regulatory frameworks shape the application of actuarial models across different jurisdictions",
+      "The extent to which computational simulation has replaced or supplemented analytical methods in contemporary actuarial work",
+      "The validity and limitations of applying actuarial risk models to non-traditional domains such as criminal justice sentencing"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Actuarial science",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381043142",
+    "revision": "1381043142",
+    "observedAt": "2026-12-01T16:22:42.143Z",
+    "sourceTimestamp": "2026-10-19T17:15:57Z",
+    "sha256": "bbc5ce4ac4a6ea9c40bfd1e0662acfcb0dad36e63d9fe35806400d275b655883",
+    "excerptSha256": "1f0a87b0577c8f60b1baf7a18c5db602d7d8a63c8a53a67fdb430c3123e61b89",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 35161,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-085ed501-1c6c-486c-b905-63b87f182a84",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3216,
+    "outputTokens": 421
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "bcdfce76d96b2001b37fa391550b36ffdaa9d47d27b2aed69e21efa71b05c7e8",
+  "artifactDigest": "d3f819da0c062f37baa89892ed833b80adf3a02f79d6dcc812e18e13d6961e80"
+}
