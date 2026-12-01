@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000212-e501166961-review-8a640bd3d9",
+  "parentJobId": "research-000212-e501166961",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "ef78259a5f8050244ab83f19a57b488a5d0da7d01a3f78ea689efdbcd9d33020",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Ardour (software)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384210850",
+    "revision": "1384210850",
+    "observedAt": "2026-11-23T20:14:25.033Z",
+    "sourceTimestamp": "2026-11-07T04:19:05Z",
+    "sha256": "4d5d5c06ff8c6c967359cae14f2c07003132d63d0c59be206577ec999b5a9372",
+    "excerptSha256": "4d5d5c06ff8c6c967359cae14f2c07003132d63d0c59be206577ec999b5a9372",
+    "inspectedCharacters": 10878,
+    "totalCharacters": 10878,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on cross-platform open-source DAW, routing, editing, mastering, AI integration, and standards compliance",
+      "Mechanism 1 correctly describes 'anything to anywhere' routing, automation of gain/panning/plug-in parameters, and 32-bit floating-point internal mixing per source",
+      "Mechanism 2 correctly describes MCP server enabling AI agents to insert/remove plug-ins, create/edit MIDI notes/regions, and modify session info per source",
+      "Unknowns appropriately identify gaps in implementation details, algorithmic specifics, MCP protocol communication, and low-level audio engine architecture not covered in source",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-9e6bac58-0d67-4abe-8e91-f80980cebc8f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3872,
+    "outputTokens": 156
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
