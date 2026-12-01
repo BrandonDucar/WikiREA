@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T00:50:48.040Z",
+  "updatedAt": "2026-12-01T00:50:55.421Z",
   "sequence": 355,
   "jobs": [
     {
@@ -16237,13 +16237,44 @@
       "topic": "Accenture",
       "day": "2026-12-01",
       "runId": "46548508725",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T00:50:48.040Z",
       "expiresAt": "2026-12-01T01:05:48.040Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Accenture",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388907515",
+        "revision": "1388907515",
+        "observedAt": "2026-12-01T00:50:50.792Z",
+        "sourceTimestamp": "2026-11-30T21:00:10Z",
+        "sha256": "884bebd772197b3abddc6cefa47f6ff58bac03121102af91515cb9bbbb253062",
+        "excerptSha256": "0c666bad2801ad2e247895d97b0e18214800402a069dff8897470b9d2b208c38",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 42239,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-b940c10f-ad24-4d0d-9947-47f38a5c8793",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4790,
+        "outputTokens": 559
+      },
+      "packet": "research/packets/research-000355-cdd196e825.json",
+      "packetDigest": "b37ac6b0c52fdcf9f151d33a144b1264b76f7dc0abb4a3316afda3d505574876",
+      "finishedAt": "2026-12-01T00:50:55.421Z"
     }
   ],
   "discovered": [
@@ -17031,11 +17062,6 @@
       "title": "BSD licenses",
       "role": "music-events",
       "discoveredFrom": "research-000072-2f715e698c"
-    },
-    {
-      "title": "Accenture",
-      "role": "source-curator",
-      "discoveredFrom": "research-000075-35dfb2a4a7"
     },
     {
       "title": "Active Asteroids (citizen science project)",
@@ -24996,6 +25022,46 @@
       "title": "Control reconfiguration",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000354-7b194592af"
+    },
+    {
+      "title": "3M",
+      "role": "source-curator",
+      "discoveredFrom": "research-000355-cdd196e825"
+    },
+    {
+      "title": "A. O. Smith",
+      "role": "source-curator",
+      "discoveredFrom": "research-000355-cdd196e825"
+    },
+    {
+      "title": "ADP (company)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000355-cdd196e825"
+    },
+    {
+      "title": "AES Corporation",
+      "role": "source-curator",
+      "discoveredFrom": "research-000355-cdd196e825"
+    },
+    {
+      "title": "APA Corporation",
+      "role": "source-curator",
+      "discoveredFrom": "research-000355-cdd196e825"
+    },
+    {
+      "title": "AbbVie",
+      "role": "source-curator",
+      "discoveredFrom": "research-000355-cdd196e825"
+    },
+    {
+      "title": "Abbott Laboratories",
+      "role": "source-curator",
+      "discoveredFrom": "research-000355-cdd196e825"
+    },
+    {
+      "title": "Accounting fraud",
+      "role": "source-curator",
+      "discoveredFrom": "research-000355-cdd196e825"
     }
   ],
   "reviewJobs": [
