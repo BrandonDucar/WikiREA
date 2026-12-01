@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T18:24:38.546Z",
-  "sequence": 370,
+  "updatedAt": "2026-12-01T19:18:00.875Z",
+  "sequence": 371,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16974,6 +16974,20 @@
       "packet": "research/packets/research-000370-7d531abd62.json",
       "packetDigest": "ffe88e4dd6e304d158ddc051088baa8157c11075cb2c61b81205c78c71bee906",
       "finishedAt": "2026-12-01T18:24:38.546Z"
+    },
+    {
+      "id": "research-000371-da80b28407",
+      "role": "market-data-researcher",
+      "topic": "Actor model",
+      "day": "2026-12-01",
+      "runId": "46724687915",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T19:18:00.875Z",
+      "expiresAt": "2026-12-01T19:33:00.875Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
