@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T06:34:54.310Z",
-  "sequence": 360,
+  "updatedAt": "2026-12-01T07:26:54.900Z",
+  "sequence": 361,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16512,6 +16512,20 @@
       "packet": "research/packets/research-000360-f46ef8a341.json",
       "packetDigest": "f03f91d1f4c6c27c1444cc9fffaf381c4014bc0bbb5f5d26d0dbcc447f7eac17",
       "finishedAt": "2026-12-01T06:34:54.310Z"
+    },
+    {
+      "id": "research-000361-e46afc1148",
+      "role": "market-data-researcher",
+      "topic": "Action language",
+      "day": "2026-12-01",
+      "runId": "46598407316",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T07:26:54.900Z",
+      "expiresAt": "2026-12-01T07:41:54.900Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
