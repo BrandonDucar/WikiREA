@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T21:33:17.912Z",
-  "sequence": 373,
+  "updatedAt": "2026-12-01T22:20:05.725Z",
+  "sequence": 374,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17109,6 +17109,20 @@
       "packet": "research/packets/research-000373-92b35440ac.json",
       "packetDigest": "27c44543017d6c66ed0b01ba6aa38ba1e5f286030f7c60087310fdc112950a4a",
       "finishedAt": "2026-12-01T21:19:28.414Z"
+    },
+    {
+      "id": "research-000374-0ed3d2ba27",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Control system",
+      "day": "2026-12-01",
+      "runId": "46758533874",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T22:20:05.725Z",
+      "expiresAt": "2026-12-01T22:35:05.725Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
