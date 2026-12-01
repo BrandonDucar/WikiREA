@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000358-286daa136c",
+  "topic": "Anime Limited",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Anime Limited is a British anime distribution company founded in 2012 by Andrew Partridge, operating from Glasgow and serving UK, Irish, and French audiences. It began with collector-focused home video releases and theatrical market development, later distributing Funimation titles (2015-2018), launching the @Anime French division (2014), establishing a music label (2019), and partnering with streaming platforms including Channel 4's All 4, ITVX, and its own Screen Anime service. The company changed ownership from Embracer Group to Plaion Pictures (2022), then to Toho Europe Limited (2026).",
+    "mechanisms": [
+      {
+        "title": "Home video and theatrical distribution",
+        "explanation": "The company releases anime titles on physical home video formats and in cinemas, leveraging the Scotland Loves Anime festival to support theatrical market development and collector-style releases in the British market.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Streaming and platform partnerships",
+        "explanation": "Anime Limited distributes content through third-party streaming services and its own temporary online film festival service (Screen Anime), and has partnered with Channel 4's All 4 for dubbed title availability and with ITVX for broader streaming reach in the UK.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal decision-making processes for title selection",
+      "Details of royalty or revenue-sharing agreements with licensors",
+      "Specific production or encoding technical specifications for releases",
+      "Full scope of future international expansion plans beyond announced partnerships"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Anime Limited",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384300717",
+    "revision": "1384300717",
+    "observedAt": "2026-12-01T03:25:50.983Z",
+    "sourceTimestamp": "2026-11-07T16:32:48Z",
+    "sha256": "2dde3ba9a1931e2232008f6323581b4f3273bc7be49ae90f8d74ffdff6d40a16",
+    "excerptSha256": "2dde3ba9a1931e2232008f6323581b4f3273bc7be49ae90f8d74ffdff6d40a16",
+    "inspectedCharacters": 13468,
+    "totalCharacters": 13468,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-f4404acd-9080-4dd5-aabd-3b0b7d5a5c34",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4338,
+    "outputTokens": 362
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "74cd2c33ac1f3046cdf49adedb942627ebb7bac81901771b022e492e6e4d6028",
+  "artifactDigest": "bf467e0f4749a0fd464c8827e0466bd7c19dc3d775bc5dfd9ed30b88cb364162"
+}

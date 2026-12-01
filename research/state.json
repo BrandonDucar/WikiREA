@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T03:25:48.193Z",
+  "updatedAt": "2026-12-01T03:25:53.571Z",
   "sequence": 358,
   "jobs": [
     {
@@ -16376,13 +16376,44 @@
       "topic": "Anime Limited",
       "day": "2026-12-01",
       "runId": "46568427302",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T03:25:48.193Z",
       "expiresAt": "2026-12-01T03:40:48.193Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Anime Limited",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384300717",
+        "revision": "1384300717",
+        "observedAt": "2026-12-01T03:25:50.983Z",
+        "sourceTimestamp": "2026-11-07T16:32:48Z",
+        "sha256": "2dde3ba9a1931e2232008f6323581b4f3273bc7be49ae90f8d74ffdff6d40a16",
+        "excerptSha256": "2dde3ba9a1931e2232008f6323581b4f3273bc7be49ae90f8d74ffdff6d40a16",
+        "inspectedCharacters": 13468,
+        "totalCharacters": 13468,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-f4404acd-9080-4dd5-aabd-3b0b7d5a5c34",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4338,
+        "outputTokens": 362
+      },
+      "packet": "research/packets/research-000358-286daa136c.json",
+      "packetDigest": "bf467e0f4749a0fd464c8827e0466bd7c19dc3d775bc5dfd9ed30b88cb364162",
+      "finishedAt": "2026-12-01T03:25:53.571Z"
     }
   ],
   "discovered": [
@@ -16435,11 +16466,6 @@
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
-    {
-      "title": "Anime Limited",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000037-dee088a1a1"
     },
     {
       "title": "Arc Games",
@@ -25190,6 +25216,36 @@
       "title": ".NET Framework 4.7.2",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000357-b8af5328e0"
+    },
+    {
+      "title": "ADV Films",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000358-286daa136c"
+    },
+    {
+      "title": "A Shape of Light",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000358-286daa136c"
+    },
+    {
+      "title": "All 4",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000358-286daa136c"
+    },
+    {
+      "title": "Andrew Osmond (journalist)",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000358-286daa136c"
+    },
+    {
+      "title": "Anime",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000358-286daa136c"
+    },
+    {
+      "title": "Anime News Network",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000358-286daa136c"
     }
   ],
   "reviewJobs": [
