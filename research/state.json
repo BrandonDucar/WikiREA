@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-11-30T22:17:31.963Z",
-  "sequence": 354,
+  "updatedAt": "2026-12-01T00:50:48.040Z",
+  "sequence": 355,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16230,6 +16230,20 @@
       "packet": "research/packets/research-000354-7b194592af.json",
       "packetDigest": "011c34ad24128e3ac3d89a6db5528cc31b33a6e22f23129b52c597efa69cd4cc",
       "finishedAt": "2026-11-30T22:17:31.963Z"
+    },
+    {
+      "id": "research-000355-cdd196e825",
+      "role": "source-curator",
+      "topic": "Accenture",
+      "day": "2026-12-01",
+      "runId": "46548508725",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T00:50:48.040Z",
+      "expiresAt": "2026-12-01T01:05:48.040Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
