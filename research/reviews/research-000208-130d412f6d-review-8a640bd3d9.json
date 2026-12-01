@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000208-130d412f6d-review-8a640bd3d9",
+  "parentJobId": "research-000208-130d412f6d",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "92a66dacbe59c93e1857645fb9909e8ea1f69897933765e6fdafd9900b5af652",
+  "sourcePin": {
+    "id": "S1",
+    "title": "2D rotation",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1355915771",
+    "revision": "1355915771",
+    "observedAt": "2026-11-23T15:15:59.296Z",
+    "sourceTimestamp": "2026-05-24T17:41:00Z",
+    "sha256": "ddc8456983f58acfcbafc905a130811065e4e460eee7ad6f91e62c6d70103385",
+    "excerptSha256": "ddc8456983f58acfcbafc905a130811065e4e460eee7ad6f91e62c6d70103385",
+    "inspectedCharacters": 3258,
+    "totalCharacters": 3258,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on 2D rotation definition, formulas, and representations",
+      "Matrix transformation mechanism correctly describes rotation matrix multiplication with cosine/sine entries",
+      "Complex number multiplication mechanism correctly describes e^{iθ} multiplication and Euler's formula expansion",
+      "Unknowns appropriately identify implementation details not covered in source (software storage, arbitrary origin, game engine specifics, numerical precision)",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-3e0c735b-ee2f-4ce9-ab2e-44db6dc2d981",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1517,
+    "outputTokens": 102
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
