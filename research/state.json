@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T10:21:29.382Z",
-  "sequence": 364,
+  "updatedAt": "2026-12-01T12:29:14.504Z",
+  "sequence": 365,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -16700,6 +16700,20 @@
       "packet": "research/packets/research-000364-549f300aff.json",
       "packetDigest": "366c8af1b0956f9da8394396975b154ce6e70fae5d0acc158dcd8863190e1a0f",
       "finishedAt": "2026-12-01T10:21:29.382Z"
+    },
+    {
+      "id": "research-000365-8c7f342f35",
+      "role": "source-curator",
+      "topic": "Active Asteroids (citizen science project)",
+      "day": "2026-12-01",
+      "runId": "46646580439",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-01T12:29:14.504Z",
+      "expiresAt": "2026-12-01T12:44:14.504Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
