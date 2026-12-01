@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000373-92b35440ac",
+  "topic": "Access control",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Access control selectively restricts entry to properties, buildings, or resources based on authorization. In physical security, enforcement occurs through personnel, mechanical locks, or electronic systems that compare presented credentials against access control lists. Digital platforms apply admission control to protect databases, grounded in the principle of least privilege to limit users to only necessary permissions. Mechanisms include physical barriers, credential verification (something known, had, or biometric), and two-factor authentication to prevent credential sharing. Electronic systems record transactions and alarm on forced or prolonged openings.",
+    "mechanisms": [
+      {
+        "title": "Credential verification against access control lists",
+        "explanation": "Electronic systems compare presented credential identifiers to stored access control lists to grant or deny entry, recording transactions in a database. Physical systems enforce restrictions through personnel, locks, keys, or turnstiles, with mechanical means lacking time-based or audit capabilities.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Multi-factor authentication to prevent credential sharing",
+        "explanation": "Two-factor authentication requires both a presented credential and a second factor such as a PIN, biometric input, or operator intervention, mitigating risks when credentials are passed between users.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Time-based or date-based restriction capabilities of mechanical locks and keys",
+      "Audit trail completeness for mechanical key usage on specific doors",
+      "Effectiveness of human-based enforcement (guards, bouncers) against circumvention",
+      "Integration of newer technologies (NFC, Bluetooth low energy, UWB) with traditional access control systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Access control",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389010081",
+    "revision": "1389010081",
+    "observedAt": "2026-12-01T21:19:25.150Z",
+    "sourceTimestamp": "2026-12-01T08:43:38Z",
+    "sha256": "4ed105f1eb0df7a791fe21fcdcccd64e9a5b9686b99075b327cd77ae507e97bd",
+    "excerptSha256": "c680bef8095d2e5774d44139ff97b70f1aeed8a871f2fc3ce8fb837a44ba0150",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 55375,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-7b56f4ff-7736-454c-9c58-35027153eb9f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3886,
+    "outputTokens": 348
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "8bf5c6ea2b8d85fe2c295db9b3de88e24728a4315df46a485977eda2f3f1412d",
+  "artifactDigest": "27c44543017d6c66ed0b01ba6aa38ba1e5f286030f7c60087310fdc112950a4a"
+}

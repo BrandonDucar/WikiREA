@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-01T21:19:22.411Z",
+  "updatedAt": "2026-12-01T21:19:28.414Z",
   "sequence": 373,
   "jobs": [
     {
@@ -17071,13 +17071,44 @@
       "topic": "Access control",
       "day": "2026-12-01",
       "runId": "46747509347",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-01T21:19:22.411Z",
       "expiresAt": "2026-12-01T21:34:22.411Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Access control",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389010081",
+        "revision": "1389010081",
+        "observedAt": "2026-12-01T21:19:25.150Z",
+        "sourceTimestamp": "2026-12-01T08:43:38Z",
+        "sha256": "4ed105f1eb0df7a791fe21fcdcccd64e9a5b9686b99075b327cd77ae507e97bd",
+        "excerptSha256": "c680bef8095d2e5774d44139ff97b70f1aeed8a871f2fc3ce8fb837a44ba0150",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 55375,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-7b56f4ff-7736-454c-9c58-35027153eb9f",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3886,
+        "outputTokens": 348
+      },
+      "packet": "research/packets/research-000373-92b35440ac.json",
+      "packetDigest": "27c44543017d6c66ed0b01ba6aa38ba1e5f286030f7c60087310fdc112950a4a",
+      "finishedAt": "2026-12-01T21:19:28.414Z"
     }
   ],
   "discovered": [
@@ -18125,11 +18156,6 @@
       "title": "Analog electronics",
       "role": "music-events",
       "discoveredFrom": "research-000092-ae38ab61a5"
-    },
-    {
-      "title": "Access control",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000093-3fcc2d58de"
     },
     {
       "title": "Access token",
@@ -26170,6 +26196,46 @@
       "title": "Alternate character",
       "role": "music-events",
       "discoveredFrom": "research-000372-2df458ded6"
+    },
+    {
+      "title": ".htaccess",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000373-92b35440ac"
+    },
+    {
+      "title": "Access Control Matrix",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000373-92b35440ac"
+    },
+    {
+      "title": "Access badge",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000373-92b35440ac"
+    },
+    {
+      "title": "Access control list",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000373-92b35440ac"
+    },
+    {
+      "title": "Access control lists",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000373-92b35440ac"
+    },
+    {
+      "title": "Access management",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000373-92b35440ac"
+    },
+    {
+      "title": "Accountability",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000373-92b35440ac"
+    },
+    {
+      "title": "Admission control",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000373-92b35440ac"
     }
   ],
   "reviewJobs": [
