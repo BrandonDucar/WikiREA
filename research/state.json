@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T08:26:54.836Z",
+  "updatedAt": "2026-12-02T08:27:01.697Z",
   "sequence": 382,
   "jobs": [
     {
@@ -17484,13 +17484,44 @@
       "topic": "Alsamixer",
       "day": "2026-12-02",
       "runId": "46841334804",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T08:26:54.836Z",
       "expiresAt": "2026-12-02T08:41:54.836Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Alsamixer",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388544398",
+        "revision": "1388544398",
+        "observedAt": "2026-12-02T08:26:58.992Z",
+        "sourceTimestamp": "2026-11-28T18:25:01Z",
+        "sha256": "e04138bf0dbdf8cf28ee136b0863bee4b4a9dcc7dead7ff4d5786a10fa9590f1",
+        "excerptSha256": "e04138bf0dbdf8cf28ee136b0863bee4b4a9dcc7dead7ff4d5786a10fa9590f1",
+        "inspectedCharacters": 1944,
+        "totalCharacters": 1944,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-88c9838d-f55e-4f89-b1ea-c87cfc3be636",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 833,
+        "outputTokens": 237
+      },
+      "packet": "research/packets/research-000382-64804b7080.json",
+      "packetDigest": "eceb094549970d2fd496d11f82a714215af6a349db41423cc141851e35ff8ce0",
+      "finishedAt": "2026-12-02T08:27:01.697Z"
     }
   ],
   "discovered": [
@@ -17688,11 +17719,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "Alsamixer",
-      "role": "music-events",
-      "discoveredFrom": "research-000044-b7ded53b4d"
     },
     {
       "title": "Andrew Morton (computer programmer)",
@@ -26813,6 +26839,46 @@
       "title": "AgentSpeak",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000381-f35afe41a3"
+    },
+    {
+      "title": "Aplay",
+      "role": "music-events",
+      "discoveredFrom": "research-000382-64804b7080"
+    },
+    {
+      "title": "GNU General Public License",
+      "role": "music-events",
+      "discoveredFrom": "research-000382-64804b7080"
+    },
+    {
+      "title": "Linux",
+      "role": "music-events",
+      "discoveredFrom": "research-000382-64804b7080"
+    },
+    {
+      "title": "Ncurses",
+      "role": "music-events",
+      "discoveredFrom": "research-000382-64804b7080"
+    },
+    {
+      "title": "Operating system",
+      "role": "music-events",
+      "discoveredFrom": "research-000382-64804b7080"
+    },
+    {
+      "title": "Programmer",
+      "role": "music-events",
+      "discoveredFrom": "research-000382-64804b7080"
+    },
+    {
+      "title": "Screenshot",
+      "role": "music-events",
+      "discoveredFrom": "research-000382-64804b7080"
+    },
+    {
+      "title": "Softvol",
+      "role": "music-events",
+      "discoveredFrom": "research-000382-64804b7080"
     }
   ],
   "reviewJobs": [

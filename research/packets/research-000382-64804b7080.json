@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000382-64804b7080",
+  "topic": "Alsamixer",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Alsamixer is a terminal-based mixer program for Linux sound cards that uses ncurses to display adjustable volume and routing controls. It allows users to select and configure multiple sound devices and adjust playback and capture settings through a text-mode interface.",
+    "mechanisms": [
+      {
+        "title": "Ncurses-based text-mode UI",
+        "explanation": "The program renders its interface using the ncurses library, presenting a list of adjustable controls within a terminal window.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Sound card and device selection",
+        "explanation": "Users can choose between multiple installed sound cards and their associated devices to adjust specific audio paths.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How the program maps physical hardware controls to software mixer elements",
+      "The specific algorithm for saving and restoring mixer state across sessions",
+      "Details of the underlying ALSA library calls that process control changes",
+      "How the interface handles real-time audio routing changes without restarting audio streams"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alsamixer",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388544398",
+    "revision": "1388544398",
+    "observedAt": "2026-12-02T08:26:58.992Z",
+    "sourceTimestamp": "2026-11-28T18:25:01Z",
+    "sha256": "e04138bf0dbdf8cf28ee136b0863bee4b4a9dcc7dead7ff4d5786a10fa9590f1",
+    "excerptSha256": "e04138bf0dbdf8cf28ee136b0863bee4b4a9dcc7dead7ff4d5786a10fa9590f1",
+    "inspectedCharacters": 1944,
+    "totalCharacters": 1944,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-88c9838d-f55e-4f89-b1ea-c87cfc3be636",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 833,
+    "outputTokens": 237
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "0d384922a0609ef363764323abbe7a7fe9a02b86d6eecdb5a1f8fd35061fa73a",
+  "artifactDigest": "eceb094549970d2fd496d11f82a714215af6a349db41423cc141851e35ff8ce0"
+}
