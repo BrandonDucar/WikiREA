@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T02:29:01.574Z",
-  "sequence": 377,
+  "updatedAt": "2026-12-02T03:24:06.644Z",
+  "sequence": 378,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17293,6 +17293,20 @@
       "packet": "research/packets/research-000377-23cdafdb81.json",
       "packetDigest": "ccf14ac22e02329225ad014c17b9cfbe49d6d947de78e9c3bfb916666879c274",
       "finishedAt": "2026-12-02T02:29:01.574Z"
+    },
+    {
+      "id": "research-000378-1ec5c92cf6",
+      "role": "game-mechanic-researcher",
+      "topic": "Arktika.1",
+      "day": "2026-12-02",
+      "runId": "46802268863",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T03:24:06.644Z",
+      "expiresAt": "2026-12-02T03:39:06.644Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
