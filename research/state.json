@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T06:33:05.618Z",
-  "sequence": 380,
+  "updatedAt": "2026-12-02T07:26:59.648Z",
+  "sequence": 381,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17428,6 +17428,20 @@
       "packet": "research/packets/research-000380-9f15a111a3.json",
       "packetDigest": "a468963ae0d49b6ef5b5fa67ecad43611473e330c9852a4586cc48b9f8e9a424",
       "finishedAt": "2026-12-02T06:33:05.618Z"
+    },
+    {
+      "id": "research-000381-f35afe41a3",
+      "role": "market-data-researcher",
+      "topic": "Agent-oriented programming",
+      "day": "2026-12-02",
+      "runId": "46832705766",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T07:26:59.648Z",
+      "expiresAt": "2026-12-02T07:41:59.648Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
