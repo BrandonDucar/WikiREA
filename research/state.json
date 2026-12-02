@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T03:38:01.191Z",
-  "sequence": 378,
+  "updatedAt": "2026-12-02T04:23:56.613Z",
+  "sequence": 379,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17338,6 +17338,20 @@
       "packet": "research/packets/research-000378-1ec5c92cf6.json",
       "packetDigest": "e22d102672d5e82cf001e3cf7572f91ca58cfc6a81bb01b0fbdd1ae5b4f428f4",
       "finishedAt": "2026-12-02T03:25:22.256Z"
+    },
+    {
+      "id": "research-000379-54bec696a8",
+      "role": "simulation-researcher",
+      "topic": "Adaptive clinical trial",
+      "day": "2026-12-02",
+      "runId": "46809548954",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T04:23:56.613Z",
+      "expiresAt": "2026-12-02T04:38:56.613Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
