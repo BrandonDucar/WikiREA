@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T00:45:42.508Z",
+  "updatedAt": "2026-12-02T00:45:47.827Z",
   "sequence": 375,
   "jobs": [
     {
@@ -17161,13 +17161,44 @@
       "topic": "ActivityPub",
       "day": "2026-12-02",
       "runId": "46781599118",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T00:45:42.508Z",
       "expiresAt": "2026-12-02T01:00:42.508Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ActivityPub",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386680603",
+        "revision": "1386680603",
+        "observedAt": "2026-12-02T00:45:44.848Z",
+        "sourceTimestamp": "2026-11-19T23:12:04Z",
+        "sha256": "74f971ef3f19def2dbd799ca8c7c7986700eac9154033aafc9e7f98023b22f02",
+        "excerptSha256": "1a7250fde7aa880b2834f15f5dc22744e644e2e6664268994954a8df9e326572",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 43165,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0de8e76f-0997-4278-a8d4-0c788db458a8",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4250,
+        "outputTokens": 362
+      },
+      "packet": "research/packets/research-000375-7cbf7f7b63.json",
+      "packetDigest": "f5324fde129eb4ac32bfd946ba7def28a99bc2feec33ac470a6e800fe7416dd9",
+      "finishedAt": "2026-12-02T00:45:47.827Z"
     }
   ],
   "discovered": [
@@ -17910,11 +17941,6 @@
       "title": "BSD licenses",
       "role": "music-events",
       "discoveredFrom": "research-000072-2f715e698c"
-    },
-    {
-      "title": "ActivityPub",
-      "role": "source-curator",
-      "discoveredFrom": "research-000075-35dfb2a4a7"
     },
     {
       "title": "Address geocoding",
@@ -26330,6 +26356,46 @@
       "title": "Bang–bang control",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000374-0ed3d2ba27"
+    },
+    {
+      "title": "AT Protocol",
+      "role": "source-curator",
+      "discoveredFrom": "research-000375-7cbf7f7b63"
+    },
+    {
+      "title": "Acquisition of Twitter by Elon Musk",
+      "role": "source-curator",
+      "discoveredFrom": "research-000375-7cbf7f7b63"
+    },
+    {
+      "title": "Activity Streams (format)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000375-7cbf7f7b63"
+    },
+    {
+      "title": "Agora (web browser)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000375-7cbf7f7b63"
+    },
+    {
+      "title": "Akkoma",
+      "role": "source-curator",
+      "discoveredFrom": "research-000375-7cbf7f7b63"
+    },
+    {
+      "title": "Amaya (web editor)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000375-7cbf7f7b63"
+    },
+    {
+      "title": "Arena (web browser)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000375-7cbf7f7b63"
+    },
+    {
+      "title": "Argo (web browser)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000375-7cbf7f7b63"
     }
   ],
   "reviewJobs": [

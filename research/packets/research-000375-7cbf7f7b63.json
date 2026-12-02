@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000375-7cbf7f7b63",
+  "topic": "ActivityPub",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ActivityPub is a W3C open standard protocol for decentralized social networking, enabling client-to-server content creation and federated server-to-server delivery of activities. It uses ActivityStreams 2.0 and JSON-LD to represent three core data types: Objects (content items), Activities (actions modifying Objects), and Actors (entities with inbox/outbox streams). Users publish actions like Likes to their outbox, which servers distribute via POST requests to listed recipients. Adoption grew from OStatus-experienced software like Mastodon and Pleroma, and major platforms including Threads and Tumblr have since pledged support, though full interoperability remains incomplete.",
+    "mechanisms": [
+      {
+        "title": "Client-to-Server API (C2S)",
+        "explanation": "Clients interact with an ActivityPub server through a standardized API for creating and modifying content. Users generate activities (e.g., Like, Create) that are published to their outbox stream.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Federated Server-to-Server Protocol (S2S)",
+        "explanation": "Servers distribute activities to other servers via federation. An activity is delivered via POST requests to the inboxes specified in the activity's to, bto, cc, and bcc fields, enabling cross-server delivery of notifications and content.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Native account migration support between servers",
+      "Complete reverse engineering of private server implementations",
+      "Physical hardware or infrastructure details of ActivityPub deployments",
+      "Correctness guarantees or performance benchmarks of the protocol"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ActivityPub",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386680603",
+    "revision": "1386680603",
+    "observedAt": "2026-12-02T00:45:44.848Z",
+    "sourceTimestamp": "2026-11-19T23:12:04Z",
+    "sha256": "74f971ef3f19def2dbd799ca8c7c7986700eac9154033aafc9e7f98023b22f02",
+    "excerptSha256": "1a7250fde7aa880b2834f15f5dc22744e644e2e6664268994954a8df9e326572",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 43165,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0de8e76f-0997-4278-a8d4-0c788db458a8",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4250,
+    "outputTokens": 362
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "668bb6068551efb257277d0fa24f6758b4d42cd061b8ffa04ffcd1038b13bfae",
+  "artifactDigest": "f5324fde129eb4ac32bfd946ba7def28a99bc2feec33ac470a6e800fe7416dd9"
+}
