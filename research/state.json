@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T05:32:36.552Z",
+  "updatedAt": "2026-12-02T05:32:39.095Z",
   "sequence": 379,
   "jobs": [
     {
@@ -29813,15 +29813,22 @@
       "runId": "46817853299",
       "reservedAt": "2026-12-02T05:32:36.552Z",
       "expiresAt": "2026-12-02T05:47:36.552Z",
-      "status": "RESERVED",
-      "callsAttempted": 0
+      "status": "FAILED",
+      "callsAttempted": 1,
+      "error": "HTTP_503",
+      "diagnostic": {
+        "httpStatus": 503,
+        "retryAfter": null,
+        "message": ""
+      },
+      "finishedAt": "2026-12-02T05:32:39.095Z"
     }
   ],
   "providerHold": {
     "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
     "reason": "HTTP_503",
-    "until": "2026-11-17T21:55:02.003Z",
-    "observedAt": "2026-11-17T21:25:02.003Z",
+    "until": "2026-12-02T06:02:39.095Z",
+    "observedAt": "2026-12-02T05:32:39.095Z",
     "requiresConfigurationReview": false
   }
 }
