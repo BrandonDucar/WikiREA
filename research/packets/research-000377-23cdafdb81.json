@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000377-23cdafdb81",
+  "topic": "12-bit computing",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Twelve-bit computing uses a 12-bit word length to represent data, offering 4096 distinct combinations per word. Historically, 12-bit architectures emerged when six-bit character codes were common, allowing two characters or a decimal digit with sign to fit in one word. Notable systems include the PDP-8 family and various microcontrollers. Twelve-bit ADCs and some microcontrollers remain in use today, though the architecture is niche compared to 8-bit and 16-bit designs.",
+    "mechanisms": [
+      {
+        "title": "Word-addressable memory addressing",
+        "explanation": "A 12-bit memory address space can directly access 4096 words (4 kW) of word-addressable memory. This addressing range is also used in IBM System/360 instruction formats, where a 12-bit displacement field added to a base register address can access 4096 bytes of memory within a region starting at the base register address.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Character and digit encoding efficiency",
+        "explanation": "Before widespread ASCII adoption, six-bit character codes were common, making a 12-bit word convenient as it could hold two characters or a single decimal digit along with a sign. This encoding efficiency was a practical driver for 12-bit word sizes in early computing systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Full technical specifications of PDP-8 descendant implementations",
+      "Detailed design rationale for specific 12-bit microcontroller instruction word choices",
+      "Complete compatibility details between 12-bit ADC resolutions and system architectures",
+      "Specific engineering decisions behind Ford EEC I automotive engine control unit design"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "12-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369556502",
+    "revision": "1369556502",
+    "observedAt": "2026-12-02T02:28:58.928Z",
+    "sourceTimestamp": "2026-08-15T18:10:27Z",
+    "sha256": "d30bc254cda5acbc086f72af440e80c14953dbc9e1710b99d2e0350094ec438b",
+    "excerptSha256": "d30bc254cda5acbc086f72af440e80c14953dbc9e1710b99d2e0350094ec438b",
+    "inspectedCharacters": 2689,
+    "totalCharacters": 2689,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-65a75564-0854-4ff8-9ebe-d40cbcac5f9c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1071,
+    "outputTokens": 384
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "e25eca60afaa15948f89b728425bc45b756aee477aac23f0af7180d088d09ebb",
+  "artifactDigest": "ccf14ac22e02329225ad014c17b9cfbe49d6d947de78e9c3bfb916666879c274"
+}

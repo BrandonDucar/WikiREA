@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T02:28:56.822Z",
+  "updatedAt": "2026-12-02T02:29:01.574Z",
   "sequence": 377,
   "jobs": [
     {
@@ -17255,13 +17255,44 @@
       "topic": "12-bit computing",
       "day": "2026-12-02",
       "runId": "46795346537",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T02:28:56.822Z",
       "expiresAt": "2026-12-02T02:43:56.822Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "12-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1369556502",
+        "revision": "1369556502",
+        "observedAt": "2026-12-02T02:28:58.928Z",
+        "sourceTimestamp": "2026-08-15T18:10:27Z",
+        "sha256": "d30bc254cda5acbc086f72af440e80c14953dbc9e1710b99d2e0350094ec438b",
+        "excerptSha256": "d30bc254cda5acbc086f72af440e80c14953dbc9e1710b99d2e0350094ec438b",
+        "inspectedCharacters": 2689,
+        "totalCharacters": 2689,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-65a75564-0854-4ff8-9ebe-d40cbcac5f9c",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1071,
+        "outputTokens": 384
+      },
+      "packet": "research/packets/research-000377-23cdafdb81.json",
+      "packetDigest": "ccf14ac22e02329225ad014c17b9cfbe49d6d947de78e9c3bfb916666879c274",
+      "finishedAt": "2026-12-02T02:29:01.574Z"
     }
   ],
   "discovered": [
@@ -18616,11 +18647,6 @@
       "discoveredFrom": "research-000105-df33de0d43"
     },
     {
-      "title": "12-bit computing",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
       "title": "24-bit computing",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
@@ -18639,11 +18665,6 @@
       "title": "26-bit computing",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
-      "title": "12-bit computing",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000107-a83fc40ab1"
     },
     {
       "title": "18-bit computing",
@@ -20304,11 +20325,6 @@
       "title": "Asus",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000167-ba1b2e15e6"
-    },
-    {
-      "title": "12-bit computing",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000168-bf14467b91"
     },
     {
       "title": "16-bit (disambiguation)",
@@ -26494,6 +26510,11 @@
       "title": "Benjamin Mako Hill",
       "role": "application-tracer",
       "discoveredFrom": "research-000376-7f59105491"
+    },
+    {
+      "title": "40-bit computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000377-23cdafdb81"
     }
   ],
   "reviewJobs": [
