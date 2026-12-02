@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T14:22:25.050Z",
-  "sequence": 387,
+  "updatedAt": "2026-12-02T15:18:24.876Z",
+  "sequence": 388,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17755,6 +17755,20 @@
       "packet": "research/packets/research-000387-100d1ccf90.json",
       "packetDigest": "01509dcbf253f901033dd1f57778987be1376fc6be00df6cc0002838a94423f0",
       "finishedAt": "2026-12-02T14:22:25.050Z"
+    },
+    {
+      "id": "research-000388-647cea305f",
+      "role": "game-mechanic-researcher",
+      "topic": "Asmodee",
+      "day": "2026-12-02",
+      "runId": "46912920031",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T15:18:24.876Z",
+      "expiresAt": "2026-12-02T15:33:24.876Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
