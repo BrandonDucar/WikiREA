@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000389-79ba2e067b",
+  "topic": "Adèr, H. J.",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Herman J. Adèr is a Dutch statistician and methodologist affiliated with Vrije Universiteit Amsterdam, VU University Medical Center, and University of Stavanger. Since the 1980s he has served as a researcher and consultant at Centrum Wiskunde & Informatica. His work focuses on methodological modelling and social research methodology, including expert systems and research design. He has authored textbooks and edited proceedings on research methods, and since 2008 directs Johannes van Kessel Publishing while advising the University of Stavanger's Reading Center.",
+    "mechanisms": [
+      {
+        "title": "Methodological Modelling",
+        "explanation": "Develops and applies formal notations and implementations for expert systems and research design, integrating methodological knowledge into practical frameworks for social and behavioural science research.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Research Consultancy",
+        "explanation": "Provides expert guidance on research methodology as a consultant at academic institutions and publishing ventures, translating methodological theory into application for empirical studies.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Specific technical details of expert system notation implementations",
+      "Exact nature of his contributions to MRI criteria development cited in publications",
+      "Private consulting engagements beyond listed institutional roles",
+      "Full extent of authorship contributions across his publication list"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Herman J. Adèr",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379624441",
+    "revision": "1379624441",
+    "observedAt": "2026-12-02T16:22:43.908Z",
+    "sourceTimestamp": "2026-10-11T01:13:47Z",
+    "sha256": "1af19ae02f5da9db7bb39464bccef48f69592e01169ee38eb7d471c9a4dbb7b9",
+    "excerptSha256": "1af19ae02f5da9db7bb39464bccef48f69592e01169ee38eb7d471c9a4dbb7b9",
+    "inspectedCharacters": 4576,
+    "totalCharacters": 4576,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e7bfd0b7-1772-4e54-a630-fdd3e7a8a1e0",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1597,
+    "outputTokens": 300
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3470a89f81814f02d9a3ee8daf2a0d6d4d30c6fac7e1e3cbb12f0de7800d7861",
+  "artifactDigest": "52cd61ee30e299564577410e29b2c97d82fa77800f8b4c47afb2e7e3f937b38a"
+}
