@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T05:32:39.095Z",
-  "sequence": 379,
+  "updatedAt": "2026-12-02T06:32:53.700Z",
+  "sequence": 380,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17383,6 +17383,20 @@
       "packet": "research/packets/research-000379-54bec696a8.json",
       "packetDigest": "dfa653044eca90b07b681b26bcb803fc5c82ad170b14c29d01aee9ce6d827668",
       "finishedAt": "2026-12-02T04:24:01.795Z"
+    },
+    {
+      "id": "research-000380-9f15a111a3",
+      "role": "hardware-interoperability-scout",
+      "topic": "Abraham–Lorentz force",
+      "day": "2026-12-02",
+      "runId": "46825482764",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T06:32:53.700Z",
+      "expiresAt": "2026-12-02T06:47:53.700Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
