@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T03:36:08.850Z",
+  "updatedAt": "2026-12-02T03:38:01.191Z",
   "sequence": 378,
   "jobs": [
     {
@@ -29739,8 +29739,10 @@
       "runId": "46803746678",
       "reservedAt": "2026-12-02T03:36:08.850Z",
       "expiresAt": "2026-12-02T03:51:08.850Z",
-      "status": "RESERVED",
-      "callsAttempted": 0
+      "status": "FAILED",
+      "callsAttempted": 1,
+      "error": "SENIOR_REVIEW_FAILED",
+      "finishedAt": "2026-12-02T03:38:01.191Z"
     }
   ],
   "providerHold": {
