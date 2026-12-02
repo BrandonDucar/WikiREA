@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000378-1ec5c92cf6",
+  "topic": "Arktika.1",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Arktika.1 is a 2017 virtual reality first-person shooter developed by 4A Games for Oculus Rift. The player assumes the role of an elite mercenary defending a Russian settlement from bandits and fantastical 'yaga' beasts. Core play involves dual-wielding weapons, physically bending for cover, and short-range teleportation for movement. The title was built using the 4A Engine and leveraged Oculus Touch motion controllers to translate physical hand gestures into aiming and shooting actions.",
+    "mechanisms": [
+      {
+        "title": "Dual-wield aiming and shooting",
+        "explanation": "Players hold a Touch controller in each hand to aim and fire two weapons simultaneously. Physical hand gestures control direction and action, with attachments applied to customize each weapon's performance.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Teleportation movement and cover",
+        "explanation": "Short-range teleportation allows the player to reposition quickly or dodge attacks. Physical bending motions with the controllers are used to take cover, translating real-world posture into in-game concealment.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Precise input latency between controller motion and on-screen response",
+      "Whether weapon customization alters ballistics or only visual properties",
+      "The specific logic governing enemy 'yaga' behavior patterns",
+      "How the 4A Engine's rendering pipeline handles VR stereoscopic requirements"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Arktika.1",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384315397",
+    "revision": "1384315397",
+    "observedAt": "2026-12-02T03:24:09.600Z",
+    "sourceTimestamp": "2026-11-07T18:07:49Z",
+    "sha256": "7b89f2c4a02cc99cd23ca235502f9b135b0321136ba722ef46baee5047ba1dd6",
+    "excerptSha256": "7b89f2c4a02cc99cd23ca235502f9b135b0321136ba722ef46baee5047ba1dd6",
+    "inspectedCharacters": 7222,
+    "totalCharacters": 7222,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-d3c85590-6127-4600-825f-8ac2d01827bb",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2653,
+    "outputTokens": 326
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "202308d2600c85fa93ee881b0a7ac9866c82a402e1acd7ca15e70856a2c1ec1a",
+  "artifactDigest": "e22d102672d5e82cf001e3cf7572f91ca58cfc6a81bb01b0fbdd1ae5b4f428f4"
+}
