@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000224-3f5844a747-review-8a640bd3d9",
+  "parentJobId": "research-000224-3f5844a747",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "bfa107baa7aad719407c03d57c79b3aaf8716123778f46410c5f962d7bbf3a4f",
+  "sourcePin": {
+    "id": "S1",
+    "title": "FIFO (computing and electronics)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372397809",
+    "revision": "1372397809",
+    "observedAt": "2026-11-24T10:14:50.481Z",
+    "sourceTimestamp": "2026-08-31T15:23:18Z",
+    "sha256": "15512dd1fea2b0e8a5b25ffa2baa5640ea63f86f6b13f1b7e24cfe976cfa1192",
+    "excerptSha256": "15512dd1fea2b0e8a5b25ffa2baa5640ea63f86f6b13f1b7e24cfe976cfa1192",
+    "inspectedCharacters": 5052,
+    "totalCharacters": 5052,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition and scope of FIFO across software and hardware contexts",
+      "Mechanism descriptions correctly capture software FIFO structure (circular buffer/list, locking requirement) and hardware FIFO components (counters, dual-ported memory, control logic)",
+      "Source citations properly attributed to the single source document (S1) for all claims",
+      "Unknowns section appropriately identifies gaps not covered in source material",
+      "No unsupported mechanisms, copied passages, or invented execution details present"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-94f92e86-b305-484a-9295-c851576dc75d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1881,
+    "outputTokens": 111
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
