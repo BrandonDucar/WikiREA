@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000393-464e813aa7",
+  "topic": "Ambient authority",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Ambient authority describes a program's ability to act on objects by merely referencing their names, without carrying explicit permission tokens. The authority exists in a broadly visible environment, so any subject can request operations by name. This model grants permissions based on global program properties like identity or role, typically via access control lists or role-based systems. Because programs cannot reify permissions as first-class values, they cannot selectively grant or restrict access for different clients, inevitably leading to the confused deputy problem. This model is contrasted with capability-based security, where permissions are communicated as first-class references, allowing programs to trace their origin. The user model in Unix and Windows operates on ambient authority, often granting excess permissions beyond what is strictly needed.",
+    "mechanisms": [
+      {
+        "title": "Name-based operation execution",
+        "explanation": "A program exercises ambient authority when it performs a permitted action by specifying only the object's name and the desired operation. The name itself does not contain authorising information but is sufficient for the system to grant access based on the program's global identity or role.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Global permission assignment via identity or role",
+        "explanation": "Permissions are granted or denied based on one or more global properties of the executing program, such as its identity or role. Management of access control is handled separately from explicit communication to the program, often through access control lists associated with objects or Role-Based Access Control mechanisms.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How programs selectively express differential permissions for different clients",
+      "The specific mechanisms by which programs reify permissions as first-class values",
+      "Detailed implementation of access control list evaluation in global environments",
+      "Precise conditions under which the confused deputy problem manifests in ambient authority systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Ambient authority",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369233020",
+    "revision": "1369233020",
+    "observedAt": "2026-12-02T21:19:43.024Z",
+    "sourceTimestamp": "2026-08-13T18:06:36Z",
+    "sha256": "46b31ea01423acbc343fe850735903d091c62dfff0682341128d29b3277174ae",
+    "excerptSha256": "46b31ea01423acbc343fe850735903d091c62dfff0682341128d29b3277174ae",
+    "inspectedCharacters": 5298,
+    "totalCharacters": 5298,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-d857a192-7f26-4edb-824b-c392c6c92882",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1529,
+    "outputTokens": 392
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "053bad856c50cba33192a384fb679169bfc852dd732344c70ccfcac2d9b580d5",
+  "artifactDigest": "7709f199215fe2d582a23c6a473270013c8bbc8173b2619785769f98aa4e9e64"
+}
