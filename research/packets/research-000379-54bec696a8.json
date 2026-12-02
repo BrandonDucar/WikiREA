@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000379-54bec696a8",
+  "topic": "Adaptive clinical trial",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Adaptive clinical trials modify trial parameters such as dosage, sample size, or patient groups during the study based on pre-specified interim analyses and statistical rules. This approach aims to more quickly identify effective treatments while minimizing patient exposure to ineffective or harmful interventions, contrasting with static traditional randomized controlled trials that maintain fixed protocols until completion.",
+    "mechanisms": [
+      {
+        "title": "Interim analysis-driven parameter adjustment",
+        "explanation": "The trial protocol, set before the study begins, specifies adaptation schedules and processes. At designated points, interim data are evaluated against pre-set rules to modify elements like dosage, sample size, or randomization ratios, allowing the trial to evolve while preserving statistical validity.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Dynamic treatment group management",
+        "explanation": "Arms showing minimal efficacy or higher adverse-event rates can be dropped, while promising groups may have their sample size increased or randomization probability adjusted. Patient selection criteria and treatment assignments can also be modified based on emerging biomarker or efficacy data.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact statistical methods for preserving type I error across multiple adaptations",
+      "Long-term validity of adaptations when trial protocols are complex or poorly specified",
+      "Practical implementation challenges in real-world trial conduct",
+      "Regulatory acceptance criteria for specific adaptation types across different jurisdictions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adaptive design (medicine)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364723345",
+    "revision": "1364723345",
+    "observedAt": "2026-12-02T04:23:58.682Z",
+    "sourceTimestamp": "2026-07-18T04:01:57Z",
+    "sha256": "b6335f4e8acd2688c4cc09fc951f10d98523e48fffed5d7b886bde065e1ed4a7",
+    "excerptSha256": "1060be273f844e2b4c2cac575881e27bfba5956fcc4b920f1999eeede901ea4f",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 45985,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e2a130af-d69b-4ce9-b534-9eb136eb058c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4217,
+    "outputTokens": 302
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "1d27e253e15a2f82ce3fa7d5648dcd4b1896684ce696eb6bd1d1fc8ac401b6e5",
+  "artifactDigest": "dfa653044eca90b07b681b26bcb803fc5c82ad170b14c29d01aee9ce6d827668"
+}
