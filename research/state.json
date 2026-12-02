@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T19:30:12.214Z",
-  "sequence": 391,
+  "updatedAt": "2026-12-02T20:21:23.158Z",
+  "sequence": 392,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17947,6 +17947,20 @@
       "packet": "research/packets/research-000391-65a58b4d36.json",
       "packetDigest": "c3f92f0bbbf9b631e5a7fe337cadb0131ee0ac0193a8602741d139a67efca491",
       "finishedAt": "2026-12-02T19:19:03.556Z"
+    },
+    {
+      "id": "research-000392-45ce9e2b98",
+      "role": "music-events",
+      "topic": "Andrew Morton (computer programmer)",
+      "day": "2026-12-02",
+      "runId": "46962343613",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T20:21:23.158Z",
+      "expiresAt": "2026-12-02T20:36:23.158Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
