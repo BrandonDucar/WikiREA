@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000384-491292576d",
+  "topic": "Cruise control",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Cruise control is a servomechanism that automatically maintains a driver-set vehicle speed. Early systems used mechanical governors and vacuum actuators linked to the speedometer cable to adjust throttle position. Modern electronic systems integrate with engine management and may include adaptive features that reduce speed based on traffic or speed limits. The driver must manually accelerate to the desired speed and engage the system, which can typically be overridden by braking or fully depressing the accelerator. On manual transmission vehicles, depressing the clutch usually disengages cruise control, though some newer designs momentarily resume after gear shifts.",
+    "mechanisms": [
+      {
+        "title": "Mechanical governor and vacuum actuator",
+        "explanation": "Early cruise control used a centrifugal governor or vacuum-driven servomechanism connected to the speedometer cable to adjust throttle position and maintain set speed.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Electronic speed control processor",
+        "explanation": "Later systems integrated electronic processors, such as Motorola's MC14460 CMOS LSI chip, to manage speed regulation and interface with engine management and accident avoidance systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact threshold speed below which cruise control cannot engage",
+      "Specific design details of adaptive cruise control's distance-sensing logic",
+      "How speed limiter function interacts with downhill grade without brake application",
+      "Precise implementation of resume feature after clutch disengagement on manual transmissions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Cruise control",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382305877",
+    "revision": "1382305877",
+    "observedAt": "2026-12-02T10:21:02.875Z",
+    "sourceTimestamp": "2026-10-27T22:59:23Z",
+    "sha256": "9b7dcaaf74445a09c034fd5790af48c492312f601fcb7bd027791bf6b744bd2d",
+    "excerptSha256": "4aaac1f745e616deb9c6b93e02238e5ede9c0271002a6c9be16a55d16413422e",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19123,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-920a592e-f6fc-4c9e-a9c8-a82ae24a80c4",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4166,
+    "outputTokens": 322
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "20184f06c0dd20ab64e39796f75430c801cbf4be2de1793cbf8916fca39e9131",
+  "artifactDigest": "db04924c0b0e238241d9336954ab205594d1a233d7f7372d25c3ef5f0106c028"
+}
