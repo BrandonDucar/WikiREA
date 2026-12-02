@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T14:22:18.483Z",
+  "updatedAt": "2026-12-02T14:22:25.050Z",
   "sequence": 387,
   "jobs": [
     {
@@ -17717,13 +17717,44 @@
       "topic": "18-bit computing",
       "day": "2026-12-02",
       "runId": "46901761882",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T14:22:18.483Z",
       "expiresAt": "2026-12-02T14:37:18.483Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "18-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1334048227",
+        "revision": "1334048227",
+        "observedAt": "2026-12-02T14:22:21.848Z",
+        "sourceTimestamp": "2026-01-21T05:57:48Z",
+        "sha256": "ec1ec9d55e4925d5a0b46e40598934631c81075504938389040e107a0cf12688",
+        "excerptSha256": "ec1ec9d55e4925d5a0b46e40598934631c81075504938389040e107a0cf12688",
+        "inspectedCharacters": 3709,
+        "totalCharacters": 3709,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-26558d67-8771-4043-9f2f-373f640a17fd",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1392,
+        "outputTokens": 345
+      },
+      "packet": "research/packets/research-000387-100d1ccf90.json",
+      "packetDigest": "01509dcbf253f901033dd1f57778987be1376fc6be00df6cc0002838a94423f0",
+      "finishedAt": "2026-12-02T14:22:25.050Z"
     }
   ],
   "discovered": [
@@ -19046,11 +19077,6 @@
       "title": "26-bit computing",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
-      "title": "18-bit computing",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000107-a83fc40ab1"
     },
     {
       "title": "24-bit computing",
@@ -20719,11 +20745,6 @@
     },
     {
       "title": "16-bit era",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000168-bf14467b91"
-    },
-    {
-      "title": "18-bit computing",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000168-bf14467b91"
     },
@@ -27221,6 +27242,11 @@
       "title": "Age of Discovery",
       "role": "application-tracer",
       "discoveredFrom": "research-000386-d0a565cc65"
+    },
+    {
+      "title": "36-bit",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000387-100d1ccf90"
     }
   ],
   "reviewJobs": [

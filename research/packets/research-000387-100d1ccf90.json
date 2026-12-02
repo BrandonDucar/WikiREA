@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000387-100d1ccf90",
+  "topic": "18-bit computing",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Eighteen-bit computing uses 18 binary digits, offering 262,144 distinct combinations. Historically common in 1960s minicomputers and specialized systems, 18-bit architectures provided a middle ground between smaller word sizes and larger mainframe designs. These systems influenced character encoding schemes and address mapping in early digital computers.",
+    "mechanisms": [
+      {
+        "title": "Word Architecture",
+        "explanation": "Eighteen binary digits function as a fundamental word size in certain computer architectures. This bit width served as a common format for smaller computers in the 1960s, when larger systems often used 36-bit words. The 18-bit structure allowed for 262,144 distinct combinations of binary digits.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Character Encoding Schemes",
+        "explanation": "Eighteen-bit machines utilized specific character encoding formats to represent text. The DEC Radix-50 format packed three characters plus two bits per 18-bit word. Alternative schemes included packing three 5-bit Baudot code characters with an upper-case bit, or three 6-bit SIXBIT characters derived from ASCII by stripping high bits and folding lowercase to uppercase.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Physical implementation details of specific 18-bit computer systems",
+      "Complete reverse engineering of proprietary architectures",
+      "Direct causal relationships between bit width and performance characteristics",
+      "Private internals of manufacturer-specific designs"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "18-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1334048227",
+    "revision": "1334048227",
+    "observedAt": "2026-12-02T14:22:21.848Z",
+    "sourceTimestamp": "2026-01-21T05:57:48Z",
+    "sha256": "ec1ec9d55e4925d5a0b46e40598934631c81075504938389040e107a0cf12688",
+    "excerptSha256": "ec1ec9d55e4925d5a0b46e40598934631c81075504938389040e107a0cf12688",
+    "inspectedCharacters": 3709,
+    "totalCharacters": 3709,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-26558d67-8771-4043-9f2f-373f640a17fd",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1392,
+    "outputTokens": 345
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b3dd794c24e6b3b4c1db10610114f993978b9d20b85c38b04cb88293430f7141",
+  "artifactDigest": "01509dcbf253f901033dd1f57778987be1376fc6be00df6cc0002838a94423f0"
+}
