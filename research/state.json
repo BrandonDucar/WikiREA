@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T22:19:05.147Z",
+  "updatedAt": "2026-12-02T22:19:10.200Z",
   "sequence": 394,
   "jobs": [
     {
@@ -18048,13 +18048,44 @@
       "topic": "Distributed control system",
       "day": "2026-12-02",
       "runId": "46983676241",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T22:19:05.147Z",
       "expiresAt": "2026-12-02T22:34:05.147Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Distributed control system",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378295641",
+        "revision": "1378295641",
+        "observedAt": "2026-12-02T22:19:07.807Z",
+        "sourceTimestamp": "2026-10-03T21:26:36Z",
+        "sha256": "392f9ad030de3643948351c1b923e0fafe58100b47b7154ea1f6feafdb65188b",
+        "excerptSha256": "7707f382a0558cc0a163377a4c6253c45b06743191eef4c791815de0e3fc7eff",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 29506,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-2ec87cd4-b457-4ae5-a45a-6effb6b5ea2c",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3180,
+        "outputTokens": 360
+      },
+      "packet": "research/packets/research-000394-db42b5bae7.json",
+      "packetDigest": "9802d54f2a3c96a5ae8b95a8a2e0ce6c297a4e82df5eef5bf4321a59333ad254",
+      "finishedAt": "2026-12-02T22:19:10.200Z"
     }
   ],
   "discovered": [
@@ -19037,11 +19068,6 @@
       "title": "BiiN",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000093-3fcc2d58de"
-    },
-    {
-      "title": "Distributed control system",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000094-4e2bfd8f89"
     },
     {
       "title": "Academic discipline",
@@ -27687,6 +27713,41 @@
       "title": "Capsicum (Unix)",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000393-464e813aa7"
+    },
+    {
+      "title": "ABB",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000394-db42b5bae7"
+    },
+    {
+      "title": "ANSI/ISA-95",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000394-db42b5bae7"
+    },
+    {
+      "title": "Adjustable-speed drive",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000394-db42b5bae7"
+    },
+    {
+      "title": "Agile manufacturing",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000394-db42b5bae7"
+    },
+    {
+      "title": "Agriculture",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000394-db42b5bae7"
+    },
+    {
+      "title": "Agrochemical",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000394-db42b5bae7"
+    },
+    {
+      "title": "Alarm management",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000394-db42b5bae7"
     }
   ],
   "reviewJobs": [
