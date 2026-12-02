@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T13:21:59.471Z",
+  "updatedAt": "2026-12-02T13:22:05.415Z",
   "sequence": 386,
   "jobs": [
     {
@@ -17668,13 +17668,44 @@
       "topic": "Civilization",
       "day": "2026-12-02",
       "runId": "46890658900",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T13:21:59.471Z",
       "expiresAt": "2026-12-02T13:36:59.471Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Civilization",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387870973",
+        "revision": "1387870973",
+        "observedAt": "2026-12-02T13:22:02.150Z",
+        "sourceTimestamp": "2026-11-25T20:42:46Z",
+        "sha256": "6946a911d09534ff11f52fdb91811c5611294629a0d06b9c74cd0bd71ba335ba",
+        "excerptSha256": "9a2bc753cd97a726e6fb78384449abb3b47a7067957f73a51cf4b3f1caa8b783",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 102669,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-2cb99ff2-3760-411b-a2be-0b59f7677197",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4730,
+        "outputTokens": 356
+      },
+      "packet": "research/packets/research-000386-d0a565cc65.json",
+      "packetDigest": "a797a56c45ec66e3788fad7e9bbbafd9733336ea2769b66d30d91e9dd8082ba7",
+      "finishedAt": "2026-12-02T13:22:05.415Z"
     }
   ],
   "discovered": [
@@ -18532,11 +18563,6 @@
       "title": "CD-ROMs",
       "role": "source-curator",
       "discoveredFrom": "research-000085-91860ed1ac"
-    },
-    {
-      "title": "Civilization",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000086-074bf12801"
     },
     {
       "title": "Creative Commons license",
@@ -27137,6 +27163,46 @@
       "title": "Amateur radio",
       "role": "source-curator",
       "discoveredFrom": "research-000385-d0661a7ea2"
+    },
+    {
+      "title": "5.9 kiloyear event",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000386-d0a565cc65"
+    },
+    {
+      "title": "8.2 kiloyear event",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000386-d0a565cc65"
+    },
+    {
+      "title": "A Study of History",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000386-d0a565cc65"
+    },
+    {
+      "title": "Abbasid Caliphate",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000386-d0a565cc65"
+    },
+    {
+      "title": "Acculturation",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000386-d0a565cc65"
+    },
+    {
+      "title": "Acropolis of Athens",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000386-d0a565cc65"
+    },
+    {
+      "title": "Adam Ferguson",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000386-d0a565cc65"
+    },
+    {
+      "title": "Age of Discovery",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000386-d0a565cc65"
     }
   ],
   "reviewJobs": [

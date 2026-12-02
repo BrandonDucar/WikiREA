@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000386-d0a565cc65",
+  "topic": "Civilization",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Civilization is defined as a complex society characterized by state formation, urbanization, and symbolic communication systems like writing. It features dense settlements, rigid social hierarchies, and organized labor engaged in agriculture, mining, manufacture, and trade. Civilization concentrates power over nature and other humans, developing elaborate infrastructure, technological advancement, currency, taxation, and regulation. The term originates from the Latin 'civitas' meaning 'city' and was historically opposed to 'barbarism,' reflecting an Age of Enlightenment pursuit of progress. The earliest civilizations emerged from the Neolithic Revolution in West Asia through rapid urbanization and state formation.",
+    "mechanisms": [
+      {
+        "title": "State Formation and Social Hierarchy",
+        "explanation": "Civilizations emerge through the development of a governing elite and structured social stratification, creating rigid hierarchical classes based on division of labor. This political development accompanies urban revolution and state formation, distinguishing centralized societies from tribal or nomadic structures.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Symbolic Communication and Urbanization",
+        "explanation": "Civilizations are defined by the development of standardized symbolic systems, particularly writing systems, alongside densely populated settlements. Urbanization concentrates populations into cities, enabling the complex social organization, trade, and infrastructure development that characterize civilized societies.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Precise causal mechanisms linking Neolithic Revolution to urban revolution",
+      "Specific processes of state formation across different geographic regions",
+      "Detailed pathways of writing system development and standardization",
+      "Exact nature of power concentration dynamics over other humans"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Civilization",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387870973",
+    "revision": "1387870973",
+    "observedAt": "2026-12-02T13:22:02.150Z",
+    "sourceTimestamp": "2026-11-25T20:42:46Z",
+    "sha256": "6946a911d09534ff11f52fdb91811c5611294629a0d06b9c74cd0bd71ba335ba",
+    "excerptSha256": "9a2bc753cd97a726e6fb78384449abb3b47a7067957f73a51cf4b3f1caa8b783",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 102669,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2cb99ff2-3760-411b-a2be-0b59f7677197",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4730,
+    "outputTokens": 356
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "45cfee30c4d363a998b8b5d07220ee14c03051ac8ce8953d8a47b4f6aa53722f",
+  "artifactDigest": "a797a56c45ec66e3788fad7e9bbbafd9733336ea2769b66d30d91e9dd8082ba7"
+}
