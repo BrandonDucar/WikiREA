@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000221-f0bca61ced-review-8a640bd3d9",
+  "parentJobId": "research-000221-f0bca61ced",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "ae793f72c9f8353f9aab60f1b342d6e45c0b318b461a3b5cf61abdce5024a2e2",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Market trend",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385846684",
+    "revision": "1385846684",
+    "observedAt": "2026-11-24T07:16:37.931Z",
+    "sourceTimestamp": "2026-11-15T14:52:42Z",
+    "sha256": "1f94977e5578615dad1d4b0d0def46ee2b5a5b2d9870bbfafe50e4c86e647eb8",
+    "excerptSha256": "812cdcdf727572e064fb78646b9c729b128cec0133cfc9b7b02f384307223f12",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 24847,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definitions of bear market (20%+ decline over two months, transition from optimism to fear, VIX/consumer sentiment indicators, recovery at 20%+ from lows)",
+      "Mechanisms correctly capture price threshold/sentiment shift and macroeconomic triggers/recovery conditions as described in source",
+      "Historical statistics (13-month average duration, 30% cumulative loss, -19.7% to -47% annualized declines) match source data from 1926-2014",
+      "Examples (1929 crash, 1973-1982 energy crisis, 2025 tariff-driven downturn) are all sourced from the provided text",
+      "Unknowns appropriately identify gaps not addressed in source (causal mechanisms of tariffs, correction vs bear market progression, VIX relationship specifics, cross-context variation)"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-eed5ff02-0e95-4d08-a166-d2daa2bca82f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4782,
+    "outputTokens": 201
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
