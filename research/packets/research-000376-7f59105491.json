@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000376-7f59105491",
+  "topic": "Bdale Garbee",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Bdale Garbee is an American computer specialist renowned for his long-standing involvement with Debian and Linux. Starting as a developer in 1994, he set up the original developer machine and served as Debian Project Leader (2002–2003) and chairman of the Debian Technical Committee. He has held leadership roles in Software in the Public Interest and the Linux Foundation. After retiring from Hewlett-Packard, where he served as Open Source & Linux Chief Technologist, he returned as a Fellow to advise on open source strategy. Garbee is also an amateur radio operator (KB0G) and active in amateur radio organizations. He joined the FreedomBox Foundation board in 2011.",
+    "mechanisms": [
+      {
+        "title": "Debian project leadership and technical committee chair",
+        "explanation": "Served as Debian Project Leader (2002–2003) and chairman of the Debian Technical Committee, influencing project direction and technical policy.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Software in the Public Interest board leadership",
+        "explanation": "Served on the board of directors since 2004 and was elected president in 2006, overseeing nonprofit operations for Debian and other free software projects.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact duration and scope of FreedomBox Foundation technical advisory committee chair role",
+      "Details of his specific responsibilities as HP Open Source & Linux Chief Technologist",
+      "Nature and extent of his representation of individual members at the Linux Foundation",
+      "Specific contributions to FreedomBox Foundation board activities beyond joining and chairing the technical advisory committee"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Bdale Garbee",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388706516",
+    "revision": "1388706516",
+    "observedAt": "2026-12-02T01:28:01.463Z",
+    "sourceTimestamp": "2026-11-29T16:46:32Z",
+    "sha256": "380cb6e6f834f84fc08eb56c7b15e3ee0007ebef6538cac1db4ddc7798dca370",
+    "excerptSha256": "380cb6e6f834f84fc08eb56c7b15e3ee0007ebef6538cac1db4ddc7798dca370",
+    "inspectedCharacters": 6781,
+    "totalCharacters": 6781,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2c7e9703-94d7-4aa0-89f1-e0778db0090e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2494,
+    "outputTokens": 373
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "447980354fe0e1b34e9295069188380826588cffbbeb079decd47bfabe697da4",
+  "artifactDigest": "91aed046bbc0f53a09a66b4dba63b765f4b3f8569664124d0e6dc7e779d923c9"
+}
