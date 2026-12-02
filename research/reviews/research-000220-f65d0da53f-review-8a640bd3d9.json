@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000220-f65d0da53f-review-8a640bd3d9",
+  "parentJobId": "research-000220-f65d0da53f",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "687dd8db3aad857f279ac7cbf23655581cd900dda4c7006432b58b283074b4a8",
+  "sourcePin": {
+    "id": "S1",
+    "title": "ASTM A354",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1317575599",
+    "revision": "1317575599",
+    "observedAt": "2026-11-24T06:25:03.231Z",
+    "sourceTimestamp": "2025-10-18T20:13:03Z",
+    "sha256": "d66a7573c1778d8e219b8d96d52e173abed457176fdba7629543b81ea6ce0dc8",
+    "excerptSha256": "d66a7573c1778d8e219b8d96d52e173abed457176fdba7629543b81ea6ce0dc8",
+    "inspectedCharacters": 2892,
+    "totalCharacters": 2892,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on scope, grades, markings, nut pairings, and 50% tension limit with A490 reference",
+      "Mechanisms correctly describe grade classification and nut compatibility as presented in source tables",
+      "Unknowns appropriately identify chemical composition, heat treatment details, long-term performance data, and manufacturing tolerances not covered in source",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'recommending' and 'specifies' properly preserved from source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-592a7386-b1f6-489d-8c6e-89b5fb9b75a6",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1385,
+    "outputTokens": 116
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
