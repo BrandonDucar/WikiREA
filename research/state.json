@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T00:45:47.827Z",
-  "sequence": 375,
+  "updatedAt": "2026-12-02T01:27:58.749Z",
+  "sequence": 376,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17199,6 +17199,20 @@
       "packet": "research/packets/research-000375-7cbf7f7b63.json",
       "packetDigest": "f5324fde129eb4ac32bfd946ba7def28a99bc2feec33ac470a6e800fe7416dd9",
       "finishedAt": "2026-12-02T00:45:47.827Z"
+    },
+    {
+      "id": "research-000376-7f59105491",
+      "role": "application-tracer",
+      "topic": "Bdale Garbee",
+      "day": "2026-12-02",
+      "runId": "46787402038",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T01:27:58.749Z",
+      "expiresAt": "2026-12-02T01:42:58.749Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
