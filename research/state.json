@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T09:23:06.240Z",
+  "updatedAt": "2026-12-02T09:23:16.385Z",
   "sequence": 383,
   "jobs": [
     {
@@ -17529,13 +17529,44 @@
       "topic": "Access token",
       "day": "2026-12-02",
       "runId": "46850381194",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T09:23:06.240Z",
       "expiresAt": "2026-12-02T09:38:06.240Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Access token",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378982919",
+        "revision": "1378982919",
+        "observedAt": "2026-12-02T09:23:09.238Z",
+        "sourceTimestamp": "2026-10-07T05:32:09Z",
+        "sha256": "fb2ddec8ab586c8e3a86dcc9670a88d7938e095ccae26c6bd1a0fff830c54e14",
+        "excerptSha256": "fb2ddec8ab586c8e3a86dcc9670a88d7938e095ccae26c6bd1a0fff830c54e14",
+        "inspectedCharacters": 1549,
+        "totalCharacters": 1549,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-4fec54ea-59c1-407f-b9d1-2022325b5bcd",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 597,
+        "outputTokens": 286
+      },
+      "packet": "research/packets/research-000383-4536d88711.json",
+      "packetDigest": "53da2374b56bd80481025a9cd2219cf18bfdf5df25515df900fd77dec6662be8",
+      "finishedAt": "2026-12-02T09:23:16.385Z"
     }
   ],
   "discovered": [
@@ -18543,11 +18574,6 @@
       "title": "Analog electronics",
       "role": "music-events",
       "discoveredFrom": "research-000092-ae38ab61a5"
-    },
-    {
-      "title": "Access token",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000093-3fcc2d58de"
     },
     {
       "title": "Ambient authority",
@@ -26893,6 +26919,46 @@
       "title": "Softvol",
       "role": "music-events",
       "discoveredFrom": "research-000382-64804b7080"
+    },
+    {
+      "title": "API key",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000383-4536d88711"
+    },
+    {
+      "title": "Claims-based identity",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000383-4536d88711"
+    },
+    {
+      "title": "Computer engineering",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000383-4536d88711"
+    },
+    {
+      "title": "Database",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000383-4536d88711"
+    },
+    {
+      "title": "JSON Web Token",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000383-4536d88711"
+    },
+    {
+      "title": "Login",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000383-4536d88711"
+    },
+    {
+      "title": "MSDN",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000383-4536d88711"
+    },
+    {
+      "title": "Microsoft Windows",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000383-4536d88711"
     }
   ],
   "reviewJobs": [
