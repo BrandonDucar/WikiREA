@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T20:21:23.158Z",
+  "updatedAt": "2026-12-02T20:21:27.899Z",
   "sequence": 392,
   "jobs": [
     {
@@ -17954,13 +17954,44 @@
       "topic": "Andrew Morton (computer programmer)",
       "day": "2026-12-02",
       "runId": "46962343613",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T20:21:23.158Z",
       "expiresAt": "2026-12-02T20:36:23.158Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Andrew Morton (computer programmer)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1338081647",
+        "revision": "1338081647",
+        "observedAt": "2026-12-02T20:21:25.870Z",
+        "sourceTimestamp": "2026-02-13T03:30:08Z",
+        "sha256": "e26deef345c9dc22b20ba941113b757bbe3e21f4f1da66ef70b68cb7c33ed50f",
+        "excerptSha256": "e26deef345c9dc22b20ba941113b757bbe3e21f4f1da66ef70b68cb7c33ed50f",
+        "inspectedCharacters": 5956,
+        "totalCharacters": 5956,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-10ab22b0-6393-40ec-a807-1e0b331564a3",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2185,
+        "outputTokens": 267
+      },
+      "packet": "research/packets/research-000392-45ce9e2b98.json",
+      "packetDigest": "9fd05ad8b9c7c963bedc88ca9b6026bc0276635ef29ba4eb4ccf67e760c9f47b",
+      "finishedAt": "2026-12-02T20:21:27.899Z"
     }
   ],
   "discovered": [
@@ -18143,11 +18174,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "Andrew Morton (computer programmer)",
-      "role": "music-events",
-      "discoveredFrom": "research-000044-b7ded53b4d"
     },
     {
       "title": "Andries Brouwer",
@@ -27553,6 +27579,31 @@
       "title": "Attribute-oriented programming",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000391-65a58b4d36"
+    },
+    {
+      "title": "Applix 1616",
+      "role": "music-events",
+      "discoveredFrom": "research-000392-45ce9e2b98"
+    },
+    {
+      "title": "Avi Kivity",
+      "role": "music-events",
+      "discoveredFrom": "research-000392-45ce9e2b98"
+    },
+    {
+      "title": "Bcache",
+      "role": "music-events",
+      "discoveredFrom": "research-000392-45ce9e2b98"
+    },
+    {
+      "title": "Benjamin Mako Hill",
+      "role": "music-events",
+      "discoveredFrom": "research-000392-45ce9e2b98"
+    },
+    {
+      "title": "Berkeley Packet Filter",
+      "role": "music-events",
+      "discoveredFrom": "research-000392-45ce9e2b98"
     }
   ],
   "reviewJobs": [
