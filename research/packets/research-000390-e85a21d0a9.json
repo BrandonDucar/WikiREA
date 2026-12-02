@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000390-e85a21d0a9",
+  "topic": "Acceleration",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Acceleration is the rate at which an object's velocity changes in both magnitude and direction, making it a vector quantity measured in metres per second squared. It arises from forces acting on a mass, where greater net force produces greater acceleration and larger mass produces less, per Newton's second law. Motion changes manifest as tangential acceleration (speeding up or slowing down along the path) or radial (centripetal) acceleration (changing direction, as in circular motion). Passengers feel these changes as fictitious forces, and the true acceleration at any instant is the derivative of velocity with respect to time.",
+    "mechanisms": [
+      {
+        "title": "Force-induced acceleration",
+        "explanation": "A net force acting on a mass produces acceleration proportional to the force and inversely proportional to the mass, as described by Newton's second law. The direction of acceleration aligns with the direction of the net force.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Velocity change components",
+        "explanation": "Acceleration splits into tangential components, which alter the speed along the path, and radial (centripetal) components, which alter the direction of motion. These components operate independently, allowing speed changes and direction changes to occur simultaneously.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How individual hardware components implement acceleration calculations internally",
+      "Whether acceleration behaviors differ across diverse processor architectures",
+      "The specific mapping between software-level acceleration primitives and underlying microarchitectural features",
+      "Acceleration characteristics when multiple forces or vector changes act concurrently in complex systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Acceleration",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388332960",
+    "revision": "1388332960",
+    "observedAt": "2026-12-02T18:25:51.254Z",
+    "sourceTimestamp": "2026-11-27T17:38:03Z",
+    "sha256": "22c58d91061760a3dfda2328d38fb90c37209fdde4e865c3023571e047870a38",
+    "excerptSha256": "a02cdc6f3f9bb2e94077ce2eb13156fcb4ef613752bd0d6e15ccc2d7229e15fd",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 27771,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2cdf7b96-2b63-4c21-be90-c4bb73135b45",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4090,
+    "outputTokens": 346
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b002dc9d07b632889d69e84c1d981dce149514cf7ff327b46c920aa2acb51bd1",
+  "artifactDigest": "0c7d3275d6432cd361e23175ca9bf6af8a9a667349fed5d11d681936021d9573"
+}

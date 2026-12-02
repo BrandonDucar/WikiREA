@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T18:25:48.669Z",
+  "updatedAt": "2026-12-02T18:25:54.364Z",
   "sequence": 390,
   "jobs": [
     {
@@ -17860,21 +17860,47 @@
       "topic": "Acceleration",
       "day": "2026-12-02",
       "runId": "46939929510",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T18:25:48.669Z",
       "expiresAt": "2026-12-02T18:40:48.669Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Acceleration",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388332960",
+        "revision": "1388332960",
+        "observedAt": "2026-12-02T18:25:51.254Z",
+        "sourceTimestamp": "2026-11-27T17:38:03Z",
+        "sha256": "22c58d91061760a3dfda2328d38fb90c37209fdde4e865c3023571e047870a38",
+        "excerptSha256": "a02cdc6f3f9bb2e94077ce2eb13156fcb4ef613752bd0d6e15ccc2d7229e15fd",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 27771,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-2cdf7b96-2b63-4c21-be90-c4bb73135b45",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4090,
+        "outputTokens": 346
+      },
+      "packet": "research/packets/research-000390-e85a21d0a9.json",
+      "packetDigest": "0c7d3275d6432cd361e23175ca9bf6af8a9a667349fed5d11d681936021d9573",
+      "finishedAt": "2026-12-02T18:25:54.364Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Acceleration",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
     {
       "title": "Adams Power Plant",
       "role": "hardware-interoperability-scout",
@@ -24251,11 +24277,6 @@
       "discoveredFrom": "research-000293-4da6c77eaa"
     },
     {
-      "title": "Acceleration",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000293-4da6c77eaa"
-    },
-    {
       "title": "Ackermann function",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000293-4da6c77eaa"
@@ -27414,6 +27435,41 @@
       "title": "Royal Library of the Netherlands",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000389-79ba2e067b"
+    },
+    {
+      "title": "Absement",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000390-e85a21d0a9"
+    },
+    {
+      "title": "Accelerate (disambiguation)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000390-e85a21d0a9"
+    },
+    {
+      "title": "Acceleration (differential geometry)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000390-e85a21d0a9"
+    },
+    {
+      "title": "Acceleration (disambiguation)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000390-e85a21d0a9"
+    },
+    {
+      "title": "Acceleration (special relativity)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000390-e85a21d0a9"
+    },
+    {
+      "title": "Accelerometer",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000390-e85a21d0a9"
+    },
+    {
+      "title": "Action (physics)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000390-e85a21d0a9"
     }
   ],
   "reviewJobs": [
