@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T18:25:54.364Z",
-  "sequence": 390,
+  "updatedAt": "2026-12-02T19:18:53.710Z",
+  "sequence": 391,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17898,6 +17898,20 @@
       "packet": "research/packets/research-000390-e85a21d0a9.json",
       "packetDigest": "0c7d3275d6432cd361e23175ca9bf6af8a9a667349fed5d11d681936021d9573",
       "finishedAt": "2026-12-02T18:25:54.364Z"
+    },
+    {
+      "id": "research-000391-65a58b4d36",
+      "role": "market-data-researcher",
+      "topic": "Algebraic modeling language",
+      "day": "2026-12-02",
+      "runId": "46950257044",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T19:18:53.710Z",
+      "expiresAt": "2026-12-02T19:33:53.710Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
