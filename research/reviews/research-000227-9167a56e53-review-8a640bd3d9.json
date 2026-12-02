@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000227-9167a56e53-review-8a640bd3d9",
+  "parentJobId": "research-000227-9167a56e53",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "7ea339df5a16d31dea0a74bd5d8fc58b12b4e06c6e53d80c27fb4c4d53771034",
+  "sourcePin": {
+    "id": "S1",
+    "title": "32-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383428639",
+    "revision": "1383428639",
+    "observedAt": "2026-11-24T14:16:26.173Z",
+    "sourceTimestamp": "2026-11-02T17:02:33Z",
+    "sha256": "4f7b8f305fd7bb7b9fa5f14003e2b48bf1938eb667a67c582dc7366876fa99e2",
+    "excerptSha256": "4f7b8f305fd7bb7b9fa5f14003e2b48bf1938eb667a67c582dc7366876fa99e2",
+    "inspectedCharacters": 10890,
+    "totalCharacters": 10890,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definitions of 32-bit computing, address bus limits, integer ranges, and historical timeline",
+      "Mechanisms correctly capture data path/register width and address bus limitation with proper qualifiers",
+      "Unknowns appropriately identify genuine gaps in the source regarding physical address variations, performance impact of compromises, external bus integration, and OS segmentation handling",
+      "No unsupported mechanisms or invented execution details present",
+      "All quantitative claims (4 GiB, 2^32 values, integer ranges) match source text exactly"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-e0e4bf19-48e8-477a-b7d5-7c4a4d2edfa6",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4233,
+    "outputTokens": 119
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
