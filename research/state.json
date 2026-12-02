@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T15:31:42.023Z",
-  "sequence": 388,
+  "updatedAt": "2026-12-02T16:22:41.711Z",
+  "sequence": 389,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17804,6 +17804,20 @@
       "packet": "research/packets/research-000388-647cea305f.json",
       "packetDigest": "1260a7b9059bd50823bddc1e196680cf3fdbe07243ccb99eb71bddc6c6ea18e0",
       "finishedAt": "2026-12-02T15:18:31.859Z"
+    },
+    {
+      "id": "research-000389-79ba2e067b",
+      "role": "simulation-researcher",
+      "topic": "Adèr, H. J.",
+      "day": "2026-12-02",
+      "runId": "46924903760",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T16:22:41.711Z",
+      "expiresAt": "2026-12-02T16:37:41.711Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
