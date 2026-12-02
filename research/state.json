@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T10:21:06.037Z",
-  "sequence": 384,
+  "updatedAt": "2026-12-02T12:28:37.431Z",
+  "sequence": 385,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17616,6 +17616,20 @@
       "packet": "research/packets/research-000384-491292576d.json",
       "packetDigest": "db04924c0b0e238241d9336954ab205594d1a233d7f7372d25c3ef5f0106c028",
       "finishedAt": "2026-12-02T10:21:06.037Z"
+    },
+    {
+      "id": "research-000385-d0661a7ea2",
+      "role": "source-curator",
+      "topic": "Address geocoding",
+      "day": "2026-12-02",
+      "runId": "46881430253",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T12:28:37.431Z",
+      "expiresAt": "2026-12-02T12:43:37.431Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
