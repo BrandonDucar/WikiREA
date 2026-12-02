@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T19:18:53.710Z",
+  "updatedAt": "2026-12-02T19:19:03.556Z",
   "sequence": 391,
   "jobs": [
     {
@@ -17905,13 +17905,44 @@
       "topic": "Algebraic modeling language",
       "day": "2026-12-02",
       "runId": "46950257044",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T19:18:53.710Z",
       "expiresAt": "2026-12-02T19:33:53.710Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Algebraic modeling language",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388798642",
+        "revision": "1388798642",
+        "observedAt": "2026-12-02T19:18:56.703Z",
+        "sourceTimestamp": "2026-11-30T04:04:52Z",
+        "sha256": "c26d0b42eb2dac392010a4354ca4d5e0f9099792b5707006991f1a829e1952cc",
+        "excerptSha256": "c26d0b42eb2dac392010a4354ca4d5e0f9099792b5707006991f1a829e1952cc",
+        "inspectedCharacters": 9318,
+        "totalCharacters": 9318,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-6a56f892-33d1-45df-a94f-cc128fd71ca3",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2660,
+        "outputTokens": 459
+      },
+      "packet": "research/packets/research-000391-65a58b4d36.json",
+      "packetDigest": "c3f92f0bbbf9b631e5a7fe337cadb0131ee0ac0193a8602741d139a67efca491",
+      "finishedAt": "2026-12-02T19:19:03.556Z"
     }
   ],
   "discovered": [
@@ -18859,11 +18890,6 @@
       "title": "Accelerated Graphics Port",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000090-2e103f58c7"
-    },
-    {
-      "title": "Algebraic modeling language",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000091-1fa1cc3535"
     },
     {
       "title": "Akai MPC60",
@@ -27484,6 +27510,31 @@
       "title": "Action (physics)",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000390-e85a21d0a9"
+    },
+    {
+      "title": "AIMMS",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000391-65a58b4d36"
+    },
+    {
+      "title": "Applicative programming language",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000391-65a58b4d36"
+    },
+    {
+      "title": "Array programming",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000391-65a58b4d36"
+    },
+    {
+      "title": "Aspect-oriented programming",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000391-65a58b4d36"
+    },
+    {
+      "title": "Attribute-oriented programming",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000391-65a58b4d36"
     }
   ],
   "reviewJobs": [

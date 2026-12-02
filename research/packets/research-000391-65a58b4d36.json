@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000391-65a58b4d36",
+  "topic": "Algebraic modeling language",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Algebraic modeling languages (AMLs) are high-level programming tools designed to describe and solve large-scale mathematical optimization problems. They allow concise, readable problem definitions using syntax similar to mathematical notation, supporting sets, indices, and constraints. AMLs do not solve problems directly; instead, they interface with external solvers to handle problem types such as linear, integer, and non-linear optimization. Core components include an interpreter, solver links, user interfaces, and data exchange facilities. Design principles emphasize a mix of declarative and procedural elements, open architecture, and separation of model structure from data and solution methods. Many modern AMLs support data-driven model generation by integrating with relational databases and OLAP systems, enabling model instantiation across different datasets. Historically evolving from matrix-generator programs, AMLs have transitioned from specialized commercial tools to open-source libraries embedded in general-purpose languages like Python and Julia.",
+    "mechanisms": [
+      {
+        "title": "Declarative Problem Definition via Mathematical Notation",
+        "explanation": "AMLs provide syntax that mirrors mathematical optimization notation, allowing users to define sets, indices, algebraic expressions, and constraints in a concise and readable format. This declarative approach focuses on what the problem is rather than how to solve it.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Solver Interfacing and External Algorithm Delegation",
+        "explanation": "AMLs act as an intermediary layer; they do not contain built-in solvers but instead call external algorithm packages (solvers) to compute solutions. These solvers handle specific problem categories such as linear, integer, quadratic, and stochastic optimization problems.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal implementation details of how model structure is separated from solution methods across different AML platforms",
+      "The specific mechanisms of data exchange facilities and their performance characteristics when integrating with external relational databases",
+      "The proprietary or open-source variations in solver linkage protocols and interface standards between AMLs and solver engines",
+      "The detailed historical evolution from early matrix-generators to modern data-driven AML features beyond the summarized roots in MGRW programs"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Algebraic modeling language",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388798642",
+    "revision": "1388798642",
+    "observedAt": "2026-12-02T19:18:56.703Z",
+    "sourceTimestamp": "2026-11-30T04:04:52Z",
+    "sha256": "c26d0b42eb2dac392010a4354ca4d5e0f9099792b5707006991f1a829e1952cc",
+    "excerptSha256": "c26d0b42eb2dac392010a4354ca4d5e0f9099792b5707006991f1a829e1952cc",
+    "inspectedCharacters": 9318,
+    "totalCharacters": 9318,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-6a56f892-33d1-45df-a94f-cc128fd71ca3",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2660,
+    "outputTokens": 459
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "1f7593f174865c5caaa9874630c9ea0bd1d23ef1230ecb769cb96b0a62b35e07",
+  "artifactDigest": "c3f92f0bbbf9b631e5a7fe337cadb0131ee0ac0193a8602741d139a67efca491"
+}
