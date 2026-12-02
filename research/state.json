@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T06:32:53.700Z",
+  "updatedAt": "2026-12-02T06:33:05.618Z",
   "sequence": 380,
   "jobs": [
     {
@@ -17390,13 +17390,44 @@
       "topic": "Abraham–Lorentz force",
       "day": "2026-12-02",
       "runId": "46825482764",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T06:32:53.700Z",
       "expiresAt": "2026-12-02T06:47:53.700Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Abraham–Lorentz force",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386762148",
+        "revision": "1386762148",
+        "observedAt": "2026-12-02T06:32:56.033Z",
+        "sourceTimestamp": "2026-11-20T11:51:07Z",
+        "sha256": "71754fddceec6e05e6c7a8f220634806d9e673d8163b29440be7672deb67ea75",
+        "excerptSha256": "e0a2e88bf594dd10ee44317d7e99cf88fd251acebfa3322b3b00930390951794",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 39853,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a10bd5b4-8709-4da7-a961-4719f8eb7271",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4771,
+        "outputTokens": 344
+      },
+      "packet": "research/packets/research-000380-9f15a111a3.json",
+      "packetDigest": "a468963ae0d49b6ef5b5fa67ecad43611473e330c9852a4586cc48b9f8e9a424",
+      "finishedAt": "2026-12-02T06:33:05.618Z"
     }
   ],
   "discovered": [
@@ -17404,11 +17435,6 @@
       "title": "Adèr, H. J.",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000034-548d2aa514"
-    },
-    {
-      "title": "Abraham–Lorentz force",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000035-f2e7ee10e7"
     },
     {
       "title": "Acceleration",
@@ -26664,6 +26690,36 @@
       "title": "Analysis of clinical trials",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000379-54bec696a8"
+    },
+    {
+      "title": "Adams Prize",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000380-9f15a111a3"
+    },
+    {
+      "title": "Alessandro Volta",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000380-9f15a111a3"
+    },
+    {
+      "title": "Alfred-Marie Liénard",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000380-9f15a111a3"
+    },
+    {
+      "title": "American Journal of Physics",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000380-9f15a111a3"
+    },
+    {
+      "title": "Ampère's circuital law",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000380-9f15a111a3"
+    },
+    {
+      "title": "Ampère's force law",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000380-9f15a111a3"
     }
   ],
   "reviewJobs": [

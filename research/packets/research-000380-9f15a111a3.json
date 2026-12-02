@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000380-9f15a111a3",
+  "topic": "Abraham–Lorentz force",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Abraham–Lorentz force is a radiation reaction force acting on accelerating charged particles, proportional to the square of the charge and the jerk (rate of change of acceleration). It arises from self-interaction as the particle emits electromagnetic radiation, pushing the particle opposite to the radiation direction. The non-relativistic form applies at low velocities; the relativistic Abraham–Lorentz–Dirac extension includes Lorentz factor terms. Pathological pre-acceleration solutions challenge causality, but various resolutions exist. The force underlies radiation resistance in antennas.",
+    "mechanisms": [
+      {
+        "title": "Radiation reaction via self-interaction",
+        "explanation": "An accelerating charged particle emits electromagnetic radiation carrying momentum away. Conservation of momentum exerts a reaction force on the particle opposite to the radiation direction. The force magnitude scales with the square of the particle's charge and its jerk.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Relativistic generalization with Lorentz factor",
+        "explanation": "The force is extended to arbitrary velocities by incorporating the Lorentz factor γ. The resulting expression reduces to the low-velocity Lorentz self-force and remains consistent with special relativity, though it introduces velocity-dependent terms involving γ², γ⁴, and γ⁶.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Pre-acceleration solutions and their physical interpretation",
+      "Validity of classical equations at quantum-scale distances",
+      "Exact role of stress-energy tensor alternatives to radiation reaction",
+      "Full reconciliation of the force with causality in all reference frames"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Abraham–Lorentz force",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386762148",
+    "revision": "1386762148",
+    "observedAt": "2026-12-02T06:32:56.033Z",
+    "sourceTimestamp": "2026-11-20T11:51:07Z",
+    "sha256": "71754fddceec6e05e6c7a8f220634806d9e673d8163b29440be7672deb67ea75",
+    "excerptSha256": "e0a2e88bf594dd10ee44317d7e99cf88fd251acebfa3322b3b00930390951794",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 39853,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a10bd5b4-8709-4da7-a961-4719f8eb7271",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4771,
+    "outputTokens": 344
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "5840ba64c84f42375b366304905fc7a038510fb61019503a84c6e122ee50e295",
+  "artifactDigest": "a468963ae0d49b6ef5b5fa67ecad43611473e330c9852a4586cc48b9f8e9a424"
+}
