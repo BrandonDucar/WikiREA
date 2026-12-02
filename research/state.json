@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T07:26:59.648Z",
+  "updatedAt": "2026-12-02T07:27:05.430Z",
   "sequence": 381,
   "jobs": [
     {
@@ -17435,13 +17435,44 @@
       "topic": "Agent-oriented programming",
       "day": "2026-12-02",
       "runId": "46832705766",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T07:26:59.648Z",
       "expiresAt": "2026-12-02T07:41:59.648Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Agent-oriented programming",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1377208467",
+        "revision": "1377208467",
+        "observedAt": "2026-12-02T07:27:02.345Z",
+        "sourceTimestamp": "2026-09-28T08:50:17Z",
+        "sha256": "c50dc5de13b9455542bad2fa6ab9f973a7a17d06a372aef8807406f8783a10f3",
+        "excerptSha256": "c50dc5de13b9455542bad2fa6ab9f973a7a17d06a372aef8807406f8783a10f3",
+        "inspectedCharacters": 8433,
+        "totalCharacters": 8433,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-7002c870-d610-4a85-9056-2a0d561acd8f",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2506,
+        "outputTokens": 435
+      },
+      "packet": "research/packets/research-000381-f35afe41a3.json",
+      "packetDigest": "3dca1897e3a3f037a6e7f443539c5e06407849539c9dd26cedae5e9fb351d5bc",
+      "finishedAt": "2026-12-02T07:27:05.430Z"
     }
   ],
   "discovered": [
@@ -17991,11 +18022,6 @@
       "discoveredFrom": "research-000059-1de4675969"
     },
     {
-      "title": "Agent-oriented programming",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000059-1de4675969"
-    },
-    {
       "title": "AWS IoT Core",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000060-2c92eab7e0"
@@ -18424,11 +18450,6 @@
       "title": "Accelerated Graphics Port",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000090-2e103f58c7"
-    },
-    {
-      "title": "Agent-oriented programming",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000091-1fa1cc3535"
     },
     {
       "title": "Algebraic modeling language",
@@ -26734,6 +26755,46 @@
       "title": "Ampère's force law",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000380-9f15a111a3"
+    },
+    {
+      "title": "AI agent",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000381-f35afe41a3"
+    },
+    {
+      "title": "AI browser",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000381-f35afe41a3"
+    },
+    {
+      "title": "Agent-based computational economics",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000381-f35afe41a3"
+    },
+    {
+      "title": "Agent-based model in biology",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000381-f35afe41a3"
+    },
+    {
+      "title": "Agent-based social simulation",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000381-f35afe41a3"
+    },
+    {
+      "title": "Agent-oriented software engineering",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000381-f35afe41a3"
+    },
+    {
+      "title": "Agent2Agent",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000381-f35afe41a3"
+    },
+    {
+      "title": "AgentSpeak",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000381-f35afe41a3"
     }
   ],
   "reviewJobs": [

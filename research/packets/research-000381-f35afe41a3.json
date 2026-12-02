@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000381-f35afe41a3",
+  "topic": "Agent-oriented programming",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Agent-oriented programming (AOP) is a programming paradigm that centers software construction on externally specified agents with messaging capabilities, contrasting with object-oriented programming's focus on objects. Historically introduced by Yoav Shoham in 1990 within AI studies, AOP treats agents as abstractions of objects that interpret exchanged messages according to their class. Agents are defined by constrained parameters including beliefs, commitments, capabilities, and choices, and communicate via specific message types such as inform, request, offer, promise, and decline. Multiple frameworks implement this paradigm, including JADE (supporting FIPA standards), AgentSpeak (Jason) based on BDI logic, GOAL for cognitive agents, SARL with script-like syntax, and PADE for Python development.",
+    "mechanisms": [
+      {
+        "title": "Agent Abstraction and Messaging",
+        "explanation": "AOP centers software on externally specified agents that interpret messages based on their class, serving as abstractions of objects. Communication occurs through constrained message types (inform, request, offer, promise, decline) rather than unconstrained parameters, enabling structured interaction between agents.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Framework-Specific Implementation",
+        "explanation": "Multiple frameworks realize AOP: JADE provides FIPA-compliant API support for Java platforms; AgentSpeak (Jason) implements BDI logic through AgentSpeak; GOAL offers constructs for manipulating beliefs and goals; SARL uses script-like syntax for multi-agent systems; PADE provides Python package compliance with FIPA/ACL standards.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact runtime behavior of agent message interpretation across all frameworks",
+      "Detailed implementation of constraint enforcement (honesty, consistency) in AOP methods",
+      "Complete mapping between Shoham's original 1990 agent model and modern framework implementations",
+      "Performance characteristics and scalability limits of AOP systems in production environments"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Agent-oriented programming",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1377208467",
+    "revision": "1377208467",
+    "observedAt": "2026-12-02T07:27:02.345Z",
+    "sourceTimestamp": "2026-09-28T08:50:17Z",
+    "sha256": "c50dc5de13b9455542bad2fa6ab9f973a7a17d06a372aef8807406f8783a10f3",
+    "excerptSha256": "c50dc5de13b9455542bad2fa6ab9f973a7a17d06a372aef8807406f8783a10f3",
+    "inspectedCharacters": 8433,
+    "totalCharacters": 8433,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-7002c870-d610-4a85-9056-2a0d561acd8f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2506,
+    "outputTokens": 435
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "73abf47d18f6445fc1cccb63cfed4995b3e01ddd7453036ff3ff30dcc04f2056",
+  "artifactDigest": "3dca1897e3a3f037a6e7f443539c5e06407849539c9dd26cedae5e9fb351d5bc"
+}
