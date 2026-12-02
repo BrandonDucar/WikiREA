@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000385-d0661a7ea2",
+  "topic": "Address geocoding",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Address geocoding converts text-based location descriptions into geographic coordinates. It relies on matching input addresses against reference datasets containing street networks, postal boundaries, and administrative divisions. The process typically involves data cleansing, matching against reference features, and attaching coordinate locations. Accuracy varies by feature type, ranging from centroids of parcels to interpolated street positions.",
+    "mechanisms": [
+      {
+        "title": "Input preprocessing and matching",
+        "explanation": "The geocoding process begins with input data cleansing to standardize address formats. The geocoder then matches descriptive geocodes against reference dataset attributes, such as street names, number ranges, and postal codes, within a spatial reference system.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Coordinate attachment and accuracy tiers",
+        "explanation": "Once a match is identified, the reference feature's location is attached to the input. Positional accuracy depends on the reference feature type: building centroids, interpolated street positions, street segment centroids, postal code centroids, or administrative centroids, with varying precision.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Private data sources and proprietary algorithms used by commercial geocoders",
+      "Real-time correction mechanisms for ambiguous or incomplete inputs",
+      "Three-dimensional and indoor geocoding implementation details",
+      "Multilingual geocoding language model behavior"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Address geocoding",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383626740",
+    "revision": "1383626740",
+    "observedAt": "2026-12-02T12:28:39.243Z",
+    "sourceTimestamp": "2026-11-03T19:54:56Z",
+    "sha256": "3a6890f078dfa58fa41a819e77487a1a2d1f50de627cfc47bca7da6276b16375",
+    "excerptSha256": "ef37e09ae172d5634296e9b9d22b8596c7da0297846f2be9b6a508a6371d4914",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 30370,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-c4300aee-2e85-49e1-84e4-4394737a0b5a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3616,
+    "outputTokens": 309
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b051492f7b3dc2e7d74420d12a8d2a7dd2aa46c3cf20639fc5042627be4bcecc",
+  "artifactDigest": "aabaa6159468c2f5d76a6e71fea1a13306835c956a09e4faa3dec075168a611a"
+}
