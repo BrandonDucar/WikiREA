@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T17:30:50.069Z",
-  "sequence": 389,
+  "updatedAt": "2026-12-02T18:25:48.669Z",
+  "sequence": 390,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17853,6 +17853,20 @@
       "packet": "research/packets/research-000389-79ba2e067b.json",
       "packetDigest": "52cd61ee30e299564577410e29b2c97d82fa77800f8b4c47afb2e7e3f937b38a",
       "finishedAt": "2026-12-02T16:22:48.834Z"
+    },
+    {
+      "id": "research-000390-e85a21d0a9",
+      "role": "hardware-interoperability-scout",
+      "topic": "Acceleration",
+      "day": "2026-12-02",
+      "runId": "46939929510",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T18:25:48.669Z",
+      "expiresAt": "2026-12-02T18:40:48.669Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
