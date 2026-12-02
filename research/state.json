@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T07:37:37.529Z",
-  "sequence": 381,
+  "updatedAt": "2026-12-02T08:26:54.836Z",
+  "sequence": 382,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17477,6 +17477,20 @@
       "packet": "research/packets/research-000381-f35afe41a3.json",
       "packetDigest": "3dca1897e3a3f037a6e7f443539c5e06407849539c9dd26cedae5e9fb351d5bc",
       "finishedAt": "2026-12-02T07:27:05.430Z"
+    },
+    {
+      "id": "research-000382-64804b7080",
+      "role": "music-events",
+      "topic": "Alsamixer",
+      "day": "2026-12-02",
+      "runId": "46841334804",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T08:26:54.836Z",
+      "expiresAt": "2026-12-02T08:41:54.836Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
