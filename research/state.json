@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T09:33:58.724Z",
-  "sequence": 383,
+  "updatedAt": "2026-12-02T10:21:00.606Z",
+  "sequence": 384,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17571,6 +17571,20 @@
       "packet": "research/packets/research-000383-4536d88711.json",
       "packetDigest": "53da2374b56bd80481025a9cd2219cf18bfdf5df25515df900fd77dec6662be8",
       "finishedAt": "2026-12-02T09:23:16.385Z"
+    },
+    {
+      "id": "research-000384-491292576d",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Cruise control",
+      "day": "2026-12-02",
+      "runId": "46860223215",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T10:21:00.606Z",
+      "expiresAt": "2026-12-02T10:36:00.606Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
