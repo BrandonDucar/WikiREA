@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T20:21:27.899Z",
-  "sequence": 392,
+  "updatedAt": "2026-12-02T21:19:40.150Z",
+  "sequence": 393,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -17992,6 +17992,20 @@
       "packet": "research/packets/research-000392-45ce9e2b98.json",
       "packetDigest": "9fd05ad8b9c7c963bedc88ca9b6026bc0276635ef29ba4eb4ccf67e760c9f47b",
       "finishedAt": "2026-12-02T20:21:27.899Z"
+    },
+    {
+      "id": "research-000393-464e813aa7",
+      "role": "adversarial-reviewer",
+      "topic": "Ambient authority",
+      "day": "2026-12-02",
+      "runId": "46973094091",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-02T21:19:40.150Z",
+      "expiresAt": "2026-12-02T21:34:40.150Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
