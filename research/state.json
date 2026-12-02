@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T15:18:24.876Z",
+  "updatedAt": "2026-12-02T15:18:31.859Z",
   "sequence": 388,
   "jobs": [
     {
@@ -17762,13 +17762,44 @@
       "topic": "Asmodee",
       "day": "2026-12-02",
       "runId": "46912920031",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-02T15:18:24.876Z",
       "expiresAt": "2026-12-02T15:33:24.876Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Asmodee",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384315564",
+        "revision": "1384315564",
+        "observedAt": "2026-12-02T15:18:28.729Z",
+        "sourceTimestamp": "2026-11-07T18:08:48Z",
+        "sha256": "93ab6e5249dfd17a17c7baa9e2e1b730657ff30fa887a591df6d92dfb69e0b4b",
+        "excerptSha256": "a47457d27a9aa0123f524b39dc29ec32a6621b5c42ec64a5031ff3df613a08ed",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 19634,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-9072fa24-fcbb-42d1-a18f-82af637400d3",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4393,
+        "outputTokens": 332
+      },
+      "packet": "research/packets/research-000388-647cea305f.json",
+      "packetDigest": "1260a7b9059bd50823bddc1e196680cf3fdbe07243ccb99eb71bddc6c6ea18e0",
+      "finishedAt": "2026-12-02T15:18:31.859Z"
     }
   ],
   "discovered": [
@@ -17791,11 +17822,6 @@
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
-    {
-      "title": "Asmodee",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000037-dee088a1a1"
     },
     {
       "title": "Aspyr",
@@ -27261,6 +27287,36 @@
       "title": "36-bit",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000387-100d1ccf90"
+    },
+    {
+      "title": "7 Wonders (board game)",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000388-647cea305f"
+    },
+    {
+      "title": "7 Wonders Duel",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000388-647cea305f"
+    },
+    {
+      "title": "A Game of Thrones (board game)",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000388-647cea305f"
+    },
+    {
+      "title": "Android (board game)",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000388-647cea305f"
+    },
+    {
+      "title": "Arkham Horror",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000388-647cea305f"
+    },
+    {
+      "title": "Asmodai",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000388-647cea305f"
     }
   ],
   "reviewJobs": [

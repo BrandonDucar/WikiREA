@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000388-647cea305f",
+  "topic": "Asmodee",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Asmodee is a French publisher and distributor of board games, card games, and RPGs, founded in 1995 by Marc Nunès. It expanded from domestic distribution to acquiring numerous publishers and developers globally, including Days of Wonder, Fantasy Flight Games, and Catan Studio. The company also operates Twin Sails Interactive for digital adaptations and has undergone multiple ownership changes, currently under Embracer Group. It manages imprints like Descartes Editeur and Eurogames, and publishes video game adaptations of its tabletop properties.",
+    "mechanisms": [
+      {
+        "title": "Acquisition and distribution network",
+        "explanation": "Asmodee grew by acquiring smaller board game publishers and distributors, integrating their titles into its own distribution channels to expand market reach. This strategy allowed the company to consolidate publishing rights and increase retail presence across Europe and North America.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Digital adaptation platform",
+        "explanation": "Through Twin Sails Interactive, Asmodee develops video game adaptations of its physical titles, leveraging existing software libraries from acquired studios. This enables the company to extend its intellectual property into digital formats and reach broader audiences.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact financial terms of most acquisition transactions",
+      "Internal decision-making criteria for selecting titles for digital adaptation",
+      "Long-term strategic direction following Embracer Group restructuring",
+      "Specific operational details of imprint management (Descartes Editeur, Eurogames)"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Asmodee",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384315564",
+    "revision": "1384315564",
+    "observedAt": "2026-12-02T15:18:28.729Z",
+    "sourceTimestamp": "2026-11-07T18:08:48Z",
+    "sha256": "93ab6e5249dfd17a17c7baa9e2e1b730657ff30fa887a591df6d92dfb69e0b4b",
+    "excerptSha256": "a47457d27a9aa0123f524b39dc29ec32a6621b5c42ec64a5031ff3df613a08ed",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19634,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-9072fa24-fcbb-42d1-a18f-82af637400d3",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4393,
+    "outputTokens": 332
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3f4fe36876d3a4bd19a04d1cd66e2ea7e3e9d5d65dec7dfcc71ae0aa49999997",
+  "artifactDigest": "1260a7b9059bd50823bddc1e196680cf3fdbe07243ccb99eb71bddc6c6ea18e0"
+}
