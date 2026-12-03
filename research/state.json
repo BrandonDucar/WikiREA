@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T14:22:01.219Z",
+  "updatedAt": "2026-12-03T14:22:08.203Z",
   "sequence": 407,
   "jobs": [
     {
@@ -18625,13 +18625,44 @@
       "topic": "256-bit computing",
       "day": "2026-12-03",
       "runId": "47125798961",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T14:22:01.219Z",
       "expiresAt": "2026-12-03T14:37:01.219Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "256-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1347117497",
+        "revision": "1347117497",
+        "observedAt": "2026-12-03T14:22:04.133Z",
+        "sourceTimestamp": "2026-04-04T20:19:43Z",
+        "sha256": "9df8b702382565b9631ed4336dd324ac2eb946816e0a171d31e20a65df7652d3",
+        "excerptSha256": "9df8b702382565b9631ed4336dd324ac2eb946816e0a171d31e20a65df7652d3",
+        "inspectedCharacters": 7655,
+        "totalCharacters": 7655,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0ef7eff9-f9f2-41f6-a827-869b0041a200",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2753,
+        "outputTokens": 463
+      },
+      "packet": "research/packets/research-000407-eaca15afe2.json",
+      "packetDigest": "735ff14204ef9b602b0a5ae946b1c33bdd90337aa19e7819e16a367db56a2bfd",
+      "finishedAt": "2026-12-03T14:22:08.203Z"
     }
   ],
   "discovered": [
@@ -19841,11 +19872,6 @@
       "discoveredFrom": "research-000105-df33de0d43"
     },
     {
-      "title": "256-bit computing",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
       "title": "26-bit",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
@@ -19854,11 +19880,6 @@
       "title": "26-bit computing",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
-      "title": "256-bit computing",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000107-a83fc40ab1"
     },
     {
       "title": "26-bit computing",
@@ -28504,6 +28525,21 @@
       "title": "Appcelerator Titanium",
       "role": "application-tracer",
       "discoveredFrom": "research-000406-df0b87f86e"
+    },
+    {
+      "title": "45-bit computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000407-eaca15afe2"
+    },
+    {
+      "title": "48-bit computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000407-eaca15afe2"
+    },
+    {
+      "title": "512-bit computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000407-eaca15afe2"
     }
   ],
   "reviewJobs": [

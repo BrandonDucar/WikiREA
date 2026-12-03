@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000407-eaca15afe2",
+  "topic": "256-bit computing",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "256-bit computing refers to architectures that process data in 256-bit chunks, primarily through wider registers, memory buses, or specialized instruction sets. While no general-purpose CPUs operate on 256-bit integers, many processors use 256-bit SIMD registers to parallelize smaller number types, and GPUs employ 256-bit memory buses for high-bandwidth data transfer. Historical examples include the Xbox 360 GPU and the Transmeta Efficeon VLIW processor. The 256-bit width also appears in cryptography as a common key size, and in software as the word size for Ethereum smart contracts and the Zig programming language's arbitrary bit-width integer support.",
+    "mechanisms": [
+      {
+        "title": "SIMD Register Parallelism",
+        "explanation": "Processors implement 256-bit vector registers (e.g., AVX2, FMA) that hold multiple smaller numbers—such as eight 32-bit floating-point values—allowing a single instruction to operate on all values simultaneously. The processor does not execute individual 256-bit integer operations; it parallelizes narrower data types within 256-bit register width.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Memory Bus Width",
+        "explanation": "GPU and system-on-chip designs utilize 256-bit memory buses to move data between the processor and memory subsystem. This width determines the data path width for memory transfers, enabling higher bandwidth for graphics and compute workloads. Some systems combine multiple buses (e.g., 512-bit with HBM3) to further increase throughput.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Whether any mainstream general-purpose CPU will adopt native 256-bit integer execution",
+      "The extent to which 256-bit addressing is practically useful given address space limits",
+      "How arbitrary 256-bit integer support in languages like Zig maps to OS and ABI level execution",
+      "The long-term software ecosystem support for 256-bit data types in general-purpose computing"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "256-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1347117497",
+    "revision": "1347117497",
+    "observedAt": "2026-12-03T14:22:04.133Z",
+    "sourceTimestamp": "2026-04-04T20:19:43Z",
+    "sha256": "9df8b702382565b9631ed4336dd324ac2eb946816e0a171d31e20a65df7652d3",
+    "excerptSha256": "9df8b702382565b9631ed4336dd324ac2eb946816e0a171d31e20a65df7652d3",
+    "inspectedCharacters": 7655,
+    "totalCharacters": 7655,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0ef7eff9-f9f2-41f6-a827-869b0041a200",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2753,
+    "outputTokens": 463
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "a2061f0341dc959db049a518fcaa52dc6143db141dae31bd91d06a4c944f9a3c",
+  "artifactDigest": "735ff14204ef9b602b0a5ae946b1c33bdd90337aa19e7819e16a367db56a2bfd"
+}
