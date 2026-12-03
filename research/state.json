@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T15:32:48.780Z",
-  "sequence": 408,
+  "updatedAt": "2026-12-03T16:23:10.743Z",
+  "sequence": 409,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18712,6 +18712,20 @@
       "packet": "research/packets/research-000408-d03f056bea.json",
       "packetDigest": "9e3344a6a6bf3382c5c064387a7f3bb94ad791c4d90567260d10bdea5a7eb30b",
       "finishedAt": "2026-12-03T15:21:04.994Z"
+    },
+    {
+      "id": "research-000409-929374dc42",
+      "role": "simulation-researcher",
+      "topic": "A. M. Turing Award",
+      "day": "2026-12-03",
+      "runId": "47149880128",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T16:23:10.743Z",
+      "expiresAt": "2026-12-03T16:38:10.743Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
