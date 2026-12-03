@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T17:31:19.587Z",
-  "sequence": 409,
+  "updatedAt": "2026-12-03T18:22:44.217Z",
+  "sequence": 410,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18761,6 +18761,20 @@
       "packet": "research/packets/research-000409-929374dc42.json",
       "packetDigest": "6f60770478045ce327d063089aaf7afafdb0fcafe85dd005cbb81909ce3b04ec",
       "finishedAt": "2026-12-03T16:23:16.741Z"
+    },
+    {
+      "id": "research-000410-b341b5ce7c",
+      "role": "hardware-interoperability-scout",
+      "topic": "Albert Einstein",
+      "day": "2026-12-03",
+      "runId": "47173072862",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T18:22:44.217Z",
+      "expiresAt": "2026-12-03T18:37:44.217Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
