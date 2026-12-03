@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T02:29:46.201Z",
+  "updatedAt": "2026-12-03T02:29:52.029Z",
   "sequence": 397,
   "jobs": [
     {
@@ -18187,13 +18187,44 @@
       "topic": "24-bit computing",
       "day": "2026-12-03",
       "runId": "47020112890",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T02:29:46.201Z",
       "expiresAt": "2026-12-03T02:44:46.201Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "24-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1334048326",
+        "revision": "1334048326",
+        "observedAt": "2026-12-03T02:29:48.158Z",
+        "sourceTimestamp": "2026-01-21T05:58:41Z",
+        "sha256": "2a408c689b6a3cb164a96a473ca44c034540fa921fc475a00b20089cc63dd893",
+        "excerptSha256": "2a408c689b6a3cb164a96a473ca44c034540fa921fc475a00b20089cc63dd893",
+        "inspectedCharacters": 5749,
+        "totalCharacters": 5749,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-60f08161-7dbd-4c0f-9b56-c44578d98e86",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2056,
+        "outputTokens": 523
+      },
+      "packet": "research/packets/research-000397-4353157953.json",
+      "packetDigest": "f0d1b2ee3fa59d6a05d08fab42f257703249a5f3de829e0936bf8347b21880ee",
+      "finishedAt": "2026-12-03T02:29:52.029Z"
     }
   ],
   "discovered": [
@@ -19453,11 +19484,6 @@
       "discoveredFrom": "research-000105-df33de0d43"
     },
     {
-      "title": "24-bit computing",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
       "title": "256-bit computing",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
@@ -19471,11 +19497,6 @@
       "title": "26-bit computing",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
-      "title": "24-bit computing",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000107-a83fc40ab1"
     },
     {
       "title": "256-bit computing",
@@ -21139,11 +21160,6 @@
     },
     {
       "title": "1801 series CPU",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000168-bf14467b91"
-    },
-    {
-      "title": "24-bit computing",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000168-bf14467b91"
     },
@@ -27906,6 +27922,11 @@
       "title": "Anna's Archive",
       "role": "application-tracer",
       "discoveredFrom": "research-000396-1e042f71aa"
+    },
+    {
+      "title": "24-bit (disambiguation)",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000397-4353157953"
     }
   ],
   "reviewJobs": [

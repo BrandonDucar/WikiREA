@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000397-4353157953",
+  "topic": "24-bit computing",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "24-bit computing uses a 24-bit word length to represent data, addressing, or arithmetic. Notable machines include the CDC 924, SDS 930/940, ICT 1900 series, Elliott 4100 series, and Harris H series. The IV/70 uses three 8-bit ALU slices to form a 24-bit word, packing three bytes per word without direct byte addressing. Some systems, like the IBM System/360 and early personal computers (Intel 80286, Motorola 68000), employed 24-bit addressing alongside wider general registers. Fixed-point DSPs, such as the Motorola 56000 series, use 24-bit data buses for audio processing precision. The 65816 features 24-bit bank-switched addressing, while the eZ80 offers 24-bit linear addressing with 8-bit ALU limitations. OpenCL provides a mul24() intrinsic multiplying two 24-bit integers into a 32-bit result. Word length selection often balances range, precision, and hardware cost.",
+    "mechanisms": [
+      {
+        "title": "ALU slice concatenation",
+        "explanation": "The IV/70 CPU constructs a 24-bit word using three 8-bit AL4 slice register/ALUs. This mechanism packs three bytes per word and performs operations across the concatenated slices, though it does not support direct byte addressing.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Address bus and register width separation",
+        "explanation": "Several systems, including the IBM System/360 and early personal computers, use 24-bit addressing limits while providing 32-bit general registers and arithmetic. This separation allows addressing a constrained memory space with wider data paths for computation.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact motivation for 24-bit word length selection in the UNIVAC drum memory machines",
+      "Details of byte packing instructions beyond the three-bytes-per-word description for the IV/70",
+      "Whether the 24-bit address range in the ARM1 directly maps to the 16MiB memory limit",
+      "Specific ALU operation bit-width limitations for the eZ80 beyond the general 8-bit restriction"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "24-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1334048326",
+    "revision": "1334048326",
+    "observedAt": "2026-12-03T02:29:48.158Z",
+    "sourceTimestamp": "2026-01-21T05:58:41Z",
+    "sha256": "2a408c689b6a3cb164a96a473ca44c034540fa921fc475a00b20089cc63dd893",
+    "excerptSha256": "2a408c689b6a3cb164a96a473ca44c034540fa921fc475a00b20089cc63dd893",
+    "inspectedCharacters": 5749,
+    "totalCharacters": 5749,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-60f08161-7dbd-4c0f-9b56-c44578d98e86",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2056,
+    "outputTokens": 523
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "0aa4420231adfa29f72fb8a20adb956afa91241991543b350bce23f8f9330e07",
+  "artifactDigest": "f0d1b2ee3fa59d6a05d08fab42f257703249a5f3de829e0936bf8347b21880ee"
+}
