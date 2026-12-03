@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T05:34:07.511Z",
-  "sequence": 399,
+  "updatedAt": "2026-12-03T06:34:53.629Z",
+  "sequence": 400,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18291,6 +18291,20 @@
       "lastStage": "writer",
       "error": "RESEARCH_FAILED",
       "finishedAt": "2026-12-03T04:23:12.189Z"
+    },
+    {
+      "id": "research-000400-ae6b50aabd",
+      "role": "hardware-interoperability-scout",
+      "topic": "Adams Power Plant",
+      "day": "2026-12-03",
+      "runId": "47051081984",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T06:34:53.629Z",
+      "expiresAt": "2026-12-03T06:49:53.629Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
