@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000401-15956263d4",
+  "topic": "Alternative terms for free software",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Since the late 1990s, the phrase \"free software\" has been supplemented by alternative labels such as open-source software (OSS), FOSS, and FLOSS, which share nearly identical licence criteria and development practices. The term \"open source\" emerged in 1998 as a pragmatic, business-friendly replacement for \"free software,\" deliberately depoliticizing the movement to attract corporate adoption. While the Free Software Foundation emphasizes liberty and user freedoms, the Open Source Initiative markets the concept on pragmatic grounds, though both sets of terms describe software with comparable licence terms and development methods.",
+    "mechanisms": [
+      {
+        "title": "Terminological shift for market adoption",
+        "explanation": "In 1998, a coalition including Eric S. Raymond and Bruce Perens promoted \"open source\" as a replacement label to market free software strictly on pragmatic, business-case grounds, deliberately avoiding the moral connotations of the word \"free\" that deterred corporate adoption.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Conceptual overlap of licence and development practices",
+        "explanation": "Alternative terms such as OSS, FOSS, and FLOSS are used interchangeably because they share almost identical software licence criteria and development practices, despite originating from different philosophical motivations.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The precise extent to which corporate adoption was driven by the terminology shift versus other factors such as the dotcom bubble and Web 2.0 growth",
+      "Whether Richard Stallman's initial flirtation with the open source term ultimately influenced the Free Software Foundation's later positioning",
+      "The long-term impact of the \"free software\" label being described as \"forgotten\" by journalists around 2000 on the movement's public perception",
+      "The specific reasons why the \"available at no cost\" ambiguity of \"free\" was seen as discouraging business adoption beyond the moral connotation"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alternative terms for free software",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384348418",
+    "revision": "1384348418",
+    "observedAt": "2026-12-03T07:27:18.470Z",
+    "sourceTimestamp": "2026-11-07T21:07:05Z",
+    "sha256": "e652844257ee3de8cd2e5081960eef802184d7a6339d7278c184c94b35478f18",
+    "excerptSha256": "b56709e68650c3cf77f17ad6586a034979dac51c081b128f7503ea9c7879bab0",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 41014,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-eea94f9e-b458-433a-82d6-6774be097ee6",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3929,
+    "outputTokens": 434
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "2fbebf685ad16482881a5631ed53181cd707a261488fa1e07fd8d4464a22990d",
+  "artifactDigest": "3530785a0365a57bf0b98c04f7f057b7eb5e5a3c99acc0d91892ebf2bc814cf3"
+}

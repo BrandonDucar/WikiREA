@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T07:27:15.473Z",
+  "updatedAt": "2026-12-03T07:27:23.522Z",
   "sequence": 401,
   "jobs": [
     {
@@ -18343,13 +18343,44 @@
       "topic": "Alternative terms for free software",
       "day": "2026-12-03",
       "runId": "47058021891",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T07:27:15.473Z",
       "expiresAt": "2026-12-03T07:42:15.473Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Alternative terms for free software",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384348418",
+        "revision": "1384348418",
+        "observedAt": "2026-12-03T07:27:18.470Z",
+        "sourceTimestamp": "2026-11-07T21:07:05Z",
+        "sha256": "e652844257ee3de8cd2e5081960eef802184d7a6339d7278c184c94b35478f18",
+        "excerptSha256": "b56709e68650c3cf77f17ad6586a034979dac51c081b128f7503ea9c7879bab0",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 41014,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-eea94f9e-b458-433a-82d6-6774be097ee6",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3929,
+        "outputTokens": 434
+      },
+      "packet": "research/packets/research-000401-15956263d4.json",
+      "packetDigest": "3530785a0365a57bf0b98c04f7f057b7eb5e5a3c99acc0d91892ebf2bc814cf3",
+      "finishedAt": "2026-12-03T07:27:23.522Z"
     }
   ],
   "discovered": [
@@ -19452,11 +19483,6 @@
       "title": "Altium Designer",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000100-879454f0e1"
-    },
-    {
-      "title": "Alternative terms for free software",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000101-1aadab0ced"
     },
     {
       "title": "Apache License",
@@ -22710,11 +22736,6 @@
     },
     {
       "title": "Albanian language",
-      "role": "music-events",
-      "discoveredFrom": "research-000222-c9e45bb968"
-    },
-    {
-      "title": "Alternative terms for free software",
       "role": "music-events",
       "discoveredFrom": "research-000222-c9e45bb968"
     },
@@ -26149,11 +26170,6 @@
       "discoveredFrom": "research-000335-0d68e0f427"
     },
     {
-      "title": "Alternative terms for free software",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000336-0b79aaa56c"
-    },
-    {
       "title": "Apache License",
       "role": "application-tracer",
       "discoveredFrom": "research-000336-0b79aaa56c"
@@ -28102,6 +28118,26 @@
       "title": "330 West 42nd Street",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000400-ae6b50aabd"
+    },
+    {
+      "title": "Anti-copyright notice",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000401-15956263d4"
+    },
+    {
+      "title": "Apache foundation",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000401-15956263d4"
+    },
+    {
+      "title": "BSD",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000401-15956263d4"
+    },
+    {
+      "title": "Balkanisation",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000401-15956263d4"
     }
   ],
   "reviewJobs": [
