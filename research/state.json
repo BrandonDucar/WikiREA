@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T06:35:00.868Z",
-  "sequence": 400,
+  "updatedAt": "2026-12-03T07:27:15.473Z",
+  "sequence": 401,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18336,6 +18336,20 @@
       "packet": "research/packets/research-000400-ae6b50aabd.json",
       "packetDigest": "92fa2afd82190a2285fbfb49e653a29fff6703232254f9a04a2a81daf9ccc634",
       "finishedAt": "2026-12-03T06:35:00.868Z"
+    },
+    {
+      "id": "research-000401-15956263d4",
+      "role": "market-data-researcher",
+      "topic": "Alternative terms for free software",
+      "day": "2026-12-03",
+      "runId": "47058021891",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T07:27:15.473Z",
+      "expiresAt": "2026-12-03T07:42:15.473Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
