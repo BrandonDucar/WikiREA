@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000411-87613a1b85",
+  "topic": "Apache License",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Apache License is a permissive free-software license written by the Apache Software Foundation. It allows users to use, distribute, and modify software for any purpose without royalties. The license permits distribution of modified versions under its terms, requires preservation of copyright and attribution notices, and allows linking. Version 2.0 includes an explicit patent license from contributors and terminates that license if the user sues for patent infringement regarding the software. It is OSI-approved and compatible with GPLv3, enabling combination under GPLv3 terms. The Apache Software Foundation and many non-ASF projects use this license.",
+    "mechanisms": [
+      {
+        "title": "Permissive licensing and attribution",
+        "explanation": "Users may use, distribute, and modify the software freely without paying royalties. The license requires preservation of original copyright, patent, trademark, and attribution notices in unmodified files. Modified files must include a notice that changes were made. If a NOTICE file is distributed with the original work, derivative works must include a readable copy of those notices.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Patent license and termination clause",
+        "explanation": "Apache License 2.0 grants users a patent license from each contributor to make, use, sell, or import the software. An in terrorem clause terminates any granted patent licenses if the user initiates patent infringement litigation alleging that the software or a contribution within it infringes a patent.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact scope of patent license coverage across all jurisdictions",
+      "Whether contributor patent rights extend to unmodified third-party components",
+      "Practical enforcement mechanisms for patent license termination",
+      "Variations in attribution requirements across different project distributions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Apache License",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384205635",
+    "revision": "1384205635",
+    "observedAt": "2026-12-03T19:17:09.652Z",
+    "sourceTimestamp": "2026-11-07T03:38:32Z",
+    "sha256": "99f804a0c07171366c9d83e6fe6a9610589be865e6cac9cc133b39c597a51f10",
+    "excerptSha256": "99f804a0c07171366c9d83e6fe6a9610589be865e6cac9cc133b39c597a51f10",
+    "inspectedCharacters": 11681,
+    "totalCharacters": 11681,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-ff885142-83b2-471b-b611-677321cd3344",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3263,
+    "outputTokens": 391
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "34bd811e69eb6fbc697c82a11f8a654f251df1b64ece25f5f4060000d27e875a",
+  "artifactDigest": "c6ddc25ff2c65da4be6f83dcae3928f9e10327e6dedd6d933ce2e43d7163f5bc"
+}

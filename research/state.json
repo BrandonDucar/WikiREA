@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T19:17:06.813Z",
+  "updatedAt": "2026-12-03T19:17:12.554Z",
   "sequence": 411,
   "jobs": [
     {
@@ -18813,13 +18813,44 @@
       "topic": "Apache License",
       "day": "2026-12-03",
       "runId": "47183250618",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T19:17:06.813Z",
       "expiresAt": "2026-12-03T19:32:06.813Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Apache License",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384205635",
+        "revision": "1384205635",
+        "observedAt": "2026-12-03T19:17:09.652Z",
+        "sourceTimestamp": "2026-11-07T03:38:32Z",
+        "sha256": "99f804a0c07171366c9d83e6fe6a9610589be865e6cac9cc133b39c597a51f10",
+        "excerptSha256": "99f804a0c07171366c9d83e6fe6a9610589be865e6cac9cc133b39c597a51f10",
+        "inspectedCharacters": 11681,
+        "totalCharacters": 11681,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-ff885142-83b2-471b-b611-677321cd3344",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3263,
+        "outputTokens": 391
+      },
+      "packet": "research/packets/research-000411-87613a1b85.json",
+      "packetDigest": "c6ddc25ff2c65da4be6f83dcae3928f9e10327e6dedd6d933ce2e43d7163f5bc",
+      "finishedAt": "2026-12-03T19:17:12.554Z"
     }
   ],
   "discovered": [
@@ -19877,11 +19908,6 @@
       "title": "Altium Designer",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000100-879454f0e1"
-    },
-    {
-      "title": "Apache License",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000101-1aadab0ced"
     },
     {
       "title": "Apple Public Source License",
@@ -26537,11 +26563,6 @@
       "title": "1605 Keichō earthquake",
       "role": "source-curator",
       "discoveredFrom": "research-000335-0d68e0f427"
-    },
-    {
-      "title": "Apache License",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000336-0b79aaa56c"
     },
     {
       "title": "Apache Software License",
