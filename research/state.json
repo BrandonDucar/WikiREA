@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T00:48:14.291Z",
+  "updatedAt": "2026-12-03T00:48:21.404Z",
   "sequence": 395,
   "jobs": [
     {
@@ -18093,13 +18093,44 @@
       "topic": "AI",
       "day": "2026-12-03",
       "runId": "47006252829",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T00:48:14.291Z",
       "expiresAt": "2026-12-03T01:03:14.291Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Artificial intelligence",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389244061",
+        "revision": "1389244061",
+        "observedAt": "2026-12-03T00:48:17.417Z",
+        "sourceTimestamp": "2026-12-02T16:14:09Z",
+        "sha256": "1542314979be458b2986e60dd1d0a4d534d01758311793f2dc4ec704e6212cfb",
+        "excerptSha256": "eba29849f95bdd97564d4bbb75873da65da4a840a764d3e4512c414a38abaa89",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 286976,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-db69ee9c-a0e9-4a16-8521-ced3ba574e77",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4341,
+        "outputTokens": 431
+      },
+      "packet": "research/packets/research-000395-abcc0825d7.json",
+      "packetDigest": "4e5314b6e241152b9d4cfe7522eaaedf448ddcf0c3cc07903600200b1bd48e41",
+      "finishedAt": "2026-12-03T00:48:21.404Z"
     }
   ],
   "discovered": [
@@ -18902,11 +18933,6 @@
       "title": "Comparison of free software for audio",
       "role": "music-events",
       "discoveredFrom": "research-000082-3295e49fa9"
-    },
-    {
-      "title": "AI",
-      "role": "source-curator",
-      "discoveredFrom": "research-000085-91860ed1ac"
     },
     {
       "title": "Amazon Web Services",
@@ -19845,11 +19871,6 @@
     },
     {
       "title": "51% attack",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000124-70e6f775d4"
-    },
-    {
-      "title": "AI",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000124-70e6f775d4"
     },
@@ -27762,6 +27783,46 @@
       "title": "Alarm management",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000394-db42b5bae7"
+    },
+    {
+      "title": "15.ai",
+      "role": "source-curator",
+      "discoveredFrom": "research-000395-abcc0825d7"
+    },
+    {
+      "title": "1X Technologies",
+      "role": "source-curator",
+      "discoveredFrom": "research-000395-abcc0825d7"
+    },
+    {
+      "title": "2001: A Space Odyssey",
+      "role": "source-curator",
+      "discoveredFrom": "research-000395-abcc0825d7"
+    },
+    {
+      "title": "2001: A Space Odyssey (novel)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000395-abcc0825d7"
+    },
+    {
+      "title": "2024 Indian general election",
+      "role": "source-curator",
+      "discoveredFrom": "research-000395-abcc0825d7"
+    },
+    {
+      "title": "2026 cyberattacks by rogue OpenAI agents",
+      "role": "source-curator",
+      "discoveredFrom": "research-000395-abcc0825d7"
+    },
+    {
+      "title": "3D optical data storage",
+      "role": "source-curator",
+      "discoveredFrom": "research-000395-abcc0825d7"
+    },
+    {
+      "title": "A* search algorithm",
+      "role": "source-curator",
+      "discoveredFrom": "research-000395-abcc0825d7"
     }
   ],
   "reviewJobs": [

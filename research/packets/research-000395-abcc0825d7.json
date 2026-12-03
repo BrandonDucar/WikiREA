@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000395-abcc0825d7",
+  "topic": "AI",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Artificial intelligence refers to computational systems capable of performing tasks associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. The field, spanning computer science, engineering, and mathematics, develops methods enabling machines to perceive environments and use learning to achieve defined goals. While early research focused on symbolic algorithms and knowledge representation, modern AI increasingly relies on machine learning techniques trained on vast text corpora, though these systems struggle with accurate recall and valid reasoning. The field has progressed through cycles of optimism and funding shifts, notably after 2012 when GPUs accelerated neural networks and after 2017 with transformer architectures, driving the current generative AI boom. Applications include web search, chatbots, virtual assistants, autonomous vehicles, and content generation, while the technology raises ethical concerns, environmental impacts, and existential risk discussions.",
+    "mechanisms": [
+      {
+        "title": "Statistical Pattern Recognition",
+        "explanation": "Modern AI systems, particularly large language models, acquire knowledge by being trained on combined text from millions of books and billions of websites. These models learn statistical patterns and relationships in data rather than relying on explicitly programmed symbolic rules, enabling them to generate responses based on learned associations from their training corpus.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Neural Network Computation",
+        "explanation": "Artificial neural networks process information through layered interconnected nodes that adjust weights during training. This architecture allows systems to learn hierarchical representations of data, from basic patterns to complex concepts, enabling functions such as pattern recognition, generation, and decision-making based on computed activations rather than explicit programming.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How symbolic reasoning and sub-symbolic learning integrate in general intelligence",
+      "The precise mechanisms enabling accurate recall versus probabilistic generation in large models",
+      "The causal pathways from training data to specific model outputs",
+      "The complete architecture of how transformer attention mechanisms implement higher-level reasoning"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Artificial intelligence",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389244061",
+    "revision": "1389244061",
+    "observedAt": "2026-12-03T00:48:17.417Z",
+    "sourceTimestamp": "2026-12-02T16:14:09Z",
+    "sha256": "1542314979be458b2986e60dd1d0a4d534d01758311793f2dc4ec704e6212cfb",
+    "excerptSha256": "eba29849f95bdd97564d4bbb75873da65da4a840a764d3e4512c414a38abaa89",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 286976,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-db69ee9c-a0e9-4a16-8521-ced3ba574e77",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4341,
+    "outputTokens": 431
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "50eee38741b1b5b1250cfc418bf49563dd4360ddb7bb083df8fea4b4c0205a62",
+  "artifactDigest": "4e5314b6e241152b9d4cfe7522eaaedf448ddcf0c3cc07903600200b1bd48e41"
+}
