@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000235-7c4c1dc700-review-8a640bd3d9",
+  "parentJobId": "research-000235-7c4c1dc700",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "d91d8372f33dab23813aa583b324894ac804ddebd4315926445bf0b7d7609eab",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Address space layout randomization",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384592330",
+    "revision": "1384592330",
+    "observedAt": "2026-11-25T00:36:24.899Z",
+    "sourceTimestamp": "2026-11-09T01:19:11Z",
+    "sha256": "0f844d8350b2b3c822bb1c903db8190d069a1fd34bbe72a5f63baf712c50ba05",
+    "excerptSha256": "829563a0734b405b093ff3df49eb8407251c9ee1f3d7d62f5bc488e9b41e543d",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 40211,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on ASLR purpose, mechanisms, and entropy concepts",
+      "Mechanisms correctly capture randomized memory placement and entropy-dependent security with proper source attribution",
+      "Unknowns appropriately identify specific gaps mentioned in source (Linux 5.18 entropy reduction, side-channel mitigation uncertainty, library load order effectiveness)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'typically', 'often', 'may' preserved from source text"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-6b3f60f9-aaba-4d68-a7b2-9ad4f8c3a517",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4430,
+    "outputTokens": 105
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
