@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000404-32be645de7",
+  "topic": "Abstract data type",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An abstract data type (ADT) is a mathematical model for data types defined by their behavior from a user's perspective, specifying possible values, operations, and operation behavior, distinct from concrete data structures. ADTs are theoretical constructs used in formal semantics, verification, and algorithm design. Most mainstream languages do not directly support formal ADT specification, though language features like abstract types or protocols often correspond to ADT aspects. ADTs were first proposed in 1974 for the CLU language and have a mathematical foundation in universal algebra. An ADT consists of a domain, operations, and constraints; the interface typically exposes only the domain and operations, not all constraints. Two formal specification styles exist: axiomatic semantics, where operations are side-effect-free functions satisfying algebraic laws, and operational semantics, where the ADT is mutable state with order-dependent effects. Auxiliary operations like create, compare, and print may be specified. The definition often restricts stored values to a specific range. In operational styles, aliasing assumptions clarify how multiple instances interact.",
+    "mechanisms": [
+      {
+        "title": "Axiomatic Semantics",
+        "explanation": "Each ADT state is a separate value; operations are side-effect-free mathematical functions. Operations modifying the ADT take the old state and return the new state. The evaluation order is immaterial, and identical inputs always yield identical outputs. Constraints are specified as axioms or algebraic laws the operations must satisfy.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Operational Semantics",
+        "explanation": "The ADT is conceived as a mutable entity with a notion of time; operations change the ADT's state over time. The order of operation evaluation is important, and the same operation on the same entities may have different effects at different times. Constraints are typically specified in prose rather than algebraic laws.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How mainstream programming languages formally specify or enforce ADT constraints beyond informal module comments",
+      "Whether ADT constraints fully capture behavioral distinctions between similar interfaces (e.g., stack vs. queue) in all implementation contexts",
+      "The extent to which auxiliary operations like hash or compare are formally required versus pragmatically suggested in ADT definitions",
+      "How memory reuse and instance aliasing are rigorously handled when multiple ADT instances coexist in operational styles"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Abstract data type",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383351459",
+    "revision": "1383351459",
+    "observedAt": "2026-12-03T10:21:28.895Z",
+    "sourceTimestamp": "2026-11-02T06:55:44Z",
+    "sha256": "31ea3519487fb175e177a73e9e95f3fda05e856cd1f02dc274409e39f584d078",
+    "excerptSha256": "4566bbaa8004276648daab112e75b77dd6e72b75a2e9e6d1d453a36a7607387a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 32513,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2ea8e3d2-85dc-4a6a-8c15-9f17e40df2a0",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3520,
+    "outputTokens": 513
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "6f94a649a4fa10b88883411873fabbfae90a4b3a145ee0a456f9df9fcef44512",
+  "artifactDigest": "a45a83839a742d4850c9d941fbe3f5fede3417504843235d6949a6071083c796"
+}

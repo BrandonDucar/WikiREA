@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T10:21:25.894Z",
+  "updatedAt": "2026-12-03T10:21:32.815Z",
   "sequence": 404,
   "jobs": [
     {
@@ -18486,13 +18486,44 @@
       "topic": "Abstract data type",
       "day": "2026-12-03",
       "runId": "47085197900",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T10:21:25.894Z",
       "expiresAt": "2026-12-03T10:36:25.894Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Abstract data type",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383351459",
+        "revision": "1383351459",
+        "observedAt": "2026-12-03T10:21:28.895Z",
+        "sourceTimestamp": "2026-11-02T06:55:44Z",
+        "sha256": "31ea3519487fb175e177a73e9e95f3fda05e856cd1f02dc274409e39f584d078",
+        "excerptSha256": "4566bbaa8004276648daab112e75b77dd6e72b75a2e9e6d1d453a36a7607387a",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 32513,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-2ea8e3d2-85dc-4a6a-8c15-9f17e40df2a0",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3520,
+        "outputTokens": 513
+      },
+      "packet": "research/packets/research-000404-32be645de7.json",
+      "packetDigest": "a45a83839a742d4850c9d941fbe3f5fede3417504843235d6949a6071083c796",
+      "finishedAt": "2026-12-03T10:21:32.815Z"
     }
   ],
   "discovered": [
@@ -18815,11 +18846,6 @@
       "title": "Fatboy Slim",
       "role": "music-events",
       "discoveredFrom": "research-000048-1c32dc0407"
-    },
-    {
-      "title": "Abstract data type",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000049-10bfbc3df7"
     },
     {
       "title": "Abstract interpretation",
@@ -19865,11 +19891,6 @@
       "title": "Arrowhead matrix",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000113-1521ddfec4"
-    },
-    {
-      "title": "Abstract data type",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000114-65951320f6"
     },
     {
       "title": "Adi Shamir",
@@ -28285,6 +28306,41 @@
       "title": "Barrelfish (operating system)",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000403-3f46502d0a"
+    },
+    {
+      "title": "AA tree",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000404-32be645de7"
+    },
+    {
+      "title": "AVL tree",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000404-32be645de7"
+    },
+    {
+      "title": "Abstract graphical data type",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000404-32be645de7"
+    },
+    {
+      "title": "Alexander Stepanov",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000404-32be645de7"
+    },
+    {
+      "title": "Algebraic data type",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000404-32be645de7"
+    },
+    {
+      "title": "Algebraic specification",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000404-32be645de7"
+    },
+    {
+      "title": "Algebraic structure",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000404-32be645de7"
     }
   ],
   "reviewJobs": [
