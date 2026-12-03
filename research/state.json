@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T18:22:51.097Z",
-  "sequence": 410,
+  "updatedAt": "2026-12-03T19:17:06.813Z",
+  "sequence": 411,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18806,6 +18806,20 @@
       "packet": "research/packets/research-000410-b341b5ce7c.json",
       "packetDigest": "beef73aac291884b4628c3198c397a35b7aca6ae1bd9ceaf522b9011364750d6",
       "finishedAt": "2026-12-03T18:22:51.097Z"
+    },
+    {
+      "id": "research-000411-87613a1b85",
+      "role": "market-data-researcher",
+      "topic": "Apache License",
+      "day": "2026-12-03",
+      "runId": "47183250618",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T19:17:06.813Z",
+      "expiresAt": "2026-12-03T19:32:06.813Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
