@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000400-ae6b50aabd",
+  "topic": "Adams Power Plant",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Adams Power Plant Transformer House, built in 1895 in Niagara Falls, New York, is the surviving structure of the Edward Dean Adams Power Plant, the world's first large-scale alternating current generating facility. It housed transformers that stepped up generator output voltage for regional distribution. The plant operated until 1961, when it was superseded by later facilities. It is recognized as a National Historic Landmark, listed on the National Register of Historic Places, and designated an IEEE Milestone.",
+    "mechanisms": [
+      {
+        "title": "Voltage transformation for distribution",
+        "explanation": "Transformers stepped up the generator output from 2,000 volts to 10,000 volts for medium-distance areas and further to 20,000 volts for longer-distance transmission to Buffalo, Lockport, and Tonawanda.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Polyphase AC generation system",
+        "explanation": "In 1893 the company adopted a polyphase alternating current system, subcontracting Westinghouse Electric to build 5,000 HP 25 Hz AC generators based on Nikola Tesla's design principles.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact design rationale for the specific voltage step-up ratios chosen for different distance zones",
+      "Detailed engineering specifications of the original Westinghouse generator internals",
+      "Operational maintenance practices that enabled the original generators to remain in service until 1961",
+      "Precise construction timeline and labor conditions for the 7,000-foot tailrace tunnel"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adams Power Plant Transformer House",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383571030",
+    "revision": "1383571030",
+    "observedAt": "2026-12-03T06:34:56.293Z",
+    "sourceTimestamp": "2026-11-03T11:49:24Z",
+    "sha256": "94f6bab8da3725b947eb71ee02155e8e897f4bd31ec628344d9c0994a821afb9",
+    "excerptSha256": "94f6bab8da3725b947eb71ee02155e8e897f4bd31ec628344d9c0994a821afb9",
+    "inspectedCharacters": 9748,
+    "totalCharacters": 9748,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-4af3cbbb-6fb3-4883-8219-9c2836245aef",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3044,
+    "outputTokens": 367
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "d1b977787f68bb658a051850ba193a4eee7cd642052a5dcce70e774ce0fd74c2",
+  "artifactDigest": "92fa2afd82190a2285fbfb49e653a29fff6703232254f9a04a2a81daf9ccc634"
+}

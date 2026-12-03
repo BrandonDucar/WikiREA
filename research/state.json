@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T06:34:53.629Z",
+  "updatedAt": "2026-12-03T06:35:00.868Z",
   "sequence": 400,
   "jobs": [
     {
@@ -18298,21 +18298,47 @@
       "topic": "Adams Power Plant",
       "day": "2026-12-03",
       "runId": "47051081984",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T06:34:53.629Z",
       "expiresAt": "2026-12-03T06:49:53.629Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Adams Power Plant Transformer House",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383571030",
+        "revision": "1383571030",
+        "observedAt": "2026-12-03T06:34:56.293Z",
+        "sourceTimestamp": "2026-11-03T11:49:24Z",
+        "sha256": "94f6bab8da3725b947eb71ee02155e8e897f4bd31ec628344d9c0994a821afb9",
+        "excerptSha256": "94f6bab8da3725b947eb71ee02155e8e897f4bd31ec628344d9c0994a821afb9",
+        "inspectedCharacters": 9748,
+        "totalCharacters": 9748,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-4af3cbbb-6fb3-4883-8219-9c2836245aef",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3044,
+        "outputTokens": 367
+      },
+      "packet": "research/packets/research-000400-ae6b50aabd.json",
+      "packetDigest": "92fa2afd82190a2285fbfb49e653a29fff6703232254f9a04a2a81daf9ccc634",
+      "finishedAt": "2026-12-03T06:35:00.868Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Adams Power Plant",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
     {
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
@@ -18402,11 +18428,6 @@
       "title": "Adventure game",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000041-c1ea4d135e"
-    },
-    {
-      "title": "3M computer",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000042-8e197eee6c"
     },
     {
       "title": "A. M. Turing Award",
@@ -28027,6 +28048,46 @@
       "title": "BioWare",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000398-ef9e88f9c5"
+    },
+    {
+      "title": "108 Leonard",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000400-ae6b50aabd"
+    },
+    {
+      "title": "110 Livingston Street",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000400-ae6b50aabd"
+    },
+    {
+      "title": "115th Street Library",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000400-ae6b50aabd"
+    },
+    {
+      "title": "11 West 54th Street",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000400-ae6b50aabd"
+    },
+    {
+      "title": "12 West 56th Street",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000400-ae6b50aabd"
+    },
+    {
+      "title": "1 Hanover Square",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000400-ae6b50aabd"
+    },
+    {
+      "title": "280 Broadway",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000400-ae6b50aabd"
+    },
+    {
+      "title": "330 West 42nd Street",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000400-ae6b50aabd"
     }
   ],
   "reviewJobs": [
