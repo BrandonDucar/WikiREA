@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000403-3f46502d0a",
+  "topic": "Amoeba (operating system)",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Amoeba is a distributed microkernel operating system designed to present a network of workstations and processors as a single machine. It uses a microkernel architecture where threads communicate via remote procedure calls (RPC) using 48-bit network-wide port addresses. The system provides load balancing across available processors and supports multithreaded programs. Its APIs and user interface were modeled after Unix/POSIX, with some emulation from MINIX. The network protocol FLIP is used for communication. Development ceased in 1996; the latest version 5.3 source code was last modified in July 1996.",
+    "mechanisms": [
+      {
+        "title": "Microkernel Thread Communication via RPC",
+        "explanation": "Amoeba employs a microkernel design where both application and kernel threads communicate using remote procedure calls (RPC). Each thread is assigned a unique 48-bit network-wide port number serving as its address for communication, enabling interaction potentially across the network.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Distributed Load Balancing",
+        "explanation": "When a program is executed from a terminal, the operating system schedules it to run on any available processor within the network, providing load balancing across the pool of processors to optimize resource usage.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The specific implementation details of the microkernel's internal scheduling and synchronization.",
+      "How the FLIP protocol interacts with the microkernel's RPC mechanism at the protocol level.",
+      "The exact scope and completeness of POSIX compliance beyond partial implementation.",
+      "The current status and availability of the source code beyond the 1996 release."
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Amoeba (operating system)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359487902",
+    "revision": "1359487902",
+    "observedAt": "2026-12-03T09:23:06.537Z",
+    "sourceTimestamp": "2026-06-15T15:31:35Z",
+    "sha256": "06fc95c12d1d729de0f8c4dd6eaab2bbb18b5a291ff9c197e15da8a187a17ab4",
+    "excerptSha256": "06fc95c12d1d729de0f8c4dd6eaab2bbb18b5a291ff9c197e15da8a187a17ab4",
+    "inspectedCharacters": 6082,
+    "totalCharacters": 6082,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-31e236ba-46e7-47e2-ab04-90866c34e9b4",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1898,
+    "outputTokens": 374
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "2e680037cb5d45aa2556f3d7566c2b7ebc410484bd6e80f12553cde922a67381",
+  "artifactDigest": "8ce00ef272c1b649bc634a96e78904448c6f8f589f2431e22dab768de6867560"
+}
