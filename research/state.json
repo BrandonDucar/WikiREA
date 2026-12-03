@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T16:23:10.743Z",
+  "updatedAt": "2026-12-03T16:23:16.741Z",
   "sequence": 409,
   "jobs": [
     {
@@ -18719,13 +18719,44 @@
       "topic": "A. M. Turing Award",
       "day": "2026-12-03",
       "runId": "47149880128",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T16:23:10.743Z",
       "expiresAt": "2026-12-03T16:38:10.743Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Turing Award",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386184555",
+        "revision": "1386184555",
+        "observedAt": "2026-12-03T16:23:12.571Z",
+        "sourceTimestamp": "2026-11-17T04:23:01Z",
+        "sha256": "a349388ef40a0554466756b6c18308f687fe10f130ffb4953b67657ce9340d92",
+        "excerptSha256": "2be2f92e8131da66dec58cb389faf38b3cde5949048ff4f0b2890a1cc7b9cb3e",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 80640,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-526a1ed8-96e7-4d28-be57-4a5c3e9bebc7",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4885,
+        "outputTokens": 411
+      },
+      "packet": "research/packets/research-000409-929374dc42.json",
+      "packetDigest": "6f60770478045ce327d063089aaf7afafdb0fcafe85dd005cbb81909ce3b04ec",
+      "finishedAt": "2026-12-03T16:23:16.741Z"
     }
   ],
   "discovered": [
@@ -18813,11 +18844,6 @@
       "title": "Adventure game",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000041-c1ea4d135e"
-    },
-    {
-      "title": "A. M. Turing Award",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000042-8e197eee6c"
     },
     {
       "title": "A. Nico Habermann",
@@ -28623,6 +28649,46 @@
       "title": "Baldur's Gate II: Enhanced Edition",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000408-d03f056bea"
+    },
+    {
+      "title": "AAAI/ACM Conference on AI, Ethics, and Society",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000409-929374dc42"
+    },
+    {
+      "title": "ACM-AAAI Allen Newell Award",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000409-929374dc42"
+    },
+    {
+      "title": "ACM-W",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000409-929374dc42"
+    },
+    {
+      "title": "ACM/IEEE Supercomputing Conference",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000409-929374dc42"
+    },
+    {
+      "title": "ACM/IEEE Virtual Reality International Conference",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000409-929374dc42"
+    },
+    {
+      "title": "ACM Conference on Fairness, Accountability, and Transparency",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000409-929374dc42"
+    },
+    {
+      "title": "ACM Conference on Recommender Systems",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000409-929374dc42"
+    },
+    {
+      "title": "ACM Digital Library",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000409-929374dc42"
     }
   ],
   "reviewJobs": [

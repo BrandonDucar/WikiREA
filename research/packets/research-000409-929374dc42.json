@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000409-929374dc42",
+  "topic": "A. M. Turing Award",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The ACM A. M. Turing Award is an annual prize presented by the Association for Computing Machinery to individuals recognized for outstanding contributions of lasting and major technical importance to computer science. It is widely regarded as the highest distinction in the field and is often called the \"Nobel Prize of Computing\". The award is named after Alan Turing, a British mathematician and key figure in theoretical computer science and artificial intelligence. Since 2014, the prize carries a US$1 million award, supported by Google. As of 2026, 81 individuals have received the honor, including three women: Frances Allen (2006), Barbara Liskov (2008), and Shafi Goldwasser (2012).",
+    "mechanisms": [
+      {
+        "title": "Annual prize selection by ACM",
+        "explanation": "The Association for Computing Machinery selects recipients each year based on outstanding contributions of lasting and major technical importance to computer science. The process is not detailed in the source beyond the annual nature of the award.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Financial award structure",
+        "explanation": "The award originally carried a $250,000 prize from 2007 to 2013, supported by Intel and Google. Since 2014, the prize amount has been $1 million, with financial support provided by Google. The source notes a change in prize amount and sponsor support over time.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The specific selection criteria and jury process used by ACM for choosing recipients",
+      "The detailed technical requirements that define \"lasting and major technical importance\"",
+      "The internal decision-making mechanisms of the Association for Computing Machinery",
+      "Whether the prize amount or sponsor support will change in future years"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Turing Award",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386184555",
+    "revision": "1386184555",
+    "observedAt": "2026-12-03T16:23:12.571Z",
+    "sourceTimestamp": "2026-11-17T04:23:01Z",
+    "sha256": "a349388ef40a0554466756b6c18308f687fe10f130ffb4953b67657ce9340d92",
+    "excerptSha256": "2be2f92e8131da66dec58cb389faf38b3cde5949048ff4f0b2890a1cc7b9cb3e",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 80640,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-526a1ed8-96e7-4d28-be57-4a5c3e9bebc7",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4885,
+    "outputTokens": 411
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3b9e04348cc295b4a6d85a8f4fbfe3439109d982841d821428c39f6f42d413c5",
+  "artifactDigest": "6f60770478045ce327d063089aaf7afafdb0fcafe85dd005cbb81909ce3b04ec"
+}
