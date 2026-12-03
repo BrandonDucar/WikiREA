@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T08:27:19.011Z",
-  "sequence": 402,
+  "updatedAt": "2026-12-03T09:23:04.192Z",
+  "sequence": 403,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18430,6 +18430,20 @@
       "packet": "research/packets/research-000402-f718926162.json",
       "packetDigest": "5ee4b26ea71fa9ba986f8cb8e0005847fd79c5e2cbf0c1eec8e5216f05db1973",
       "finishedAt": "2026-12-03T08:27:19.011Z"
+    },
+    {
+      "id": "research-000403-3f46502d0a",
+      "role": "adversarial-reviewer",
+      "topic": "Amoeba (operating system)",
+      "day": "2026-12-03",
+      "runId": "47075453804",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T09:23:04.192Z",
+      "expiresAt": "2026-12-03T09:38:04.192Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
