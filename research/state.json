@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-02T22:19:10.200Z",
-  "sequence": 394,
+  "updatedAt": "2026-12-03T00:48:14.291Z",
+  "sequence": 395,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18086,6 +18086,20 @@
       "packet": "research/packets/research-000394-db42b5bae7.json",
       "packetDigest": "9802d54f2a3c96a5ae8b95a8a2e0ce6c297a4e82df5eef5bf4321a59333ad254",
       "finishedAt": "2026-12-02T22:19:10.200Z"
+    },
+    {
+      "id": "research-000395-abcc0825d7",
+      "role": "source-curator",
+      "topic": "AI",
+      "day": "2026-12-03",
+      "runId": "47006252829",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T00:48:14.291Z",
+      "expiresAt": "2026-12-03T01:03:14.291Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
