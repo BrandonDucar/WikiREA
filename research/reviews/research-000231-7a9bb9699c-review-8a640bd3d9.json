@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000231-7a9bb9699c-review-8a640bd3d9",
+  "parentJobId": "research-000231-7a9bb9699c",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "c2c44a3d948fe00bcee78d511939c018a4e82d1eb733df0331f51615f70e7110",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Bollinger Bands",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1377419488",
+    "revision": "1377419488",
+    "observedAt": "2026-11-24T19:12:54.570Z",
+    "sourceTimestamp": "2026-09-29T08:05:33Z",
+    "sha256": "abac5ac4c111ddcd34d4ebbd30eaf13ba480c1f848bbae0a5f1914f005e2170d",
+    "excerptSha256": "98e6f2d62a9e04a162e38bf6c44f817c5d17de4613ab9b8ffaad80b20493dd4a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 16148,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definitions, formulas, default parameters, and statistical caveats",
+      "Mechanisms correctly describe band construction, volatility visualization, and %b normalization with proper formulas",
+      "Unknowns appropriately identify unresolved questions about containment percentages, causal relationships, and parameter optimization",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'roughly 88%' and 'may yield' preserved from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-9ecde6f4-d524-4e79-9268-7036c76b601b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4296,
+    "outputTokens": 97
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
