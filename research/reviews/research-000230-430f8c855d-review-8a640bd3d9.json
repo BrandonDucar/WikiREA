@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000230-430f8c855d-review-8a640bd3d9",
+  "parentJobId": "research-000230-430f8c855d",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "4e9fd7bdbc06876dd9c6265a88512258f0a95fb332134b47aa707fe66b2bfdb3",
+  "sourcePin": {
+    "id": "S1",
+    "title": "ASTM A490",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1103026198",
+    "revision": "1103026198",
+    "observedAt": "2026-11-24T18:17:53.735Z",
+    "sourceTimestamp": "2022-08-08T02:09:52Z",
+    "sha256": "10066e040e8d13b310f23c58e130ebea149c8d1cb42842c5629ef7fbe6913893",
+    "excerptSha256": "10066e040e8d13b310f23c58e130ebea149c8d1cb42842c5629ef7fbe6913893",
+    "inspectedCharacters": 5079,
+    "totalCharacters": 5079,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": false,
+    "reasons": [
+      "Mechanism 'Higher Strength Alloy Construction' claims 'smaller bolt sizes or fewer bolts' which is an inference not stated in source",
+      "Mechanism 'Connection Type Definition' claims 'choice of connection type affects how the joint transfers load and whether slip is permitted' which adds interpretation beyond source listing",
+      "Unknown 'Exact heat treatment parameters' is not an unknown from source - source does not discuss heat treatment details at all",
+      "Unknown 'Long-term performance data' is not an unknown from source - source contains no performance data",
+      "Unknown 'Specific coating compatibility limitations' misrepresents source which states general prohibition not compatibility limitations"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-f72c78e1-afbb-4f49-a87f-4049f90e28b8",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2266,
+    "outputTokens": 142
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
