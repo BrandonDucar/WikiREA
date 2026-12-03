@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000234-c96ded1401",
+  "title": "Geographic routing",
+  "role": "glossary-and-mechanics-editor",
+  "createdAt": "2026-12-03T15:32:48.780Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "Geographic routing is a packet-forwarding principle for wireless networks that uses geographic position information rather than network addresses to route messages toward a destination. Each node must know its own location and the destination's location, allowing routing without prior topology knowledge. The two primary mechanisms are greedy forwarding, which selects the neighbor making the best local progress toward the destination, and face routing, which recovers from local dead ends by following the boundaries of the communication graph. Together, these strategies guarantee delivery in unit disk graph models. A related concept, greedy embedding, maps nodes into virtual coordinate spaces to enable geographic routing when physical positions are unavailable.",
+  "mechanisms": [
+    {
+      "title": "Greedy Forwarding",
+      "explanation": "Each node forwards the message to the neighbor that achieves the best local progress toward the destination, using criteria such as minimizing distance, projected distance on the source-destination line, or minimizing the angle to the destination. This approach can fail when no neighbor is closer to the destination, creating a dead end.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "Face Routing",
+      "explanation": "When greedy forwarding reaches a dead end, face routing guides the message along the edges of a planar subgraph surrounding the obstacle, changing direction at edges that cross the source-destination line. This recovery strategy allows the message to reach a position where greedy forwarding can resume, and was originally combined with greedy forwarding as the GFG scheme to guarantee delivery.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "How distributed planarization is achieved in realistic wireless sensor networks without global topology knowledge",
+    "The scalability limits of face routing when applied to three-dimensional network environments",
+    "The specific conditions under which greedy forwarding variants may produce routing loops despite known loop-free properties",
+    "How virtual position assignment in greedy embedding preserves routing guarantees when physical coordinates are absent"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Geographic routing",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385624838",
+      "revision": "1385624838",
+      "observedAt": "2026-11-24T22:13:34.122Z",
+      "sourceTimestamp": "2026-11-14T08:29:08Z",
+      "sha256": "cc629ee877a8a11146d377f7f6b73aa26ad124122a00a7a7b20e5e80d43274aa",
+      "excerptSha256": "cc629ee877a8a11146d377f7f6b73aa26ad124122a00a7a7b20e5e80d43274aa",
+      "inspectedCharacters": 7964,
+      "totalCharacters": 7964,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on geographic routing principles and mechanisms",
+      "Mechanisms correctly describe greedy forwarding variants and face routing recovery with proper source attribution",
+      "Unknowns appropriately identify gaps in source regarding planarization, 3D scalability, loop conditions, and greedy embedding guarantees",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'can fail' and 'originally combined' preserve source uncertainty"
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-e391ed3e-efbc-4ab1-b19b-6d2904700542",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 2539,
+      "outputTokens": 408
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-f6627a1e-68a6-4327-92c2-8fc11d12ca9b",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 2902,
+      "outputTokens": 97
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "28e54789ba809214a2f76887a327517fe3d2d8446b804eb29f10624833a0539d",
+    "artifactDigest": "19dace420809fdb22fb5a06366f5f0bbb1755e3ed7c607a3138e763451552b27",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000234-c96ded1401.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}

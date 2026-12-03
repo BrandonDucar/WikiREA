@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000234-c96ded1401-review-8a640bd3d9",
+  "parentJobId": "research-000234-c96ded1401",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "19dace420809fdb22fb5a06366f5f0bbb1755e3ed7c607a3138e763451552b27",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Geographic routing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385624838",
+    "revision": "1385624838",
+    "observedAt": "2026-11-24T22:13:34.122Z",
+    "sourceTimestamp": "2026-11-14T08:29:08Z",
+    "sha256": "cc629ee877a8a11146d377f7f6b73aa26ad124122a00a7a7b20e5e80d43274aa",
+    "excerptSha256": "cc629ee877a8a11146d377f7f6b73aa26ad124122a00a7a7b20e5e80d43274aa",
+    "inspectedCharacters": 7964,
+    "totalCharacters": 7964,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on geographic routing principles and mechanisms",
+      "Mechanisms correctly describe greedy forwarding variants and face routing recovery with proper source attribution",
+      "Unknowns appropriately identify gaps in source regarding planarization, 3D scalability, loop conditions, and greedy embedding guarantees",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'can fail' and 'originally combined' preserve source uncertainty"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-f6627a1e-68a6-4327-92c2-8fc11d12ca9b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2902,
+    "outputTokens": 97
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
