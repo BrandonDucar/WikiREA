@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T07:37:51.787Z",
-  "sequence": 401,
+  "updatedAt": "2026-12-03T08:27:12.573Z",
+  "sequence": 402,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18385,6 +18385,20 @@
       "packet": "research/packets/research-000401-15956263d4.json",
       "packetDigest": "3530785a0365a57bf0b98c04f7f057b7eb5e5a3c99acc0d91892ebf2bc814cf3",
       "finishedAt": "2026-12-03T07:27:23.522Z"
+    },
+    {
+      "id": "research-000402-f718926162",
+      "role": "music-events",
+      "topic": "Andries Brouwer",
+      "day": "2026-12-03",
+      "runId": "47066599356",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T08:27:12.573Z",
+      "expiresAt": "2026-12-03T08:42:12.573Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
