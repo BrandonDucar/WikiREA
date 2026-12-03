@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000396-1e042f71aa",
+  "topic": "Creative Commons license",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Creative Commons licenses are public copyright licenses that allow authors to grant the public permission to share, use, and build upon their creative works. Initially released in 2002 and currently on version 4.0, these licenses enable free distribution while letting authors specify conditions such as attribution, non-commercial use, or share-alike requirements. The licenses apply to a wide range of works governed by copyright, though the organization recommends against using them for software due to compatibility issues with existing free and open-source licenses. Licenses are non-exclusive, non-revocable, and cannot override fair use or copyright exceptions.",
+    "mechanisms": [
+      {
+        "title": "Conditional Distribution Rights",
+        "explanation": "Authors select from license combinations that condition distribution terms, such as requiring attribution (BY), prohibiting commercial use (NC), or mandating share-alike (SA) for derivatives. These conditions are applied on top of baseline copyright permissions.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Legal Porting and Compatibility",
+        "explanation": "Because original licenses were designed for U.S. law, Creative Commons created jurisdiction ports to adapt wording for local legislation. As of 2011, licenses have been ported to over 50 jurisdictions worldwide to improve enforceability internationally.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How specific jurisdiction ports interact with national copyright exceptions beyond the base license terms",
+      "Whether CC0 can be reliably used for software distribution given patent concerns raised by the Free Software Foundation",
+      "The practical enforceability of non-revocability claims when authors attempt to revoke licenses for existing copies",
+      "How CC license conditions interact with existing copyright exceptions like fair use in specific legal systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Creative Commons license",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388889364",
+    "revision": "1388889364",
+    "observedAt": "2026-12-03T01:29:48.024Z",
+    "sourceTimestamp": "2026-11-30T19:01:23Z",
+    "sha256": "7d559fa2ea6f3e278f880c814e7d7dccb934e27f4bfb9069e686b9167c6c5c35",
+    "excerptSha256": "21d2de43cdbf4a4cb45195bb59a93009ea844ee8209887aba71bb769d23968c4",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 78095,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-c89ffec8-92f0-4092-be5f-2200ed339bd4",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4336,
+    "outputTokens": 388
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "67a286bb5fa86da92a4454a47da0f62c4b5d95a27b20995d83372644d5cf738d",
+  "artifactDigest": "79d0caa98984d1dd42d1335ce0445976391ce4150af00e64be91292cc3777eca"
+}

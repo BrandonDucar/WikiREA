@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T01:29:45.589Z",
+  "updatedAt": "2026-12-03T01:29:51.159Z",
   "sequence": 396,
   "jobs": [
     {
@@ -18138,13 +18138,44 @@
       "topic": "Creative Commons license",
       "day": "2026-12-03",
       "runId": "47011985684",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T01:29:45.589Z",
       "expiresAt": "2026-12-03T01:44:45.589Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Creative Commons license",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388889364",
+        "revision": "1388889364",
+        "observedAt": "2026-12-03T01:29:48.024Z",
+        "sourceTimestamp": "2026-11-30T19:01:23Z",
+        "sha256": "7d559fa2ea6f3e278f880c814e7d7dccb934e27f4bfb9069e686b9167c6c5c35",
+        "excerptSha256": "21d2de43cdbf4a4cb45195bb59a93009ea844ee8209887aba71bb769d23968c4",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 78095,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-c89ffec8-92f0-4092-be5f-2200ed339bd4",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4336,
+        "outputTokens": 388
+      },
+      "packet": "research/packets/research-000396-1e042f71aa.json",
+      "packetDigest": "79d0caa98984d1dd42d1335ce0445976391ce4150af00e64be91292cc3777eca",
+      "finishedAt": "2026-12-03T01:29:51.159Z"
     }
   ],
   "discovered": [
@@ -18977,11 +19008,6 @@
       "title": "CD-ROMs",
       "role": "source-curator",
       "discoveredFrom": "research-000085-91860ed1ac"
-    },
-    {
-      "title": "Creative Commons license",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000086-074bf12801"
     },
     {
       "title": "Cross-platform",
@@ -27837,6 +27863,31 @@
       "title": "A* search algorithm",
       "role": "source-curator",
       "discoveredFrom": "research-000395-abcc0825d7"
+    },
+    {
+      "title": "Aaron Swartz",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000396-1e042f71aa"
+    },
+    {
+      "title": "Adam Curry",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000396-1e042f71aa"
+    },
+    {
+      "title": "Alexandra Elbakyan",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000396-1e042f71aa"
+    },
+    {
+      "title": "All rights reserved",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000396-1e042f71aa"
+    },
+    {
+      "title": "Anna's Archive",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000396-1e042f71aa"
     }
   ],
   "reviewJobs": [
