@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T03:36:51.737Z",
-  "sequence": 398,
+  "updatedAt": "2026-12-03T04:23:07.132Z",
+  "sequence": 399,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18274,6 +18274,20 @@
       "packet": "research/packets/research-000398-ef9e88f9c5.json",
       "packetDigest": "235d0f81b91740b5ddfdf29ca0c2ddb97cfa9138951d72035066fad6298f44d7",
       "finishedAt": "2026-12-03T03:24:58.220Z"
+    },
+    {
+      "id": "research-000399-30affbdf50",
+      "role": "simulation-researcher",
+      "topic": "3M computer",
+      "day": "2026-12-03",
+      "runId": "47034826205",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T04:23:07.132Z",
+      "expiresAt": "2026-12-03T04:38:07.132Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
