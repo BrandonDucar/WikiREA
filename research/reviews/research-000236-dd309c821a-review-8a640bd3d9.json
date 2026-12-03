@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000236-dd309c821a-review-8a640bd3d9",
+  "parentJobId": "research-000236-dd309c821a",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "f270518f4688613a00d837094311685ebc4843e0b97c379850590e9d2a616135",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Glossary of computer graphics",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371483338",
+    "revision": "1371483338",
+    "observedAt": "2026-11-25T01:16:29.487Z",
+    "sourceTimestamp": "2026-08-26T18:40:39Z",
+    "sha256": "9b94c94bab0e3b8b2055fba2aaaea247fba291e10a16f6c73ac7523486b2195a",
+    "excerptSha256": "e8e08c6cccfa819c8895d98b6224587cf355197eee0a9352f4b0794b0277a36a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 63384,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": false,
+    "reasons": [
+      "Draft claims 'captures brush strokes and maps them onto the image channels of the texture map associated with the currently visible faces' but source only says 'digital painting of multiple texture map image channels directly onto a rotated 3D model' with no mention of brush strokes, visible faces, or real-time mapping pipeline.",
+      "Draft states 'Certain implementations extend beyond surface painting to allow direct editing of vertex attributes such as position, normals' but source only says 'also sometimes able to modify vertex attributes' with no detail on which attributes or how.",
+      "Draft invents mechanisms 'Direct texture channel painting' and 'Vertex attribute modification' with explanatory details not present in source glossary entry.",
+      "Draft includes unknowns about 'mapping pipeline between brush input and texture coordinate assignment', 'per-pixel, per-texel, or procedural generation', 'multi-resolution or displacement painting workflows', 'integration with external rendering engines' — none of which are addressed or implied by source.",
+      "Source is a single-sentence glossary definition; draft expands it into a multi-mechanism technical description with fabricated operational details."
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-049d4e40-39a5-4a49-a3db-fc0bdf769d72",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4444,
+    "outputTokens": 237
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
