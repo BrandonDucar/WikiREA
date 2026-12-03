@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000410-b341b5ce7c",
+  "topic": "Albert Einstein",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Albert Einstein (1879–1955) was a German-born theoretical physicist who developed the theory of relativity and made foundational contributions to quantum theory. His 1905 \"miracle year\" publications introduced the photoelectric effect, Brownian motion, and special relativity, establishing mass–energy equivalence. In 1915 he proposed general relativity, extending mechanics to incorporate gravitation. Later work on radiation led to the concepts of spontaneous and stimulated emission, underpinning the laser and maser. He also co-developed Bose–Einstein statistics and the theory of the Bose–Einstein condensate. Throughout his life he resisted quantum fundamental randomness and pursued an unsuccessful unified field theory extending gravitation to electromagnetism, becoming isolated from mainstream modern physics.",
+    "mechanisms": [
+      {
+        "title": "Special relativity and mass–energy equivalence",
+        "explanation": "Einstein's 1905 special relativity redefined the relationship between space and time, showing that mass and energy are interchangeable (E=mc²). This framework resolved inconsistencies between mechanics and electromagnetism and became the foundation for later relativistic physics.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Photoelectric effect and quantum of light",
+        "explanation": "Einstein proposed that light consists of discrete quanta (later called photons), explaining the photoelectric effect. This contribution to quantum theory introduced the idea that energy transfer occurs in particle-like packets, earning him the 1921 Nobel Prize.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How Einstein's later unified field theory attempts connected gravitation and electromagnetism",
+      "The internal reasoning behind his objection to quantum fundamental randomness",
+      "Details of his specific contributions to statistical mechanics beyond Bose–Einstein statistics",
+      "The extent of his practical involvement with hardware or engineering implementations"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Albert Einstein",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389124544",
+    "revision": "1389124544",
+    "observedAt": "2026-12-03T18:22:46.627Z",
+    "sourceTimestamp": "2026-12-01T23:08:22Z",
+    "sha256": "a2f5dcd1837c87e4233e6968872b716bba50b3934a1f3be480225cf895a62d47",
+    "excerptSha256": "803833a1047c1bb55016800ade4af5b8842eecc30a35d829068bd11c717c7a1b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 241713,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-84a61977-3d35-4c7b-adf2-37a84fdc166e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4425,
+    "outputTokens": 417
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "eb34fea1e322dfa0b27221f47ef8eb67b51f55d48a29336a9336f4346b3858e5",
+  "artifactDigest": "beef73aac291884b4628c3198c397a35b7aca6ae1bd9ceaf522b9011364750d6"
+}

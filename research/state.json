@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T18:22:44.217Z",
+  "updatedAt": "2026-12-03T18:22:51.097Z",
   "sequence": 410,
   "jobs": [
     {
@@ -18768,21 +18768,47 @@
       "topic": "Albert Einstein",
       "day": "2026-12-03",
       "runId": "47173072862",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T18:22:44.217Z",
       "expiresAt": "2026-12-03T18:37:44.217Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Albert Einstein",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389124544",
+        "revision": "1389124544",
+        "observedAt": "2026-12-03T18:22:46.627Z",
+        "sourceTimestamp": "2026-12-01T23:08:22Z",
+        "sha256": "a2f5dcd1837c87e4233e6968872b716bba50b3934a1f3be480225cf895a62d47",
+        "excerptSha256": "803833a1047c1bb55016800ade4af5b8842eecc30a35d829068bd11c717c7a1b",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 241713,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-84a61977-3d35-4c7b-adf2-37a84fdc166e",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4425,
+        "outputTokens": 417
+      },
+      "packet": "research/packets/research-000410-b341b5ce7c.json",
+      "packetDigest": "beef73aac291884b4628c3198c397a35b7aca6ae1bd9ceaf522b9011364750d6",
+      "finishedAt": "2026-12-03T18:22:51.097Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Albert Einstein",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
     {
       "title": "(Pentamethylcyclopentadienyl)aluminium(I)",
       "role": "hardware-interoperability-scout",
@@ -28707,6 +28733,46 @@
       "title": "ACM Digital Library",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000409-929374dc42"
+    },
+    {
+      "title": "1901 Nobel Prize in Physics",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000410-b341b5ce7c"
+    },
+    {
+      "title": "1902 Nobel Prize in Physics",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000410-b341b5ce7c"
+    },
+    {
+      "title": "1921 Nobel Prize in Literature",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000410-b341b5ce7c"
+    },
+    {
+      "title": "20th Century Press Archives",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000410-b341b5ce7c"
+    },
+    {
+      "title": "ADM formalism",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000410-b341b5ce7c"
+    },
+    {
+      "title": "Aage Bohr",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000410-b341b5ce7c"
+    },
+    {
+      "title": "Aarau",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000410-b341b5ce7c"
+    },
+    {
+      "title": "Abba Eban",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000410-b341b5ce7c"
     }
   ],
   "reviewJobs": [
