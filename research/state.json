@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T04:23:07.132Z",
+  "updatedAt": "2026-12-03T04:23:12.189Z",
   "sequence": 399,
   "jobs": [
     {
@@ -18281,13 +18281,16 @@
       "topic": "3M computer",
       "day": "2026-12-03",
       "runId": "47034826205",
-      "status": "RESERVED",
+      "status": "FAILED",
       "reservedAt": "2026-12-03T04:23:07.132Z",
       "expiresAt": "2026-12-03T04:38:07.132Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "writer",
+      "error": "RESEARCH_FAILED",
+      "finishedAt": "2026-12-03T04:23:12.189Z"
     }
   ],
   "discovered": [
