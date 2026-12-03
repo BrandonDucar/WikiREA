@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T12:28:25.645Z",
+  "updatedAt": "2026-12-03T12:28:31.357Z",
   "sequence": 405,
   "jobs": [
     {
@@ -18531,13 +18531,44 @@
       "topic": "Amazon Web Services",
       "day": "2026-12-03",
       "runId": "47105923009",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T12:28:25.645Z",
       "expiresAt": "2026-12-03T12:43:25.645Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Amazon Web Services",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386591476",
+        "revision": "1386591476",
+        "observedAt": "2026-12-03T12:28:28.374Z",
+        "sourceTimestamp": "2026-11-19T09:43:56Z",
+        "sha256": "2a82dd51dadea2aa192ddbf4ed1d78458af71ba270ed9f6fd7a1aa318de6bd96",
+        "excerptSha256": "08d43991c3fed084156c15f6cce8f3830866758d817853ba04e0845ec9cc0ca8",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 117886,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-5177bbc5-060c-480d-970a-21d29a492747",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4308,
+        "outputTokens": 365
+      },
+      "packet": "research/packets/research-000405-1e92625f54.json",
+      "packetDigest": "0ee2a443affa44593999e52d10dab54074a72e7b6bd1f4f003bb45f645def182",
+      "finishedAt": "2026-12-03T12:28:31.357Z"
     }
   ],
   "discovered": [
@@ -19052,11 +19083,6 @@
       "discoveredFrom": "research-000060-2c92eab7e0"
     },
     {
-      "title": "Amazon Web Services",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000060-2c92eab7e0"
-    },
-    {
       "title": "Andy Stanford-Clark",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000060-2c92eab7e0"
@@ -19315,11 +19341,6 @@
       "title": "Comparison of free software for audio",
       "role": "music-events",
       "discoveredFrom": "research-000082-3295e49fa9"
-    },
-    {
-      "title": "Amazon Web Services",
-      "role": "source-curator",
-      "discoveredFrom": "research-000085-91860ed1ac"
     },
     {
       "title": "Arc'teryx",
@@ -21393,11 +21414,6 @@
     },
     {
       "title": "Ad Lib, Inc.",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000167-ba1b2e15e6"
-    },
-    {
-      "title": "Amazon Web Services",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000167-ba1b2e15e6"
     },
@@ -28355,6 +28371,46 @@
       "title": "Algebraic structure",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000404-32be645de7"
+    },
+    {
+      "title": "1-Click",
+      "role": "source-curator",
+      "discoveredFrom": "research-000405-1e92625f54"
+    },
+    {
+      "title": "100% renewable energy",
+      "role": "source-curator",
+      "discoveredFrom": "research-000405-1e92625f54"
+    },
+    {
+      "title": "1Life Healthcare",
+      "role": "source-curator",
+      "discoveredFrom": "research-000405-1e92625f54"
+    },
+    {
+      "title": "2024 Teamsters Amazon Strike",
+      "role": "source-curator",
+      "discoveredFrom": "research-000405-1e92625f54"
+    },
+    {
+      "title": "2026 Iran War",
+      "role": "source-curator",
+      "discoveredFrom": "research-000405-1e92625f54"
+    },
+    {
+      "title": "21 Air Flight 7598",
+      "role": "source-curator",
+      "discoveredFrom": "research-000405-1e92625f54"
+    },
+    {
+      "title": "43 Things",
+      "role": "source-curator",
+      "discoveredFrom": "research-000405-1e92625f54"
+    },
+    {
+      "title": "5G",
+      "role": "source-curator",
+      "discoveredFrom": "research-000405-1e92625f54"
     }
   ],
   "reviewJobs": [
