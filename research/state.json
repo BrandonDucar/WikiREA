@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T19:28:44.335Z",
-  "sequence": 411,
+  "updatedAt": "2026-12-03T20:19:03.808Z",
+  "sequence": 412,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18851,6 +18851,20 @@
       "packet": "research/packets/research-000411-87613a1b85.json",
       "packetDigest": "c6ddc25ff2c65da4be6f83dcae3928f9e10327e6dedd6d933ce2e43d7163f5bc",
       "finishedAt": "2026-12-03T19:17:12.554Z"
+    },
+    {
+      "id": "research-000412-64e65ca11f",
+      "role": "music-events",
+      "topic": "AppArmor",
+      "day": "2026-12-03",
+      "runId": "47194599407",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T20:19:03.808Z",
+      "expiresAt": "2026-12-03T20:34:03.808Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
