@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T20:19:09.666Z",
-  "sequence": 412,
+  "updatedAt": "2026-12-03T21:17:25.183Z",
+  "sequence": 413,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18896,6 +18896,20 @@
       "packet": "research/packets/research-000412-64e65ca11f.json",
       "packetDigest": "b3da4ccf4a8035b2d08df95ad505c1bb2101bbe9b0c467d6efaa4b98ef9afe6d",
       "finishedAt": "2026-12-03T20:19:09.666Z"
+    },
+    {
+      "id": "research-000413-9947077c75",
+      "role": "adversarial-reviewer",
+      "topic": "BiiN",
+      "day": "2026-12-03",
+      "runId": "47205006787",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T21:17:25.183Z",
+      "expiresAt": "2026-12-03T21:32:25.183Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
