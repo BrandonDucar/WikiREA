@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T03:24:53.064Z",
+  "updatedAt": "2026-12-03T03:24:58.220Z",
   "sequence": 398,
   "jobs": [
     {
@@ -18232,13 +18232,44 @@
       "topic": "Aspyr",
       "day": "2026-12-03",
       "runId": "47027426487",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T03:24:53.064Z",
       "expiresAt": "2026-12-03T03:39:53.064Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Aspyr",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385395239",
+        "revision": "1385395239",
+        "observedAt": "2026-12-03T03:24:54.940Z",
+        "sourceTimestamp": "2026-11-13T03:00:53Z",
+        "sha256": "04bfaca8722f440f0fb5cd8cfed63157dd71f7a5ac849546faa354bcbb6bd63b",
+        "excerptSha256": "d25dc49dc573860a6cd4ae7dff3c52d7a0bc7eceeef14385d4c896cf527a7c61",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 19334,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-6ff6b035-63a3-4ca4-b61d-000cb7932c8f",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5034,
+        "outputTokens": 414
+      },
+      "packet": "research/packets/research-000398-ef9e88f9c5.json",
+      "packetDigest": "235d0f81b91740b5ddfdf29ca0c2ddb97cfa9138951d72035066fad6298f44d7",
+      "finishedAt": "2026-12-03T03:24:58.220Z"
     }
   ],
   "discovered": [
@@ -18251,11 +18282,6 @@
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
-    {
-      "title": "Aspyr",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000037-dee088a1a1"
     },
     {
       "title": "Beamdog",
@@ -27941,6 +27967,31 @@
       "title": "24-bit (disambiguation)",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000397-4353157953"
+    },
+    {
+      "title": "Alex Seropian",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000398-ef9e88f9c5"
+    },
+    {
+      "title": "Atton Rand",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000398-ef9e88f9c5"
+    },
+    {
+      "title": "Austin, Texas",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000398-ef9e88f9c5"
+    },
+    {
+      "title": "Bastila Shan",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000398-ef9e88f9c5"
+    },
+    {
+      "title": "BioWare",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000398-ef9e88f9c5"
     }
   ],
   "reviewJobs": [

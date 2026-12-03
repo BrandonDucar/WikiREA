@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000398-ef9e88f9c5",
+  "topic": "Aspyr",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Aspyr Media, Inc. is an American video game developer and publisher founded in 1996 in Austin, Texas, originally established to port titles to macOS. Over time, the company expanded to publish and develop entertainment across Windows, macOS, Linux, iOS, and Android platforms, specializing in porting established franchises and remastering classic titles. The studio has released notable ports such as Civilization V and VI, Borderlands 2, and Star Wars: Knights of the Old Republic, and has supported controller and Steam Workshop integration. In 2021, Aspyr was acquired by Embracer Group, initially under Saber Interactive, later becoming a direct subsidiary. The company continues to publish new titles, including MythForce, and has expanded its team to over 90 members.",
+    "mechanisms": [
+      {
+        "title": "Platform porting specialization",
+        "explanation": "Aspyr built its reputation on porting video games from Microsoft Windows to macOS, later extending support to Linux, iOS, and Android. The studio focuses on adapting existing titles for new operating systems, often enhancing them with widescreen resolutions, controller support, and achievement systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Remastering and content restoration",
+        "explanation": "Aspyr has produced remasters of classic games, such as Fahrenheit: Indigo Prophecy Remastered and updated versions of Star Wars: Knights of the Old Republic II. These projects typically include enhanced visuals, updated controls, and the restoration of censored or cut content from original releases.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical methods used for cross-platform adaptation",
+      "Internal quality assurance processes for ported titles",
+      "Details of licensing agreements with original publishers",
+      "Specific performance optimization techniques for Linux and console ports"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Aspyr",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385395239",
+    "revision": "1385395239",
+    "observedAt": "2026-12-03T03:24:54.940Z",
+    "sourceTimestamp": "2026-11-13T03:00:53Z",
+    "sha256": "04bfaca8722f440f0fb5cd8cfed63157dd71f7a5ac849546faa354bcbb6bd63b",
+    "excerptSha256": "d25dc49dc573860a6cd4ae7dff3c52d7a0bc7eceeef14385d4c896cf527a7c61",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19334,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-6ff6b035-63a3-4ca4-b61d-000cb7932c8f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5034,
+    "outputTokens": 414
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "1794583cac484f10352396fdc0b6e95d6a0817c11d8d02a8276373b80d72ebc9",
+  "artifactDigest": "235d0f81b91740b5ddfdf29ca0c2ddb97cfa9138951d72035066fad6298f44d7"
+}
