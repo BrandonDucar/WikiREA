@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T13:21:55.625Z",
+  "updatedAt": "2026-12-03T13:22:02.044Z",
   "sequence": 406,
   "jobs": [
     {
@@ -18576,13 +18576,44 @@
       "topic": "Cross-platform",
       "day": "2026-12-03",
       "runId": "47114876818",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T13:21:55.625Z",
       "expiresAt": "2026-12-03T13:36:55.625Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Cross-platform software",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1376092179",
+        "revision": "1376092179",
+        "observedAt": "2026-12-03T13:21:58.568Z",
+        "sourceTimestamp": "2026-09-22T01:08:05Z",
+        "sha256": "de812f419d35e084fe7b9e9f84908eb06ef00e1c02b4ba41e21097d075f79dbc",
+        "excerptSha256": "be842c89f96a5131ca6abf734a24c7c1c80fa1c019fc4698a3d60545fc816aeb",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 35920,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-f608834d-a4f5-4665-ac27-77eec2c1cad6",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3563,
+        "outputTokens": 369
+      },
+      "packet": "research/packets/research-000406-df0b87f86e.json",
+      "packetDigest": "60e824a1e236b3a4eb45eb62181e2bb6511a134377e60a678743de7d84f84e11",
+      "finishedAt": "2026-12-03T13:22:02.044Z"
     }
   ],
   "discovered": [
@@ -19382,11 +19413,6 @@
       "discoveredFrom": "research-000085-91860ed1ac"
     },
     {
-      "title": "Cross-platform",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000086-074bf12801"
-    },
-    {
       "title": "Crowdfunding",
       "role": "application-tracer",
       "discoveredFrom": "research-000086-074bf12801"
@@ -20163,11 +20189,6 @@
     },
     {
       "title": "Computing platform",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000121-cf18ac6385"
-    },
-    {
-      "title": "Cross-platform",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000121-cf18ac6385"
     },
@@ -28425,6 +28446,46 @@
       "title": "5G",
       "role": "source-curator",
       "discoveredFrom": "research-000405-1e92625f54"
+    },
+    {
+      "title": "*nix",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000406-df0b87f86e"
+    },
+    {
+      "title": "8th (language)",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000406-df0b87f86e"
+    },
+    {
+      "title": "AROS",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000406-df0b87f86e"
+    },
+    {
+      "title": "Ajax (programming)",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000406-df0b87f86e"
+    },
+    {
+      "title": "AmigaOS 4",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000406-df0b87f86e"
+    },
+    {
+      "title": "Anant computing",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000406-df0b87f86e"
+    },
+    {
+      "title": "Apache Cordova",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000406-df0b87f86e"
+    },
+    {
+      "title": "Appcelerator Titanium",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000406-df0b87f86e"
     }
   ],
   "reviewJobs": [

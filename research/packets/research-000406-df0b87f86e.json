@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000406-df0b87f86e",
+  "topic": "Cross-platform",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Cross-platform software is designed to operate across multiple computing platforms, ranging from requiring separate builds per platform to running directly on any platform via interpreted languages or portable bytecode with standard runtimes. It may target many platforms or as few as two, and is implemented through frameworks such as Qt, Flutter, React Native, and Xamarin. A common strategy involves a single codebase compiled to platform-specific formats using conditional compilation or separation of functionality, while web applications rely on the browser as the platform. Traditional binary executables are platform-specific and can become bloated when distributed across architectures.",
+    "mechanisms": [
+      {
+        "title": "Interpreted or bytecode execution",
+        "explanation": "Some cross-platform software can be directly run on any platform without special preparation, being written in an interpreted language or compiled to portable bytecode for which interpreters or run-time packages are standard components of all supported platforms.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Conditional compilation and single codebase",
+        "explanation": "A single codebase may be compiled to multiple platform-specific formats; common code is not repeated, and platform-specific blocks are made conditional so they are only interpreted or compiled when needed, or functionality not supported by a given platform is disabled while still delivering a complete application.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How specific frameworks handle OS-specific API divergence in practice",
+      "Whether a single codebase can maintain equivalent functionality across all targeted platforms without platform-specific branches",
+      "The extent to which third-party libraries introduce vendor lock-in that affects long-term maintainability",
+      "How binary executables distributed across architectures manage code bloat and execution efficiency"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Cross-platform software",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376092179",
+    "revision": "1376092179",
+    "observedAt": "2026-12-03T13:21:58.568Z",
+    "sourceTimestamp": "2026-09-22T01:08:05Z",
+    "sha256": "de812f419d35e084fe7b9e9f84908eb06ef00e1c02b4ba41e21097d075f79dbc",
+    "excerptSha256": "be842c89f96a5131ca6abf734a24c7c1c80fa1c019fc4698a3d60545fc816aeb",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 35920,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-f608834d-a4f5-4665-ac27-77eec2c1cad6",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3563,
+    "outputTokens": 369
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "0fa4d81c2ec018dabc2bd0153cf448f1670acb33d31b6ad5cd08bc6bb2d8940f",
+  "artifactDigest": "60e824a1e236b3a4eb45eb62181e2bb6511a134377e60a678743de7d84f84e11"
+}
