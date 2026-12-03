@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T14:22:08.203Z",
-  "sequence": 407,
+  "updatedAt": "2026-12-03T15:20:57.918Z",
+  "sequence": 408,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18663,6 +18663,20 @@
       "packet": "research/packets/research-000407-eaca15afe2.json",
       "packetDigest": "735ff14204ef9b602b0a5ae946b1c33bdd90337aa19e7819e16a367db56a2bfd",
       "finishedAt": "2026-12-03T14:22:08.203Z"
+    },
+    {
+      "id": "research-000408-d03f056bea",
+      "role": "game-mechanic-researcher",
+      "topic": "Beamdog",
+      "day": "2026-12-03",
+      "runId": "47137435357",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T15:20:57.918Z",
+      "expiresAt": "2026-12-03T15:35:57.918Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
