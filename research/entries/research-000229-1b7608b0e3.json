@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000229-1b7608b0e3",
+  "title": "Autoregressive conditional heteroskedasticity",
+  "role": "simulation-researcher",
+  "createdAt": "2026-12-03T03:36:51.737Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "Autoregressive conditional heteroskedasticity (ARCH) models the variance of a time series' error terms as dependent on past squared residuals, capturing volatility clustering in financial data. When error variance follows an ARMA process, the model becomes GARCH, which adds lagged conditional variance terms. Extensions like NAGARCH incorporate asymmetry to reflect the leverage effect, while EGARCH allows log-variance to have unrestricted parameter signs. These models are estimated via least squares and tested using Lagrange multiplier or Ljung–Box statistics, but implementation details such as lag selection and decay factors remain empirically driven.",
+  "mechanisms": [
+    {
+      "title": "ARCH mechanism",
+      "explanation": "Variance at time t is modeled as a linear function of the q previous squared residuals, with non-negative coefficients and a positive intercept, creating time-varying volatility from past shock sizes.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "GARCH extension",
+      "explanation": "Adds lagged conditional variance terms (beta terms) to the variance equation, allowing dependence on both past squared innovations and past variance estimates for longer memory of volatility.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Precise lag order selection criteria for specific datasets",
+    "Subjective decay factor choice in alternative EWMA approaches",
+    "Whether asymmetry parameters fully capture leverage effects across all asset classes",
+    "Exact conditions under which IGARCH unit root restrictions hold in finite samples"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Autoregressive conditional heteroskedasticity",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384691659",
+      "revision": "1384691659",
+      "observedAt": "2026-11-24T16:17:29.462Z",
+      "sourceTimestamp": "2026-11-09T16:37:01Z",
+      "sha256": "a779f7947c715ccd1c1213a792937e6ff4c1e9c05ad6419433e79d640c0a2b79",
+      "excerptSha256": "24d9b9da7987e9e7f0c262598b2bd889d20d6e4183575b62c6bb7429d58d3d2e",
+      "inspectedCharacters": 14000,
+      "totalCharacters": 28264,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects ARCH/GARCH definitions and extensions from source",
+      "Mechanisms correctly describe variance equations with proper parameter constraints",
+      "Unknowns appropriately identify empirical choices not specified in source",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'often' and 'commonly' preserved from source text"
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-ac999f76-1c63-4a37-8586-65e644047147",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4687,
+      "outputTokens": 327
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-578b362e-f445-4da2-a728-65d2384a1398",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 5054,
+      "outputTokens": 78
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "d9b94b40370784db775b600b083593ae755cd77c92a73f3df6c6a996f3a81bbc",
+    "artifactDigest": "8c32b78e5c3d4880d9917011edf34518ac977d8ba8add681a6484552a15a3e5c",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000229-1b7608b0e3.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}
