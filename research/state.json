@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T12:28:31.357Z",
-  "sequence": 405,
+  "updatedAt": "2026-12-03T13:21:55.625Z",
+  "sequence": 406,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18569,6 +18569,20 @@
       "packet": "research/packets/research-000405-1e92625f54.json",
       "packetDigest": "0ee2a443affa44593999e52d10dab54074a72e7b6bd1f4f003bb45f645def182",
       "finishedAt": "2026-12-03T12:28:31.357Z"
+    },
+    {
+      "id": "research-000406-df0b87f86e",
+      "role": "application-tracer",
+      "topic": "Cross-platform",
+      "day": "2026-12-03",
+      "runId": "47114876818",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T13:21:55.625Z",
+      "expiresAt": "2026-12-03T13:36:55.625Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
