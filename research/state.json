@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T10:21:32.815Z",
-  "sequence": 404,
+  "updatedAt": "2026-12-03T12:28:25.645Z",
+  "sequence": 405,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18524,6 +18524,20 @@
       "packet": "research/packets/research-000404-32be645de7.json",
       "packetDigest": "a45a83839a742d4850c9d941fbe3f5fede3417504843235d6949a6071083c796",
       "finishedAt": "2026-12-03T10:21:32.815Z"
+    },
+    {
+      "id": "research-000405-1e92625f54",
+      "role": "source-curator",
+      "topic": "Amazon Web Services",
+      "day": "2026-12-03",
+      "runId": "47105923009",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T12:28:25.645Z",
+      "expiresAt": "2026-12-03T12:43:25.645Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
