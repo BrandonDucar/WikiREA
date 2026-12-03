@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000232-b05cc2670b-review-8a640bd3d9",
+  "parentJobId": "research-000232-b05cc2670b",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "7395e4f6d07afd46e4ef4db1cb4e0d4bb303d8540b75ed89f83fda47eff14f66",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Algorithmic composition",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366320928",
+    "revision": "1366320928",
+    "observedAt": "2026-11-24T20:14:40.149Z",
+    "sourceTimestamp": "2026-07-27T09:51:11Z",
+    "sha256": "d6d43644b0634d8fc3fb0f958160ae8daea8fb3c0b337b35acfb0ee553e1284f",
+    "excerptSha256": "fcedd425ad1daf53fa314c5bd344dd117ee341079440c06b35d35ca920081061",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19051,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on algorithmic composition techniques and historical context",
+      "Mechanisms correctly capture stochastic/mathematical models and grammar/rule-based systems with proper source attribution",
+      "Unknowns appropriately identify gaps in source regarding hybrid system implementation, learning system autonomy, translational model semantics, and evolutionary method effectiveness",
+      "No unsupported mechanisms or invented execution details present",
+      "Preserves qualifiers like 'often' and 'may' from source text"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-d353d3a2-7151-4b46-adce-ffa5234b832f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4244,
+    "outputTokens": 103
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
