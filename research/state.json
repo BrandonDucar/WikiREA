@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T21:17:25.183Z",
+  "updatedAt": "2026-12-03T21:17:30.067Z",
   "sequence": 413,
   "jobs": [
     {
@@ -18903,13 +18903,44 @@
       "topic": "BiiN",
       "day": "2026-12-03",
       "runId": "47205006787",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T21:17:25.183Z",
       "expiresAt": "2026-12-03T21:32:25.183Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "BiiN",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1322820956",
+        "revision": "1322820956",
+        "observedAt": "2026-12-03T21:17:27.578Z",
+        "sourceTimestamp": "2025-11-18T02:16:33Z",
+        "sha256": "8eea4f15280aba99998bf09753fa8f129bad8a13c5f98eed8c0ad2df41ca33a1",
+        "excerptSha256": "8eea4f15280aba99998bf09753fa8f129bad8a13c5f98eed8c0ad2df41ca33a1",
+        "inspectedCharacters": 10545,
+        "totalCharacters": 10545,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-52ab6df5-8977-48c3-bf52-2189c7f81037",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2996,
+        "outputTokens": 367
+      },
+      "packet": "research/packets/research-000413-9947077c75.json",
+      "packetDigest": "09f59f289467e6a65d46724290c06fa7f5158839a75f78b343066ce53869e621",
+      "finishedAt": "2026-12-03T21:17:30.067Z"
     }
   ],
   "discovered": [
@@ -19812,11 +19843,6 @@
       "title": "Analog electronics",
       "role": "music-events",
       "discoveredFrom": "research-000092-ae38ab61a5"
-    },
-    {
-      "title": "BiiN",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000093-3fcc2d58de"
     },
     {
       "title": "Academic discipline",
@@ -28882,6 +28908,41 @@
       "title": "Bourne shell",
       "role": "music-events",
       "discoveredFrom": "research-000412-64e65ca11f"
+    },
+    {
+      "title": "3D XPoint",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000413-9947077c75"
+    },
+    {
+      "title": "3Dlabs",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000413-9947077c75"
+    },
+    {
+      "title": "4-bit computing",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000413-9947077c75"
+    },
+    {
+      "title": "8-bit computing",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000413-9947077c75"
+    },
+    {
+      "title": "A2SEA",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000413-9947077c75"
+    },
+    {
+      "title": "ASCI Red",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000413-9947077c75"
+    },
+    {
+      "title": "Accounts & SSO",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000413-9947077c75"
     }
   ],
   "reviewJobs": [

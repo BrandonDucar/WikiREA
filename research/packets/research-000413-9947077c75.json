@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000413-9947077c75",
+  "topic": "BiiN",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "BiiN Corporation was a short-lived 1980s joint venture between Intel and Siemens aimed at building fault-tolerant multi-processor computers using custom microprocessor designs derived from the Intel iAPX 432 project. The venture invested approximately $300 million but produced no shipping units before dissolving in 1990. Its core processor, the 960 XA, featured tagged memory, task control, and complex microcode. Several subset versions of the processor were later offered commercially as Intel i960 variants for embedded use. The company name was informally considered an acronym for 'Billions Invested In Nothing' due to poor management. BiiN systems could be configured for fault-checking or continuous operation mode, and all software was written in Ada.",
+    "mechanisms": [
+      {
+        "title": "Fault-checking mode",
+        "explanation": "Processors were paired to check one another's calculations; on error, the faulty processor was excluded and the system restarted.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Continuous operation mode",
+        "explanation": "Fault-checking pairs were duplicated so that a second pair could immediately take over calculations if an error occurred.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact allocation of the $300 million investment across hardware, software, and development",
+      "Details of the proprietary Ada-based operating system BiiN/OS architecture",
+      "Specific technical reasons for Siemens' scepticism regarding BiiN versus Sequent systems",
+      "Complete list of licensed and retained intellectual property between Intel and Siemens post-liquidation"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "BiiN",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1322820956",
+    "revision": "1322820956",
+    "observedAt": "2026-12-03T21:17:27.578Z",
+    "sourceTimestamp": "2025-11-18T02:16:33Z",
+    "sha256": "8eea4f15280aba99998bf09753fa8f129bad8a13c5f98eed8c0ad2df41ca33a1",
+    "excerptSha256": "8eea4f15280aba99998bf09753fa8f129bad8a13c5f98eed8c0ad2df41ca33a1",
+    "inspectedCharacters": 10545,
+    "totalCharacters": 10545,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-52ab6df5-8977-48c3-bf52-2189c7f81037",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2996,
+    "outputTokens": 367
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "d6d43d64613a529a7a2d0228aee74b7046cadd23767c192347ded04de0492b2a",
+  "artifactDigest": "09f59f289467e6a65d46724290c06fa7f5158839a75f78b343066ce53869e621"
+}
