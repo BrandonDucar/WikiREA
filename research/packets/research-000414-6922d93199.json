@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000414-6922d93199",
+  "topic": "Adi Shamir",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Adi Shamir (born 1952) is an Israeli cryptographer renowned as a co-inventor of the RSA algorithm and developer of secret sharing schemes. His work spans practical cryptanalysis of real-world ciphers like RC4 and A5/1, side-channel attacks extracting keys via sound, and theoretical contributions including identity-based cryptography and the Fiat-Shamir heuristic. Since the late 2010s, he has also researched adversarial machine learning. He has held positions at the Weizmann Institute, MIT, and École Normale Supérieure, and received numerous awards including the Turing Award (2002).",
+    "mechanisms": [
+      {
+        "title": "RSA algorithm co-invention",
+        "explanation": "Co-developed the RSA algorithm with Rivest and Adleman, a foundational public-key cryptosystem for secure data transmission.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Shamir's secret sharing scheme",
+        "explanation": "Invented a method for distributing a secret among a group of participants, where the original secret can only be reconstructed when a sufficient number of shares are combined.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical details of his side-channel attack implementations on specific cryptographic devices",
+      "Whether he personally conducted all cryptanalytic discoveries attributed to his name or collaborated extensively",
+      "The internal decision-making process behind his selection of research topics in adversarial machine learning",
+      "Full specifics of his contributions to the Dimpled Manifold Model beyond co-authorship"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adi Shamir",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379515875",
+    "revision": "1379515875",
+    "observedAt": "2026-12-03T22:19:05.990Z",
+    "sourceTimestamp": "2026-10-10T12:34:07Z",
+    "sha256": "c98b98747d1706b3599ad95cb37e0adeeaf8e5df4140270c12647886658acb5a",
+    "excerptSha256": "11c0e49a4e46555089d14613de69f9f37c388d56d8b2944d3c521cadb3c3680f",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 20264,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-42cde43e-b65b-450d-b00b-5a9796f26b10",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5002,
+    "outputTokens": 354
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3e3e16b49e084c93a9604d1bf82aec349f1106e46998eb4a303fe67457fc2dc9",
+  "artifactDigest": "9a2268d7977fa154e4e6e77d6605d186372b0739edbacef895c5c23b8099cb12"
+}
