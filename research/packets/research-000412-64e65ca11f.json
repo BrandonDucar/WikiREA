@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000412-64e65ca11f",
+  "topic": "AppArmor",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "AppArmor is a Linux kernel security module that enforces mandatory access control through per-program profiles. It restricts program capabilities such as network access, raw sockets, and file read/write/execute operations on matching paths. Profiles can be created manually or generated via a learning mode that logs violations. The module is filesystem-agnostic and integrates via the Linux Security Modules (LSM) interface, offering an alternative to SELinux with path-based matching rather than inode labeling.",
+    "mechanisms": [
+      {
+        "title": "Per-program path-based profiles",
+        "explanation": "Administrators define profiles that specify allowed capabilities (network, raw sockets, file operations) for specific programs by matching file system paths. This approach enforces mandatory access control beyond traditional Unix discretionary access control.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Learning mode and profile generation",
+        "explanation": "AppArmor can operate in a learning mode where profile violations are logged but not enforced. The logged behavior is subsequently used to generate a permissive profile reflecting the program's typical operations.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact kernel LSM integration mechanics for path resolution",
+      "Details of profile learning algorithm behavior",
+      "Filesystem-agnostic implementation specifics across mount types",
+      "Path-based versus inode-based access denial differences in edge cases"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AppArmor",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388546047",
+    "revision": "1388546047",
+    "observedAt": "2026-12-03T20:19:06.393Z",
+    "sourceTimestamp": "2026-11-28T18:33:00Z",
+    "sha256": "ac29b0435b1ea362bc82ee2b1537c9d41892c5b412bbaf23c1f7e8d5fd5d97d7",
+    "excerptSha256": "ac29b0435b1ea362bc82ee2b1537c9d41892c5b412bbaf23c1f7e8d5fd5d97d7",
+    "inspectedCharacters": 11292,
+    "totalCharacters": 11292,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-af48040e-3e74-4508-880a-789b0ca258ad",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3638,
+    "outputTokens": 308
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "66f664a11bbb63c6edccabdaa5d3631d5703ba412b9786949e4d6c89a97f5ada",
+  "artifactDigest": "b3da4ccf4a8035b2d08df95ad505c1bb2101bbe9b0c467d6efaa4b98ef9afe6d"
+}
