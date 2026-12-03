@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000408-d03f056bea",
+  "topic": "Beamdog",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Beamdog is a Canadian video game developer founded in 2009 by Trent Oster and Cameron Tofer, operating as a subsidiary of Aspyr (2022–present). Initially a third-party digital distribution storefront, Beamdog established the Overhaul Games division to produce enhanced editions of Infinity Engine RPGs and other remasters. The company provides a proprietary client for game updates, community feedback, and digital deluxe or collector editions of its titles.",
+    "mechanisms": [
+      {
+        "title": "Enhanced edition production",
+        "explanation": "Overhaul Games, a Beamdog division, reworks classic BioWare Infinity Engine titles with updated code, new content, and compatibility fixes, then publishes them under the Beamdog brand.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Digital distribution and client",
+        "explanation": "Beamdog operates an online client that delivers patches, enhancements, and community features, functioning as a digital storefront and update system for its library.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal workflows for code overhaul and engine adaptation",
+      "Proprietary details of the client's matchmaking or anti-cheat systems",
+      "Financial terms of the Aspyr acquisition and revenue sharing models",
+      "Specifics of third-party licensing agreements for soundtracks and deluxe editions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Beamdog",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1367552778",
+    "revision": "1367552778",
+    "observedAt": "2026-12-03T15:21:00.574Z",
+    "sourceTimestamp": "2026-08-03T20:05:24Z",
+    "sha256": "eb8e700ae5b7bf276c8ce1b23591d7d7dbf09185e33ab4f9875dd47861ae1ae0",
+    "excerptSha256": "eb8e700ae5b7bf276c8ce1b23591d7d7dbf09185e33ab4f9875dd47861ae1ae0",
+    "inspectedCharacters": 8690,
+    "totalCharacters": 8690,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0501921b-8dd8-4a3b-8e01-476cf52ffe2c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3028,
+    "outputTokens": 308
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "c181e85a30c4282a82675c18534e6be5a7c838c5fd9ce1188a24ad8a30f7e23c",
+  "artifactDigest": "9e3344a6a6bf3382c5c064387a7f3bb94ad791c4d90567260d10bdea5a7eb30b"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T15:20:57.918Z",
+  "updatedAt": "2026-12-03T15:21:04.994Z",
   "sequence": 408,
   "jobs": [
     {
@@ -18670,13 +18670,44 @@
       "topic": "Beamdog",
       "day": "2026-12-03",
       "runId": "47137435357",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T15:20:57.918Z",
       "expiresAt": "2026-12-03T15:35:57.918Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Beamdog",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1367552778",
+        "revision": "1367552778",
+        "observedAt": "2026-12-03T15:21:00.574Z",
+        "sourceTimestamp": "2026-08-03T20:05:24Z",
+        "sha256": "eb8e700ae5b7bf276c8ce1b23591d7d7dbf09185e33ab4f9875dd47861ae1ae0",
+        "excerptSha256": "eb8e700ae5b7bf276c8ce1b23591d7d7dbf09185e33ab4f9875dd47861ae1ae0",
+        "inspectedCharacters": 8690,
+        "totalCharacters": 8690,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0501921b-8dd8-4a3b-8e01-476cf52ffe2c",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3028,
+        "outputTokens": 308
+      },
+      "packet": "research/packets/research-000408-d03f056bea.json",
+      "packetDigest": "9e3344a6a6bf3382c5c064387a7f3bb94ad791c4d90567260d10bdea5a7eb30b",
+      "finishedAt": "2026-12-03T15:21:04.994Z"
     }
   ],
   "discovered": [
@@ -18684,11 +18715,6 @@
       "title": "Albert Einstein",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000035-f2e7ee10e7"
-    },
-    {
-      "title": "Beamdog",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000037-dee088a1a1"
     },
     {
       "title": "(Pentamethylcyclopentadienyl)aluminium(I)",
@@ -28554,6 +28580,31 @@
       "title": "512-bit computing",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000407-eaca15afe2"
+    },
+    {
+      "title": "America Online",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000408-d03f056bea"
+    },
+    {
+      "title": "Axis & Allies",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000408-d03f056bea"
+    },
+    {
+      "title": "Baldur's Gate: Enhanced Edition",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000408-d03f056bea"
+    },
+    {
+      "title": "Baldur's Gate: Siege of Dragonspear",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000408-d03f056bea"
+    },
+    {
+      "title": "Baldur's Gate II: Enhanced Edition",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000408-d03f056bea"
     }
   ],
   "reviewJobs": [
