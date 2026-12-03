@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T02:29:52.029Z",
-  "sequence": 397,
+  "updatedAt": "2026-12-03T03:24:53.064Z",
+  "sequence": 398,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18225,6 +18225,20 @@
       "packet": "research/packets/research-000397-4353157953.json",
       "packetDigest": "f0d1b2ee3fa59d6a05d08fab42f257703249a5f3de829e0936bf8347b21880ee",
       "finishedAt": "2026-12-03T02:29:52.029Z"
+    },
+    {
+      "id": "research-000398-ef9e88f9c5",
+      "role": "game-mechanic-researcher",
+      "topic": "Aspyr",
+      "day": "2026-12-03",
+      "runId": "47027426487",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T03:24:53.064Z",
+      "expiresAt": "2026-12-03T03:39:53.064Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
