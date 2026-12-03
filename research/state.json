@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T21:29:44.602Z",
-  "sequence": 413,
+  "updatedAt": "2026-12-03T22:19:03.159Z",
+  "sequence": 414,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18945,6 +18945,20 @@
       "packet": "research/packets/research-000413-9947077c75.json",
       "packetDigest": "09f59f289467e6a65d46724290c06fa7f5158839a75f78b343066ce53869e621",
       "finishedAt": "2026-12-03T21:17:30.067Z"
+    },
+    {
+      "id": "research-000414-6922d93199",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Adi Shamir",
+      "day": "2026-12-03",
+      "runId": "47216025120",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T22:19:03.159Z",
+      "expiresAt": "2026-12-03T22:34:03.159Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
