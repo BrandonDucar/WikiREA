@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000228-e239576fac-review-8a640bd3d9",
+  "parentJobId": "research-000228-e239576fac",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "0a21fb3a6db932471a5522444c3099610d0cf1e9c941d68525abdee8d37db67d",
+  "sourcePin": {
+    "id": "S1",
+    "title": "3D projection",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381739094",
+    "revision": "1381739094",
+    "observedAt": "2026-11-24T15:15:54.889Z",
+    "sourceTimestamp": "2026-10-24T13:31:42Z",
+    "sha256": "e9a4631cca4b94de705d79a0a90ae9f01ca61b5651e36b3bb1691432041b3efd",
+    "excerptSha256": "e5fe53d7f9a34ea81fedac00704f47ea00e47a7c13e19d508532c3095df0c472",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 33309,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definitions of 3D projection as a design technique using perspective and geometric analysis",
+      "Mechanisms correctly distinguish parallel projection (preserves parallelism, orthographic/oblique subtypes) from perspective projection (scaling/translation with finite focal length)",
+      "Source IDs map to relevant sections: parallel projection details in 'Parallel projection' section, perspective projection in 'Overview' and 'Perspective projection' context",
+      "Unknowns appropriately identify gaps not covered in source: matrix construction specifics, real-time pipeline details, axonometric metric accuracy limits, optical vs mathematical substitution extent",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-92967d08-c318-484e-b66b-b55f1dc79441",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3986,
+    "outputTokens": 145
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
