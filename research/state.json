@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T08:27:12.573Z",
+  "updatedAt": "2026-12-03T08:27:19.011Z",
   "sequence": 402,
   "jobs": [
     {
@@ -18392,13 +18392,44 @@
       "topic": "Andries Brouwer",
       "day": "2026-12-03",
       "runId": "47066599356",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-03T08:27:12.573Z",
       "expiresAt": "2026-12-03T08:42:12.573Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Andries Brouwer",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385268790",
+        "revision": "1385268790",
+        "observedAt": "2026-12-03T08:27:15.623Z",
+        "sourceTimestamp": "2026-11-12T15:50:31Z",
+        "sha256": "9cfd8ee03a912228b50a1cd650fb452c00aa5b9603d6917eafd9ca5eeb6bc147",
+        "excerptSha256": "9cfd8ee03a912228b50a1cd650fb452c00aa5b9603d6917eafd9ca5eeb6bc147",
+        "inspectedCharacters": 7881,
+        "totalCharacters": 7881,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-f52f27ce-bfd6-491d-b07e-fe706d45aa86",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2740,
+        "outputTokens": 440
+      },
+      "packet": "research/packets/research-000402-f718926162.json",
+      "packetDigest": "5ee4b26ea71fa9ba986f8cb8e0005847fd79c5e2cbf0c1eec8e5216f05db1973",
+      "finishedAt": "2026-12-03T08:27:19.011Z"
     }
   ],
   "discovered": [
@@ -18566,11 +18597,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "Andries Brouwer",
-      "role": "music-events",
-      "discoveredFrom": "research-000044-b7ded53b4d"
     },
     {
       "title": "AppArmor",
@@ -28156,6 +28182,16 @@
       "title": "Balkanisation",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000401-15956263d4"
+    },
+    {
+      "title": "Aalborg University",
+      "role": "music-events",
+      "discoveredFrom": "research-000402-f718926162"
+    },
+    {
+      "title": "Binfmt misc",
+      "role": "music-events",
+      "discoveredFrom": "research-000402-f718926162"
     }
   ],
   "reviewJobs": [

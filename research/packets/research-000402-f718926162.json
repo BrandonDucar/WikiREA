@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000402-f718926162",
+  "topic": "Andries Brouwer",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Andries Evert Brouwer (born 1951) is a Dutch mathematician and computer programmer, Professor Emeritus at Eindhoven University of Technology. He is best known for creating the 1984-1985 expanded versions of the roguelike game Hack, which became the foundation for NetHack. He also contributes to Linux kernel development, specifically disk geometry and partition handling, and serves as a security specialist for TU/e's EiPSI research institute.",
+    "mechanisms": [
+      {
+        "title": "Hack game expansion",
+        "explanation": "In December 1984, while at Centrum Wiskunde & Informatica, Brouwer released the first public version of Hack on Usenet. He heavily modified and expanded the original Rogue implementation, distributing four versions between December 1984 and July 1985. The source code was released as free software and widely ported to multiple platforms. When a 1987 enhanced version was produced by a development team, they renamed the game NetHack at Brouwer's request, respecting his wish to potentially release future versions independently.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Linux kernel contributions",
+        "explanation": "Brouwer has been involved with Linux-based operating systems, serving as maintainer of the man program and the Linux man-pages project from 1995 to 2004. He is a kernel maintainer in the areas of disk geometry and partition handling. He also serves as a security specialist for EiPSI, TU/e's information security research institute.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Details of his specific contributions to NetHack's development beyond the original Hack expansions",
+      "The full extent of his ongoing role in Linux kernel maintenance",
+      "Specific security research projects he has led at EiPSI",
+      "The complete list of platforms to which Hack was ported during his involvement"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Andries Brouwer",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385268790",
+    "revision": "1385268790",
+    "observedAt": "2026-12-03T08:27:15.623Z",
+    "sourceTimestamp": "2026-11-12T15:50:31Z",
+    "sha256": "9cfd8ee03a912228b50a1cd650fb452c00aa5b9603d6917eafd9ca5eeb6bc147",
+    "excerptSha256": "9cfd8ee03a912228b50a1cd650fb452c00aa5b9603d6917eafd9ca5eeb6bc147",
+    "inspectedCharacters": 7881,
+    "totalCharacters": 7881,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-f52f27ce-bfd6-491d-b07e-fe706d45aa86",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2740,
+    "outputTokens": 440
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "0f392c741e26a26ae92b8eb953ce196dd32c98d21c9d93824b5e44087b6b130a",
+  "artifactDigest": "5ee4b26ea71fa9ba986f8cb8e0005847fd79c5e2cbf0c1eec8e5216f05db1973"
+}
