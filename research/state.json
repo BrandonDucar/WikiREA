@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T09:34:23.080Z",
-  "sequence": 403,
+  "updatedAt": "2026-12-03T10:21:25.894Z",
+  "sequence": 404,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18479,6 +18479,20 @@
       "packet": "research/packets/research-000403-3f46502d0a.json",
       "packetDigest": "8ce00ef272c1b649bc634a96e78904448c6f8f589f2431e22dab768de6867560",
       "finishedAt": "2026-12-03T09:23:10.195Z"
+    },
+    {
+      "id": "research-000404-32be645de7",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Abstract data type",
+      "day": "2026-12-03",
+      "runId": "47085197900",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-03T10:21:25.894Z",
+      "expiresAt": "2026-12-03T10:36:25.894Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
