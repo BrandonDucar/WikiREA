@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000237-f0af40d9b3-review-8a640bd3d9",
+  "parentJobId": "research-000237-f0af40d9b3",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "877670fab33ec9cbb50be30af02c5c3a7c82f98d34dd5b781738511551e334a2",
+  "sourcePin": {
+    "id": "S1",
+    "title": "ARM architecture family",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386168955",
+    "revision": "1386168955",
+    "observedAt": "2026-11-25T02:21:01.995Z",
+    "sourceTimestamp": "2026-11-17T02:13:39Z",
+    "sha256": "d1195f6bf65ac29cd6d3ce4a8046b439f4aeee933d58e847ab65394cf49d5d46",
+    "excerptSha256": "69b05a82e92e85f872acabf20866114719f588417ef1ae07e36a24ccf2047461",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 160955,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects ARM as RISC ISA family developed by Arm Holdings, licensed for implementation, with designers Sophie Wilson and Steve Furber for Acorn Computers in 1985",
+      "Load-store architecture description correctly states arithmetic operations work only on register contents with explicit load/store instructions, consistent with source infobox 'type = Load–store architecture'",
+      "Register file details match source: AArch64 provides 31 × 64-bit general-purpose registers and 32 × 128-bit SIMD/floating-point registers; AArch32 offers 15 × 32-bit integer registers (including R14 link register) and up to 32 × 64-bit optional SIMD/floating-point registers",
+      "Extensions listed (Thumb-2, Advanced SIMD/Neon, virtualization) are supported by source infobox extensions fields",
+      "Chip production claim 'over 230 billion chips produced as of 2024' aligns with source text 'With over 230 billion ARM chips produced' and citation to Arm Newsroom 2021"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-5bf31c2b-46e9-4d55-9eeb-ac0dac80f561",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5191,
+    "outputTokens": 242
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
