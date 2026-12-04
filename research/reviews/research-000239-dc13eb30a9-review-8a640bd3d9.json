@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000239-dc13eb30a9-review-8a640bd3d9",
+  "parentJobId": "research-000239-dc13eb30a9",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "73d2955a615f1f263c94970b0c255e990d5174086d6c95ca6ff258d171438dc7",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Autoregressive integrated moving average",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376654709",
+    "revision": "1376654709",
+    "observedAt": "2026-11-25T04:18:37.692Z",
+    "sourceTimestamp": "2026-09-25T13:40:56Z",
+    "sha256": "8618f7c097419e2b8db364b35f9a9f5c51267626b16804c8c24299dc13fe2c22",
+    "excerptSha256": "8faa93c34b8236bb8b08dbedbd4e3bc8dc12a832ed42407196eed005bfde3fc8",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 23796,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on ARIMA components, notation, and purpose",
+      "Mechanisms correctly describe differencing and AR/MA sub-model roles with proper mathematical notation",
+      "Unknowns appropriately identify gaps not fully addressed in source (estimation procedure, drift term inclusion, seasonal/unit root interaction, criterion choice in small samples)",
+      "No unsupported mechanisms or invented execution details present",
+      "Preserves qualifiers like 'generally assumed' for error term distribution and 'may be referred to' for model naming conventions"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-7140fbcf-1ec1-44ed-92ac-71aa90a1a185",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4839,
+    "outputTokens": 115
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
