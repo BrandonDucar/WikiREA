@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000427-cbaa0e3205",
+  "topic": "31-bit computing",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "31-bit computing refers to data units, integer representations, or address spaces limited to 31 bits. Historically, IBM introduced 31-bit addressing in System/370-XA mainframes to expand address spaces beyond 16 MB while maintaining compatibility with 24-bit systems. The Motorola 68012 and 68010 implemented a 31-bit address mode by using all but bit 30 on address pins. In language runtimes like Ruby and Smalltalk, the lowest bit of a 32-bit word is used as a tag to distinguish unboxed integers, effectively limiting usable integer values to 31 bits on 32-bit machines. These designs often treat bit 0 as a tag or end-of-list indicator, reducing the effective addressable or integer range by one bit.",
+    "mechanisms": [
+      {
+        "title": "Address space expansion via bit 0 ignoring",
+        "explanation": "IBM System/370-XA and Enterprise Systems Architecture provide a 31-bit addressing mode where only the high order bit (bit 0) in the word is ignored for memory addressing, allowing address spaces 128 times larger than 24-bit modes while preserving compatibility with older applications.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Tagged integer representation in runtimes",
+        "explanation": "Interpreters for Ruby and Smalltalk use the lowest bit of a 32-bit word as a tag to indicate whether a value is an unboxed integer. On 32-bit machines this effectively limits usable integer values to a 31-bit signed format; overflow forces allocation of a boxed object.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Why IBM chose not to implement full 32-bit addressing despite hardware capability",
+      "Whether bit 0 usage as an end-of-list indicator applied broadly beyond loop control instructions",
+      "The extent to which the LGP-30's 31-bit word was a design constraint versus a deliberate feature",
+      "Hardware support mechanisms for tagged architectures beyond Lisp machines"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "31-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379591705",
+    "revision": "1379591705",
+    "observedAt": "2026-12-04T14:16:25.575Z",
+    "sourceTimestamp": "2026-10-10T21:51:37Z",
+    "sha256": "81e343427fde70ec9091f9dfc8d7896c4f2500099af761ec1adda96803d71727",
+    "excerptSha256": "81e343427fde70ec9091f9dfc8d7896c4f2500099af761ec1adda96803d71727",
+    "inspectedCharacters": 7102,
+    "totalCharacters": 7102,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-836cd5c0-8b2c-4e0e-b58a-4c8bebe0d960",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2485,
+    "outputTokens": 471
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "5b716c179068dd37992387a2291158d1ba3635f7248a2897033f7fd499fe9f48",
+  "artifactDigest": "aa48512ef60400f25c8d5a35b40aa9cfa64978de97b49759e8189d5945120704"
+}

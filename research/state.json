@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T14:16:20.377Z",
+  "updatedAt": "2026-12-04T14:16:29.853Z",
   "sequence": 427,
   "jobs": [
     {
@@ -19557,13 +19557,44 @@
       "topic": "31-bit computing",
       "day": "2026-12-04",
       "runId": "47352137134",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T14:16:20.377Z",
       "expiresAt": "2026-12-04T14:31:20.377Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "31-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379591705",
+        "revision": "1379591705",
+        "observedAt": "2026-12-04T14:16:25.575Z",
+        "sourceTimestamp": "2026-10-10T21:51:37Z",
+        "sha256": "81e343427fde70ec9091f9dfc8d7896c4f2500099af761ec1adda96803d71727",
+        "excerptSha256": "81e343427fde70ec9091f9dfc8d7896c4f2500099af761ec1adda96803d71727",
+        "inspectedCharacters": 7102,
+        "totalCharacters": 7102,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-836cd5c0-8b2c-4e0e-b58a-4c8bebe0d960",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2485,
+        "outputTokens": 471
+      },
+      "packet": "research/packets/research-000427-cbaa0e3205.json",
+      "packetDigest": "aa48512ef60400f25c8d5a35b40aa9cfa64978de97b49759e8189d5945120704",
+      "finishedAt": "2026-12-04T14:16:29.853Z"
     }
   ],
   "discovered": [
@@ -20696,11 +20727,6 @@
       "title": "26-bit",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
-      "title": "31-bit computing",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000107-a83fc40ab1"
     },
     {
       "title": ".410 bore",
@@ -29566,6 +29592,11 @@
       "title": "Alpha version",
       "role": "application-tracer",
       "discoveredFrom": "research-000426-f36ee1c45f"
+    },
+    {
+      "title": "8-bit computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000427-cbaa0e3205"
     }
   ],
   "reviewJobs": [
