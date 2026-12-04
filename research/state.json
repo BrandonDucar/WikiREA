@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T03:29:23.124Z",
-  "sequence": 418,
+  "updatedAt": "2026-12-04T04:15:29.464Z",
+  "sequence": 419,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19178,6 +19178,20 @@
       "packet": "research/packets/research-000418-727c4ba377.json",
       "packetDigest": "5409e8abfe5406db80aa13f2fd828cd1e094ae95b892aa0fa52cc27776bef7d9",
       "finishedAt": "2026-12-04T03:18:37.112Z"
+    },
+    {
+      "id": "research-000419-a0c9fed793",
+      "role": "simulation-researcher",
+      "topic": "A. Nico Habermann",
+      "day": "2026-12-04",
+      "runId": "47265204673",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T04:15:29.464Z",
+      "expiresAt": "2026-12-04T04:30:29.464Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
