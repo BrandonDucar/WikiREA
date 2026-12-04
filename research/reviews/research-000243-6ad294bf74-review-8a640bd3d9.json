@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000243-6ad294bf74-review-8a640bd3d9",
+  "parentJobId": "research-000243-6ad294bf74",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "23fa9e347e7fed54d3a301f2ab93a0cb8f30c964859f89f3fde90586b4071fd6",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Code sanitizer",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1367216157",
+    "revision": "1367216157",
+    "observedAt": "2026-11-25T09:17:31.854Z",
+    "sourceTimestamp": "2026-08-01T19:36:48Z",
+    "sha256": "9af9fe64c12d3257a908e8b1f85a35c2125e737deae0cccdf27e746159f78d72",
+    "excerptSha256": "0c3c12379911ea57d182ec7fb05fbd21ed6eb390cb9280fee82ef79ef719355f",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19292,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source claims about ASan detection capabilities, overhead figures, and limitations",
+      "Mechanisms correctly describe shadow memory mapping (8 bytes per shadow byte) and redzone markers (fa/fb) as documented in source",
+      "Source citations properly reference the USENIX 2012 paper for overhead data and shadow byte legend for redzone values",
+      "Unknowns section appropriately identifies gaps not addressed in source material",
+      "No invented mechanisms or unsupported claims detected in draft"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-631ee589-497b-4f04-b687-7cab02dcec7a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5190,
+    "outputTokens": 111
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
