@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-03T22:19:07.905Z",
-  "sequence": 414,
+  "updatedAt": "2026-12-04T00:57:46.138Z",
+  "sequence": 415,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -18990,6 +18990,20 @@
       "packet": "research/packets/research-000414-6922d93199.json",
       "packetDigest": "9a2268d7977fa154e4e6e77d6605d186372b0739edbacef895c5c23b8099cb12",
       "finishedAt": "2026-12-03T22:19:07.905Z"
+    },
+    {
+      "id": "research-000415-ae7055a659",
+      "role": "source-curator",
+      "topic": "Arc'teryx",
+      "day": "2026-12-04",
+      "runId": "47239687204",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T00:57:46.138Z",
+      "expiresAt": "2026-12-04T01:12:46.138Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
