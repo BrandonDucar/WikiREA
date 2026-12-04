@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T00:57:46.138Z",
+  "updatedAt": "2026-12-04T00:57:51.000Z",
   "sequence": 415,
   "jobs": [
     {
@@ -18997,13 +18997,44 @@
       "topic": "Arc'teryx",
       "day": "2026-12-04",
       "runId": "47239687204",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T00:57:46.138Z",
       "expiresAt": "2026-12-04T01:12:46.138Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Arc'teryx",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385586380",
+        "revision": "1385586380",
+        "observedAt": "2026-12-04T00:57:48.291Z",
+        "sourceTimestamp": "2026-11-14T02:02:27Z",
+        "sha256": "4e809c3df3708bea6f10d3b98a36f31ccc057d95b7ddbbbb141c3fa37118e576",
+        "excerptSha256": "7fd2020e4990c73afaaa760aed6b6d7eb260f3b53d9d1e001d136a922fe86a64",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 23059,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-26d3d0be-b1ae-405b-87f1-5050713192f0",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5026,
+        "outputTokens": 385
+      },
+      "packet": "research/packets/research-000415-ae7055a659.json",
+      "packetDigest": "21c03ecb2ff931962b0555863a893e21aeb155870af5e98f6464e36979ccf508",
+      "finishedAt": "2026-12-04T00:57:51.000Z"
     }
   ],
   "discovered": [
@@ -19756,11 +19787,6 @@
       "title": "Comparison of free software for audio",
       "role": "music-events",
       "discoveredFrom": "research-000082-3295e49fa9"
-    },
-    {
-      "title": "Arc'teryx",
-      "role": "source-curator",
-      "discoveredFrom": "research-000085-91860ed1ac"
     },
     {
       "title": "Asset",
@@ -29006,6 +29032,11 @@
       "title": "2-satisfiability",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000414-6922d93199"
+    },
+    {
+      "title": "2XU",
+      "role": "source-curator",
+      "discoveredFrom": "research-000415-ae7055a659"
     }
   ],
   "reviewJobs": [

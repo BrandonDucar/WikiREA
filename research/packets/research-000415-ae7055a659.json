@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000415-ae7055a659",
+  "topic": "Arc'teryx",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Arc'teryx is a Canadian outdoor apparel and equipment brand headquartered in North Vancouver, British Columbia, founded in 1989 as Rock Solid and rebranded in 1991. The company specializes in technical apparel for mountaineering and alpine sports, notably waterproof Gore-Tex shell jackets and down parkas. It operates three divisions—Veilance (luxury streetwear), LEAF (military/police), and PRO (ski patrol/search-and-rescue)—and is influential in the gorpcore and normcore fashion movements. Since the early 2020s, Arc'teryx has co-produced collections with high-fashion designers, expanding beyond outdoor enthusiasts. Manufacturing occurs in multiple international markets. In September 2025, a fireworks marketing campaign in Tibet sparked environmental controversy.",
+    "mechanisms": [
+      {
+        "title": "Waterproof shell construction",
+        "explanation": "Arc'teryx produces waterproof shell jackets using Gore-Tex licensed technology, which provides a membrane that resists liquid water while allowing water vapor to escape.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Vapor thermolamination harness technology",
+        "explanation": "The company's early and most popular product, the Vapor harness, was designed using heat laminate (thermolamination) technology, which bonds materials together with heat rather than adhesive.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact manufacturing processes for international production facilities",
+      "Internal design methodologies for Gore-Tex integration beyond licensed technology",
+      "Details of co-production agreements with high-fashion brands",
+      "Specific environmental impact assessments related to the 2025 Tibet fireworks campaign"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Arc'teryx",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385586380",
+    "revision": "1385586380",
+    "observedAt": "2026-12-04T00:57:48.291Z",
+    "sourceTimestamp": "2026-11-14T02:02:27Z",
+    "sha256": "4e809c3df3708bea6f10d3b98a36f31ccc057d95b7ddbbbb141c3fa37118e576",
+    "excerptSha256": "7fd2020e4990c73afaaa760aed6b6d7eb260f3b53d9d1e001d136a922fe86a64",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 23059,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-26d3d0be-b1ae-405b-87f1-5050713192f0",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5026,
+    "outputTokens": 385
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "1f4f688f602eeb29a7a82ebfbfce1094d6a021d8c78d1cd4a3dfa74f212196ca",
+  "artifactDigest": "21c03ecb2ff931962b0555863a893e21aeb155870af5e98f6464e36979ccf508"
+}
