@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T00:57:51.000Z",
-  "sequence": 415,
+  "updatedAt": "2026-12-04T01:35:14.696Z",
+  "sequence": 416,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19035,6 +19035,20 @@
       "packet": "research/packets/research-000415-ae7055a659.json",
       "packetDigest": "21c03ecb2ff931962b0555863a893e21aeb155870af5e98f6464e36979ccf508",
       "finishedAt": "2026-12-04T00:57:51.000Z"
+    },
+    {
+      "id": "research-000416-0bcf7cf31e",
+      "role": "application-tracer",
+      "topic": "Crowdfunding",
+      "day": "2026-12-04",
+      "runId": "47244694063",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T01:35:14.696Z",
+      "expiresAt": "2026-12-04T01:50:14.696Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
