@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T03:18:31.434Z",
+  "updatedAt": "2026-12-04T03:18:37.112Z",
   "sequence": 418,
   "jobs": [
     {
@@ -19136,13 +19136,44 @@
       "topic": "1UP.com",
       "day": "2026-12-04",
       "runId": "47258170127",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T03:18:31.434Z",
       "expiresAt": "2026-12-04T03:33:31.434Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "1Up Network",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386307585",
+        "revision": "1386307585",
+        "observedAt": "2026-12-04T03:18:34.385Z",
+        "sourceTimestamp": "2026-11-17T21:22:03Z",
+        "sha256": "bfe671454602bfcac68c7abe1cfc8e84da9a5a565a3b0ef6cc238f79dc89ada5",
+        "excerptSha256": "1e5e40ac085b18f3154294807e60504759a660cad319fd4c02f4ab10cd0bdeb4",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 25052,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-75156af4-c811-4e45-8cca-fe2feb35687e",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5320,
+        "outputTokens": 366
+      },
+      "packet": "research/packets/research-000418-727c4ba377.json",
+      "packetDigest": "5409e8abfe5406db80aa13f2fd828cd1e094ae95b892aa0fa52cc27776bef7d9",
+      "finishedAt": "2026-12-04T03:18:37.112Z"
     }
   ],
   "discovered": [
@@ -19185,11 +19216,6 @@
       "title": "Alchemy",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000039-b3bf8fba69"
-    },
-    {
-      "title": "1UP.com",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000041-c1ea4d135e"
     },
     {
       "title": "3D graphics",
@@ -29140,6 +29166,16 @@
       "title": "60-bit computing",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000417-19677684ff"
+    },
+    {
+      "title": "2K Boston",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000418-727c4ba377"
+    },
+    {
+      "title": "Bungie",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000418-727c4ba377"
     }
   ],
   "reviewJobs": [
