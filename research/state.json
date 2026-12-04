@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T16:17:27.963Z",
+  "updatedAt": "2026-12-04T16:17:34.607Z",
   "sequence": 429,
   "jobs": [
     {
@@ -19651,13 +19651,44 @@
       "topic": "Accent kernel",
       "day": "2026-12-04",
       "runId": "47374233902",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T16:17:27.963Z",
       "expiresAt": "2026-12-04T16:32:27.963Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Accent kernel",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1321522567",
+        "revision": "1321522567",
+        "observedAt": "2026-12-04T16:17:30.791Z",
+        "sourceTimestamp": "2025-11-11T01:18:37Z",
+        "sha256": "1656f385f70929121e9ab42a1c4c1b2d846a6463b69f39798fd421bd28fffe66",
+        "excerptSha256": "1656f385f70929121e9ab42a1c4c1b2d846a6463b69f39798fd421bd28fffe66",
+        "inspectedCharacters": 5488,
+        "totalCharacters": 5488,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-8b6b7046-4657-4910-acc1-67e808a36e99",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1543,
+        "outputTokens": 332
+      },
+      "packet": "research/packets/research-000429-500ff5c8e0.json",
+      "packetDigest": "6d38d3c71afb35b7b089c7475433f574092aa47176cf2c2e8f30e9ecf06ced7f",
+      "finishedAt": "2026-12-04T16:17:34.607Z"
     }
   ],
   "discovered": [
@@ -19725,11 +19756,6 @@
       "title": "Adventure game",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000041-c1ea4d135e"
-    },
-    {
-      "title": "Accent kernel",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000042-8e197eee6c"
     },
     {
       "title": "Alan J. Perlis",
@@ -29655,6 +29681,16 @@
       "title": "3D scanning",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000428-634bc2bca8"
+    },
+    {
+      "title": "Aleph kernel",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000429-500ff5c8e0"
+    },
+    {
+      "title": "C-list (computer security)",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000429-500ff5c8e0"
     }
   ],
   "reviewJobs": [
