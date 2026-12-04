@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T12:21:37.566Z",
-  "sequence": 425,
+  "updatedAt": "2026-12-04T13:16:01.803Z",
+  "sequence": 426,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19501,6 +19501,20 @@
       "packet": "research/packets/research-000425-4dad6a77be.json",
       "packetDigest": "babf97d132dcad91ee78862f41dc8fcd2b08397fcb08889d5f9e3baf1967138e",
       "finishedAt": "2026-12-04T12:21:37.566Z"
+    },
+    {
+      "id": "research-000426-f36ee1c45f",
+      "role": "application-tracer",
+      "topic": "Araucaria (software)",
+      "day": "2026-12-04",
+      "runId": "47342052837",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T13:16:01.803Z",
+      "expiresAt": "2026-12-04T13:31:01.803Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
