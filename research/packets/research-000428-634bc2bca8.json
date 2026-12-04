@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000428-634bc2bca8",
+  "topic": "3D graphics",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "3D computer graphics use a three-dimensional geometric data representation stored in Cartesian coordinates to generate two-dimensional images through modeling, animation, and rendering. Models are formed from vertices defining polygons, typically triangles. Rendering simulates light transport and surface scattering to produce the final image, relying on algorithms shared with 2D vector and raster graphics. The workflow spans modeling, layout/animation, and rendering, with rendering computing light transport and scatter to create either photo-realistic or stylized output.",
+    "mechanisms": [
+      {
+        "title": "Polygon Mesh Formation",
+        "explanation": "3D models are constructed from vertices that define polygons, usually triangles. The integrity and suitability for animation depend on polygon structure. Artists or scanners create these models using modeling tools or scanning real-world objects.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Rendering Light Transport and Scattering",
+        "explanation": "Rendering converts models into images by simulating light transport and surface scattering. The two basic operations are transport (light movement between points) and scattering (light interaction with surfaces). This produces photo-realistic or stylized output based on light placement and surface types.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact algorithmic steps for real-time rasterization pipelines",
+      "Specific implementation details of hardware-accelerated shading",
+      "Procedural generation methods beyond basic polygon structure",
+      "Full reverse-engineered internals of graphics processing units"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "3D computer graphics",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383142832",
+    "revision": "1383142832",
+    "observedAt": "2026-12-04T15:15:32.007Z",
+    "sourceTimestamp": "2026-11-01T05:29:17Z",
+    "sha256": "73b075c4eff4c8a35107d62269b5052ed4280a6f7c39373e26c356794e48100a",
+    "excerptSha256": "78ede8003fcdaa7529e955593fac379306cc18cf9075114e0335286f9ece70e1",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 50193,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3650ea91-8c22-407b-a19d-828016f18f63",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4186,
+    "outputTokens": 325
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "089dc1267f53f149e3b764189a9acbbe8ce6fb4b0a1e239786995ab749044219",
+  "artifactDigest": "f6c28a7eed7e15761f275ef08d1b5ac50b1255985bad6b084c99386691685d65"
+}

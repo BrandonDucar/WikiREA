@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T15:15:29.778Z",
+  "updatedAt": "2026-12-04T15:15:36.526Z",
   "sequence": 428,
   "jobs": [
     {
@@ -19602,13 +19602,44 @@
       "topic": "3D graphics",
       "day": "2026-12-04",
       "runId": "47362781193",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T15:15:29.778Z",
       "expiresAt": "2026-12-04T15:30:29.778Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "3D computer graphics",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383142832",
+        "revision": "1383142832",
+        "observedAt": "2026-12-04T15:15:32.007Z",
+        "sourceTimestamp": "2026-11-01T05:29:17Z",
+        "sha256": "73b075c4eff4c8a35107d62269b5052ed4280a6f7c39373e26c356794e48100a",
+        "excerptSha256": "78ede8003fcdaa7529e955593fac379306cc18cf9075114e0335286f9ece70e1",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 50193,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-3650ea91-8c22-407b-a19d-828016f18f63",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4186,
+        "outputTokens": 325
+      },
+      "packet": "research/packets/research-000428-634bc2bca8.json",
+      "packetDigest": "f6c28a7eed7e15761f275ef08d1b5ac50b1255985bad6b084c99386691685d65",
+      "finishedAt": "2026-12-04T15:15:36.526Z"
     }
   ],
   "discovered": [
@@ -19646,11 +19677,6 @@
       "title": "Alchemy",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000039-b3bf8fba69"
-    },
-    {
-      "title": "3D graphics",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000041-c1ea4d135e"
     },
     {
       "title": "4X",
@@ -24104,11 +24130,6 @@
     },
     {
       "title": "32-bit word",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000236-dd309c821a"
-    },
-    {
-      "title": "3D graphics",
       "role": "application-tracer",
       "discoveredFrom": "research-000236-dd309c821a"
     },
@@ -29611,6 +29632,11 @@
       "title": "8-bit computing",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000427-cbaa0e3205"
+    },
+    {
+      "title": "3D scanning",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000428-634bc2bca8"
     }
   ],
   "reviewJobs": [
