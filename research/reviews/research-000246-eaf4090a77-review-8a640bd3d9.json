@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000246-eaf4090a77-review-8a640bd3d9",
+  "parentJobId": "research-000246-eaf4090a77",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "bc394c2408cc16022e76146c4019eae3afebd9584eba02c04d65f29b9c591ba1",
+  "sourcePin": {
+    "id": "S1",
+    "title": "3DMLW",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1148190843",
+    "revision": "1148190843",
+    "observedAt": "2026-11-25T13:16:54.556Z",
+    "sourceTimestamp": "2023-04-04T16:34:22Z",
+    "sha256": "a2ece9408b902862671cd8e338c71244797fd0a17b95498df163c25f644cd4cf",
+    "excerptSha256": "a2ece9408b902862671cd8e338c71244797fd0a17b95498df163c25f644cd4cf",
+    "inspectedCharacters": 5589,
+    "totalCharacters": 5589,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source claims about 3DMLW being a discontinued open-source XML-based markup language for 2D/3D web content",
+      "Mechanism descriptions for rendering pipeline and plug-in interface/scripting are supported by source text with appropriate qualifiers",
+      "Unknowns list correctly identifies gaps in source documentation regarding browser integration details, scene library standalone usage, batch conversion specifics, and post-2009 status",
+      "No unsupported mechanisms or invented execution details are present in the draft",
+      "Source qualifiers like 'industry standard OpenGL' and 'native support has been implemented' are preserved without overstatement"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-95981171-26bc-4903-9af6-9332f6e7317a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2227,
+    "outputTokens": 140
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
