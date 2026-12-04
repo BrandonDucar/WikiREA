@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T10:15:33.787Z",
-  "sequence": 424,
+  "updatedAt": "2026-12-04T12:21:30.825Z",
+  "sequence": 425,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19456,6 +19456,20 @@
       "packet": "research/packets/research-000424-dcf911b45e.json",
       "packetDigest": "07506583bdfac0aba92678bb38cc19ee71acf564913ea533662616f56f20bbbd",
       "finishedAt": "2026-12-04T10:15:33.787Z"
+    },
+    {
+      "id": "research-000425-4dad6a77be",
+      "role": "source-curator",
+      "topic": "Asset",
+      "day": "2026-12-04",
+      "runId": "47333467706",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T12:21:30.825Z",
+      "expiresAt": "2026-12-04T12:36:30.825Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
