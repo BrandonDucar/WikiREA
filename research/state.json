@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T20:15:45.899Z",
-  "sequence": 432,
+  "updatedAt": "2026-12-04T21:13:36.597Z",
+  "sequence": 433,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19828,6 +19828,20 @@
       "packet": "research/packets/research-000432-5ca09ac30c.json",
       "packetDigest": "1657c9e6b4e73858d48dc31a48c991ea463bb6f3cd65ba669d383fe8564d8e9c",
       "finishedAt": "2026-12-04T20:15:45.899Z"
+    },
+    {
+      "id": "research-000433-02005e5d8e",
+      "role": "adversarial-reviewer",
+      "topic": "Binary search",
+      "day": "2026-12-04",
+      "runId": "47426468371",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T21:13:36.597Z",
+      "expiresAt": "2026-12-04T21:28:36.597Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
