@@ -4273,8 +4273,8 @@
     },
     {
       "path": "research/state.json",
-      "sizeBytes": 1286000,
-      "sha256": "923b7ec30852782785997668c26f6d5d66b7577f031e55d0c9c184778459ffb3"
+      "sizeBytes": 1286435,
+      "sha256": "3aef3ce55cbf875e09de68d733329b1b62daee1ab22fca53c598e420edca7b3e"
     },
     {
       "path": "scripts/build-site.mjs",

@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T06:24:16.439Z",
-  "sequence": 420,
+  "updatedAt": "2026-12-04T07:17:14.965Z",
+  "sequence": 421,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19272,6 +19272,20 @@
       "packet": "research/packets/research-000420-370b600297.json",
       "packetDigest": "2bfc49c55660ed95a20718efef1ce9d051cb89273317b718e06d63de45e80266",
       "finishedAt": "2026-12-04T06:24:16.439Z"
+    },
+    {
+      "id": "research-000421-77053a1f8b",
+      "role": "market-data-researcher",
+      "topic": "Apple Public Source License",
+      "day": "2026-12-04",
+      "runId": "47287965834",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T07:17:14.965Z",
+      "expiresAt": "2026-12-04T07:32:14.965Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
