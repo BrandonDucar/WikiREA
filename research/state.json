@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T15:25:34.403Z",
-  "sequence": 428,
+  "updatedAt": "2026-12-04T16:17:27.963Z",
+  "sequence": 429,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19644,6 +19644,20 @@
       "packet": "research/packets/research-000428-634bc2bca8.json",
       "packetDigest": "f6c28a7eed7e15761f275ef08d1b5ac50b1255985bad6b084c99386691685d65",
       "finishedAt": "2026-12-04T15:15:36.526Z"
+    },
+    {
+      "id": "research-000429-500ff5c8e0",
+      "role": "simulation-researcher",
+      "topic": "Accent kernel",
+      "day": "2026-12-04",
+      "runId": "47374233902",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T16:17:27.963Z",
+      "expiresAt": "2026-12-04T16:32:27.963Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
