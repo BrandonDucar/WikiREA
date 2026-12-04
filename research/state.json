@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T12:21:30.825Z",
+  "updatedAt": "2026-12-04T12:21:37.566Z",
   "sequence": 425,
   "jobs": [
     {
@@ -19463,13 +19463,44 @@
       "topic": "Asset",
       "day": "2026-12-04",
       "runId": "47333467706",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T12:21:30.825Z",
       "expiresAt": "2026-12-04T12:36:30.825Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Asset",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389249978",
+        "revision": "1389249978",
+        "observedAt": "2026-12-04T12:21:33.064Z",
+        "sourceTimestamp": "2026-12-02T17:07:44Z",
+        "sha256": "29a5f319fdbf951ee157eb2b46536ba5818fb529fd238904ef299c875a91ef27",
+        "excerptSha256": "39440f48e87c3875c77a23938055b3944735a21ac7b7acb5cd9cfcec19c570dc",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 20009,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-36acdea7-8937-43fb-9380-bc26567b761a",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3864,
+        "outputTokens": 428
+      },
+      "packet": "research/packets/research-000425-4dad6a77be.json",
+      "packetDigest": "babf97d132dcad91ee78862f41dc8fcd2b08397fcb08889d5f9e3baf1967138e",
+      "finishedAt": "2026-12-04T12:21:37.566Z"
     }
   ],
   "discovered": [
@@ -20202,11 +20233,6 @@
       "title": "Comparison of free software for audio",
       "role": "music-events",
       "discoveredFrom": "research-000082-3295e49fa9"
-    },
-    {
-      "title": "Asset",
-      "role": "source-curator",
-      "discoveredFrom": "research-000085-91860ed1ac"
     },
     {
       "title": "Board of directors",
@@ -21680,11 +21706,6 @@
     },
     {
       "title": "Align Technology",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000150-bcc15d8324"
-    },
-    {
-      "title": "Asset",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000150-bcc15d8324"
     },
@@ -29472,6 +29493,16 @@
       "title": "Adele Goldstine",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000424-dcf911b45e"
+    },
+    {
+      "title": "Accountant",
+      "role": "source-curator",
+      "discoveredFrom": "research-000425-4dad6a77be"
+    },
+    {
+      "title": "Accounting equation",
+      "role": "source-curator",
+      "discoveredFrom": "research-000425-4dad6a77be"
     }
   ],
   "reviewJobs": [

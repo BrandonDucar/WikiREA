@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000425-4dad6a77be",
+  "topic": "Asset",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An asset is defined as a present economic resource controlled by an entity, representing ownership of value convertible into cash. Assets are classified into tangible and intangible categories. Tangible assets include current assets (cash, inventory, receivables) and fixed assets (land, buildings, equipment). Intangible assets are non-physical resources like goodwill, intellectual property, and financial investments. The balance sheet records assets at monetary value, using either historical cost or fair market value. Control of an asset requires the ability to direct its use and prevent others from benefiting, though ownership title is not always necessary. Current assets are expected to be realized within a year, while fixed assets support long-term profit generation.",
+    "mechanisms": [
+      {
+        "title": "Control-based recognition",
+        "explanation": "An asset is recognized when the reporting entity controls the rights the asset represents, meaning it has the present ability to direct the use of the economic resource and prevent others from obtaining its benefits. Ownership title is not required; control suffices.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Monetary valuation and classification",
+        "explanation": "Assets are recorded on the balance sheet at monetary value determined by historical cost or fair market value. They are then classified as current (expected realization within a year) or non-current/fixed (long-term use), with further sub-classifications such as current assets including cash and inventory, and fixed assets including land and equipment.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The precise criteria for when control of an economic resource is established beyond the present ability to direct its use.",
+      "How intangible assets such as personal data or personality are formally measured or recognized in financial reporting.",
+      "The specific methods entities use to assess fair market value when historical cost is not applicable.",
+      "The extent to which future economic benefits from asset forms like ecosystems or personal data can be quantified in financial statements."
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Asset",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389249978",
+    "revision": "1389249978",
+    "observedAt": "2026-12-04T12:21:33.064Z",
+    "sourceTimestamp": "2026-12-02T17:07:44Z",
+    "sha256": "29a5f319fdbf951ee157eb2b46536ba5818fb529fd238904ef299c875a91ef27",
+    "excerptSha256": "39440f48e87c3875c77a23938055b3944735a21ac7b7acb5cd9cfcec19c570dc",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 20009,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-36acdea7-8937-43fb-9380-bc26567b761a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3864,
+    "outputTokens": 428
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "ed1c611ce3dfd495739f5af82c10e6b3ea0ed129654d29d613ebbb2de6c1c737",
+  "artifactDigest": "babf97d132dcad91ee78862f41dc8fcd2b08397fcb08889d5f9e3baf1967138e"
+}
