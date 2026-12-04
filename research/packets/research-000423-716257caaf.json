@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000423-716257caaf",
+  "topic": "Array data structure",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An array is a mutable, linear collection of elements of the same data type, stored such that each element's memory address is computable from its index via a mathematical formula. The first element's address is the base address. While most languages default to zero-based indexing, the base may be adjusted to allow other starting indices. Arrays may be one-dimensional or multi-dimensional, with address formulas extending linearly across indices. They are foundational for implementing other structures and are optimized in hardware for vector operations, though their fixed-size, homogeneous nature limits flexibility when modified.",
+    "mechanisms": [
+      {
+        "title": "Index-to-address computation",
+        "explanation": "The position of any element is derived from its index tuple using a linear formula involving base address and coefficient constants. For one-dimensional arrays, address = base + (index × stride). Multi-dimensional arrays extend this with additional coefficient terms per dimension, requiring only k multiplications and k additions for a k-dimensional array.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Homogeneous storage and fixed stride",
+        "explanation": "All elements share the same data type and memory size, enabling the stride (address increment) to remain constant. This uniformity allows a single iterative statement to process any number of elements at run time, but also means modifications may incur space overhead compared to tree-based structures.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Whether the array's index range is fixed or adjustable while in use",
+      "The exact mechanism by which some languages implement array types using hash tables, linked lists, or search trees instead of contiguous structures",
+      "How control tables containing subroutine pointers alter program execution flow in practice",
+      "The specific hardware optimizations for vector processors beyond general array operation support"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Array (data structure)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375967624",
+    "revision": "1375967624",
+    "observedAt": "2026-12-04T09:17:34.862Z",
+    "sourceTimestamp": "2026-09-21T04:32:41Z",
+    "sha256": "cb4cf86639a43817aae7622626f38bc65b12323fde8a0fc1d22c4067c24ea3a9",
+    "excerptSha256": "f9e3e80b7cbf05328bbd65bb2e0b47355bf2a2d191d1dc47224d8884d81032e7",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 25019,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-23698c86-422b-4eb9-86a8-0f5cb35d0c29",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3886,
+    "outputTokens": 385
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "71bf5e3378498c95dbdbee56a280c25cd16d1f3d8d7168f4e9345979cf5ec95f",
+  "artifactDigest": "c90317d3c75ec0b4b47a4fd284b2ea7aa6dc9b7a24c872e6fe8659d6ea0e2b07"
+}

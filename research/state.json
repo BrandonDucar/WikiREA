@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T09:17:32.099Z",
+  "updatedAt": "2026-12-04T09:17:38.290Z",
   "sequence": 423,
   "jobs": [
     {
@@ -19369,13 +19369,44 @@
       "topic": "Array data structure",
       "day": "2026-12-04",
       "runId": "47305128587",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T09:17:32.099Z",
       "expiresAt": "2026-12-04T09:32:32.099Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Array (data structure)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1375967624",
+        "revision": "1375967624",
+        "observedAt": "2026-12-04T09:17:34.862Z",
+        "sourceTimestamp": "2026-09-21T04:32:41Z",
+        "sha256": "cb4cf86639a43817aae7622626f38bc65b12323fde8a0fc1d22c4067c24ea3a9",
+        "excerptSha256": "f9e3e80b7cbf05328bbd65bb2e0b47355bf2a2d191d1dc47224d8884d81032e7",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 25019,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-23698c86-422b-4eb9-86a8-0f5cb35d0c29",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3886,
+        "outputTokens": 385
+      },
+      "packet": "research/packets/research-000423-716257caaf.json",
+      "packetDigest": "c90317d3c75ec0b4b47a4fd284b2ea7aa6dc9b7a24c872e6fe8659d6ea0e2b07",
+      "finishedAt": "2026-12-04T09:17:38.290Z"
     }
   ],
   "discovered": [
@@ -20453,11 +20484,6 @@
       "title": "Choose Your Own Adventure",
       "role": "music-events",
       "discoveredFrom": "research-000102-4a8db0f48e"
-    },
-    {
-      "title": "Array data structure",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000103-85944fa71b"
     },
     {
       "title": "Binary search",
@@ -29373,6 +29399,16 @@
       "title": "Bonjour (software)",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000421-77053a1f8b"
+    },
+    {
+      "title": "32-bit",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000423-716257caaf"
+    },
+    {
+      "title": "AA tree",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000423-716257caaf"
     }
   ],
   "reviewJobs": [
