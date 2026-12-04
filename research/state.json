@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T08:19:30.416Z",
-  "sequence": 422,
+  "updatedAt": "2026-12-04T09:17:32.099Z",
+  "sequence": 423,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19362,6 +19362,20 @@
       "packet": "research/packets/research-000422-e295ef2e3a.json",
       "packetDigest": "86e47af1b0c2f2a1c0d6121190b919363419dfe8f1b380cd1f5afd041df89f10",
       "finishedAt": "2026-12-04T08:19:30.416Z"
+    },
+    {
+      "id": "research-000423-716257caaf",
+      "role": "adversarial-reviewer",
+      "topic": "Array data structure",
+      "day": "2026-12-04",
+      "runId": "47305128587",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T09:17:32.099Z",
+      "expiresAt": "2026-12-04T09:32:32.099Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
