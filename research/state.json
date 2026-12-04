@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T21:13:36.597Z",
+  "updatedAt": "2026-12-04T21:13:41.341Z",
   "sequence": 433,
   "jobs": [
     {
@@ -19835,13 +19835,44 @@
       "topic": "Binary search",
       "day": "2026-12-04",
       "runId": "47426468371",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T21:13:36.597Z",
       "expiresAt": "2026-12-04T21:28:36.597Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Binary search",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388328581",
+        "revision": "1388328581",
+        "observedAt": "2026-12-04T21:13:38.913Z",
+        "sourceTimestamp": "2026-11-27T17:04:20Z",
+        "sha256": "e89c759c4ccdf06ade1ad81bad574a808d4c3a051cbadcbe6d1168515c742b8b",
+        "excerptSha256": "8d46735ce3ef7ae182cd046b62233395ecbb61e4f7b59897e7ec7c89b083bca1",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 82485,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-5b25db25-f418-475d-84e9-936c89c83167",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4389,
+        "outputTokens": 314
+      },
+      "packet": "research/packets/research-000433-02005e5d8e.json",
+      "packetDigest": "4953bbbfa6bbc9eb7b82888a26fffc0d0ba1094e685158e0e9435ee3d9717647",
+      "finishedAt": "2026-12-04T21:13:41.341Z"
     }
   ],
   "discovered": [
@@ -20884,11 +20915,6 @@
       "title": "Choose Your Own Adventure",
       "role": "music-events",
       "discoveredFrom": "research-000102-4a8db0f48e"
-    },
-    {
-      "title": "Binary search",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000103-85944fa71b"
     },
     {
       "title": "Boolean data type",
@@ -29844,6 +29870,11 @@
       "title": "808 State",
       "role": "music-events",
       "discoveredFrom": "research-000432-5ca09ac30c"
+    },
+    {
+      "title": "ALGOL 60",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000433-02005e5d8e"
     }
   ],
   "reviewJobs": [
