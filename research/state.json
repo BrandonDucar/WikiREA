@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T20:15:40.595Z",
+  "updatedAt": "2026-12-04T20:15:45.899Z",
   "sequence": 432,
   "jobs": [
     {
@@ -19790,13 +19790,44 @@
       "topic": "Akai S1000",
       "day": "2026-12-04",
       "runId": "47416737152",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T20:15:40.595Z",
       "expiresAt": "2026-12-04T20:30:40.595Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Akai S1000",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385852976",
+        "revision": "1385852976",
+        "observedAt": "2026-12-04T20:15:42.982Z",
+        "sourceTimestamp": "2026-11-15T15:47:23Z",
+        "sha256": "4633589d68ae105b99609c8c48021b60a8b85fae9f3d38c07a44291747810964",
+        "excerptSha256": "4633589d68ae105b99609c8c48021b60a8b85fae9f3d38c07a44291747810964",
+        "inspectedCharacters": 11939,
+        "totalCharacters": 11939,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a0d1a54e-ecbe-4a55-91c6-fa2cfb35dd54",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4363,
+        "outputTokens": 417
+      },
+      "packet": "research/packets/research-000432-5ca09ac30c.json",
+      "packetDigest": "1657c9e6b4e73858d48dc31a48c991ea463bb6f3cd65ba669d383fe8564d8e9c",
+      "finishedAt": "2026-12-04T20:15:45.899Z"
     }
   ],
   "discovered": [
@@ -20029,11 +20060,6 @@
       "title": "Barium",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000047-9ebcec405a"
-    },
-    {
-      "title": "Akai S1000",
-      "role": "music-events",
-      "discoveredFrom": "research-000048-1c32dc0407"
     },
     {
       "title": "Beatmasters",
@@ -29799,6 +29825,11 @@
       "title": "AI-assisted software development",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000431-fd52efee32"
+    },
+    {
+      "title": "808 State",
+      "role": "music-events",
+      "discoveredFrom": "research-000432-5ca09ac30c"
     }
   ],
   "reviewJobs": [

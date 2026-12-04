@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000432-5ca09ac30c",
+  "topic": "Akai S1000",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Akai S1000 is a 16-bit, 44.1 kHz professional stereo digital sampler released by Akai in 1988. It was among the first professional-quality 16-bit stereo samplers and used 24-bit internal processing with digital filters. Version 2.0 of its operating system introduced primitive timestretching, allowing independent alteration of a sound's pitch and length, though the effect was distinctive rather than seamless. The unit supported 16 voices and 16 timbral parts, with 2MB of RAM expandable to 32MB via optional boards. It featured MIDI connectivity and a 61-key keyboard on the KB variant. Its ability to splice, crossfade, trim, and loop sounds in CD quality made it popular with producers through the late 80s and mid 90s.",
+    "mechanisms": [
+      {
+        "title": "24-bit internal processing and digital filters",
+        "explanation": "The S1000 performed internal audio processing at 24-bit resolution and included digital filters for sound shaping, despite its 16-bit output depth.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Primitive timestretching in OS version 2.0",
+        "explanation": "Version 2.0 of the S1000's operating system introduced timestretching, allowing a sound's pitch and length to be altered independently, though the result was distinctive and not seamless.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact architecture of the 16-voice polyphony implementation",
+      "Detailed internal signal path for the effects send and return",
+      "Specifics of the crossfade and loop point algorithms",
+      "How the 61-key keyboard mapping interacts with the 16-part timbrality"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Akai S1000",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385852976",
+    "revision": "1385852976",
+    "observedAt": "2026-12-04T20:15:42.982Z",
+    "sourceTimestamp": "2026-11-15T15:47:23Z",
+    "sha256": "4633589d68ae105b99609c8c48021b60a8b85fae9f3d38c07a44291747810964",
+    "excerptSha256": "4633589d68ae105b99609c8c48021b60a8b85fae9f3d38c07a44291747810964",
+    "inspectedCharacters": 11939,
+    "totalCharacters": 11939,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a0d1a54e-ecbe-4a55-91c6-fa2cfb35dd54",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4363,
+    "outputTokens": 417
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "442e7f148a79c3994b20a31ee0ea0eac236b16615c2872b62078fd03992d0c12",
+  "artifactDigest": "1657c9e6b4e73858d48dc31a48c991ea463bb6f3cd65ba669d383fe8564d8e9c"
+}
