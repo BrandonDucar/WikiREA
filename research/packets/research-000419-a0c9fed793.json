@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000419-a0c9fed793",
+  "topic": "A. Nico Habermann",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Arie Nicolaas Habermann (1932–1993), known as Nico Habermann, was a Dutch computer scientist who spent most of his career at Carnegie Mellon University. He contributed to operating systems, programming languages, and software engineering, notably leading the development of inter-process communication mechanisms, process synchronization, and deadlock avoidance. He also played a key role in establishing Carnegie Mellon's Software Engineering Institute.",
+    "mechanisms": [
+      {
+        "title": "Inter-process communication and process synchronization",
+        "explanation": "Habermann was known for his work on inter-process communication, process synchronization, and deadlock avoidance in operating systems. He contributed to systems such as Edsger Dijkstra's THE multiprogramming system and Carnegie Mellon's FAMOS, focusing on mechanisms that allow concurrent processes to coordinate safely.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Programming language design and software verification",
+        "explanation": "He researched several programming languages including ALGOL 60, BLISS, Pascal, and Ada, and worked on software verification. His contributions spanned language implementation and the development of methods to ensure correct behavior of large software systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Specific technical details of his implementation of deadlock avoidance algorithms",
+      "The extent of his personal involvement in the initial design of the Ada programming language",
+      "Details of his teaching methods or curriculum development at Carnegie Mellon",
+      "The nature of his specific research contributions to the Unix operating system"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Nico Habermann",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1310295486",
+    "revision": "1310295486",
+    "observedAt": "2026-12-04T04:15:32.205Z",
+    "sourceTimestamp": "2025-09-08T20:02:41Z",
+    "sha256": "29fdef7923fcd9d49f8b1ae1df301d796e0228c7519e439ad752aa37e386bbd4",
+    "excerptSha256": "29fdef7923fcd9d49f8b1ae1df301d796e0228c7519e439ad752aa37e386bbd4",
+    "inspectedCharacters": 5867,
+    "totalCharacters": 5867,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0fe78388-5e65-45c5-85f8-d62dd6b3c570",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2019,
+    "outputTokens": 346
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "696283ddaa8ec6648ffac39d77d502439fc59cd080d2079895666cad4b840662",
+  "artifactDigest": "365ca070d303ac2da425fb5173ec955d741b8bb69ff8e4f24a4c5142f9802a01"
+}
