@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000249-8ea2e54b7b",
+  "title": "Autoregressive model",
+  "role": "simulation-researcher",
+  "createdAt": "2026-12-04T21:24:48.946Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "An autoregressive model represents a stochastic process where each output variable depends linearly on its own prior values, forming a difference equation driven by white noise. It serves as a foundational component of ARMA and ARIMA time series frameworks, with extensions like time-varying autoregressive models accommodating non-stationary dynamics. Stationarity requires root constraints outside the unit circle; otherwise, effects persist or diverge. Shocks propagate infinitely forward, decaying geometrically when stationary. While classical AR models are linear, large language models adopt the autoregressive label without linear dependence.",
+  "mechanisms": [
+    {
+      "title": "Linear dependence on prior values",
+      "explanation": "The model specifies output variables that are dependent linearly on their own previous values on a stochastic basis, expressed as a stochastic difference equation where current output is a weighted sum of lagged outputs plus white noise innovation.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "Infinite impulse response from shocks",
+      "explanation": "A one-time shock affects the evolving variable infinitely far into the future; the effect diminishes toward zero over time if the process is stationary, but persists indefinitely otherwise.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Precise parameter estimation methods for non-stationary series",
+    "Exact mapping between classical AR coefficients and large language model token generation dynamics",
+    "Long-term behavior under structural breaks not captured by constant coefficients",
+    "Detailed interaction mechanisms between AR and moving-average components in hybrid models"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Autoregressive model",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385519587",
+      "revision": "1385519587",
+      "observedAt": "2026-11-25T16:20:21.654Z",
+      "sourceTimestamp": "2026-11-13T18:38:15Z",
+      "sha256": "494d10f8f6981429e466646596620bff2047d3e3ed6dbd2cca113b8db182a01c",
+      "excerptSha256": "ec6e5a49effa0d62338e327abc35905fb37e446de863737cc1d35399fcaa329f",
+      "inspectedCharacters": 14000,
+      "totalCharacters": 40081,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition of AR models as linear stochastic difference equations with white noise",
+      "Mechanisms correctly capture linear dependence on prior values and infinite shock propagation with geometric decay under stationarity",
+      "Unknowns appropriately identify gaps not addressed in source (parameter estimation methods, LLM mapping, structural breaks, AR-MA interactions)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'when stationary' and 'geometrically' properly preserved from source"
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-fedf826a-eaad-4265-b41c-b87e46c0d9e2",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4466,
+      "outputTokens": 333
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-458a0571-a8ab-4a4d-ac1b-f20937ab8346",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4849,
+      "outputTokens": 108
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "78d06bab09ab0c0ec1da2120f4386b8607142acd7f4861fea8bf2ed2ebacb224",
+    "artifactDigest": "ca9b2e9d4b0610776a333a8bb2f50ad838a97d7f4b307248ad6c6719f542e002",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000249-8ea2e54b7b.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}

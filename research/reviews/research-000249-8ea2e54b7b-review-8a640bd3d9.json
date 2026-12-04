@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000249-8ea2e54b7b-review-8a640bd3d9",
+  "parentJobId": "research-000249-8ea2e54b7b",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "ca9b2e9d4b0610776a333a8bb2f50ad838a97d7f4b307248ad6c6719f542e002",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Autoregressive model",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385519587",
+    "revision": "1385519587",
+    "observedAt": "2026-11-25T16:20:21.654Z",
+    "sourceTimestamp": "2026-11-13T18:38:15Z",
+    "sha256": "494d10f8f6981429e466646596620bff2047d3e3ed6dbd2cca113b8db182a01c",
+    "excerptSha256": "ec6e5a49effa0d62338e327abc35905fb37e446de863737cc1d35399fcaa329f",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 40081,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition of AR models as linear stochastic difference equations with white noise",
+      "Mechanisms correctly capture linear dependence on prior values and infinite shock propagation with geometric decay under stationarity",
+      "Unknowns appropriately identify gaps not addressed in source (parameter estimation methods, LLM mapping, structural breaks, AR-MA interactions)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'when stationary' and 'geometrically' properly preserved from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-458a0571-a8ab-4a4d-ac1b-f20937ab8346",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4849,
+    "outputTokens": 108
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
