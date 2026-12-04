@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T09:28:13.621Z",
-  "sequence": 423,
+  "updatedAt": "2026-12-04T10:15:28.652Z",
+  "sequence": 424,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19411,6 +19411,20 @@
       "packet": "research/packets/research-000423-716257caaf.json",
       "packetDigest": "c90317d3c75ec0b4b47a4fd284b2ea7aa6dc9b7a24c872e6fe8659d6ea0e2b07",
       "finishedAt": "2026-12-04T09:17:38.290Z"
+    },
+    {
+      "id": "research-000424-dcf911b45e",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Alan Kay",
+      "day": "2026-12-04",
+      "runId": "47314174118",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T10:15:28.652Z",
+      "expiresAt": "2026-12-04T10:30:28.652Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
