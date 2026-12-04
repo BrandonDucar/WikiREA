@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000241-25d47be982-review-8a640bd3d9",
+  "parentJobId": "research-000241-25d47be982",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "e8c7ab45712bcead04a2a7173fb68b0a6c97860bceadd2e66da8b87f66491909",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Breadth of market",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1303192628",
+    "revision": "1303192628",
+    "observedAt": "2026-11-25T07:17:14.141Z",
+    "sourceTimestamp": "2025-07-29T15:28:11Z",
+    "sha256": "9e042a8fd3ae888d60e684edbe4af1a703a8a626c62116e2d4c3e0735727867c",
+    "excerptSha256": "9e042a8fd3ae888d60e684edbe4af1a703a8a626c62116e2d4c3e0735727867c",
+    "inspectedCharacters": 1089,
+    "totalCharacters": 1089,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition and purpose",
+      "Mechanisms correctly describe advance/decline ratio and momentum confirmation logic from source",
+      "Source IDs properly reference the single source provided",
+      "Unknowns appropriately identify gaps not covered in source material",
+      "No unsupported mechanisms or invented execution details present"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-6f4060c7-0023-45f1-aa67-b7194b640d7c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 746,
+    "outputTokens": 70
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
