@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T17:24:54.311Z",
-  "sequence": 429,
+  "updatedAt": "2026-12-04T18:18:20.417Z",
+  "sequence": 430,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19693,6 +19693,20 @@
       "packet": "research/packets/research-000429-500ff5c8e0.json",
       "packetDigest": "6d38d3c71afb35b7b089c7475433f574092aa47176cf2c2e8f30e9ecf06ced7f",
       "finishedAt": "2026-12-04T16:17:34.607Z"
+    },
+    {
+      "id": "research-000430-b7be8cac44",
+      "role": "hardware-interoperability-scout",
+      "topic": "ATC code D10",
+      "day": "2026-12-04",
+      "runId": "47396233420",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T18:18:20.417Z",
+      "expiresAt": "2026-12-04T18:33:20.417Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
