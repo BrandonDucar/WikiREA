@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T19:13:01.531Z",
+  "updatedAt": "2026-12-04T19:13:06.969Z",
   "sequence": 431,
   "jobs": [
     {
@@ -19745,13 +19745,44 @@
       "topic": "Armin Ronacher",
       "day": "2026-12-04",
       "runId": "47405930197",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T19:13:01.531Z",
       "expiresAt": "2026-12-04T19:28:01.531Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Armin Ronacher",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1373638287",
+        "revision": "1373638287",
+        "observedAt": "2026-12-04T19:13:03.814Z",
+        "sourceTimestamp": "2026-09-07T01:45:16Z",
+        "sha256": "050d639a1ad9f13f1fa8d77bff099402baaba8a835b48c2dd1f6463f7bf79ce0",
+        "excerptSha256": "050d639a1ad9f13f1fa8d77bff099402baaba8a835b48c2dd1f6463f7bf79ce0",
+        "inspectedCharacters": 7760,
+        "totalCharacters": 7760,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-2fc9f09b-2f47-4824-91a9-c61ade35b376",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2574,
+        "outputTokens": 377
+      },
+      "packet": "research/packets/research-000431-fd52efee32.json",
+      "packetDigest": "7446e0167b9e86890dc6d0bef2073fde527935de11049de0252b1bb7725ada96",
+      "finishedAt": "2026-12-04T19:13:06.969Z"
     }
   ],
   "discovered": [
@@ -20744,11 +20775,6 @@
       "title": "Altium Designer",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000100-879454f0e1"
-    },
-    {
-      "title": "Armin Ronacher",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000101-1aadab0ced"
     },
     {
       "title": "Artistic License",
@@ -29754,6 +29780,11 @@
       "title": "8-Hydroxyquinoline",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000430-b7be8cac44"
+    },
+    {
+      "title": "AI-assisted software development",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000431-fd52efee32"
     }
   ],
   "reviewJobs": [

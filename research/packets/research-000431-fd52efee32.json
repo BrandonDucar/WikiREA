@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000431-fd52efee32",
+  "topic": "Armin Ronacher",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Armin Ronacher is an Austrian open source programmer born in 1989, best known as the creator of the Flask web framework for Python. He studied Business Administration and Software Engineering at Graz University of Technology and began his career as a freelance developer for the Ubuntu community. Beyond Flask, he created the Lektor CMS and co-founded the Pallets project. He has worked at Plurk and Fireteam, and in 2026 publicly criticized the overuse of AI-assisted 'vibe coding' in the industry. Ronacher remains a frequent speaker at developer conferences and maintains a popular blog on software development.",
+    "mechanisms": [
+      {
+        "title": "Flask web framework creation",
+        "explanation": "Created the Flask microframework for Python, which became one of the two most popular web development frameworks alongside Django. The framework originated from an April Fool's joke bundling his libraries, later evolving into a standalone project under the Pallets community.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Open source library development",
+        "explanation": "Authored or co-authored several influential Python libraries including Pygments (syntax highlighter), Sphinx (documentation generator), and Jinja (template engine), originally emerging from the Pocoo umbrella project he founded while working on Ubuntu community projects.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Specific details of his role and contributions at Plurk and Fireteam",
+      "Exact nature and extent of his work on AI-assisted software development agent harnesses",
+      "Private motivations or internal decision-making processes behind his public criticism of vibe coding",
+      "Current employment status and specific projects beyond publicly reported roles"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Armin Ronacher",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373638287",
+    "revision": "1373638287",
+    "observedAt": "2026-12-04T19:13:03.814Z",
+    "sourceTimestamp": "2026-09-07T01:45:16Z",
+    "sha256": "050d639a1ad9f13f1fa8d77bff099402baaba8a835b48c2dd1f6463f7bf79ce0",
+    "excerptSha256": "050d639a1ad9f13f1fa8d77bff099402baaba8a835b48c2dd1f6463f7bf79ce0",
+    "inspectedCharacters": 7760,
+    "totalCharacters": 7760,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2fc9f09b-2f47-4824-91a9-c61ade35b376",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2574,
+    "outputTokens": 377
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "492eaed49a86a9b91e0efd21ca605716a36787ab038b03fdc0c60bf14e5b1e3b",
+  "artifactDigest": "7446e0167b9e86890dc6d0bef2073fde527935de11049de0252b1bb7725ada96"
+}
