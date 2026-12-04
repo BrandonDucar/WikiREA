@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000426-f36ee1c45f",
+  "topic": "Araucaria (software)",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Araucaria is an argument mapping tool developed in Java that visually represents arguments through diagrams, supporting analysis and storage in XML-based Argument Markup Language. Users load text, highlight portions to create nodes, and pair nodes as premise-conclusion pairs. The interface includes a diagramming window, a schemes editor, and an online database. Diagrams can be rendered as tree structures, Toulmin diagrams, or Wigmore charts. The scheme editor lets users create and apply argumentation schemes to diagrams. The software is used in legal case analysis, critical thinking instruction, and research, with an online repository for sharing diagrams. A large-scale rewrite aiming for Argument Interchange Format support is in progress.",
+    "mechanisms": [
+      {
+        "title": "Node-pairing via text highlighting",
+        "explanation": "Users highlight text segments in the left panel, which generates nodes in the right panel. Dragging a node to another establishes a premise-conclusion relationship, forming the argument diagram structure.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Scheme editor application",
+        "explanation": "The schemes editor allows creation and grouping of argumentation schemes, which can be applied entirely or partially to a diagram to analyze or reconstruct arguments using critical questions.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact mechanism of diagram translation between tree, Toulmin, and Wigmore formats",
+      "Details of online repository data persistence and query processing",
+      "Specific integration points with the Argkit library beyond stated compatibility",
+      "Whether the planned large-scale rewrite will alter core argument mapping functionality"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Araucaria (software)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388563032",
+    "revision": "1388563032",
+    "observedAt": "2026-12-04T13:16:04.072Z",
+    "sourceTimestamp": "2026-11-28T20:27:22Z",
+    "sha256": "383470aea6d49fcd43a6264bd8630bc82b3a357979f33db4f3f711a1372543db",
+    "excerptSha256": "383470aea6d49fcd43a6264bd8630bc82b3a357979f33db4f3f711a1372543db",
+    "inspectedCharacters": 12872,
+    "totalCharacters": 12872,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3b5b333c-659a-4a7c-9cc4-a379bd23b737",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3913,
+    "outputTokens": 352
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "867bf3b35bf9f0b3332046a46416a2aa41dcfa4ced959eb3d034648339194a41",
+  "artifactDigest": "04336c17880416c9a5373c8c2ee3828b8f9a820f18adf7c20417ad971ce922bf"
+}
