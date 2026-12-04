@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000424-dcf911b45e",
+  "topic": "Alan Kay",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Alan Kay is an American computer scientist born in 1940, best known for pioneering object-oriented programming, graphical user interfaces, and the Dynabook concept. His career spans Xerox PARC, Apple, Disney, and HP Labs, where he advanced educational computing and networked collaborative environments. He received the Turing Award in 2003 and Kyoto Prize for his foundational contributions to computing and education.",
+    "mechanisms": [
+      {
+        "title": "Object-oriented programming and messaging",
+        "explanation": "Kay coined the term \"object-oriented\" and championed messaging as the core concept, shifting focus from data structures to communication between encapsulated units. He noted the term \"objects\" often distracts from the bigger idea of message passing.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Graphical user interface and desktop metaphor",
+        "explanation": "At Xerox PARC, Kay led the design of the first modern windowed desktop interface and the overlapping windowing GUI. He also conceived the Dynabook, a portable educational platform that influenced laptop, tablet, and e-book designs.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact details of his doctoral dissertation implementation beyond the FLEX language description",
+      "The full scope of his influence on specific later software projects without direct attribution",
+      "Private internal design decisions at commercial labs he worked for",
+      "Whether his educational theories directly dictated specific software features"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alan Kay",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369059454",
+    "revision": "1369059454",
+    "observedAt": "2026-12-04T10:15:31.026Z",
+    "sourceTimestamp": "2026-08-12T17:07:48Z",
+    "sha256": "fd202313356cc7a55407f79d4140f700fef4fa467be25a2cc3d0f358d03ccd0f",
+    "excerptSha256": "9395a5aa60d1becac978fa5ee049332800efe7c26b5d8b7e6179082742fba639",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 26125,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-04d99742-f371-4231-9af9-c2a0a5f3bd0d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4198,
+    "outputTokens": 328
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "39cb3df694d848fc96ad6dd072de256fd4da2918e49c7a040d696456c3688804",
+  "artifactDigest": "07506583bdfac0aba92678bb38cc19ee71acf564913ea533662616f56f20bbbd"
+}

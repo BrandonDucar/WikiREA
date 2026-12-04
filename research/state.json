@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T10:15:28.652Z",
+  "updatedAt": "2026-12-04T10:15:33.787Z",
   "sequence": 424,
   "jobs": [
     {
@@ -19418,13 +19418,44 @@
       "topic": "Alan Kay",
       "day": "2026-12-04",
       "runId": "47314174118",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T10:15:28.652Z",
       "expiresAt": "2026-12-04T10:30:28.652Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Alan Kay",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1369059454",
+        "revision": "1369059454",
+        "observedAt": "2026-12-04T10:15:31.026Z",
+        "sourceTimestamp": "2026-08-12T17:07:48Z",
+        "sha256": "fd202313356cc7a55407f79d4140f700fef4fa467be25a2cc3d0f358d03ccd0f",
+        "excerptSha256": "9395a5aa60d1becac978fa5ee049332800efe7c26b5d8b7e6179082742fba639",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 26125,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-04d99742-f371-4231-9af9-c2a0a5f3bd0d",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4198,
+        "outputTokens": 328
+      },
+      "packet": "research/packets/research-000424-dcf911b45e.json",
+      "packetDigest": "07506583bdfac0aba92678bb38cc19ee71acf564913ea533662616f56f20bbbd",
+      "finishedAt": "2026-12-04T10:15:33.787Z"
     }
   ],
   "discovered": [
@@ -20687,11 +20718,6 @@
       "title": "Arrowhead matrix",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000113-1521ddfec4"
-    },
-    {
-      "title": "Alan Kay",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000114-65951320f6"
     },
     {
       "title": "Alan Perlis",
@@ -23465,11 +23491,6 @@
     },
     {
       "title": "Adele Goldberg (linguist)",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000217-cf7a73d9bd"
-    },
-    {
-      "title": "Alan Kay",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000217-cf7a73d9bd"
     },
@@ -29427,6 +29448,16 @@
       "title": "AA tree",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000423-716257caaf"
+    },
+    {
+      "title": "AIDA/Web",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000424-dcf911b45e"
+    },
+    {
+      "title": "Adele Goldstine",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000424-dcf911b45e"
     }
   ],
   "reviewJobs": [
