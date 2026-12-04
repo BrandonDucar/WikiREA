@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000416-0bcf7cf31e",
+  "topic": "Crowdfunding",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Crowdfunding aggregates small contributions from many backers via internet platforms to fund projects without traditional financial intermediaries. Originating in 2006, it enables project initiators to present ideas, while supporters contribute funds in exchange for rewards or other incentives. Platforms mediate the process, and campaigns span categories such as creative arts, technology, medical expenses, and social entrepreneurship. Despite its growth—over $34 billion raised globally in 2015—concerns exist regarding fraud, particularly in health-related campaigns. The model's roots trace to pre-internet subscription schemes and community pooling, but the modern internet-mediated registry format distinguishes current practice.",
+    "mechanisms": [
+      {
+        "title": "Platform-mediated aggregation",
+        "explanation": "Project initiators present proposals on dedicated internet platforms that host the campaign, set funding goals, and manage backer contributions. The platform infrastructure collects and aggregates small donations from a large number of supporters, enabling funding without standard financial intermediaries.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Reward-based incentive structure",
+        "explanation": "Backers typically contribute in exchange for rewards, such as early product access, merchandise, or recognition. This incentive model differentiates crowdfunding from pure donation and aligns supporter interests with project delivery, though the encyclopedia notes that actual product flow often begins after funding concludes.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact algorithmic ranking of campaigns within platform interfaces",
+      "Long-term success rates of campaigns across unmonitored categories",
+      "Internal moderation policies for verifying project legitimacy",
+      "Mechanisms ensuring fund disbursement if projects fail to deliver"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Crowdfunding",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388338487",
+    "revision": "1388338487",
+    "observedAt": "2026-12-04T01:35:17.060Z",
+    "sourceTimestamp": "2026-11-27T18:25:20Z",
+    "sha256": "44a2dc82a1e4647ba50dc69c41f47d7f412c9465196e7f212435423ff8f4a440",
+    "excerptSha256": "4ef70a14c4e1016b585582194953231fbec261ee314a3f5e96d809d6da282b51",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 109477,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-5f4df952-c323-4cb6-9c9c-ed9ef003b420",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4611,
+    "outputTokens": 375
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "8f791b1cda27acd5406979ab28c2396dcbd75336c0683aff4c174e637abaa891",
+  "artifactDigest": "ab8d49ed510e26c0f7e038de0b151990561db91fb3629cfa759546881c4d8954"
+}
