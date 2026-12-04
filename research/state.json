@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T06:24:09.043Z",
+  "updatedAt": "2026-12-04T06:24:16.439Z",
   "sequence": 420,
   "jobs": [
     {
@@ -19234,21 +19234,47 @@
       "topic": "(Pentamethylcyclopentadienyl)aluminium(I)",
       "day": "2026-12-04",
       "runId": "47281007622",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T06:24:09.043Z",
       "expiresAt": "2026-12-04T06:39:09.043Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "(Pentamethylcyclopentadienyl)aluminium(I)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1345201725",
+        "revision": "1345201725",
+        "observedAt": "2026-12-04T06:24:11.900Z",
+        "sourceTimestamp": "2026-03-24T21:43:11Z",
+        "sha256": "cd53a4f2e918f6bb98e176304548529c8dfb7a61ea32ebc6bbb3ba2f4cc8ab1c",
+        "excerptSha256": "9f3498e6f3b7362c70efe135883ebad8bbbb9246c3fa31d0fc1efaaf03fa235b",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 19775,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0b468106-a251-42ca-9674-68c0feedf99c",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5633,
+        "outputTokens": 529
+      },
+      "packet": "research/packets/research-000420-370b600297.json",
+      "packetDigest": "2bfc49c55660ed95a20718efef1ce9d051cb89273317b718e06d63de45e80266",
+      "finishedAt": "2026-12-04T06:24:16.439Z"
     }
   ],
   "discovered": [
-    {
-      "title": "(Pentamethylcyclopentadienyl)aluminium(I)",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000039-b3bf8fba69"
-    },
     {
       "title": "ATC code D10",
       "role": "hardware-interoperability-scout",
@@ -29243,6 +29269,11 @@
       "title": "A. Nico Habermann Award",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000419-a0c9fed793"
+    },
+    {
+      "title": "Actinide",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000420-370b600297"
     }
   ],
   "reviewJobs": [

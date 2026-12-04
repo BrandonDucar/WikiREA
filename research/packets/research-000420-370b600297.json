@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000420-370b600297",
+  "topic": "(Pentamethylcyclopentadienyl)aluminium(I)",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Pentamethylcyclopentadienylaluminium(I) (AlCp*) is a room-temperature stable monovalent aluminium organometallic compound first synthesized in 1991. It typically exists as a yellow tetrameric crystal [Cp*Al]4, featuring an Al4 tetrahedron with pentamethylcyclopentadienyl rings η5-coordinated to each aluminium centre. The Al-Al bonds within the tetramer are significantly shorter than those in other Group 13 monovalent Cp* compounds, indicating strong metal-metal interactions. While the tetrameric form is the stable isolated state, monomeric Cp*Al can be generated in argon matrices. The compound decomposes above 100 °C and serves as a precursor for heterocubane and iminoalane structures.",
+    "mechanisms": [
+      {
+        "title": "Tetrameric Al4 Core Formation",
+        "explanation": "Four AlCp* units assemble into a tetrahedral Al4 framework where each aluminium centre is η5-coordinated by a Cp* ring. The Al-Al bond distance of 276.9 pm reflects strong metal-metal interactions, shorter than metallic aluminium (286 pm) and dramatically shorter than analogous indium or thallium Cp* compounds.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Disproportionation and Precursor Synthesis",
+        "explanation": "The tetramer [Cp*Al]4 can be synthesized by reduction of Cp*AlX2 (X = Cl, Br, I) using potassium metal or Na/K alloys. It also undergoes controlled disproportionation with Lewis bases or chalcogens to yield heterocubane structures [Cp*AlE]4 (E = Se, Te, S, O), where the original Al4 core is retained or modified through ligand substitution.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact electronic structure governing the unusually short Al-Al bonds in the tetramer compared to other Group 13 monovalent Cp* compounds",
+      "Whether monomeric Cp*Al retains the same bonding motif in the gas phase as observed in argon matrices",
+      "The role of methyl C-H agostic interactions in stabilizing the tetrameric structure relative to Al-Al bonding contributions",
+      "Long-term thermal decomposition pathways of [Cp*Al]4 beyond 100 °C and the formation mechanisms of byproduct Cp*H and Al(0)"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "(Pentamethylcyclopentadienyl)aluminium(I)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1345201725",
+    "revision": "1345201725",
+    "observedAt": "2026-12-04T06:24:11.900Z",
+    "sourceTimestamp": "2026-03-24T21:43:11Z",
+    "sha256": "cd53a4f2e918f6bb98e176304548529c8dfb7a61ea32ebc6bbb3ba2f4cc8ab1c",
+    "excerptSha256": "9f3498e6f3b7362c70efe135883ebad8bbbb9246c3fa31d0fc1efaaf03fa235b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19775,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0b468106-a251-42ca-9674-68c0feedf99c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5633,
+    "outputTokens": 529
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "1dab12443773abf6db7f6d051e3f6601430a24e1de72471ce44672611588fd1b",
+  "artifactDigest": "2bfc49c55660ed95a20718efef1ce9d051cb89273317b718e06d63de45e80266"
+}
