@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T18:18:25.334Z",
-  "sequence": 430,
+  "updatedAt": "2026-12-04T19:13:01.531Z",
+  "sequence": 431,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19738,6 +19738,20 @@
       "packet": "research/packets/research-000430-b7be8cac44.json",
       "packetDigest": "a91ff7c356c0df3b4ee01ff069a32b956079e18791e34a9ac39c978d75d7042f",
       "finishedAt": "2026-12-04T18:18:25.334Z"
+    },
+    {
+      "id": "research-000431-fd52efee32",
+      "role": "market-data-researcher",
+      "topic": "Armin Ronacher",
+      "day": "2026-12-04",
+      "runId": "47405930197",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T19:13:01.531Z",
+      "expiresAt": "2026-12-04T19:28:01.531Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
