@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T05:26:58.523Z",
-  "sequence": 419,
+  "updatedAt": "2026-12-04T06:24:09.043Z",
+  "sequence": 420,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19227,6 +19227,20 @@
       "packet": "research/packets/research-000419-a0c9fed793.json",
       "packetDigest": "365ca070d303ac2da425fb5173ec955d741b8bb69ff8e4f24a4c5142f9802a01",
       "finishedAt": "2026-12-04T04:15:34.671Z"
+    },
+    {
+      "id": "research-000420-370b600297",
+      "role": "hardware-interoperability-scout",
+      "topic": "(Pentamethylcyclopentadienyl)aluminium(I)",
+      "day": "2026-12-04",
+      "runId": "47281007622",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T06:24:09.043Z",
+      "expiresAt": "2026-12-04T06:39:09.043Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
