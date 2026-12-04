@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T14:16:29.853Z",
-  "sequence": 427,
+  "updatedAt": "2026-12-04T15:15:29.778Z",
+  "sequence": 428,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19595,6 +19595,20 @@
       "packet": "research/packets/research-000427-cbaa0e3205.json",
       "packetDigest": "aa48512ef60400f25c8d5a35b40aa9cfa64978de97b49759e8189d5945120704",
       "finishedAt": "2026-12-04T14:16:29.853Z"
+    },
+    {
+      "id": "research-000428-634bc2bca8",
+      "role": "game-mechanic-researcher",
+      "topic": "3D graphics",
+      "day": "2026-12-04",
+      "runId": "47362781193",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T15:15:29.778Z",
+      "expiresAt": "2026-12-04T15:30:29.778Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
