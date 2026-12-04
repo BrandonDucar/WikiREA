@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T21:24:48.947Z",
-  "sequence": 433,
+  "updatedAt": "2026-12-04T22:13:15.927Z",
+  "sequence": 434,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19877,6 +19877,20 @@
       "packet": "research/packets/research-000433-02005e5d8e.json",
       "packetDigest": "4953bbbfa6bbc9eb7b82888a26fffc0d0ba1094e685158e0e9435ee3d9717647",
       "finishedAt": "2026-12-04T21:13:41.341Z"
+    },
+    {
+      "id": "research-000434-3f9ee33226",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Alan Perlis",
+      "day": "2026-12-04",
+      "runId": "47436075822",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T22:13:15.927Z",
+      "expiresAt": "2026-12-04T22:28:15.927Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
