@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T07:17:14.965Z",
+  "updatedAt": "2026-12-04T07:17:19.950Z",
   "sequence": 421,
   "jobs": [
     {
@@ -19279,13 +19279,44 @@
       "topic": "Apple Public Source License",
       "day": "2026-12-04",
       "runId": "47287965834",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T07:17:14.965Z",
       "expiresAt": "2026-12-04T07:32:14.965Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Apple Public Source License",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389155058",
+        "revision": "1389155058",
+        "observedAt": "2026-12-04T07:17:17.450Z",
+        "sourceTimestamp": "2026-12-02T02:49:27Z",
+        "sha256": "c131729379504fb2dc3aae5358d2e01258b02cbbace61c15ecdcf1ac690b5171",
+        "excerptSha256": "c131729379504fb2dc3aae5358d2e01258b02cbbace61c15ecdcf1ac690b5171",
+        "inspectedCharacters": 4024,
+        "totalCharacters": 4024,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-2433a1c2-6ca2-4531-8ad4-5b72db8db1c4",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1287,
+        "outputTokens": 278
+      },
+      "packet": "research/packets/research-000421-77053a1f8b.json",
+      "packetDigest": "86b67e730d9a953c09077c37ea1a6614919a48af91ec43135f5f64219d2faaa0",
+      "finishedAt": "2026-12-04T07:17:19.950Z"
     }
   ],
   "discovered": [
@@ -20308,11 +20339,6 @@
       "title": "Altium Designer",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000100-879454f0e1"
-    },
-    {
-      "title": "Apple Public Source License",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000101-1aadab0ced"
     },
     {
       "title": "Armin Ronacher",
@@ -26955,11 +26981,6 @@
       "discoveredFrom": "research-000336-0b79aaa56c"
     },
     {
-      "title": "Apple Public Source License",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000336-0b79aaa56c"
-    },
-    {
       "title": "Artistic License",
       "role": "application-tracer",
       "discoveredFrom": "research-000336-0b79aaa56c"
@@ -29288,6 +29309,16 @@
       "title": "Actinide",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000420-370b600297"
+    },
+    {
+      "title": "Binary blob",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000421-77053a1f8b"
+    },
+    {
+      "title": "Bonjour (software)",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000421-77053a1f8b"
     }
   ],
   "reviewJobs": [

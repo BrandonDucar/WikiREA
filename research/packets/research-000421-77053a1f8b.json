@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000421-77053a1f8b",
+  "topic": "Apple Public Source License",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Apple Inc. released the Darwin operating system under the Apple Public Source License (APSL) to encourage community involvement. The license permits linking with proprietary software but carries partial copyleft obligations. If external derivatives are distributed, their source code must be made available. Many Apple components have been relicensed under the Apache License, though most OS source remains under APSL.",
+    "mechanisms": [
+      {
+        "title": "Source disclosure requirement",
+        "explanation": "The license mandates that external derivatives of the original source must release their source code under the same terms, similar to the GNU Affero General Public License.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Partial copyleft and linking provisions",
+        "explanation": "The license allows linking with proprietary software and permits derivative works, but its copyleft is partial and not compatible with the GNU General Public License.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Full scope of relicensing transitions from APSL to other licenses",
+      "Exact legal interpretation of linking obligations across derivative works",
+      "Current status and coverage of all Apple OS components under APSL",
+      "Compatibility details with licenses beyond the GNU GPL"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Apple Public Source License",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389155058",
+    "revision": "1389155058",
+    "observedAt": "2026-12-04T07:17:17.450Z",
+    "sourceTimestamp": "2026-12-02T02:49:27Z",
+    "sha256": "c131729379504fb2dc3aae5358d2e01258b02cbbace61c15ecdcf1ac690b5171",
+    "excerptSha256": "c131729379504fb2dc3aae5358d2e01258b02cbbace61c15ecdcf1ac690b5171",
+    "inspectedCharacters": 4024,
+    "totalCharacters": 4024,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2433a1c2-6ca2-4531-8ad4-5b72db8db1c4",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1287,
+    "outputTokens": 278
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "fb73abb9893c301faa5a641fb0ea54ba171ac5166b2dd84530ac1bf0cc6d0d9a",
+  "artifactDigest": "86b67e730d9a953c09077c37ea1a6614919a48af91ec43135f5f64219d2faaa0"
+}
