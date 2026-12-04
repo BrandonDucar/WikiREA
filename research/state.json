@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T19:25:10.346Z",
-  "sequence": 431,
+  "updatedAt": "2026-12-04T20:15:40.595Z",
+  "sequence": 432,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19783,6 +19783,20 @@
       "packet": "research/packets/research-000431-fd52efee32.json",
       "packetDigest": "7446e0167b9e86890dc6d0bef2073fde527935de11049de0252b1bb7725ada96",
       "finishedAt": "2026-12-04T19:13:06.969Z"
+    },
+    {
+      "id": "research-000432-5ca09ac30c",
+      "role": "music-events",
+      "topic": "Akai S1000",
+      "day": "2026-12-04",
+      "runId": "47416737152",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-04T20:15:40.595Z",
+      "expiresAt": "2026-12-04T20:30:40.595Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
