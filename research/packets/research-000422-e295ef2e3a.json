@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000422-e295ef2e3a",
+  "topic": "Akai Professional",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Akai Professional originated as a music division of the Japanese electronics manufacturer Akai Electric Company Ltd in 1980, focusing on production and stage equipment. After the parent company's 2000 collapse, the electronic instrument division was spun off as a separate business in 1999 and acquired by Jack O'Donnell in 2005, becoming part of inMusic Brands. The division is no longer associated with the main Akai consumer electronics brand.",
+    "mechanisms": [
+      {
+        "title": "Corporate restructuring and spin-off",
+        "explanation": "The Akai Professional electronic instrument division was established as a separate business in 1999, prior to the parent company's insolvency in 2000. This division was subsequently acquired by Jack O'Donnell in 2005 and integrated into his inMusic Brands group, operating independently of the legacy Akai consumer brand.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Brand separation and ownership transfer",
+        "explanation": "Following the 2000 bankruptcy of Akai Electric Company Ltd and the subsequent ownership change to Grande Holdings, the Akai Professional division became distinct from the consumer electronics brand. The division's brand and operations were transferred to inMusic Brands, creating a separate entity for music production gear under new ownership.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact timeline of the 1980 founding of the music division relative to the parent company's decline",
+      "Details of the technological transition from analog synthesizers to digital production equipment",
+      "Specifics of the partnership arrangements that enabled distribution of Akai Professional products",
+      "Complete list of product lines and their market performance across different regions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Akai",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385757152",
+    "revision": "1385757152",
+    "observedAt": "2026-12-04T08:19:27.960Z",
+    "sourceTimestamp": "2026-11-15T02:24:58Z",
+    "sha256": "eb354bf107d594001a5b0a5c45ba8eff846078ebf677f2ca221bfe0b88694eb6",
+    "excerptSha256": "2131c095c096633edd48475baca094ee991bca54ffb88e8cbdaff2c72f4efab8",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 43227,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3a83b740-98c2-4f90-a350-61f81234e5f7",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4448,
+    "outputTokens": 389
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "6a215541b3f51ca29dc18fe770a41fae06e4c2c1e1d77d9456c954e50964d44f",
+  "artifactDigest": "86e47af1b0c2f2a1c0d6121190b919363419dfe8f1b380cd1f5afd041df89f10"
+}
