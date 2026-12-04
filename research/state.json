@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T18:18:20.417Z",
+  "updatedAt": "2026-12-04T18:18:25.334Z",
   "sequence": 430,
   "jobs": [
     {
@@ -19700,21 +19700,47 @@
       "topic": "ATC code D10",
       "day": "2026-12-04",
       "runId": "47396233420",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T18:18:20.417Z",
       "expiresAt": "2026-12-04T18:33:20.417Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ATC code D10",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1363027459",
+        "revision": "1363027459",
+        "observedAt": "2026-12-04T18:18:23.033Z",
+        "sourceTimestamp": "2026-07-07T16:55:45Z",
+        "sha256": "fb3837c91dc60e5f2076fe44366bab8afad9d1ca7de6ccefac5bcc35cf10d734",
+        "excerptSha256": "fb3837c91dc60e5f2076fe44366bab8afad9d1ca7de6ccefac5bcc35cf10d734",
+        "inspectedCharacters": 2058,
+        "totalCharacters": 2058,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-9ff853fc-069e-4126-be0c-3560491f5880",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1057,
+        "outputTokens": 281
+      },
+      "packet": "research/packets/research-000430-b7be8cac44.json",
+      "packetDigest": "a91ff7c356c0df3b4ee01ff069a32b956079e18791e34a9ac39c978d75d7042f",
+      "finishedAt": "2026-12-04T18:18:25.334Z"
     }
   ],
   "discovered": [
-    {
-      "title": "ATC code D10",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000039-b3bf8fba69"
-    },
     {
       "title": "Abrasive",
       "role": "hardware-interoperability-scout",
@@ -29709,6 +29735,11 @@
       "title": "C-list (computer security)",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000429-500ff5c8e0"
+    },
+    {
+      "title": "8-Hydroxyquinoline",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000430-b7be8cac44"
     }
   ],
   "reviewJobs": [

@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000430-b7be8cac44",
+  "topic": "ATC code D10",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ATC code D10 categorizes anti-acne preparations for topical and systemic use. Topical agents include corticosteroids, sulfur compounds, retinoids, peroxides, and anti-infectives. Systemic options consist primarily of retinoids and other agents. The classification groups substances by pharmacological mechanism rather than chemical structure alone.",
+    "mechanisms": [
+      {
+        "title": "Corticosteroid and sulfur action",
+        "explanation": "Corticosteroids reduce inflammation associated with acne lesions. Sulfur compounds act as keratolytics and have mild antimicrobial properties, helping to unclog pores and reduce bacterial load on the skin.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Retinoid and peroxide mechanisms",
+        "explanation": "Retinoids normalize follicular keratinization and reduce comedone formation. Peroxides, particularly benzoyl peroxide, exert antimicrobial effects and assist in shedding dead skin cells to prevent follicle blockage.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Precise molecular pathways for individual agents within each subclass",
+      "Systemic absorption rates and long-term accumulation profiles",
+      "Specific drug-interaction dynamics across the listed combinations",
+      "Detailed formulation factors influencing topical efficacy"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ATC code D10",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1363027459",
+    "revision": "1363027459",
+    "observedAt": "2026-12-04T18:18:23.033Z",
+    "sourceTimestamp": "2026-07-07T16:55:45Z",
+    "sha256": "fb3837c91dc60e5f2076fe44366bab8afad9d1ca7de6ccefac5bcc35cf10d734",
+    "excerptSha256": "fb3837c91dc60e5f2076fe44366bab8afad9d1ca7de6ccefac5bcc35cf10d734",
+    "inspectedCharacters": 2058,
+    "totalCharacters": 2058,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-9ff853fc-069e-4126-be0c-3560491f5880",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1057,
+    "outputTokens": 281
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "4a890ae8a89fd6e0e621520e4acecccbae076e8ac3d877651c32e52e03ba3b1f",
+  "artifactDigest": "a91ff7c356c0df3b4ee01ff069a32b956079e18791e34a9ac39c978d75d7042f"
+}
