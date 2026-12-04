@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000417-19677684ff",
+  "topic": "26-bit computing",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "26-bit computing refers to data units, integers, or memory addresses that are 26 bits wide, allowing representation of unsigned values up to 67,108,863. Historically, it appeared as a transitional addressing mode in two processor families: certain IBM System/370 mainframes and early ARM processors. In IBM's case, it provided a short-term increase in physical memory capacity beyond a 24-bit limit, though it was quickly superseded by 31-bit addressing. In early ARM designs, 26-bit architecture combined the program counter and status register into a single register, enabling efficient subroutine calls and interrupt handling, though it limited addressable memory to 64 MiB.",
+    "mechanisms": [
+      {
+        "title": "IBM System/370 Extended Real Addressing",
+        "explanation": "IBM introduced 26-bit real memory addressing in second-generation System/370 models to increase attachable physical memory by a factor of four beyond the 24-bit limit. This mode was a temporary solution, as IBM soon after introduced 31-bit addressing which expanded both physical and virtual addresses, and eventually dropped 26-bit support entirely from descendant mainframes.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Early ARM Combined PC/PSR Design",
+        "explanation": "Original ARM processors combined the program counter and processor status register into one 32-bit register, with the lower 26 bits holding the program counter (always word-aligned) and the high 6 bits holding status flags. This allowed mode bits to reuse the two least-significant zero bits, enabling four modes (USR26, SVC26, IRQ26, FIQ26) and efficient single-operation saving/restoring of context, which improved subroutine call and interrupt response speed despite the 26-bit address bus limiting memory to 64 MiB.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Full details of IBM's internal rationale for the 26-bit to 31-bit transition beyond the stated timeline",
+      "Whether 26-bit mode on IBM systems affected virtual address translation mechanisms",
+      "Specific performance benchmarks comparing 26-bit and 32-bit ARM subroutine overhead",
+      "Precise reasons for ARM's eventual removal of 26-bit compatibility from architecture version 5 onwards"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "26-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1334047952",
+    "revision": "1334047952",
+    "observedAt": "2026-12-04T02:22:47.247Z",
+    "sourceTimestamp": "2026-01-21T05:55:12Z",
+    "sha256": "3e3eaa1f27abe57df922817efdded3ff59d4d9bc269e30beda9e327de386ddac",
+    "excerptSha256": "3e3eaa1f27abe57df922817efdded3ff59d4d9bc269e30beda9e327de386ddac",
+    "inspectedCharacters": 5284,
+    "totalCharacters": 5284,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3b391e9b-d781-4b33-bb74-2c139b1553c2",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1526,
+    "outputTokens": 523
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "088e22fd83ca4d6b8f6b5d33cea9ef3008a49056cf51712e37df2b77c0f84e52",
+  "artifactDigest": "8fcfc8280d607d4699b0fbdc73ce613cd711e616217e1a7c99aad307ba039cce"
+}

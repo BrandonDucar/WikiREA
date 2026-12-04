@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T02:22:44.981Z",
+  "updatedAt": "2026-12-04T02:22:50.804Z",
   "sequence": 417,
   "jobs": [
     {
@@ -19091,13 +19091,44 @@
       "topic": "26-bit computing",
       "day": "2026-12-04",
       "runId": "47251091217",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-04T02:22:44.981Z",
       "expiresAt": "2026-12-04T02:37:44.981Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "26-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1334047952",
+        "revision": "1334047952",
+        "observedAt": "2026-12-04T02:22:47.247Z",
+        "sourceTimestamp": "2026-01-21T05:55:12Z",
+        "sha256": "3e3eaa1f27abe57df922817efdded3ff59d4d9bc269e30beda9e327de386ddac",
+        "excerptSha256": "3e3eaa1f27abe57df922817efdded3ff59d4d9bc269e30beda9e327de386ddac",
+        "inspectedCharacters": 5284,
+        "totalCharacters": 5284,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-3b391e9b-d781-4b33-bb74-2c139b1553c2",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1526,
+        "outputTokens": 523
+      },
+      "packet": "research/packets/research-000417-19677684ff.json",
+      "packetDigest": "8fcfc8280d607d4699b0fbdc73ce613cd711e616217e1a7c99aad307ba039cce",
+      "finishedAt": "2026-12-04T02:22:50.804Z"
     }
   ],
   "discovered": [
@@ -20270,16 +20301,6 @@
       "title": "26-bit",
       "role": "application-tracer",
       "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
-      "title": "26-bit computing",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000106-88d3584ddb"
-    },
-    {
-      "title": "26-bit computing",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000107-a83fc40ab1"
     },
     {
       "title": "31-bit computing",
@@ -29100,6 +29121,11 @@
       "title": "2019 Lyft and Uber drivers' strikes",
       "role": "application-tracer",
       "discoveredFrom": "research-000416-0bcf7cf31e"
+    },
+    {
+      "title": "60-bit computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000417-19677684ff"
     }
   ],
   "reviewJobs": [
