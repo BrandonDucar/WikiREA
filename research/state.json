@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T02:19:55.130Z",
-  "sequence": 437,
+  "updatedAt": "2026-12-05T03:16:45.508Z",
+  "sequence": 438,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20061,6 +20061,20 @@
       "packet": "research/packets/research-000437-73a02150e0.json",
       "packetDigest": "b06a45f3bfafe5763bc100944222faeeda08611d180eb9beff26dcb9976db0eb",
       "finishedAt": "2026-12-05T02:19:55.130Z"
+    },
+    {
+      "id": "research-000438-aa620bf51a",
+      "role": "game-mechanic-researcher",
+      "topic": "4X",
+      "day": "2026-12-05",
+      "runId": "47472334395",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T03:16:45.508Z",
+      "expiresAt": "2026-12-05T03:31:45.508Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
