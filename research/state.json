@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T20:13:57.521Z",
-  "sequence": 452,
+  "updatedAt": "2026-12-05T21:13:00.433Z",
+  "sequence": 453,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20768,6 +20768,20 @@
       "packet": "research/packets/research-000452-6cace6183b.json",
       "packetDigest": "ce36cf8fe1be12dc1de3ae19786bfcf7a416b1857822a2d521f4f50d6b0dff1e",
       "finishedAt": "2026-12-05T20:13:57.521Z"
+    },
+    {
+      "id": "research-000453-b14c7b47cc",
+      "role": "adversarial-reviewer",
+      "topic": "Boost Graph Library",
+      "day": "2026-12-05",
+      "runId": "47569874368",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T21:13:00.433Z",
+      "expiresAt": "2026-12-05T21:28:00.433Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
