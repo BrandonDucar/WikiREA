@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000252-1543f0c25f-review-8a640bd3d9",
+  "parentJobId": "research-000252-1543f0c25f",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "206b641b0a73a0ce240ad62c16b2e748a18c75b90c9262b10014a51c0b69964b",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Johann Sebastian Bach",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386818268",
+    "revision": "1386818268",
+    "observedAt": "2026-11-25T20:14:51.117Z",
+    "sourceTimestamp": "2026-11-20T20:08:51Z",
+    "sha256": "2acb8e34839ac7f251ba42828fdca38231db2a3e2f92aa5c3d1e31eda0a43cbb",
+    "excerptSha256": "d0c7b16e98070b3014c1bea464f2016005635df5d1dafe95383ee2de63e01c1a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 165125,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on Bach's life, works, and historical reception",
+      "Mechanisms correctly capture counterpoint/harmonic organisation and church/secular composition cycles with proper source attribution",
+      "Unknowns appropriately identify gaps in early education, employer relations, and lost works as noted in source",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'primarily known as an organist in his own lifetime' and 'reputation grew after' preserve historical nuance"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-36366a47-f2c2-424f-9e7f-d9d950ec9616",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4659,
+    "outputTokens": 112
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
