@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000439-9af0b00345",
+  "topic": "Alan J. Perlis",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Alan J. Perlis (1922–1990) was an American computer scientist and professor at Purdue, Carnegie Mellon, and Yale universities. He is best known for pioneering work in programming languages, notably the Internal Translator compiler and his role in the ALGOL language development. In 1966, he became the first recipient of the ACM Turing Award for his influence on advanced programming techniques and compiler construction. Later in his career, he authored the widely quoted \"Epigrams on Programming\" and contributed to the APL language discourse.",
+    "mechanisms": [
+      {
+        "title": "Compiler innovation",
+        "explanation": "Perlis developed the Internal Translator (IT), described by Donald Knuth as the first successful compiler, which demonstrated practical compilation techniques and influenced subsequent compiler construction practices.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Programming language design and advocacy",
+        "explanation": "He contributed to the ALGOL programming language team and later wrote extensively about APL, advocating for its expressive power while acknowledging its niche characteristics, as reflected in his epigrams and publications.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical details of the Internal Translator's implementation beyond its designation as a compiler",
+      "The specific nature of his contributions to ALGOL beyond team membership",
+      "Whether his epigrams reflect personal programming experience or generalized observations",
+      "The extent of his direct involvement in APL language development versus advocacy"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alan Perlis",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370560028",
+    "revision": "1370560028",
+    "observedAt": "2026-12-05T04:16:39.279Z",
+    "sourceTimestamp": "2026-08-21T21:02:02Z",
+    "sha256": "d6b270447d61dc45ba0a99cf6a330efe04ff5cd9fa825e9e17cdd72449f7bd54",
+    "excerptSha256": "d6b270447d61dc45ba0a99cf6a330efe04ff5cd9fa825e9e17cdd72449f7bd54",
+    "inspectedCharacters": 8683,
+    "totalCharacters": 8683,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3ad21665-31e2-4e98-88a6-193ad75c3595",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2775,
+    "outputTokens": 338
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "5934dde6d913f6fd6b0c270e1c5538649cd7b8a32759daf44901905b9fbaf4d6",
+  "artifactDigest": "585f565067747e5ac5fca0a12dcdd7b54684b51f4b0d22d9babf39644afbec90"
+}

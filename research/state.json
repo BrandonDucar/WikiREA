@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T04:16:36.379Z",
+  "updatedAt": "2026-12-05T04:16:44.012Z",
   "sequence": 439,
   "jobs": [
     {
@@ -20117,13 +20117,44 @@
       "topic": "Alan J. Perlis",
       "day": "2026-12-05",
       "runId": "47477755159",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T04:16:36.379Z",
       "expiresAt": "2026-12-05T04:31:36.379Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Alan Perlis",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1370560028",
+        "revision": "1370560028",
+        "observedAt": "2026-12-05T04:16:39.279Z",
+        "sourceTimestamp": "2026-08-21T21:02:02Z",
+        "sha256": "d6b270447d61dc45ba0a99cf6a330efe04ff5cd9fa825e9e17cdd72449f7bd54",
+        "excerptSha256": "d6b270447d61dc45ba0a99cf6a330efe04ff5cd9fa825e9e17cdd72449f7bd54",
+        "inspectedCharacters": 8683,
+        "totalCharacters": 8683,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-3ad21665-31e2-4e98-88a6-193ad75c3595",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2775,
+        "outputTokens": 338
+      },
+      "packet": "research/packets/research-000439-9af0b00345.json",
+      "packetDigest": "585f565067747e5ac5fca0a12dcdd7b54684b51f4b0d22d9babf39644afbec90",
+      "finishedAt": "2026-12-05T04:16:44.012Z"
     }
   ],
   "discovered": [
@@ -20181,11 +20212,6 @@
       "title": "Adventure game",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000041-c1ea4d135e"
-    },
-    {
-      "title": "Alan J. Perlis",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000042-8e197eee6c"
     },
     {
       "title": "Alexander Waibel",
@@ -30126,6 +30152,11 @@
       "title": "4X (disambiguation)",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000438-aa620bf51a"
+    },
+    {
+      "title": "A+ (programming language)",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000439-9af0b00345"
     }
   ],
   "reviewJobs": [
