@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T21:24:16.363Z",
-  "sequence": 453,
+  "updatedAt": "2026-12-05T22:13:03.283Z",
+  "sequence": 454,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20817,6 +20817,20 @@
       "packet": "research/packets/research-000453-b14c7b47cc.json",
       "packetDigest": "41c0ac2396546d31941fed9d121f1dd977bc382a3c7348c28f842e2820d58f6d",
       "finishedAt": "2026-12-05T21:13:05.598Z"
+    },
+    {
+      "id": "research-000454-a841753952",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Allen Newell",
+      "day": "2026-12-05",
+      "runId": "47575597084",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T22:13:03.283Z",
+      "expiresAt": "2026-12-05T22:28:03.283Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
