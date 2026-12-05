@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000251-e92f0ee951-review-8a640bd3d9",
+  "parentJobId": "research-000251-e92f0ee951",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "cf18e01fa676566d0bf9db7addf779a289edab4b1e457cc6fdc20fcd3cfee561",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alation",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384313848",
+    "revision": "1384313848",
+    "observedAt": "2026-11-25T19:12:13.682Z",
+    "sourceTimestamp": "2026-11-07T17:59:39Z",
+    "sha256": "440307546d11962cdb77633b4718dae3c38f21c50c18d87f2e85416d918830eb",
+    "excerptSha256": "440307546d11962cdb77633b4718dae3c38f21c50c18d87f2e85416d918830eb",
+    "inspectedCharacters": 13673,
+    "totalCharacters": 13673,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects founding year, product focus, and key metrics from source text",
+      "Mechanisms correctly describe ML-driven recommendations and crowdsourced metadata as stated in source",
+      "Unknowns appropriately identify technical details not disclosed in source material",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'designed to' and 'helps' preserved from source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-7789cd10-4426-4951-953f-9cbab3f9b718",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4683,
+    "outputTokens": 90
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
