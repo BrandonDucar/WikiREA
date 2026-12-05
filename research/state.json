@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T17:24:52.954Z",
-  "sequence": 449,
+  "updatedAt": "2026-12-05T18:16:36.044Z",
+  "sequence": 450,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20629,6 +20629,20 @@
       "packet": "research/packets/research-000449-584a94025f.json",
       "packetDigest": "349f67ae3006643c7dfee44a5ba0c3758157c44ae27ec305bc9c5995ee4efe2a",
       "finishedAt": "2026-12-05T16:15:17.576Z"
+    },
+    {
+      "id": "research-000450-fbb4f61723",
+      "role": "hardware-interoperability-scout",
+      "topic": "Acid",
+      "day": "2026-12-05",
+      "runId": "47552706605",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T18:16:36.044Z",
+      "expiresAt": "2026-12-05T18:31:36.044Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
