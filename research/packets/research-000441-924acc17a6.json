@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000441-924acc17a6",
+  "topic": "Artistic License",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Artistic License is a permissive open-source license predominantly used for Perl and CPAN modules, offering dual-licensing compatibility with the GPL. Version 1.0 was original by Larry Wall and faced FSF criticism for vagueness, later clarified as the Clarified Artistic License. Version 2.0, extensively rewritten by Cairney and Randal for Raku, is OSI-approved and FSF-approved, noted for its relicensing clause that enhances compatibility with other FOSS licenses. It permits distribution of modified versions under the original license or a compatible license allowing free source availability with prohibited license fees but allowed distributor fees.",
+    "mechanisms": [
+      {
+        "title": "Dual Licensing Framework",
+        "explanation": "Projects may distribute under the Artistic License alone or in combination with the GNU GPL, allowing users to choose the governing terms for a given copy.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Relicensing Clause for Compatibility",
+        "explanation": "Version 2.0 includes a clause allowing redistribution under the original license or a compatible license that permits free copying, modification, and redistribution, requires source availability, prohibits license fees but allows distributor fees.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact legal interpretation of \"Distributor Fee\" versus \"License Fee\" in downstream distribution",
+      "Whether the relicensing clause applies retroactively to modifications made under Version 1.0 terms",
+      "Specific enforcement mechanisms available under copyright law versus contract law post-Jacobsen v. Katzer",
+      "Detailed technical requirements for making Source form \"freely available\" under the compatible license provision"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Artistic License",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375019827",
+    "revision": "1375019827",
+    "observedAt": "2026-12-05T07:14:59.217Z",
+    "sourceTimestamp": "2026-09-15T12:11:19Z",
+    "sha256": "bbcc959b1c1cec6697b395692dd6d398781bfd917388f0ba838bb252f800dc85",
+    "excerptSha256": "bbcc959b1c1cec6697b395692dd6d398781bfd917388f0ba838bb252f800dc85",
+    "inspectedCharacters": 10653,
+    "totalCharacters": 10653,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0cd5968a-4c4a-458e-b95f-4891320c2461",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3435,
+    "outputTokens": 378
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "7707e4baeea5e7986a9105e3e0537aec5c3332f6d5f5c7f0b01bc9d265309139",
+  "artifactDigest": "3333b2a1e10b5c1ec3cbf01c4de6d079f77b6f926e7354dbf806dc804a56027d"
+}

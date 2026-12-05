@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T07:14:57.157Z",
+  "updatedAt": "2026-12-05T07:15:02.218Z",
   "sequence": 441,
   "jobs": [
     {
@@ -20211,13 +20211,44 @@
       "topic": "Artistic License",
       "day": "2026-12-05",
       "runId": "47493055730",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T07:14:57.157Z",
       "expiresAt": "2026-12-05T07:29:57.157Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Artistic License",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1375019827",
+        "revision": "1375019827",
+        "observedAt": "2026-12-05T07:14:59.217Z",
+        "sourceTimestamp": "2026-09-15T12:11:19Z",
+        "sha256": "bbcc959b1c1cec6697b395692dd6d398781bfd917388f0ba838bb252f800dc85",
+        "excerptSha256": "bbcc959b1c1cec6697b395692dd6d398781bfd917388f0ba838bb252f800dc85",
+        "inspectedCharacters": 10653,
+        "totalCharacters": 10653,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0cd5968a-4c4a-458e-b95f-4891320c2461",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3435,
+        "outputTokens": 378
+      },
+      "packet": "research/packets/research-000441-924acc17a6.json",
+      "packetDigest": "3333b2a1e10b5c1ec3cbf01c4de6d079f77b6f926e7354dbf806dc804a56027d",
+      "finishedAt": "2026-12-05T07:15:02.218Z"
     }
   ],
   "discovered": [
@@ -21180,11 +21211,6 @@
       "title": "Altium Designer",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000100-879454f0e1"
-    },
-    {
-      "title": "Artistic License",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000101-1aadab0ced"
     },
     {
       "title": "BSD licenses",
@@ -27767,11 +27793,6 @@
       "discoveredFrom": "research-000336-0b79aaa56c"
     },
     {
-      "title": "Artistic License",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000336-0b79aaa56c"
-    },
-    {
       "title": "BSD license",
       "role": "application-tracer",
       "discoveredFrom": "research-000336-0b79aaa56c"
@@ -30220,6 +30241,16 @@
       "title": "Abrasion (mechanical)",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000440-0446afa320"
+    },
+    {
+      "title": "Allison Randal",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000441-924acc17a6"
+    },
+    {
+      "title": "Artistic License (album)",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000441-924acc17a6"
     }
   ],
   "reviewJobs": [
