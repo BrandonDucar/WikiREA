@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000437-73a02150e0",
+  "topic": "360 Safeguard",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "360 Safeguard is a freeware antivirus for Windows developed by Qihoo 360, primarily targeting malware such as viruses and trojans while delivering security patches. It employs a cloud vulnerability scanner and three proprietary engines—QVMII AI, QEX, and Kunpeng—to identify threats. The product has faced criticism from independent testing bodies for engine discrepancies and from Tencent regarding protocol analysis and competitive practices.",
+    "mechanisms": [
+      {
+        "title": "Cloud vulnerability scanning",
+        "explanation": "The software utilizes a proprietary cloud-based scan component to assess system vulnerabilities alongside local engine checks.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Proprietary threat engines",
+        "explanation": "It incorporates QVMII AI, QEX, and Kunpeng engines for malware detection, behavior analysis, and system protection on Windows platforms.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact contribution of each engine to overall detection rates",
+      "Whether the cloud scanner operates continuously or on-demand",
+      "Details of the QVMII AI training data and update cycle",
+      "Specific mechanics of the Kunpeng engine's operation"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "360 Total Security",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388564321",
+    "revision": "1388564321",
+    "observedAt": "2026-12-05T02:19:53.090Z",
+    "sourceTimestamp": "2026-11-28T20:35:52Z",
+    "sha256": "de124be7fc7c2736edf2bf05b719333ee55d923d30eb1cac4b3ac8fd89ba56ae",
+    "excerptSha256": "de124be7fc7c2736edf2bf05b719333ee55d923d30eb1cac4b3ac8fd89ba56ae",
+    "inspectedCharacters": 5248,
+    "totalCharacters": 5248,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-de1353ac-c0e5-473d-b472-b738919c93de",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1917,
+    "outputTokens": 271
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "7329212de86dfd4d471198970594bf0d903c9615bbf4ffab9af5179009d322b6",
+  "artifactDigest": "b06a45f3bfafe5763bc100944222faeeda08611d180eb9beff26dcb9976db0eb"
+}
