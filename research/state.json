@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T05:25:40.025Z",
-  "sequence": 439,
+  "updatedAt": "2026-12-05T06:22:17.854Z",
+  "sequence": 440,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20159,6 +20159,20 @@
       "packet": "research/packets/research-000439-9af0b00345.json",
       "packetDigest": "585f565067747e5ac5fca0a12dcdd7b54684b51f4b0d22d9babf39644afbec90",
       "finishedAt": "2026-12-05T04:16:44.012Z"
+    },
+    {
+      "id": "research-000440-0446afa320",
+      "role": "hardware-interoperability-scout",
+      "topic": "Abrasive",
+      "day": "2026-12-05",
+      "runId": "47488552386",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T06:22:17.854Z",
+      "expiresAt": "2026-12-05T06:37:17.854Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
