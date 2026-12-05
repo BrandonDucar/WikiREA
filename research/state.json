@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T19:24:28.895Z",
-  "sequence": 451,
+  "updatedAt": "2026-12-05T20:13:51.402Z",
+  "sequence": 452,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20723,6 +20723,20 @@
       "packet": "research/packets/research-000451-3ac6a8da91.json",
       "packetDigest": "fcf9fddc492b9acac1f21c0ca9112a365c2e43ee036ec797436db13e30227aff",
       "finishedAt": "2026-12-05T19:11:46.412Z"
+    },
+    {
+      "id": "research-000452-6cace6183b",
+      "role": "music-events",
+      "topic": "Black Box (band)",
+      "day": "2026-12-05",
+      "runId": "47564148841",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T20:13:51.402Z",
+      "expiresAt": "2026-12-05T20:28:51.402Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
