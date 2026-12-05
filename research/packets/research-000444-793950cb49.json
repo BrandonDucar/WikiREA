@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000444-793950cb49",
+  "topic": "Alfred Aho",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Alfred Aho is a Canadian computer scientist recognized for foundational contributions to programming languages, compiler technology, and string algorithms. After graduate work at Princeton and research at Bell Labs, he joined Columbia University. His work on indexed grammars and nested-stack automata extended context-free language theory. At Bell Labs, he developed efficient regular-expression and pattern-matching algorithms implemented in early Unix tools (egrep, fgrep), which became the Aho-Corasick algorithm used in bibliographic search systems. With Jeffrey Ullman, he authored influential compiler textbooks known as the dragon books. He also co-created the AWK programming language. His contributions have been cited over 81,000 times.",
+    "mechanisms": [
+      {
+        "title": "Indexed grammars and nested-stack automata",
+        "explanation": "In his PhD thesis, Aho created indexed grammars and the nested-stack automaton as extensions of context-free grammars. These mechanisms retain many decidability and closure properties of context-free languages while increasing expressive power. One application is modelling parallel rewriting systems, particularly in biological contexts.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Regular-expression and string-matching algorithms",
+        "explanation": "At Bell Labs, Aho devised efficient algorithms for regular expression and string-pattern matching. These were implemented in the first versions of Unix tools egrep and fgrep. The fgrep algorithm became known as the Aho-Corasick algorithm, used by bibliographic search systems and other string-searching applications.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical details of Aho's proprietary or internal Bell Labs implementations beyond published algorithms",
+      "Specific day-to-day design decisions in the development of the AWK language with Kernighan and Weinberger",
+      "Precise technical mechanisms behind Aho's later research interests in quantum computing",
+      "Full technical description of the nested-stack automaton's operational behavior beyond the cited journal abstracts"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alfred Aho",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388096163",
+    "revision": "1388096163",
+    "observedAt": "2026-12-05T10:14:08.902Z",
+    "sourceTimestamp": "2026-11-26T15:43:59Z",
+    "sha256": "052b1f65b87cea56c7eea66f95f643e51c3af4ed757bd7859fd2870063a8c37f",
+    "excerptSha256": "81653498ead6dc56251b50d320dbbebea420f3c9be5f1b59f28a86db42b10197",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19038,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-85fbe40d-6476-4927-ba37-27e98f1102bb",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4789,
+    "outputTokens": 432
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "e83576a3a5770dc03d803bf9dcc92c5833cb25956c8148ed275aef98306dc106",
+  "artifactDigest": "b1738e4bc7804ba213a7a86e550b6a52bc5f40f5da6a1f762a44e24d53d49b93"
+}

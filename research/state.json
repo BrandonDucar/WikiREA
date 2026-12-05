@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T10:14:06.693Z",
+  "updatedAt": "2026-12-05T10:14:11.794Z",
   "sequence": 444,
   "jobs": [
     {
@@ -20354,13 +20354,44 @@
       "topic": "Alfred Aho",
       "day": "2026-12-05",
       "runId": "47508295108",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T10:14:06.693Z",
       "expiresAt": "2026-12-05T10:29:06.693Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Alfred Aho",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388096163",
+        "revision": "1388096163",
+        "observedAt": "2026-12-05T10:14:08.902Z",
+        "sourceTimestamp": "2026-11-26T15:43:59Z",
+        "sha256": "052b1f65b87cea56c7eea66f95f643e51c3af4ed757bd7859fd2870063a8c37f",
+        "excerptSha256": "81653498ead6dc56251b50d320dbbebea420f3c9be5f1b59f28a86db42b10197",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 19038,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-85fbe40d-6476-4927-ba37-27e98f1102bb",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4789,
+        "outputTokens": 432
+      },
+      "packet": "research/packets/research-000444-793950cb49.json",
+      "packetDigest": "b1738e4bc7804ba213a7a86e550b6a52bc5f40f5da6a1f762a44e24d53d49b93",
+      "finishedAt": "2026-12-05T10:14:11.794Z"
     }
   ],
   "discovered": [
@@ -21538,11 +21569,6 @@
       "title": "Arrowhead matrix",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000113-1521ddfec4"
-    },
-    {
-      "title": "Alfred Aho",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000114-65951320f6"
     },
     {
       "title": "Allen Newell",
@@ -30363,6 +30389,11 @@
       "title": "ALGOL 68",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000443-678d7ce62c"
+    },
+    {
+      "title": "ACM Special Interest Group on Algorithms and Computability Theory",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000444-793950cb49"
     }
   ],
   "reviewJobs": [
