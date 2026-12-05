@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000449-584a94025f",
+  "topic": "Alexander Waibel",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Alexander Waibel (born 1956) is a German-born American computer scientist and professor at Carnegie Mellon University and Karlsruhe Institute of Technology. He is renowned for pioneering research in automatic speech recognition, translation, and human-machine interaction. His work introduced cross-lingual communication systems, including the first real-time simultaneous speech translation for lectures, and he led large-scale multimodal projects such as C-STAR, IWSLT, and the EU-BRIDGE initiative. In the early 2020s, his team developed low-latency simultaneous interpretation algorithms and demonstrated that large neural architectures can achieve multilingual speech recognition and translation, with incremental language addition. He also founded commercial ventures like Jibbigo and KITES GmbH, which was acquired by Zoom.",
+    "mechanisms": [
+      {
+        "title": "Time-Delay Neural Networks (TDNN)",
+        "explanation": "Waibel introduced the Time-Delay Neural Network in 1987 for phoneme recognition, marking the first Convolutional Neural Network trained by gradient descent using backpropagation. This architecture became fundamental for processing sequential speech data and underpins later speech recognition systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Low-latency simultaneous interpretation algorithms",
+        "explanation": "In the early 2020s, Waibel's team proposed predictive, real-time simultaneous interpretation algorithms. These systems deliver full end-to-end speech interpretation with low latency, achieving super-human performance in online recognition of conversational speech.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical details of the predictive mechanisms enabling low-latency simultaneous interpretation",
+      "Specific architectural choices for incremental multilingual language addition in large neural networks",
+      "Private implementation details of the Jibbigo mobile speech-to-speech app",
+      "Complete reverse engineering of the multimodal systems developed for humanoid robots"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alex Waibel",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388178689",
+    "revision": "1388178689",
+    "observedAt": "2026-12-05T16:15:14.767Z",
+    "sourceTimestamp": "2026-11-26T22:49:37Z",
+    "sha256": "28a078d37924b8c64a38b9ab87c2f7e63bf77ed4b1638555d8876329e45c0cf6",
+    "excerptSha256": "d22e9664ca8ee6557c0e4406e404a038e276b25074dc2dd3d8b8bc1fa423c98e",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19312,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-4c8dbfaa-1d83-4bc4-ab05-fa6dd4847670",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4430,
+    "outputTokens": 424
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b4b5cfc14393a44f40ce0287b1507fe463a8c63af6b9ad59ece7f82223bdcf5c",
+  "artifactDigest": "349f67ae3006643c7dfee44a5ba0c3758157c44ae27ec305bc9c5995ee4efe2a"
+}
