@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-04T22:13:21.089Z",
-  "sequence": 434,
+  "updatedAt": "2026-12-05T00:34:52.410Z",
+  "sequence": 435,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -19922,6 +19922,20 @@
       "packet": "research/packets/research-000434-3f9ee33226.json",
       "packetDigest": "09da62e1396b2e29a7c72d0bab5e10708b81a15495a9c275f7f7e0dbed50a1ca",
       "finishedAt": "2026-12-04T22:13:21.089Z"
+    },
+    {
+      "id": "research-000435-e4d70394dd",
+      "role": "source-curator",
+      "topic": "Board of directors",
+      "day": "2026-12-05",
+      "runId": "47455384443",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T00:34:52.410Z",
+      "expiresAt": "2026-12-05T00:49:52.410Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
