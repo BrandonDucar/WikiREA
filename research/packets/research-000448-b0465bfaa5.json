@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000448-b0465bfaa5",
+  "topic": "Action-adventure game",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Action-adventure games are video game hybrids that blend physical challenges from action games with conceptual obstacles like puzzles and inventory management from adventure games. They are typically faster-paced than pure adventure titles and rely on a player character's movement to trigger story events. The genre encompasses diverse subcategories such as open-world sandbox designs, 2D exploration-focused Metroidvanias, and narrative-driven experiences, with popular examples including The Legend of Zelda, God of War, Grand Theft Auto, and Tomb Raider.",
+    "mechanisms": [
+      {
+        "title": "Hybrid physical-conceptual challenge loop",
+        "explanation": "Games require players to perform real-time physical inputs (combat, platforming) while simultaneously solving puzzles or managing resources, creating a dual-layered gameplay loop that distinguishes the genre from pure action or pure adventure titles.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Movement-triggered narrative progression",
+        "explanation": "Story events are activated by the player character's movement through the game world, integrating narrative delivery with level exploration rather than presenting story through static cutscenes or text menus.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact criteria distinguishing action-adventure from pure action or adventure games",
+      "Implementation details of inventory systems across different titles",
+      "Specific design choices that define subgenre boundaries (e.g., Metroidvania vs. open-world sandbox)",
+      "Whether puzzle complexity thresholds formally reclassify a game within the genre"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Action-adventure game",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388851619",
+    "revision": "1388851619",
+    "observedAt": "2026-12-05T15:13:40.144Z",
+    "sourceTimestamp": "2026-11-30T13:32:11Z",
+    "sha256": "183b76f110616334b60ca9df90dd8e8c11ba0338034b89e2f748b970dfcf8604",
+    "excerptSha256": "cd022a1d2eeb915db91b737007ab44c376c50f021142492af284012e9320128b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 39372,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2be608d5-b8cd-4ae9-93f9-e17066a3f84b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4849,
+    "outputTokens": 334
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "519b4131e50aaaf5c1e975202b963b3f50817e34d3d9b590e6f431179f764216",
+  "artifactDigest": "0aaceb9edd7226b0188fd0d55320b89b0ecdb4ef39a2a9e5d4aa1d89c73bc22c"
+}
