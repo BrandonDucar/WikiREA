@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000440-0446afa320",
+  "topic": "Abrasive",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Abrasives are hard materials used to shape or finish workpieces through friction, wearing away softer substances. They rely on a hardness difference between the abrasive and the target material, with abrasive grains having rough, pointed edges that concentrate contact pressure. Abrasives are classified as natural minerals or synthetic compounds and are shaped into bonded forms (grinding wheels, blocks) or coated forms (sandpaper, belts). Factors influencing abrasion speed include hardness difference, grain size, adhesion, applied force, loading from worn material, and use of lubricants to carry away debris and reduce friction. Common applications range from industrial grinding and cutting to domestic polishing and cosmetic microdermabrasion.",
+    "mechanisms": [
+      {
+        "title": "Hardness-Driven Material Removal",
+        "explanation": "Abrasives remove workpiece material by exploiting a difference in hardness, where the harder abrasive grain cuts or ploughs the softer surface. Grain geometry, often rough or pointed, concentrates force into localized high pressure, causing fragments to break away.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Grain Retention and Exposure Control",
+        "explanation": "The bond or coating holding abrasive grains determines how quickly worn grains are shed and fresh ones exposed. Adhesion between grains, backing, and matrix affects grain loss rate; truing and dressing procedures restore cutting efficiency by cleaning waste and revealing new grit.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact industrial formulas for synthetic abrasive binders and matrices",
+      "Long-term wear mechanisms of coated abrasive backings under variable humidity",
+      "Physical processes governing lubricant effects on stress distribution during chip formation",
+      "Detailed chemical pathways for impurity-induced degradation in natural abrasive minerals"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Abrasive",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378424038",
+    "revision": "1378424038",
+    "observedAt": "2026-12-05T06:22:19.821Z",
+    "sourceTimestamp": "2026-10-04T11:44:06Z",
+    "sha256": "6295cf99a5308e7244908f27d2c9e59ec10b08cce8af3533449bee2712d08c4d",
+    "excerptSha256": "8bde5ca8019261bca83f047872e0f9994bed43b25ccfeb687bcd749b12ade871",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 22326,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-fd658114-928a-4157-b801-7a374923ff1d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3514,
+    "outputTokens": 391
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "09e6c65196736f928aff1a80af307cb922fec3a0d218d0343c78526d1fddd112",
+  "artifactDigest": "95977ff0886cd3afe2bcc4ce7b2f8bfab5b19bed8b623f289831dd49ac5adefd"
+}

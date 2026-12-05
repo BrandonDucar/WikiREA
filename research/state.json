@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T06:22:17.854Z",
+  "updatedAt": "2026-12-05T06:22:22.811Z",
   "sequence": 440,
   "jobs": [
     {
@@ -20166,21 +20166,47 @@
       "topic": "Abrasive",
       "day": "2026-12-05",
       "runId": "47488552386",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T06:22:17.854Z",
       "expiresAt": "2026-12-05T06:37:17.854Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Abrasive",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378424038",
+        "revision": "1378424038",
+        "observedAt": "2026-12-05T06:22:19.821Z",
+        "sourceTimestamp": "2026-10-04T11:44:06Z",
+        "sha256": "6295cf99a5308e7244908f27d2c9e59ec10b08cce8af3533449bee2712d08c4d",
+        "excerptSha256": "8bde5ca8019261bca83f047872e0f9994bed43b25ccfeb687bcd749b12ade871",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 22326,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-fd658114-928a-4157-b801-7a374923ff1d",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3514,
+        "outputTokens": 391
+      },
+      "packet": "research/packets/research-000440-0446afa320.json",
+      "packetDigest": "95977ff0886cd3afe2bcc4ce7b2f8bfab5b19bed8b623f289831dd49ac5adefd",
+      "finishedAt": "2026-12-05T06:22:22.811Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Abrasive",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000039-b3bf8fba69"
-    },
     {
       "title": "Acid",
       "role": "hardware-interoperability-scout",
@@ -30175,6 +30201,11 @@
       "title": "A+ (programming language)",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000439-9af0b00345"
+    },
+    {
+      "title": "Abrasion (mechanical)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000440-0446afa320"
     }
   ],
   "reviewJobs": [
