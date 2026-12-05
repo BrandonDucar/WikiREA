@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000436-49c54df7d7",
+  "topic": "Argument map",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Argument maps are visual representations of an argument's structure, traditionally showing a conclusion linked to supporting premises through lines or arrows. They are used to uncover logical structure, identify assumptions, and evaluate support for a conclusion, particularly in critical thinking and wicked problem deliberation. The most common style, the \"standard diagram,\" uses a tree structure where reasons lead to a conclusion, though the conclusion may appear at the top or bottom. Components include dependent premises (co-premises requiring joint support), independent premises (supporting the conclusion alone), and intermediate conclusions (sub-conclusions linking to a final claim). Modern software often replaces numbered propositions with boxed text. Inference boxes may label reasoning rules like modus ponens, and objections can target these inferences or the overall contention.",
+    "mechanisms": [
+      {
+        "title": "Standard diagram tree structure",
+        "explanation": "The most common argument map style uses a tree structure with reasons leading to a conclusion. The conclusion can be positioned at the top or bottom, and the structure represents individual claims and their relationships.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Component classification (dependent, independent, intermediate)",
+        "explanation": "Argument maps classify premises as dependent (co-premises requiring joint support), independent (supporting the conclusion alone), or intermediate (sub-conclusions used to support further claims or the final conclusion).",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Whether the conclusion should appear at the top or bottom of the tree structure",
+      "The specific inference rules used in automated argument mapping software",
+      "How counterarguments and rebuttals are formally distinguished from objections in all mapping conventions",
+      "The complete set of terminology disagreements across all argument mapping traditions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Argument map",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387525537",
+    "revision": "1387525537",
+    "observedAt": "2026-12-05T01:15:40.562Z",
+    "sourceTimestamp": "2026-11-24T10:22:18Z",
+    "sha256": "36c725abca7918247fa27757565f4538dfca413ed8c38729f85d9a66b9c6d0b5",
+    "excerptSha256": "03d6adb4549867e6334db7b5704823f4fdf742fbbd6700ccaa77f69ddce4dd07",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 61939,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-c230a4f4-ad14-49a7-aa96-595a438d8105",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3879,
+    "outputTokens": 383
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "f893abcf3db98fbc9a44180b4a5a37128f6dcfb9acf1dba114e7e8ab92a7b9d8",
+  "artifactDigest": "ffb1094de7e2c9c5ea3f720f89edf4541142112415f5b4237d1c3b60315c9e84"
+}

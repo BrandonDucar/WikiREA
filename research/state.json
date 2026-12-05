@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T01:15:38.008Z",
+  "updatedAt": "2026-12-05T01:15:43.256Z",
   "sequence": 436,
   "jobs": [
     {
@@ -19974,13 +19974,44 @@
       "topic": "Argument map",
       "day": "2026-12-05",
       "runId": "47460131861",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T01:15:38.008Z",
       "expiresAt": "2026-12-05T01:30:38.008Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Argument map",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387525537",
+        "revision": "1387525537",
+        "observedAt": "2026-12-05T01:15:40.562Z",
+        "sourceTimestamp": "2026-11-24T10:22:18Z",
+        "sha256": "36c725abca7918247fa27757565f4538dfca413ed8c38729f85d9a66b9c6d0b5",
+        "excerptSha256": "03d6adb4549867e6334db7b5704823f4fdf742fbbd6700ccaa77f69ddce4dd07",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 61939,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-c230a4f4-ad14-49a7-aa96-595a438d8105",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3879,
+        "outputTokens": 383
+      },
+      "packet": "research/packets/research-000436-49c54df7d7.json",
+      "packetDigest": "ffb1094de7e2c9c5ea3f720f89edf4541142112415f5b4237d1c3b60315c9e84",
+      "finishedAt": "2026-12-05T01:15:43.256Z"
     }
   ],
   "discovered": [
@@ -20863,11 +20894,6 @@
       "title": "Behavioral analytics",
       "role": "source-curator",
       "discoveredFrom": "research-000095-c22e5b3064"
-    },
-    {
-      "title": "Argument map",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000096-72085958da"
     },
     {
       "title": "Argüman",
@@ -29983,6 +30009,11 @@
       "title": "Account manager",
       "role": "source-curator",
       "discoveredFrom": "research-000435-e4d70394dd"
+    },
+    {
+      "title": "ACM Transactions on Information Systems",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000436-49c54df7d7"
     }
   ],
   "reviewJobs": [
