@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000250-5615a295f1-review-8a640bd3d9",
+  "parentJobId": "research-000250-5615a295f1",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "3d8ed46f94907e90167df80011a3fa599c7bc14a950ca5d2b8b30b8ce8d825e3",
+  "sourcePin": {
+    "id": "S1",
+    "title": "ASTM A53 steel",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1315419237",
+    "revision": "1315419237",
+    "observedAt": "2026-11-25T18:16:42.853Z",
+    "sourceTimestamp": "2025-10-06T15:30:45Z",
+    "sha256": "8c4b917bdcac3d1d2e74bb6ce6d1cb661c415abc3ed0c9b199adaa548b4656ab",
+    "excerptSha256": "8c4b917bdcac3d1d2e74bb6ce6d1cb661c415abc3ed0c9b199adaa548b4656ab",
+    "inspectedCharacters": 4897,
+    "totalCharacters": 4897,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on types, grades, manufacturing processes, and applications",
+      "Mechanism 'Weld seam tempering' correctly quotes 1000 °F (540 °C) heat treatment requirement for Type E Grade B from source",
+      "Mechanism 'Steel production process' correctly lists open-hearth, electric-furnace, basic-oxygen processes and transition material handling from source",
+      "Unknowns list appropriately identifies details not fully specified in source (cold expansion limits, A53 vs A500 preference, specific removal procedures, nonexpanded/cold-expanded options)",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-25c2c3b3-506f-4954-8284-81c2aa187f63",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1825,
+    "outputTokens": 153
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
