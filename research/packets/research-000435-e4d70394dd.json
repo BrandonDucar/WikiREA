@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000435-e4d70394dd",
+  "topic": "Board of directors",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A board of directors is a governing body that supervises a business, nonprofit, or government agency. Its powers and duties are set by government regulations and the organization's constitution and by-laws. The board appoints the chief executive officer, sets strategic direction, approves budgets, and oversees financial resources and risk-management policies. Board composition varies: in stock corporations, shareholders elect directors; in nations with codetermination, workers elect a fraction of members. The board may self-perpetuate through nomination. Outside directors provide independent perspective, while inside directors bring organizational knowledge. The board operates under established procedures, often using agendas and meeting rules to conduct business.",
+    "mechanisms": [
+      {
+        "title": "Governance and appointment process",
+        "explanation": "The board's powers, duties, and member selection are determined by government regulations and the organization's constitution and by-laws. In stock corporations, shareholders elect directors; in codetermination systems like Germany and Sweden, workers elect a fraction of board members. The board often nominates its own members, leading to self-perpetuation.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Director classification and roles",
+        "explanation": "Directors are classified as inside or outside based on their connection to the organization. Inside directors are employees, officers, or major shareholders with special knowledge of the organization. Outside directors bring independent perspectives and oversight. The board appoints the CEO and sets executive compensation, while also ensuring financial resource availability and stakeholder accountability.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Specific nomination procedures for board members in non-stock corporations without general voting membership",
+      "Detailed internal processes for board meeting agendas and electronic participation rules",
+      "Exact mechanisms for worker-elected board seats in codetermination systems beyond the general principle",
+      "Specific criteria for determining board quorum and electronic meeting procedures across jurisdictions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Board of directors",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389525779",
+    "revision": "1389525779",
+    "observedAt": "2026-12-05T00:34:54.819Z",
+    "sourceTimestamp": "2026-12-04T05:53:09Z",
+    "sha256": "f798a0d60e2ed184ba47c49d3a3273f7c184721d82eebf596d8330dcfa16ad35",
+    "excerptSha256": "306058f7ba0be41629ef5286507050b6452632c8a722effb83f02bd663b6e5bb",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 72350,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-50112aa5-51b1-4535-b4ba-e466e17fa606",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3614,
+    "outputTokens": 416
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "690576b028c70613b774f9ee79d797958b80b67466877f1dad1e30c12b72fe36",
+  "artifactDigest": "319d7684af7a04fb5e01058d992ffee99a36806008823329bb481220fe6f04b0"
+}
