@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000447-b08ba0e26f",
+  "topic": "Abaco (web browser)",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Abaco is a discontinued graphical web browser for the Plan 9 operating system, notable for its true multiple-document interface inspired by the Acme text editor. It supports inline images, tables, and frames, and is implemented as a multi-threaded, modest-sized program. Development began after Bell Labs stalled work on the webfs and libhtml backend; Federico G. Benavento later wrote Abaco to support most HTML 4.01 features. The browser is distributed under the Lucent Public License.",
+    "mechanisms": [
+      {
+        "title": "Multiple-document interface",
+        "explanation": "Abaco features a true multiple-document interface directly inspired by the Acme text editor, allowing users to manage several web documents within a single interface.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Multi-threaded rendering and HTML parsing",
+        "explanation": "The browser is described as a multi-threaded program that renders inline images, tables, and frames, leveraging the libhtml library originally developed at Bell Labs for HTML parsing.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact runtime architecture of the rendering pipeline",
+      "Details of thread synchronization and inter-process communication",
+      "Whether the browser supports modern web standards beyond HTML 4.01",
+      "Full implementation specifics of the Acme-inspired interface"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Abaco (web browser)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388549037",
+    "revision": "1388549037",
+    "observedAt": "2026-12-05T14:14:07.481Z",
+    "sourceTimestamp": "2026-11-28T18:52:15Z",
+    "sha256": "2f77c4b7c88c7c83e82543fc2f4cd8fdbf19a5181ef43f2bdb3bda76239b0084",
+    "excerptSha256": "2f77c4b7c88c7c83e82543fc2f4cd8fdbf19a5181ef43f2bdb3bda76239b0084",
+    "inspectedCharacters": 2909,
+    "totalCharacters": 2909,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-695aefae-d7a0-4eb2-9dc5-aae2dd803acd",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1111,
+    "outputTokens": 306
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "d01762a6243824af4c75b09de8cb6bad9640e6eb637b16bf5c4eee0518e22bed",
+  "artifactDigest": "3a6d44390fe925a5333baa274201d19bfdaaf4ea622e2858cea4c2d8289a79b2"
+}

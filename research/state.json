@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T14:14:04.934Z",
+  "updatedAt": "2026-12-05T14:14:09.940Z",
   "sequence": 447,
   "jobs": [
     {
@@ -20493,13 +20493,44 @@
       "topic": "Abaco (web browser)",
       "day": "2026-12-05",
       "runId": "47529343735",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T14:14:04.934Z",
       "expiresAt": "2026-12-05T14:29:04.934Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Abaco (web browser)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388549037",
+        "revision": "1388549037",
+        "observedAt": "2026-12-05T14:14:07.481Z",
+        "sourceTimestamp": "2026-11-28T18:52:15Z",
+        "sha256": "2f77c4b7c88c7c83e82543fc2f4cd8fdbf19a5181ef43f2bdb3bda76239b0084",
+        "excerptSha256": "2f77c4b7c88c7c83e82543fc2f4cd8fdbf19a5181ef43f2bdb3bda76239b0084",
+        "inspectedCharacters": 2909,
+        "totalCharacters": 2909,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-695aefae-d7a0-4eb2-9dc5-aae2dd803acd",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1111,
+        "outputTokens": 306
+      },
+      "packet": "research/packets/research-000447-b08ba0e26f.json",
+      "packetDigest": "3a6d44390fe925a5333baa274201d19bfdaaf4ea622e2858cea4c2d8289a79b2",
+      "finishedAt": "2026-12-05T14:14:09.940Z"
     }
   ],
   "discovered": [
@@ -21752,11 +21783,6 @@
       "title": "ARM Cortex-A72",
       "role": "application-tracer",
       "discoveredFrom": "research-000116-ad048b955e"
-    },
-    {
-      "title": "Abaco (web browser)",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000117-1616f03ee3"
     },
     {
       "title": "Amaya (web editor)",
@@ -26000,11 +26026,6 @@
     },
     {
       "title": "AWeb",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000276-fe4b079102"
-    },
-    {
-      "title": "Abaco (web browser)",
       "role": "application-tracer",
       "discoveredFrom": "research-000276-fe4b079102"
     },
@@ -30502,6 +30523,16 @@
       "title": "Argumentation theory",
       "role": "application-tracer",
       "discoveredFrom": "research-000446-7aff78ce6f"
+    },
+    {
+      "title": "Acme (text editor)",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000447-b08ba0e26f"
+    },
+    {
+      "title": "Advogato",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000447-b08ba0e26f"
     }
   ],
   "reviewJobs": [
