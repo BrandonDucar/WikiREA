@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T14:14:09.940Z",
-  "sequence": 447,
+  "updatedAt": "2026-12-05T15:13:38.025Z",
+  "sequence": 448,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20531,6 +20531,20 @@
       "packet": "research/packets/research-000447-b08ba0e26f.json",
       "packetDigest": "3a6d44390fe925a5333baa274201d19bfdaaf4ea622e2858cea4c2d8289a79b2",
       "finishedAt": "2026-12-05T14:14:09.940Z"
+    },
+    {
+      "id": "research-000448-b0465bfaa5",
+      "role": "game-mechanic-researcher",
+      "topic": "Action-adventure game",
+      "day": "2026-12-05",
+      "runId": "47534947339",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T15:13:38.025Z",
+      "expiresAt": "2026-12-05T15:28:38.025Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
