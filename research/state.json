@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T01:25:34.837Z",
-  "sequence": 436,
+  "updatedAt": "2026-12-05T02:19:50.991Z",
+  "sequence": 437,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20016,6 +20016,20 @@
       "packet": "research/packets/research-000436-49c54df7d7.json",
       "packetDigest": "ffb1094de7e2c9c5ea3f720f89edf4541142112415f5b4237d1c3b60315c9e84",
       "finishedAt": "2026-12-05T01:15:43.256Z"
+    },
+    {
+      "id": "research-000437-73a02150e0",
+      "role": "runtime-researcher",
+      "topic": "360 Safeguard",
+      "day": "2026-12-05",
+      "runId": "47466857265",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T02:19:50.991Z",
+      "expiresAt": "2026-12-05T02:34:50.991Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
