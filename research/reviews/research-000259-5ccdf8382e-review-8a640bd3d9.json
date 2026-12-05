@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000259-5ccdf8382e-review-8a640bd3d9",
+  "parentJobId": "research-000259-5ccdf8382e",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "c47adf2f52cc2d8e82e8256564b91adeb11a01905dd709e681b14f8c594b0f2a",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Artificial intelligence",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387568646",
+    "revision": "1387568646",
+    "observedAt": "2026-11-26T04:17:57.671Z",
+    "sourceTimestamp": "2026-11-24T16:02:08Z",
+    "sha256": "2b738797d360bbbf0ea17fb74dfbb2212ab36e459c2129ac8f144149c7b9b7d5",
+    "excerptSha256": "eba29849f95bdd97564d4bbb75873da65da4a840a764d3e4512c414a38abaa89",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 286935,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definitions, scope, and historical progression",
+      "Mechanisms correctly describe statistical pattern learning and neural network computation as presented in source",
+      "Unknowns properly identify gaps explicitly mentioned in source (hallucinations, symbolic/sub-symbolic integration, generalization mechanisms, AGI trajectory)",
+      "No invented mechanisms or unsupported claims detected",
+      "Qualifiers like 'increasingly relies' and 'struggle with' preserved from source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-7849f779-d467-4c27-b7bb-c1a1405e7cbd",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4700,
+    "outputTokens": 103
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
