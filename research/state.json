@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T03:27:52.970Z",
-  "sequence": 438,
+  "updatedAt": "2026-12-05T04:16:36.379Z",
+  "sequence": 439,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20110,6 +20110,20 @@
       "packet": "research/packets/research-000438-aa620bf51a.json",
       "packetDigest": "ece3b1b78851b1449eb90c7a50268e200f7d8c55beaa9996d2469118fe310ed4",
       "finishedAt": "2026-12-05T03:16:51.799Z"
+    },
+    {
+      "id": "research-000439-9af0b00345",
+      "role": "simulation-researcher",
+      "topic": "Alan J. Perlis",
+      "day": "2026-12-05",
+      "runId": "47477755159",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T04:16:36.379Z",
+      "expiresAt": "2026-12-05T04:31:36.379Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
