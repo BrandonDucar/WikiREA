@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T03:16:45.508Z",
+  "updatedAt": "2026-12-05T03:16:51.799Z",
   "sequence": 438,
   "jobs": [
     {
@@ -20068,13 +20068,44 @@
       "topic": "4X",
       "day": "2026-12-05",
       "runId": "47472334395",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T03:16:45.508Z",
       "expiresAt": "2026-12-05T03:31:45.508Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "4X",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386307994",
+        "revision": "1386307994",
+        "observedAt": "2026-12-05T03:16:48.756Z",
+        "sourceTimestamp": "2026-11-17T21:22:47Z",
+        "sha256": "52e3f0f14636a329427ae8ccc669e906864bccc11702b2680cf5075046953de7",
+        "excerptSha256": "ec497eb2e384c674ac81dbb4d870de98f8dd16e3cdd2f520faa50b14c527d2ff",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 78481,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-e1fe4aed-a2e1-4dde-9aab-e5363a5a2467",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4811,
+        "outputTokens": 335
+      },
+      "packet": "research/packets/research-000438-aa620bf51a.json",
+      "packetDigest": "ece3b1b78851b1449eb90c7a50268e200f7d8c55beaa9996d2469118fe310ed4",
+      "finishedAt": "2026-12-05T03:16:51.799Z"
     }
   ],
   "discovered": [
@@ -20107,11 +20138,6 @@
       "title": "Alchemy",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000039-b3bf8fba69"
-    },
-    {
-      "title": "4X",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000041-c1ea4d135e"
     },
     {
       "title": "Action-adventure game",
@@ -30077,6 +30103,11 @@
       "title": "360 v. Tencent",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000437-73a02150e0"
+    },
+    {
+      "title": "4X (disambiguation)",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000438-aa620bf51a"
     }
   ],
   "reviewJobs": [

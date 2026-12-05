@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000438-aa620bf51a",
+  "topic": "4X",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "4X is a strategy game subgenre defined by four core loops: Explore involves sending scouts to reveal map territory; Expand claims new land through settlements or influence extension; Exploit gathers and uses controlled resources to improve efficiency; Exterminate eliminates rival players. These mechanics may phase or overlap depending on design. The genre originated in 1993 with Alan Emrich's \"XXXX\" rating for Master of Orion, emphasizing empire-building from humble beginnings. Modern 4X games differ from combat-focused strategy titles through greater complexity, scale, and diplomatic depth, offering detailed economic control alongside military conquest.",
+    "mechanisms": [
+      {
+        "title": "Explore",
+        "explanation": "Players send scouts across the map to reveal surrounding territories and uncover the game world.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Exterminate",
+        "explanation": "Players attack and eliminate rival players; since territory is often fully claimed, removing rival presence may be the only path to further expansion.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How individual 4X titles phase or overlap the four mechanics across varying game lengths",
+      "The practical constraints that prevent extermination from being achievable in most board game implementations",
+      "Whether the fifth X (Experience) proposed by Emrich for Master of Orion III became a standard mechanic in later 4X designs",
+      "The specific design choices that determine when extermination is targeted at non-player entities versus player elimination"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "4X",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386307994",
+    "revision": "1386307994",
+    "observedAt": "2026-12-05T03:16:48.756Z",
+    "sourceTimestamp": "2026-11-17T21:22:47Z",
+    "sha256": "52e3f0f14636a329427ae8ccc669e906864bccc11702b2680cf5075046953de7",
+    "excerptSha256": "ec497eb2e384c674ac81dbb4d870de98f8dd16e3cdd2f520faa50b14c527d2ff",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 78481,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e1fe4aed-a2e1-4dde-9aab-e5363a5a2467",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4811,
+    "outputTokens": 335
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "e8c3d5486d2c80364b2358f6a1c82688588ba7c4c38eb9b824d40f3b6abb4da3",
+  "artifactDigest": "ece3b1b78851b1449eb90c7a50268e200f7d8c55beaa9996d2469118fe310ed4"
+}
