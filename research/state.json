@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T18:16:42.705Z",
-  "sequence": 450,
+  "updatedAt": "2026-12-05T19:11:41.220Z",
+  "sequence": 451,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20674,6 +20674,20 @@
       "packet": "research/packets/research-000450-fbb4f61723.json",
       "packetDigest": "5a14808660ac63c4b1a4a7819733a3a798c6a6b75d4e89c9db9768f012db05e1",
       "finishedAt": "2026-12-05T18:16:42.705Z"
+    },
+    {
+      "id": "research-000451-3ac6a8da91",
+      "role": "market-data-researcher",
+      "topic": "BSD licenses",
+      "day": "2026-12-05",
+      "runId": "47558145718",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T19:11:41.220Z",
+      "expiresAt": "2026-12-05T19:26:41.220Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
