@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T21:13:00.433Z",
+  "updatedAt": "2026-12-05T21:13:05.598Z",
   "sequence": 453,
   "jobs": [
     {
@@ -20775,13 +20775,44 @@
       "topic": "Boost Graph Library",
       "day": "2026-12-05",
       "runId": "47569874368",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T21:13:00.433Z",
       "expiresAt": "2026-12-05T21:28:00.433Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Boost (C++ libraries)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388626318",
+        "revision": "1388626318",
+        "observedAt": "2026-12-05T21:13:03.287Z",
+        "sourceTimestamp": "2026-11-29T02:47:02Z",
+        "sha256": "035593a96d8063aa3942eb481407dda0bd446d82a856b1ea3e8b1c528ab063fd",
+        "excerptSha256": "035593a96d8063aa3942eb481407dda0bd446d82a856b1ea3e8b1c528ab063fd",
+        "inspectedCharacters": 13419,
+        "totalCharacters": 13419,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-c65e4ee7-301b-4fbf-b6e2-e599cc1485d1",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4160,
+        "outputTokens": 327
+      },
+      "packet": "research/packets/research-000453-b14c7b47cc.json",
+      "packetDigest": "41c0ac2396546d31941fed9d121f1dd977bc382a3c7348c28f842e2820d58f6d",
+      "finishedAt": "2026-12-05T21:13:05.598Z"
     }
   ],
   "discovered": [
@@ -21749,11 +21780,6 @@
       "title": "Choose Your Own Adventure",
       "role": "music-events",
       "discoveredFrom": "research-000102-4a8db0f48e"
-    },
-    {
-      "title": "Boost Graph Library",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000103-85944fa71b"
     },
     {
       "title": "Charles E. Leiserson",
@@ -30784,6 +30810,11 @@
       "title": "(Everything I Do) I Do It for You",
       "role": "music-events",
       "discoveredFrom": "research-000452-6cace6183b"
+    },
+    {
+      "title": "ALGLIB",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000453-b14c7b47cc"
     }
   ],
   "reviewJobs": [

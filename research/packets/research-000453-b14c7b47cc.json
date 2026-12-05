@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000453-b14c7b47cc",
+  "topic": "Boost Graph Library",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Boost Graph Library (BGL) is a collection of C++ template libraries that provide data structures and algorithms for graph theory, built on generic programming principles and header-based inline templates. It integrates with the C++ Standard Library and supports operations such as traversal, shortest paths, and connectivity, targeting both general users and library developers. BGL's design emphasizes efficiency through template metaprogramming and is licensed under the permissive Boost Software License, allowing use in free and proprietary projects.",
+    "mechanisms": [
+      {
+        "title": "Template-based generic design",
+        "explanation": "BGL relies extensively on C++ templates to provide compile-time polymorphism, enabling efficient, type-safe graph operations without runtime dispatch. This approach supports a wide range of graph representations and algorithms through generic programming techniques.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Header-only inline implementation",
+        "explanation": "Most BGL components are header-based, consisting of inline functions and templates that are included directly at point of use. This avoids a separate build step and allows the compiler to optimize graph code inline, consistent with Boost's broader library philosophy.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact compile-time overhead of template metaprogramming for large graphs",
+      "Runtime performance compared to hand-optimized graph libraries",
+      "Support for parallel graph algorithms beyond documented single-threaded traversal",
+      "Integration details with C++20 modules for BGL components"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Boost (C++ libraries)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388626318",
+    "revision": "1388626318",
+    "observedAt": "2026-12-05T21:13:03.287Z",
+    "sourceTimestamp": "2026-11-29T02:47:02Z",
+    "sha256": "035593a96d8063aa3942eb481407dda0bd446d82a856b1ea3e8b1c528ab063fd",
+    "excerptSha256": "035593a96d8063aa3942eb481407dda0bd446d82a856b1ea3e8b1c528ab063fd",
+    "inspectedCharacters": 13419,
+    "totalCharacters": 13419,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-c65e4ee7-301b-4fbf-b6e2-e599cc1485d1",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4160,
+    "outputTokens": 327
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "6ab1c50bf8ce86d8ecc695db491448ffc26b46e2d4b82c01cb459a4b3184fc65",
+  "artifactDigest": "41c0ac2396546d31941fed9d121f1dd977bc382a3c7348c28f842e2820d58f6d"
+}
