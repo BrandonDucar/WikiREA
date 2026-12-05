@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T12:19:40.074Z",
+  "updatedAt": "2026-12-05T12:19:46.492Z",
   "sequence": 445,
   "jobs": [
     {
@@ -20399,13 +20399,44 @@
       "topic": "Boston",
       "day": "2026-12-05",
       "runId": "47519021068",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T12:19:40.074Z",
       "expiresAt": "2026-12-05T12:34:40.074Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Boston",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389729600",
+        "revision": "1389729600",
+        "observedAt": "2026-12-05T12:19:43.324Z",
+        "sourceTimestamp": "2026-12-05T08:30:55Z",
+        "sha256": "a1f7d6d458b7e12b824580d6767e53a735dfd3eb2cb036442df6745b121db7cf",
+        "excerptSha256": "99afde940eac6a3d30a78f6442926ada7b1301e539f86e7ccb27f1290174f886",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 240599,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-209793f5-679f-4314-bafd-3da77172fb79",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4977,
+        "outputTokens": 405
+      },
+      "packet": "research/packets/research-000445-a3bb339c34.json",
+      "packetDigest": "3f0dde63eda7a3fa8e4d1cc142e7337dc39b08f9024a50816ba4a7e5fea4b5db",
+      "finishedAt": "2026-12-05T12:19:46.492Z"
     }
   ],
   "discovered": [
@@ -21098,11 +21129,6 @@
       "title": "Comparison of free software for audio",
       "role": "music-events",
       "discoveredFrom": "research-000082-3295e49fa9"
-    },
-    {
-      "title": "Boston",
-      "role": "source-curator",
-      "discoveredFrom": "research-000085-91860ed1ac"
     },
     {
       "title": "CD-ROMs",
@@ -24351,11 +24377,6 @@
     },
     {
       "title": "Association for Computing Machinery",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000217-cf7a73d9bd"
-    },
-    {
-      "title": "Boston",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000217-cf7a73d9bd"
     },
@@ -30408,6 +30429,16 @@
       "title": "ACM Special Interest Group on Algorithms and Computability Theory",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000444-793950cb49"
+    },
+    {
+      "title": "14th Foot",
+      "role": "source-curator",
+      "discoveredFrom": "research-000445-a3bb339c34"
+    },
+    {
+      "title": "1776 (book)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000445-a3bb339c34"
     }
   ],
   "reviewJobs": [

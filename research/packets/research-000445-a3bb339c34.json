@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000445-a3bb339c34",
+  "topic": "Boston",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Boston is the capital and most populous city of Massachusetts, serving as a cultural and financial center of New England. Founded in 1630 on the Shawmut Peninsula by English Puritan settlers, it was named after Boston, Lincolnshire, England. The city played a pivotal role in the American Revolution, hosting events such as the Boston Massacre, Boston Tea Party, Battle of Bunker Hill, and the Siege of Boston. Post-independence, Boston developed as a national hub for port activity, manufacturing, and education. With a 2020 population of 675,647, it ranks as the 25th-largest city in the United States and the third-largest in the Northeast. The metropolitan area exceeds 4.9 million residents.",
+    "mechanisms": [
+      {
+        "title": "Founding and naming origin",
+        "explanation": "Boston was established in 1630 on the Shawmut Peninsula by English Puritan settlers who named the settlement after the market town of Boston in Lincolnshire, England.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Revolutionary War events",
+        "explanation": "During the American Revolution, Boston was the site of several seminal events including the Boston Massacre (1770), Boston Tea Party (1773), Battle of Bunker Hill (1775), and the Siege of Boston (1775–1776).",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The specific mechanisms driving Boston's development as a financial center in New England",
+      "Detailed internal operations of the city's municipal government structure",
+      "The complete range of factors contributing to its population and economic metrics",
+      "The etymological origin of the city's nickname \"Bean Town\""
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Boston",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389729600",
+    "revision": "1389729600",
+    "observedAt": "2026-12-05T12:19:43.324Z",
+    "sourceTimestamp": "2026-12-05T08:30:55Z",
+    "sha256": "a1f7d6d458b7e12b824580d6767e53a735dfd3eb2cb036442df6745b121db7cf",
+    "excerptSha256": "99afde940eac6a3d30a78f6442926ada7b1301e539f86e7ccb27f1290174f886",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 240599,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-209793f5-679f-4314-bafd-3da77172fb79",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4977,
+    "outputTokens": 405
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "c768c9dad25fed2026e9d17372a52e212fc2c37675001a3970b04dce637eef0c",
+  "artifactDigest": "3f0dde63eda7a3fa8e4d1cc142e7337dc39b08f9024a50816ba4a7e5fea4b5db"
+}
