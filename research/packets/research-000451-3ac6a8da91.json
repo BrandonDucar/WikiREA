@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000451-3ac6a8da91",
+  "topic": "BSD licenses",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "BSD licenses are a family of permissive free software licenses that impose minimal restrictions on use and distribution. They differ from copyleft licenses by lacking share-alike requirements. The original license was used for the Berkeley Software Distribution Unix-like operating system. The typical modern license is the 3-clause version, which permits unlimited redistribution provided copyright notices and disclaimers are maintained, and includes a clause restricting use of contributor names for endorsement without permission. A 2-clause variant omits this non-endorsement clause. All variants allow source code distribution to be optional.",
+    "mechanisms": [
+      {
+        "title": "Copyright notice retention",
+        "explanation": "All BSD license variants require that redistributed source code retain the original copyright notice and the list of conditions and disclaimers. For binary redistribution, the notice must be reproduced in documentation or other materials provided with the distribution.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Endorsement restriction",
+        "explanation": "The 3-clause BSD license contains a clause that prohibits using the names of the copyright holder or its contributors to endorse or promote derived works without specific prior written permission. A 2-clause variant omits this restriction.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Whether downstream modifications automatically inherit the original license terms without explicit re-licensing steps",
+      "The practical frequency of enforcement for the non-endorsement clause in downstream distributions",
+      "How the license interacts with patent grants or covenants not explicitly stated in the license text",
+      "Whether the advertising clause remnants in some BSD-derived code from other sources affect compatibility with modern GPL versions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "BSD licenses",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382358078",
+    "revision": "1382358078",
+    "observedAt": "2026-12-05T19:11:43.565Z",
+    "sourceTimestamp": "2026-10-28T07:57:18Z",
+    "sha256": "c1fcd3a19fd0eff9ed33091bf75e8b45033032039152587fca620f2a4f749f26",
+    "excerptSha256": "fb4b14b0286aacb580747776c539b375fd1ddc70bf6a3f6870d484786feedba9",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 31952,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-91f14901-596b-47c3-a059-c212cca06c4a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3889,
+    "outputTokens": 371
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "a3ff51c4dda6409edba9c389f4ac09c088c170b1a330fcf28e0c4b2d164f4992",
+  "artifactDigest": "fcf9fddc492b9acac1f21c0ca9112a365c2e43ee036ec797436db13e30227aff"
+}

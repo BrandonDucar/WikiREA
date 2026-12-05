@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T19:11:41.220Z",
+  "updatedAt": "2026-12-05T19:11:46.412Z",
   "sequence": 451,
   "jobs": [
     {
@@ -20681,13 +20681,44 @@
       "topic": "BSD licenses",
       "day": "2026-12-05",
       "runId": "47558145718",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T19:11:41.220Z",
       "expiresAt": "2026-12-05T19:26:41.220Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "BSD licenses",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1382358078",
+        "revision": "1382358078",
+        "observedAt": "2026-12-05T19:11:43.565Z",
+        "sourceTimestamp": "2026-10-28T07:57:18Z",
+        "sha256": "c1fcd3a19fd0eff9ed33091bf75e8b45033032039152587fca620f2a4f749f26",
+        "excerptSha256": "fb4b14b0286aacb580747776c539b375fd1ddc70bf6a3f6870d484786feedba9",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 31952,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-91f14901-596b-47c3-a059-c212cca06c4a",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3889,
+        "outputTokens": 371
+      },
+      "packet": "research/packets/research-000451-3ac6a8da91.json",
+      "packetDigest": "fcf9fddc492b9acac1f21c0ca9112a365c2e43ee036ec797436db13e30227aff",
+      "finishedAt": "2026-12-05T19:11:46.412Z"
     }
   ],
   "discovered": [
@@ -21257,11 +21288,6 @@
       "discoveredFrom": "research-000072-2f715e698c"
     },
     {
-      "title": "BSD licenses",
-      "role": "music-events",
-      "discoveredFrom": "research-000072-2f715e698c"
-    },
-    {
       "title": "Abstract machine",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000078-38b0e718c3"
@@ -21620,11 +21646,6 @@
       "title": "Altium Designer",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000100-879454f0e1"
-    },
-    {
-      "title": "BSD licenses",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000101-1aadab0ced"
     },
     {
       "title": "Bash (Unix shell)",
@@ -28182,11 +28203,6 @@
       "discoveredFrom": "research-000336-0b79aaa56c"
     },
     {
-      "title": "BSD licenses",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000336-0b79aaa56c"
-    },
-    {
       "title": "Binary blob",
       "role": "application-tracer",
       "discoveredFrom": "research-000336-0b79aaa56c"
@@ -30690,6 +30706,21 @@
       "title": "Acid (disambiguation)",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000450-fbb4f61723"
+    },
+    {
+      "title": "386BSD",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000451-3ac6a8da91"
+    },
+    {
+      "title": "AudioOS",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000451-3ac6a8da91"
+    },
+    {
+      "title": "BSD/OS",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000451-3ac6a8da91"
     }
   ],
   "reviewJobs": [
