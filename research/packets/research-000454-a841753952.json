@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000454-a841753952",
+  "topic": "Allen Newell",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Allen Newell (1927-1992) was an American cognitive scientist who pioneered artificial intelligence and cognitive architectures. After early work at RAND on organizational decision-making, he helped create the Logic Theorist and General Problem Solver, establishing key AI mechanisms like list processing, means-ends analysis, and heuristics. Later, he developed the Soar cognitive architecture and a unified theory of cognition, positing that intelligent behavior reduces to symbolic symbol manipulation. His work earned the Turing Award and numerous other honors.",
+    "mechanisms": [
+      {
+        "title": "Information Processing Language and list processing",
+        "explanation": "Newell invented Information Processing Language, the first major programming paradigm for AI, introducing list processing as the dominant paradigm ever since. This mechanism enabled the representation and manipulation of symbolic structures essential to his later programs.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Means-ends analysis and heuristic search",
+        "explanation": "Newell applied means-ends analysis to general reasoning, framing it as a search problem. He used heuristics to limit the search space, a foundational approach in both the Logic Theorist and General Problem Solver programs.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The exact nature of Newell's unpublished laboratory experiments on small-group decision making and their influence on his later theories",
+      "How Newell's physical symbol systems hypothesis was received and validated by the broader cognitive science community beyond AI",
+      "The specific mechanisms by which Soar implemented the unified theory of cognition in its final form",
+      "The degree to which Newell's early exposure to game theory directly shaped his later work on organizational information processing"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Allen Newell",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387262774",
+    "revision": "1387262774",
+    "observedAt": "2026-12-05T22:13:06.382Z",
+    "sourceTimestamp": "2026-11-23T05:35:01Z",
+    "sha256": "e952d785d5f55999ed65d4d34a33027e28d466cfbd636a898ce05424b9c20bf1",
+    "excerptSha256": "467c73685e8699bedda0056bea992a1929da140042661dd631e3e699cfe628c4",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 17979,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-fc66043c-158f-4abc-92a6-766b93ddb425",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4268,
+    "outputTokens": 372
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "413e1bf4227dd8899156058c20430bbee5bd4117ceefd7926a6df66f7290ad48",
+  "artifactDigest": "a0dbb24b092f644a5d534f5584054cea9e163dd42507ac28659581d130f4e893"
+}

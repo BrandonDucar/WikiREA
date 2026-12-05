@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T22:13:03.283Z",
+  "updatedAt": "2026-12-05T22:13:08.715Z",
   "sequence": 454,
   "jobs": [
     {
@@ -20824,13 +20824,44 @@
       "topic": "Allen Newell",
       "day": "2026-12-05",
       "runId": "47575597084",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T22:13:03.283Z",
       "expiresAt": "2026-12-05T22:28:03.283Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Allen Newell",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387262774",
+        "revision": "1387262774",
+        "observedAt": "2026-12-05T22:13:06.382Z",
+        "sourceTimestamp": "2026-11-23T05:35:01Z",
+        "sha256": "e952d785d5f55999ed65d4d34a33027e28d466cfbd636a898ce05424b9c20bf1",
+        "excerptSha256": "467c73685e8699bedda0056bea992a1929da140042661dd631e3e699cfe628c4",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 17979,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-fc66043c-158f-4abc-92a6-766b93ddb425",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4268,
+        "outputTokens": 372
+      },
+      "packet": "research/packets/research-000454-a841753952.json",
+      "packetDigest": "a0dbb24b092f644a5d534f5584054cea9e163dd42507ac28659581d130f4e893",
+      "finishedAt": "2026-12-05T22:13:08.715Z"
     }
   ],
   "discovered": [
@@ -21963,11 +21994,6 @@
       "title": "Arrowhead matrix",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000113-1521ddfec4"
-    },
-    {
-      "title": "Allen Newell",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000114-65951320f6"
     },
     {
       "title": "American Academy of Arts and Sciences",
@@ -30833,6 +30859,11 @@
       "title": "ALGLIB",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000453-b14c7b47cc"
+    },
+    {
+      "title": "15.ai",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000454-a841753952"
     }
   ],
   "reviewJobs": [
