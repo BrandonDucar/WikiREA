@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T09:25:26.024Z",
-  "sequence": 443,
+  "updatedAt": "2026-12-05T10:14:06.693Z",
+  "sequence": 444,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20347,6 +20347,20 @@
       "packet": "research/packets/research-000443-678d7ce62c.json",
       "packetDigest": "3bc1a3d9d090d3b93c4b7288e2250612a6848210dfba169cdb65baab79e73a4d",
       "finishedAt": "2026-12-05T09:15:13.345Z"
+    },
+    {
+      "id": "research-000444-793950cb49",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Alfred Aho",
+      "day": "2026-12-05",
+      "runId": "47508295108",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T10:14:06.693Z",
+      "expiresAt": "2026-12-05T10:29:06.693Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
