@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T13:24:50.583Z",
-  "sequence": 446,
+  "updatedAt": "2026-12-05T14:14:04.934Z",
+  "sequence": 447,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20486,6 +20486,20 @@
       "packet": "research/packets/research-000446-7aff78ce6f.json",
       "packetDigest": "744c6b8b870a42f7f9264dfb69ad073f0e29adcdf681573f48c81865e96a2353",
       "finishedAt": "2026-12-05T13:13:22.048Z"
+    },
+    {
+      "id": "research-000447-b08ba0e26f",
+      "role": "runtime-researcher",
+      "topic": "Abaco (web browser)",
+      "day": "2026-12-05",
+      "runId": "47529343735",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T14:14:04.934Z",
+      "expiresAt": "2026-12-05T14:29:04.934Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
