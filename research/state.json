@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T07:25:13.108Z",
-  "sequence": 441,
+  "updatedAt": "2026-12-05T08:17:16.275Z",
+  "sequence": 442,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20253,6 +20253,20 @@
       "packet": "research/packets/research-000441-924acc17a6.json",
       "packetDigest": "3333b2a1e10b5c1ec3cbf01c4de6d079f77b6f926e7354dbf806dc804a56027d",
       "finishedAt": "2026-12-05T07:15:02.218Z"
+    },
+    {
+      "id": "research-000442-f059cf12d3",
+      "role": "music-events",
+      "topic": "Beatmasters",
+      "day": "2026-12-05",
+      "runId": "47498301105",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T08:17:16.275Z",
+      "expiresAt": "2026-12-05T08:32:16.275Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
