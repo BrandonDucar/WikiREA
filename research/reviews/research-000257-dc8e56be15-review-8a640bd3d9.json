@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000257-dc8e56be15-review-8a640bd3d9",
+  "parentJobId": "research-000257-dc8e56be15",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "99fc4c37dfc16e72e31fe585a696dcc94a79d4edce241aea5c8a959e8ec4fc2e",
+  "sourcePin": {
+    "id": "S1",
+    "title": "ActionScript",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373143562",
+    "revision": "1373143562",
+    "observedAt": "2026-11-26T02:20:11.448Z",
+    "sourceTimestamp": "2026-09-04T07:13:00Z",
+    "sha256": "f95f2d438f1d990ee3a8c187ad9e54a23646a7b2670fedcc6f6ec3d7a1ff1425",
+    "excerptSha256": "3d6168bf748c6b69ff51374416b00289f3708862bae88a4a2a445f35b26ace6c",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 40491,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on ActionScript origins, ECMAScript relationship, and version evolution",
+      "Mechanisms correctly describe bytecode compilation with AVM1/AVM2 distinction and JIT compiler for AS3",
+      "Event-driven model claim supported by source references to event-handling model additions in Flash Player 6",
+      "Unknowns appropriately identify genuine gaps not covered in source material",
+      "No unsupported mechanisms, copied passages, or invented execution details detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-206b8595-e037-4490-8eb2-464f5bf9ed8d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4117,
+    "outputTokens": 105
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
