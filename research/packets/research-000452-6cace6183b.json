@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000452-6cace6183b",
+  "topic": "Black Box (band)",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Black Box is an Italian house music group formed in 1988 that achieved international popularity in the late 1980s and early 1990s. The core production team of Davoli, Semplici, and Limoni worked under aliases such as Starlight and Groove Groove Melody. French model Katrin Quinol became the group's public face, lip-syncing songs in videos and performances while uncredited vocalists including Martha Wash and Loleatta Holloway provided the actual recordings. The group faced significant backlash and legal action over vocal credit practices and sampling controversies.",
+    "mechanisms": [
+      {
+        "title": "Public-facing vocalist with lip-sync performance",
+        "explanation": "French model Katrin Quinol served as the official frontwoman, appearing on covers and in music videos while lip-syncing songs. The actual vocals were performed by uncredited singers such as Martha Wash and Loleatta Holloway during recording sessions.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Sampling and vocal credit controversies",
+        "explanation": "The group's hit 'Ride on Time' sampled Loleatta Holloway's 'Love Sensation' without permission or credit, leading to lawsuits. Similarly, Martha Wash's vocals were used on multiple album tracks without attribution, prompting legal action and resulting in federal legislation mandating vocal credits.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Full extent of uncredited contributors on album tracks beyond the documented cases",
+      "Whether current members Semplici and Limoni continue the lip-syncing practice with new vocalists",
+      "Details of internal production workflows between Davoli, Semplici, and Limoni",
+      "Specific licensing agreements behind the group's various aliases and name changes"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Black Box (band)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364006998",
+    "revision": "1364006998",
+    "observedAt": "2026-12-05T20:13:53.987Z",
+    "sourceTimestamp": "2026-07-13T22:33:19Z",
+    "sha256": "dd32e8f7749ada0d4229cd642ab59779fbf61a7e85678cf7f15abb36699c5a5b",
+    "excerptSha256": "64d6fc64c04e0cec6545cb8a54851f8c177066acee722bd34ba2a93ae89ca104",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 26595,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-89c6b520-96bf-4f63-8f74-dfb1d8ef06e6",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4307,
+    "outputTokens": 400
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "d0ac5c411678c716f46db515f2a5c72c2a64eae72badfa40ecb5cea09e675c21",
+  "artifactDigest": "ce36cf8fe1be12dc1de3ae19786bfcf7a416b1857822a2d521f4f50d6b0dff1e"
+}
