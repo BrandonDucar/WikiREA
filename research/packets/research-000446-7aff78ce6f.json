@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000446-7aff78ce6f",
+  "topic": "Argüman",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Argüman is free and open source software for structured argument analysis and mapping, implemented as collaborative semantic maps in tree formats. It supports three premise types—'because', 'but', and 'however'—unlike alternatives limited to 'Pro' and 'Con'. Users can create argument graphs, share them, and flag fallacies. The platform Arguman.org, implemented by this software, was an open social debate platform; it is down as of 2023. Development was largely by developers in Turkey, and a mobile version exists. Research explores automatic processing of these graphs and interoperability with Semantic Web standards, though the interface may present navigation challenges as trees grow dense.",
+    "mechanisms": [
+      {
+        "title": "Tree-structured argument mapping",
+        "explanation": "Users create collaborative semantic maps of arguments in well-structured tree formats, specifying connection types among premises. This differs from platforms using only binary 'Pro'/'Con' relations by supporting three premise types: 'because', 'but', and 'however'.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Fallacy flagging and platform features",
+        "explanation": "The software allows users to flag arguments for fallacies. The implemented platform Arguman.org provided a Turkish-language subdomain and functioned as an open structured social debate platform; it is noted as down as of 2023.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical implementation details of the argument graph rendering and navigation interface",
+      "Whether the tree-format presentation scales effectively for large, complex debates",
+      "Current status and maintenance state of the mobile version of the tool",
+      "Specific mechanisms for Semantic Web interoperability beyond conventional discussion structures"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Argüman",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388598566",
+    "revision": "1388598566",
+    "observedAt": "2026-12-05T13:13:19.025Z",
+    "sourceTimestamp": "2026-11-28T23:59:46Z",
+    "sha256": "8e43ac52fa9b9ee912e2afe15a5748e54ff62c48ca40c72b7310aef032a63ec6",
+    "excerptSha256": "8e43ac52fa9b9ee912e2afe15a5748e54ff62c48ca40c72b7310aef032a63ec6",
+    "inspectedCharacters": 8217,
+    "totalCharacters": 8217,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-d46dc675-e826-4070-8a77-19e97275e13e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2812,
+    "outputTokens": 386
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "02dbc7c35a0c0e1a9a361e1c61ced29e452cea0e4252d10f6743b9a86e7f898f",
+  "artifactDigest": "744c6b8b870a42f7f9264dfb69ad073f0e29adcdf681573f48c81865e96a2353"
+}

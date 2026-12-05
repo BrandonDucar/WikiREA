@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T13:13:16.707Z",
+  "updatedAt": "2026-12-05T13:13:22.048Z",
   "sequence": 446,
   "jobs": [
     {
@@ -20444,13 +20444,44 @@
       "topic": "Argüman",
       "day": "2026-12-05",
       "runId": "47523806623",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T13:13:16.707Z",
       "expiresAt": "2026-12-05T13:28:16.707Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Argüman",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388598566",
+        "revision": "1388598566",
+        "observedAt": "2026-12-05T13:13:19.025Z",
+        "sourceTimestamp": "2026-11-28T23:59:46Z",
+        "sha256": "8e43ac52fa9b9ee912e2afe15a5748e54ff62c48ca40c72b7310aef032a63ec6",
+        "excerptSha256": "8e43ac52fa9b9ee912e2afe15a5748e54ff62c48ca40c72b7310aef032a63ec6",
+        "inspectedCharacters": 8217,
+        "totalCharacters": 8217,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-d46dc675-e826-4070-8a77-19e97275e13e",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2812,
+        "outputTokens": 386
+      },
+      "packet": "research/packets/research-000446-7aff78ce6f.json",
+      "packetDigest": "744c6b8b870a42f7f9264dfb69ad073f0e29adcdf681573f48c81865e96a2353",
+      "finishedAt": "2026-12-05T13:13:22.048Z"
     }
   ],
   "discovered": [
@@ -21308,11 +21339,6 @@
       "title": "Behavioral analytics",
       "role": "source-curator",
       "discoveredFrom": "research-000095-c22e5b3064"
-    },
-    {
-      "title": "Argüman",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000096-72085958da"
     },
     {
       "title": "BBC World Service",
@@ -30453,6 +30479,11 @@
       "title": "1776 (book)",
       "role": "source-curator",
       "discoveredFrom": "research-000445-a3bb339c34"
+    },
+    {
+      "title": "Argumentation theory",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000446-7aff78ce6f"
     }
   ],
   "reviewJobs": [
