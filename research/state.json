@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T06:22:22.811Z",
-  "sequence": 440,
+  "updatedAt": "2026-12-05T07:14:57.157Z",
+  "sequence": 441,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20204,6 +20204,20 @@
       "packet": "research/packets/research-000440-0446afa320.json",
       "packetDigest": "95977ff0886cd3afe2bcc4ce7b2f8bfab5b19bed8b623f289831dd49ac5adefd",
       "finishedAt": "2026-12-05T06:22:22.811Z"
+    },
+    {
+      "id": "research-000441-924acc17a6",
+      "role": "market-data-researcher",
+      "topic": "Artistic License",
+      "day": "2026-12-05",
+      "runId": "47493055730",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T07:14:57.157Z",
+      "expiresAt": "2026-12-05T07:29:57.157Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
