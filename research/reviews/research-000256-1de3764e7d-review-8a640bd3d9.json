@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000256-1de3764e7d-review-8a640bd3d9",
+  "parentJobId": "research-000256-1de3764e7d",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "1a83b78c2c942e1100aff99b38c72f070e66a68811b708661028e1b62c794292",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Virtual assistant",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387460718",
+    "revision": "1387460718",
+    "observedAt": "2026-11-26T01:16:06.552Z",
+    "sourceTimestamp": "2026-11-24T01:24:30Z",
+    "sha256": "682159b375929558f263050e522d8d445d1656f21981e8b1fafef017ba0177fd",
+    "excerptSha256": "826a2cc64f8c170a3fc785b23ab6fa3ca908b44dbc712f32073ed76d11818321",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 62039,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition and scope of virtual assistants",
+      "Mechanisms correctly describe input interpretation and LLM-based response generation as discussed in source",
+      "Unknowns appropriately identify proprietary architecture details not covered in source",
+      "Historical progression from pattern matching to LLMs matches source timeline",
+      "No unsupported mechanisms or invented execution details present"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-76b5b4a1-81eb-4722-b378-2351a364b8fb",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4465,
+    "outputTokens": 80
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
