@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T08:17:20.992Z",
-  "sequence": 442,
+  "updatedAt": "2026-12-05T09:15:07.428Z",
+  "sequence": 443,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20298,6 +20298,20 @@
       "packet": "research/packets/research-000442-f059cf12d3.json",
       "packetDigest": "9c597c2f8192898c6d980886d2341ca12550a5034c7a077e3451ae1a3fa91de4",
       "finishedAt": "2026-12-05T08:17:20.992Z"
+    },
+    {
+      "id": "research-000443-678d7ce62c",
+      "role": "adversarial-reviewer",
+      "topic": "Boolean data type",
+      "day": "2026-12-05",
+      "runId": "47503250363",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T09:15:07.428Z",
+      "expiresAt": "2026-12-05T09:30:07.428Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
