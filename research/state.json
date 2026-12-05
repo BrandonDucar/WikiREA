@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T12:19:46.492Z",
-  "sequence": 445,
+  "updatedAt": "2026-12-05T13:13:16.707Z",
+  "sequence": 446,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20437,6 +20437,20 @@
       "packet": "research/packets/research-000445-a3bb339c34.json",
       "packetDigest": "3f0dde63eda7a3fa8e4d1cc142e7337dc39b08f9024a50816ba4a7e5fea4b5db",
       "finishedAt": "2026-12-05T12:19:46.492Z"
+    },
+    {
+      "id": "research-000446-7aff78ce6f",
+      "role": "application-tracer",
+      "topic": "Argüman",
+      "day": "2026-12-05",
+      "runId": "47523806623",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T13:13:16.707Z",
+      "expiresAt": "2026-12-05T13:28:16.707Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
