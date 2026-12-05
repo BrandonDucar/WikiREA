@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000255-ff01f0f948-review-8a640bd3d9",
+  "parentJobId": "research-000255-ff01f0f948",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "1f5e1e57a55f7dab1717687a059122bab09ec5036d7cd01990af449830984eb4",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Bazel (software)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380302673",
+    "revision": "1380302673",
+    "observedAt": "2026-11-26T00:35:12.635Z",
+    "sourceTimestamp": "2026-10-14T23:42:11Z",
+    "sha256": "e9a75ddccf789559cc35cd992080716931d4d4c5b33f378fb23f1425819da5d9",
+    "excerptSha256": "e9a75ddccf789559cc35cd992080716931d4d4c5b33f378fb23f1425819da5d9",
+    "inspectedCharacters": 12119,
+    "totalCharacters": 12119,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on Bazel's origin, Starlark usage, sandboxing, language support, and artifact production",
+      "Mechanism descriptions for Starlark-based rules and sandboxed compilation are directly supported by source text with proper qualifiers",
+      "Unknowns list appropriately identifies specific technical details not covered in the source material",
+      "No unsupported mechanisms, copied passages, or invented execution details present",
+      "All claims in draft are traceable to source citations and maintain appropriate may/often qualifiers"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-33cd63c6-8937-4255-ab6f-7d06be1d568a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4070,
+    "outputTokens": 115
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
