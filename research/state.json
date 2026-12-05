@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T18:16:36.044Z",
+  "updatedAt": "2026-12-05T18:16:42.705Z",
   "sequence": 450,
   "jobs": [
     {
@@ -20636,21 +20636,47 @@
       "topic": "Acid",
       "day": "2026-12-05",
       "runId": "47552706605",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T18:16:36.044Z",
       "expiresAt": "2026-12-05T18:31:36.044Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Acid",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383137800",
+        "revision": "1383137800",
+        "observedAt": "2026-12-05T18:16:38.734Z",
+        "sourceTimestamp": "2026-11-01T04:42:18Z",
+        "sha256": "7f49cc7cdf28e115aa538f9565d83cb1ca1b0373b6e39675538fad05e7f785a6",
+        "excerptSha256": "cf9d7b56b08c6d0be222415ce43bd915f3621893d6ae1fa523b1599a255f86b7",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 49679,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-b310c1c2-e454-441b-92a8-2c034bb91969",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4118,
+        "outputTokens": 406
+      },
+      "packet": "research/packets/research-000450-fbb4f61723.json",
+      "packetDigest": "5a14808660ac63c4b1a4a7819733a3a798c6a6b75d4e89c9db9768f012db05e1",
+      "finishedAt": "2026-12-05T18:16:42.705Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Acid",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000039-b3bf8fba69"
-    },
     {
       "title": "Acids",
       "role": "hardware-interoperability-scout",
@@ -30645,6 +30671,11 @@
       "title": "Backpropagation",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000449-584a94025f"
+    },
+    {
+      "title": "Acid (disambiguation)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000450-fbb4f61723"
     }
   ],
   "reviewJobs": [

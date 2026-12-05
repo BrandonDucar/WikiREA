@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000450-fbb4f61723",
+  "topic": "Acid",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Acid is defined as a molecule or ion that can donate a proton (H⁺) or accept an electron pair. Brønsted–Lowry acids transfer protons to form hydronium in water, while Lewis acids accept electron pairs without proton transfer. Common aqueous acids include hydrochloric, acetic, sulfuric, and citric acid, which exhibit sour taste, litmus reddening, and salt formation. Strength ranges from strong corrosive types to weak exceptions like boric acid. The term derives from Latin 'acidus' meaning sour. pH below 7 indicates higher hydrogen cation concentration.",
+    "mechanisms": [
+      {
+        "title": "Proton donation (Brønsted–Lowry)",
+        "explanation": "A Brønsted–Lowry acid donates a proton (H⁺) to a base, forming hydronium ions (H₃O⁺) in aqueous solution. This transfer defines acid–base reactions and produces characteristic sourness, litmus response, and salt formation when reacting with bases or certain metals.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Electron pair acceptance (Lewis acid)",
+        "explanation": "A Lewis acid accepts a covalent bond from an electron pair donor. Boron trifluoride exemplifies this, with its vacant orbital sharing a lone pair from a base like ammonia. This mechanism operates independently of proton transfer and differs from Brønsted acid behavior.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact molecular mechanism of carborane and boric acid exceptions to corrosivity",
+      "Detailed pathway of proton transfer in non-aqueous or gas-phase reactions",
+      "Full scope of Lewis acid behavior beyond the Brønsted–Lowry framework",
+      "Precise conditions under which organic Brønsted acids yield Lewis base byproducts"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Acid",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383137800",
+    "revision": "1383137800",
+    "observedAt": "2026-12-05T18:16:38.734Z",
+    "sourceTimestamp": "2026-11-01T04:42:18Z",
+    "sha256": "7f49cc7cdf28e115aa538f9565d83cb1ca1b0373b6e39675538fad05e7f785a6",
+    "excerptSha256": "cf9d7b56b08c6d0be222415ce43bd915f3621893d6ae1fa523b1599a255f86b7",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 49679,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-b310c1c2-e454-441b-92a8-2c034bb91969",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4118,
+    "outputTokens": 406
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "7b315e00c2120f6d61b19afb8085735b59c705af01b8db1ee15633ddcc1d1949",
+  "artifactDigest": "5a14808660ac63c4b1a4a7819733a3a798c6a6b75d4e89c9db9768f012db05e1"
+}
