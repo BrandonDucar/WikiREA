@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000254-ef528063e2-review-8a640bd3d9",
+  "parentJobId": "research-000254-ef528063e2",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "0f87bbd5cad403c71f4823e1d23f2c6477e984e58e76e4fe0de8ec2b93ff4f77",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Action–domain–responder",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383254219",
+    "revision": "1383254219",
+    "observedAt": "2026-11-25T22:14:58.142Z",
+    "sourceTimestamp": "2026-11-01T19:33:43Z",
+    "sha256": "21712aae6e1348e2e4f0af1480441f1a17397f4c358f6a9f5a765c31abf50fbb",
+    "excerptSha256": "21712aae6e1348e2e4f0af1480441f1a17397f4c358f6a9f5a765c31abf50fbb",
+    "inspectedCharacters": 3267,
+    "totalCharacters": 3267,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source description of ADR as MVC refinement for web request-response flow",
+      "Mechanisms correctly capture the three-component sequential flow and domain/responder responsibilities as described in source",
+      "Unknowns appropriately identify gaps not addressed in source (concurrency, view systems, hooks, framework integration)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'may modify state' and 'solely responsible' match source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-70dd9d5e-e09a-4da4-be07-6dfb082e941c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1355,
+    "outputTokens": 102
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
