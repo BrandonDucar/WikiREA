@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T07:15:02.218Z",
+  "updatedAt": "2026-12-05T07:25:08.614Z",
   "sequence": 441,
   "jobs": [
     {
@@ -33869,6 +33869,18 @@
       "artifact": "research/reviews/research-000252-1543f0c25f-review-8a640bd3d9.json",
       "entry": "research/entries/research-000252-1543f0c25f.json",
       "finishedAt": "2026-12-05T05:25:40.025Z"
+    },
+    {
+      "id": "research-000253-b091c93f0c-review-8a640bd3d9",
+      "parentJobId": "research-000253-b091c93f0c",
+      "packetDigest": "75d29b72d1c654176e3bb72ad0623d75804c886515213a271c2e99e3d0c4af35",
+      "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+      "day": "2026-12-05",
+      "runId": "47493930403",
+      "reservedAt": "2026-12-05T07:25:08.614Z",
+      "expiresAt": "2026-12-05T07:40:08.614Z",
+      "status": "RESERVED",
+      "callsAttempted": 0
     }
   ],
   "providerHold": {
