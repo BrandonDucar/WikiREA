@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T10:14:11.794Z",
-  "sequence": 444,
+  "updatedAt": "2026-12-05T12:19:40.074Z",
+  "sequence": 445,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20392,6 +20392,20 @@
       "packet": "research/packets/research-000444-793950cb49.json",
       "packetDigest": "b1738e4bc7804ba213a7a86e550b6a52bc5f40f5da6a1f762a44e24d53d49b93",
       "finishedAt": "2026-12-05T10:14:11.794Z"
+    },
+    {
+      "id": "research-000445-a3bb339c34",
+      "role": "source-curator",
+      "topic": "Boston",
+      "day": "2026-12-05",
+      "runId": "47519021068",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-05T12:19:40.074Z",
+      "expiresAt": "2026-12-05T12:34:40.074Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
