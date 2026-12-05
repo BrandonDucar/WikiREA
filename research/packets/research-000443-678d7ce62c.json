@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000443-678d7ce62c",
+  "topic": "Boolean data type",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Boolean data type represents logical values as true or false, named after George Boole's algebraic logic system. It primarily controls conditional statements and iterative commands by evaluating programmer-specified conditions. While most languages provide explicit Boolean types, some like C and Lisp use integers or other representations, where zero or null typically means false and any non-zero value means true. SQL uses three-valued logic, allowing NULL, but columns can be restricted to TRUE and FALSE. Language implementations vary: ALGOL 60 introduced built-in BOOLEAN; C99 added _Bool; Java uses strict true/false; Lisp treats empty list as false; Forth uses 0 and -1; and Objective-C uses BOOL with YES/NO.",
+    "mechanisms": [
+      {
+        "title": "Conditional control flow",
+        "explanation": "Boolean values drive conditional statements and loops, allowing different program execution paths based on whether a condition evaluates to true or false.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Logical operations and representations",
+        "explanation": "Boolean types support algebraic operations (AND, OR, NOT, XOR) and may be implemented as bits, integers, or full words depending on the language, with some languages like C treating any non-zero integer as true.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact bit-width and memory layout across all language implementations",
+      "Whether probabilistic or multi-valued logics replace Boolean logic in specific domains",
+      "How separate class-based true/false distinctions affect type systems in languages like Ruby and Smalltalk",
+      "The rationale for SQL's three-valued logic and its interaction with NULL handling"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Boolean data type",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388324733",
+    "revision": "1388324733",
+    "observedAt": "2026-12-05T09:15:10.186Z",
+    "sourceTimestamp": "2026-11-27T16:33:41Z",
+    "sha256": "d17cd0b719562d1a336dbfba4711a7cd3b8d39a6884500b87e96eec508952bcb",
+    "excerptSha256": "ca6cf587237a57ce8865a5f6261c011bf0b36c8dbfdc177d0b5ca1d34f166f7d",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 27615,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-ad2743e3-15d5-476c-8592-1bec0834a424",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4073,
+    "outputTokens": 369
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "4e55bddb3b24704514917dc34403fa3644b4deb3706bf0c902084863e0ca3e37",
+  "artifactDigest": "3bc1a3d9d090d3b93c4b7288e2250612a6848210dfba169cdb65baab79e73a4d"
+}

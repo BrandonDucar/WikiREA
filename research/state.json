@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T09:15:07.428Z",
+  "updatedAt": "2026-12-05T09:15:13.345Z",
   "sequence": 443,
   "jobs": [
     {
@@ -20305,13 +20305,44 @@
       "topic": "Boolean data type",
       "day": "2026-12-05",
       "runId": "47503250363",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T09:15:07.428Z",
       "expiresAt": "2026-12-05T09:30:07.428Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Boolean data type",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388324733",
+        "revision": "1388324733",
+        "observedAt": "2026-12-05T09:15:10.186Z",
+        "sourceTimestamp": "2026-11-27T16:33:41Z",
+        "sha256": "d17cd0b719562d1a336dbfba4711a7cd3b8d39a6884500b87e96eec508952bcb",
+        "excerptSha256": "ca6cf587237a57ce8865a5f6261c011bf0b36c8dbfdc177d0b5ca1d34f166f7d",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 27615,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-ad2743e3-15d5-476c-8592-1bec0834a424",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4073,
+        "outputTokens": 369
+      },
+      "packet": "research/packets/research-000443-678d7ce62c.json",
+      "packetDigest": "3bc1a3d9d090d3b93c4b7288e2250612a6848210dfba169cdb65baab79e73a4d",
+      "finishedAt": "2026-12-05T09:15:13.345Z"
     }
   ],
   "discovered": [
@@ -21319,11 +21350,6 @@
       "title": "Choose Your Own Adventure",
       "role": "music-events",
       "discoveredFrom": "research-000102-4a8db0f48e"
-    },
-    {
-      "title": "Boolean data type",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000103-85944fa71b"
     },
     {
       "title": "Boost Graph Library",
@@ -30314,6 +30340,11 @@
       "title": "(Get Your Kicks on) Route 66",
       "role": "music-events",
       "discoveredFrom": "research-000442-f059cf12d3"
+    },
+    {
+      "title": "ALGOL 68",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000443-678d7ce62c"
     }
   ],
   "reviewJobs": [
