@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T08:17:16.275Z",
+  "updatedAt": "2026-12-05T08:17:20.992Z",
   "sequence": 442,
   "jobs": [
     {
@@ -20260,13 +20260,44 @@
       "topic": "Beatmasters",
       "day": "2026-12-05",
       "runId": "47498301105",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-05T08:17:16.275Z",
       "expiresAt": "2026-12-05T08:32:16.275Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Beatmasters",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381727643",
+        "revision": "1381727643",
+        "observedAt": "2026-12-05T08:17:18.556Z",
+        "sourceTimestamp": "2026-10-24T11:30:13Z",
+        "sha256": "481ee28c06b234f85d38d05501bd6d795c7afea785c2da1be9b0609d8664cf15",
+        "excerptSha256": "481ee28c06b234f85d38d05501bd6d795c7afea785c2da1be9b0609d8664cf15",
+        "inspectedCharacters": 13942,
+        "totalCharacters": 13942,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-55e1e8d4-9eed-429f-bfa2-e48e493d4a92",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5085,
+        "outputTokens": 329
+      },
+      "packet": "research/packets/research-000442-f059cf12d3.json",
+      "packetDigest": "9c597c2f8192898c6d980886d2341ca12550a5034c7a077e3451ae1a3fa91de4",
+      "finishedAt": "2026-12-05T08:17:20.992Z"
     }
   ],
   "discovered": [
@@ -20484,11 +20515,6 @@
       "title": "Barium",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000047-9ebcec405a"
-    },
-    {
-      "title": "Beatmasters",
-      "role": "music-events",
-      "discoveredFrom": "research-000048-1c32dc0407"
     },
     {
       "title": "Black Box (band)",
@@ -30269,6 +30295,11 @@
       "title": "Artistic License (album)",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000441-924acc17a6"
+    },
+    {
+      "title": "(Get Your Kicks on) Route 66",
+      "role": "music-events",
+      "discoveredFrom": "research-000442-f059cf12d3"
     }
   ],
   "reviewJobs": [

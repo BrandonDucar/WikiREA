@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000442-f059cf12d3",
+  "topic": "Beatmasters",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Beatmasters are an English electronic music group formed in London in 1986, achieving UK top-20 success with four singles in the late 1980s. After initial chart success, the duo of Manda Glanfield and Paul Carter became prolific producers and remixers for a wide range of artists. Their early work helped define the hip house genre, blending rap vocals with house rhythms. They have maintained activity from 1986 to the present, releasing two studio albums and numerous compilation works.",
+    "mechanisms": [
+      {
+        "title": "Hip house production",
+        "explanation": "The group pioneered hip house by combining rap vocals with house music rhythm tracks, notably on the 1986 track 'Rok da House', considered one of the earliest examples of the genre.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Remix and production pipeline",
+        "explanation": "Following their own chart runs, Glanfield and Carter established a career producing and remixing records for diverse artists including Pet Shop Boys, Erasure, Marc Almond, and Girls Aloud, often shaping hit records across pop, dance, and rock genres.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact production techniques used in specific remixes",
+      "Details of internal creative decision-making processes",
+      "Current composition status beyond the listed core members",
+      "Specific reasons for chart performance variations across regions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Beatmasters",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381727643",
+    "revision": "1381727643",
+    "observedAt": "2026-12-05T08:17:18.556Z",
+    "sourceTimestamp": "2026-10-24T11:30:13Z",
+    "sha256": "481ee28c06b234f85d38d05501bd6d795c7afea785c2da1be9b0609d8664cf15",
+    "excerptSha256": "481ee28c06b234f85d38d05501bd6d795c7afea785c2da1be9b0609d8664cf15",
+    "inspectedCharacters": 13942,
+    "totalCharacters": 13942,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-55e1e8d4-9eed-429f-bfa2-e48e493d4a92",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5085,
+    "outputTokens": 329
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "ccff66c73d6d4c8e1545cfd91c951466628fa8cad4bfeb23b76b5e214be33d42",
+  "artifactDigest": "9c597c2f8192898c6d980886d2341ca12550a5034c7a077e3451ae1a3fa91de4"
+}
