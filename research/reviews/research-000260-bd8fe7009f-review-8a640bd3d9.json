@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000260-bd8fe7009f-review-8a640bd3d9",
+  "parentJobId": "research-000260-bd8fe7009f",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "6d7290ce47b54bcd8b325496abd275e291b46007270485359e7050e909c67114",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Acid dissociation constant",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379684544",
+    "revision": "1379684544",
+    "observedAt": "2026-11-26T06:25:06.407Z",
+    "sourceTimestamp": "2026-10-11T09:08:32Z",
+    "sha256": "1b12d600cc6d6a2585d71fb17f4e58967f97fcedeed84d4a76164d8ef754da8f",
+    "excerptSha256": "2188a5f5020d38f805f4686d2d01ce17138bc68be951f0aeb427f1b1df64a403",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 105315,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definitions of Ka and pKa relationships",
+      "Mechanisms correctly capture equilibrium ratio definition and logarithmic scaling from source",
+      "Unknowns appropriately identify limitations not explicitly quantified in source",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualitative relationships (temperature dependence, structural influences) preserved with proper may/often qualifiers"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-e5149061-44dc-4cff-ae8e-85ba8c499fba",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4906,
+    "outputTokens": 82
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
