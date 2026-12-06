@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T18:16:19.161Z",
+  "updatedAt": "2026-12-06T18:16:24.560Z",
   "sequence": 470,
   "jobs": [
     {
@@ -21572,21 +21572,47 @@
       "topic": "Actinium(III) oxide",
       "day": "2026-12-06",
       "runId": "47684195437",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T18:16:19.161Z",
       "expiresAt": "2026-12-06T18:31:19.161Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Actinium(III) oxide",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1380246100",
+        "revision": "1380246100",
+        "observedAt": "2026-12-06T18:16:21.516Z",
+        "sourceTimestamp": "2026-10-14T17:16:48Z",
+        "sha256": "ba697a795627c9f2e2c56eb189843c367ae910612f94326933f0e1d4d239c47f",
+        "excerptSha256": "ba697a795627c9f2e2c56eb189843c367ae910612f94326933f0e1d4d239c47f",
+        "inspectedCharacters": 2818,
+        "totalCharacters": 2818,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-074a1dd6-d512-4439-bfd1-7078d1f4178f",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1260,
+        "outputTokens": 301
+      },
+      "packet": "research/packets/research-000470-55050d2df6.json",
+      "packetDigest": "1051c78a0bd5a7c5226dc05723722f47ad31831a5be28b2796859f6468a73f0c",
+      "finishedAt": "2026-12-06T18:16:24.560Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Actinium(III) oxide",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000039-b3bf8fba69"
-    },
     {
       "title": "Adams' catalyst",
       "role": "hardware-interoperability-scout",
@@ -31581,6 +31607,11 @@
       "title": "Alice (disambiguation)",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000469-1e39b24962"
+    },
+    {
+      "title": "Acetic anhydride",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000470-55050d2df6"
     }
   ],
   "reviewJobs": [
