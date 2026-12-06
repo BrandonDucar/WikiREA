@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T13:13:02.711Z",
+  "updatedAt": "2026-12-06T13:13:18.736Z",
   "sequence": 466,
   "jobs": [
     {
@@ -21380,13 +21380,44 @@
       "topic": "Brainstorming",
       "day": "2026-12-06",
       "runId": "47653662007",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T13:13:02.711Z",
       "expiresAt": "2026-12-06T13:28:02.711Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Brainstorming",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1370351227",
+        "revision": "1370351227",
+        "observedAt": "2026-12-06T13:13:05.210Z",
+        "sourceTimestamp": "2026-08-20T16:52:56Z",
+        "sha256": "872a2e0b9977a65b9f02b42d81884157a52f5d960221fe2913ed0fecc96d3efe",
+        "excerptSha256": "5a6d70992f91799710fdb30e165bda1bd17b74cda96e19c18308f98c62f665d5",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 38231,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-63680753-b369-434a-92c2-2246c0d19a32",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3737,
+        "outputTokens": 442
+      },
+      "packet": "research/packets/research-000466-754d1c4237.json",
+      "packetDigest": "3a9599fbf09616be7e7674605ff790421358e625b22d038f26eb969083b12825",
+      "finishedAt": "2026-12-06T13:13:18.736Z"
     }
   ],
   "discovered": [
@@ -22189,11 +22220,6 @@
       "title": "Behavioral analytics",
       "role": "source-curator",
       "discoveredFrom": "research-000095-c22e5b3064"
-    },
-    {
-      "title": "Brainstorming",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000096-72085958da"
     },
     {
       "title": "CmapTools",
@@ -31389,6 +31415,11 @@
       "title": "Africana studies",
       "role": "source-curator",
       "discoveredFrom": "research-000465-7f1f9f0a88"
+    },
+    {
+      "title": ".design",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000466-754d1c4237"
     }
   ],
   "reviewJobs": [

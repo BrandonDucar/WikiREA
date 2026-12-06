@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000466-754d1c4237",
+  "topic": "Brainstorming",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Brainstorming is a creativity technique where a group spontaneously suggests ideas in response to a prompt, emphasizing volume and variety while suspending criticism to avoid inhibiting participants. Originating from Alex Faickney Osborn's 1953 work, the method relies on two core principles—deferring judgment and reaching for quantity—and four rules: go for quantity, withhold criticism, welcome wild ideas, and combine and improve ideas. Sessions target specific, idea-generating problems, typically involve groups of around 12 mixing experts and novices, and ideas are deferred for later evaluation. Variations include nominal group technique, group passing, idea mapping, directed brainstorming using known criteria to constrain ideation, and guided sessions using perspective constraints. Individual brainstorming techniques like free writing and mind mapping have been shown superior to traditional group formats.",
+    "mechanisms": [
+      {
+        "title": "Deferred Judgment & Quantity Focus",
+        "explanation": "The core mechanism involves suspending criticism during idea generation to lower social inhibitions, paired with a goal of producing large idea volumes. This combination is intended to facilitate divergent thinking and increase the chance of radical solutions, with criticism reserved for a later critical stage.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Idea Combination & Association",
+        "explanation": "A secondary mechanism involves building ideas through association, where participants combine and improve existing suggestions. This process, summarized as \"1+1=3,\" stimulates the building of new ideas by linking concepts and is used across variations like team idea mapping and directed brainstorming.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Effectiveness of group brainstorming versus individual methods in real-world application-tracer contexts",
+      "Long-term retention or implementation rates of brainstormed ideas",
+      "Precise impact of group size variations on idea quality beyond Osborn's stated 12-participant ideal",
+      "Validity of claimed productivity tripling in directed brainstorming versus electronic alternatives outside laboratory settings"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Brainstorming",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370351227",
+    "revision": "1370351227",
+    "observedAt": "2026-12-06T13:13:05.210Z",
+    "sourceTimestamp": "2026-08-20T16:52:56Z",
+    "sha256": "872a2e0b9977a65b9f02b42d81884157a52f5d960221fe2913ed0fecc96d3efe",
+    "excerptSha256": "5a6d70992f91799710fdb30e165bda1bd17b74cda96e19c18308f98c62f665d5",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 38231,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-63680753-b369-434a-92c2-2246c0d19a32",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3737,
+    "outputTokens": 442
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "df9e14c47b7cd03dd1c405480632aa550b94be7347e95a1bbac269f6e388a8d0",
+  "artifactDigest": "3a9599fbf09616be7e7674605ff790421358e625b22d038f26eb969083b12825"
+}
