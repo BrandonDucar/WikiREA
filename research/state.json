@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T17:24:24.974Z",
-  "sequence": 469,
+  "updatedAt": "2026-12-06T18:16:19.161Z",
+  "sequence": 470,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21565,6 +21565,20 @@
       "packet": "research/packets/research-000469-1e39b24962.json",
       "packetDigest": "9b0e3546beb4cd40b85722c2bcce365a0c71fa2ae79454fe296260688b72c396",
       "finishedAt": "2026-12-06T16:14:49.214Z"
+    },
+    {
+      "id": "research-000470-55050d2df6",
+      "role": "hardware-interoperability-scout",
+      "topic": "Actinium(III) oxide",
+      "day": "2026-12-06",
+      "runId": "47684195437",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T18:16:19.161Z",
+      "expiresAt": "2026-12-06T18:31:19.161Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
