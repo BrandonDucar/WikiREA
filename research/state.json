@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T08:17:20.877Z",
-  "sequence": 462,
+  "updatedAt": "2026-12-06T09:14:55.047Z",
+  "sequence": 463,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21234,6 +21234,20 @@
       "packet": "research/packets/research-000462-d84598e80a.json",
       "packetDigest": "766cad4c12d4c64810f1e3d02cb0b46ef35e600f18adf4eccd652e0f1f845230",
       "finishedAt": "2026-12-06T08:17:20.877Z"
+    },
+    {
+      "id": "research-000463-790f3a6613",
+      "role": "adversarial-reviewer",
+      "topic": "Charles E. Leiserson",
+      "day": "2026-12-06",
+      "runId": "47632066835",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T09:14:55.047Z",
+      "expiresAt": "2026-12-06T09:29:55.047Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
