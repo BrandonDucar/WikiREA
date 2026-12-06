@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000465-7f1f9f0a88",
+  "topic": "Academic discipline",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Academic discipline is a subdivision of knowledge taught and researched at university level, defined by journals, learned societies, and departments. It is conventionally divided into humanities, natural sciences, and formal sciences, with social sciences sometimes considered a fourth category. Individuals are specialists; others are generalists. Interdisciplinary approaches like multidisciplinarity, transdisciplinarity, and cross-disciplinarity integrate aspects from multiple fields to address complex problems, though communication barriers due to jargon and methodology differences persist. Some scholars speculate disciplines may eventually be replaced by Mode 2 knowledge production or post-academic science involving cross-disciplinary collaboration.",
+    "mechanisms": [
+      {
+        "title": "Institutional Definition",
+        "explanation": "Disciplines are established and recognized through academic journals, learned societies, and university departments or faculties, which serve as the primary markers of legitimacy and organization within higher education.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Interdisciplinary Integration",
+        "explanation": "Approaches such as multidisciplinarity, transdisciplinarity, and cross-disciplinarity integrate methods and knowledge from multiple disciplines to address problems that exceed the scope of specialized fields, though communication barriers due to jargon and methodology differences can hinder collaboration.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The future replacement of traditional disciplines by Mode 2 or post-academic science models",
+      "The precise mechanisms by which disciplinary boundaries are negotiated in professional practice outside academia",
+      "The full extent of historical variation in disciplinary categorization across different national education systems",
+      "The long-term effectiveness of interdisciplinary approaches in resolving communication barriers between specialized fields"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Academic discipline",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386380316",
+    "revision": "1386380316",
+    "observedAt": "2026-12-06T12:19:17.222Z",
+    "sourceTimestamp": "2026-11-18T05:44:58Z",
+    "sha256": "5d09636a7bdbffcd31e6158c6ad5c1b0b62b521a046bb85392d60ee2b117666c",
+    "excerptSha256": "bcd5570604cb8753afb8fa55b0913ed041efe20444c33c5d2536ca6ff01d2341",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 22604,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-03d1e9a0-5b0a-4153-94a6-8a72a960ae9f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3436,
+    "outputTokens": 370
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "23125f137e44c1b10b024e8e8379ccdada799fe511114a84605924f648a597a6",
+  "artifactDigest": "f4e849cbfab20342011af76552d501eca5d51bb2bb336e5264e14ce922bed28f"
+}
