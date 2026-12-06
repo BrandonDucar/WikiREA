@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000459-19b03ec817",
+  "topic": "Alfred P. Sloan Foundation",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Alfred P. Sloan Foundation is an American philanthropic nonprofit established in 1934 by Alfred P. Sloan Jr., former CEO of General Motors. It makes grants to support research and education in science, technology, engineering, mathematics, and economics. The foundation operates independently from General Motors and manages seven major program areas, including Science, Economics, STEM Higher Education, Digital Information Technology, Public Understanding of Science, Technology & Economics, Working Longer, and Energy & Environment. It also supports the Sloan Work and Family Researchers Network and annual Sloan Research Fellowships for early-career scholars. The foundation has a long history of funding institutions such as MIT Sloan School of Management and Memorial Sloan Kettering Cancer Center, and has provided significant grants to the Wikimedia Foundation and the Sloan Digital Sky Survey.",
+    "mechanisms": [
+      {
+        "title": "Grantmaking for research and education",
+        "explanation": "The foundation primarily advances its mission through grantmaking across seven program areas, including Science, Economics, and Energy & Environment, supporting original research, education, and fellowships such as the annual Sloan Research Fellowships awarded to early-career scholars.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Institutional endowment and strategic funding",
+        "explanation": "With an endowment of approximately $2.2 billion as of 2024, the foundation provides sustained funding to major scientific projects and institutions, such as the Sloan Digital Sky Survey and various university schools and programs, leveraging its financial resources to shape long-term research and education outcomes.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The foundation's internal decision-making processes and grant selection criteria",
+      "Specific day-to-day operational details of its program administration",
+      "The extent of its current partnerships or collaborations beyond stated program areas",
+      "Future funding priorities or strategic direction under new leadership"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alfred P. Sloan Foundation",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385926564",
+    "revision": "1385926564",
+    "observedAt": "2026-12-06T04:16:48.339Z",
+    "sourceTimestamp": "2026-11-16T00:15:43Z",
+    "sha256": "d64b02c4ee7913ec91cad9f181eef27bfb41c09c5d5420f6f5d26310c12e2e2b",
+    "excerptSha256": "d64b02c4ee7913ec91cad9f181eef27bfb41c09c5d5420f6f5d26310c12e2e2b",
+    "inspectedCharacters": 11343,
+    "totalCharacters": 11343,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-ca365df5-7d64-4d1a-a140-6dbb9f7ea160",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3534,
+    "outputTokens": 411
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "06cb6b34bb477f3e2dfd39a971fc0178bc093fd671ab749d24b071df913d76ef",
+  "artifactDigest": "e0bac1b4a7499bc99b41f70fecbed4396c7146470ebd42f84ad1b4d27799e48b"
+}
