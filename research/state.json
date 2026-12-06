@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T10:13:42.247Z",
-  "sequence": 464,
+  "updatedAt": "2026-12-06T12:19:14.841Z",
+  "sequence": 465,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21328,6 +21328,20 @@
       "packet": "research/packets/research-000464-135a3c3c4b.json",
       "packetDigest": "798752fdcaae7237dd1055186a3aeddc09e9aa6687baf5ca81bb61166405889a",
       "finishedAt": "2026-12-06T10:13:42.247Z"
+    },
+    {
+      "id": "research-000465-7f1f9f0a88",
+      "role": "source-curator",
+      "topic": "Academic discipline",
+      "day": "2026-12-06",
+      "runId": "47648566705",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T12:19:14.841Z",
+      "expiresAt": "2026-12-06T12:34:14.841Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
