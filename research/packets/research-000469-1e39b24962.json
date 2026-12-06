@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000469-1e39b24962",
+  "topic": "Alice (software)",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Alice is an object-based educational programming language and IDE that uses a drag-and-drop interface to create 3D animations. It was originally developed at the University of Virginia in 1994 and later maintained by Carnegie Mellon University under Randy Pausch. The system is designed to teach programming fundamentals by allowing users to populate virtual worlds with 3D models and program through logical tiles rather than textual syntax. Alice 3 is released under an open-source license permitting source redistribution. Controlled studies indicate that beginners using Alice achieve higher grades and retention rates compared to traditional introductory courses, and a mediated transfer approach from Alice to Java has shown improved assessment scores.",
+    "mechanisms": [
+      {
+        "title": "Drag-and-drop tile-based programming",
+        "explanation": "Users construct programs by dragging tiles that represent logical structures onto a workspace, eliminating the need to memorize syntax while supporting full object-based and event-driven programming models.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "3D model integration and animation",
+        "explanation": "Alice allows placement of objects from its gallery into a virtual world, where users can program movements and interactions using 3D computer graphics, enabling the creation of animations and 3D user interfaces.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal compilation pipeline from Alice project files to Java code",
+      "Details of the runtime environment governing object behavior in the 3D scene",
+      "Specific mechanisms underlying the mediated transfer approach from Alice 3 to Java",
+      "Full extent of proprietary versus open-source components in the Alice 3 distribution"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alice (software)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388545465",
+    "revision": "1388545465",
+    "observedAt": "2026-12-06T16:14:45.951Z",
+    "sourceTimestamp": "2026-11-28T18:29:59Z",
+    "sha256": "ca02c10c670d09d0de577c4b21c0805514000798d88d65d4d3f8301175eb97a0",
+    "excerptSha256": "ca02c10c670d09d0de577c4b21c0805514000798d88d65d4d3f8301175eb97a0",
+    "inspectedCharacters": 8501,
+    "totalCharacters": 8501,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-ff2e4ad3-c887-433e-8e8a-db3daee6b944",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2499,
+    "outputTokens": 357
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3452fc8e6dc74a2e9def1edff8d4e95f753843d4ce0462b1273d00f7296f8382",
+  "artifactDigest": "9b0e3546beb4cd40b85722c2bcce365a0c71fa2ae79454fe296260688b72c396"
+}

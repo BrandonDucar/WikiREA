@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T16:14:43.087Z",
+  "updatedAt": "2026-12-06T16:14:49.214Z",
   "sequence": 469,
   "jobs": [
     {
@@ -21523,13 +21523,44 @@
       "topic": "Alice (software)",
       "day": "2026-12-06",
       "runId": "47671813369",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T16:14:43.087Z",
       "expiresAt": "2026-12-06T16:29:43.087Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Alice (software)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388545465",
+        "revision": "1388545465",
+        "observedAt": "2026-12-06T16:14:45.951Z",
+        "sourceTimestamp": "2026-11-28T18:29:59Z",
+        "sha256": "ca02c10c670d09d0de577c4b21c0805514000798d88d65d4d3f8301175eb97a0",
+        "excerptSha256": "ca02c10c670d09d0de577c4b21c0805514000798d88d65d4d3f8301175eb97a0",
+        "inspectedCharacters": 8501,
+        "totalCharacters": 8501,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-ff2e4ad3-c887-433e-8e8a-db3daee6b944",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2499,
+        "outputTokens": 357
+      },
+      "packet": "research/packets/research-000469-1e39b24962.json",
+      "packetDigest": "9b0e3546beb4cd40b85722c2bcce365a0c71fa2ae79454fe296260688b72c396",
+      "finishedAt": "2026-12-06T16:14:49.214Z"
     }
   ],
   "discovered": [
@@ -21557,11 +21588,6 @@
       "title": "Adventure game",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000041-c1ea4d135e"
-    },
-    {
-      "title": "Alice (software)",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000042-8e197eee6c"
     },
     {
       "title": "AWG (disambiguation)",
@@ -31532,6 +31558,11 @@
       "title": "5th Annual Interactive Achievement Awards",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000468-a15694eb5a"
+    },
+    {
+      "title": "Alice (disambiguation)",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000469-1e39b24962"
     }
   ],
   "reviewJobs": [
