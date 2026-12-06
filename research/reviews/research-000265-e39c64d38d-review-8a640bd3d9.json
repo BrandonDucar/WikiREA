@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000265-e39c64d38d-review-8a640bd3d9",
+  "parentJobId": "research-000265-e39c64d38d",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "31002db6942e3fc672432116d704cf870defff895f9b38e658e2edf04aad09cc",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Binary code",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374994216",
+    "revision": "1374994216",
+    "observedAt": "2026-11-26T12:21:34.810Z",
+    "sourceTimestamp": "2026-09-15T06:49:22Z",
+    "sha256": "49f0e98ed49b55ec92a2f60487dc458ea87e3511b8e7b91ceca03561fb821e15",
+    "excerptSha256": "3e911324de78e4d6c2ddadab67415b2f029cb9b4651e331f5f3fda0b22a337f7",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 15577,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition of binary code as data-encoding convention in binary notation",
+      "Mechanisms correctly capture bit string encoding and historical development with proper attribution to Leibniz and Shannon",
+      "Unknowns appropriately identify gaps in source coverage regarding non-text data mapping and classification of power-of-2 bases",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'typically' and 'often' preserved from source text"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-42c70d2e-9470-4551-b7fd-516ba5b7b752",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4934,
+    "outputTokens": 99
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
