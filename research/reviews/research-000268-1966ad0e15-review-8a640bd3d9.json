@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000268-1966ad0e15-review-8a640bd3d9",
+  "parentJobId": "research-000268-1966ad0e15",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "62913e3e3273455d81ee0368df6aa7d914a4433cd1a64633c49a904977a6085e",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Autodesk 3ds Max",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385636310",
+    "revision": "1385636310",
+    "observedAt": "2026-11-26T15:15:48.819Z",
+    "sourceTimestamp": "2026-11-14T11:04:46Z",
+    "sha256": "75ae892aece63545ec0810bc5dc9fd9940689962434bd372dacef4b5a8025345",
+    "excerptSha256": "c1770c2f6a0671085956e283ab959cf1f79f61ecb3526189c030703c9462c4d4",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 30580,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on platform, languages, features, and user base",
+      "Mechanism descriptions for non-destructive modifiers and character rigging are supported by source text",
+      "Unknowns list appropriately identifies implementation details not covered in source",
+      "No invented mechanisms or unsupported claims detected",
+      "Source citations (S1) correspond to provided Wikipedia content"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-838e88b8-b4e7-4e41-b9f4-4339c7228258",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5075,
+    "outputTokens": 85
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
