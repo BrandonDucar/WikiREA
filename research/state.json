@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T03:28:27.366Z",
-  "sequence": 458,
+  "updatedAt": "2026-12-06T04:16:45.522Z",
+  "sequence": 459,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21046,6 +21046,20 @@
       "packet": "research/packets/research-000458-f1306488c9.json",
       "packetDigest": "2ca323304fee569e28dc56f6c7c044d265fe87292f3a0f21c012c2e93fed676a",
       "finishedAt": "2026-12-06T03:17:44.229Z"
+    },
+    {
+      "id": "research-000459-19b03ec817",
+      "role": "simulation-researcher",
+      "topic": "Alfred P. Sloan Foundation",
+      "day": "2026-12-06",
+      "runId": "47607402198",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T04:16:45.522Z",
+      "expiresAt": "2026-12-06T04:31:45.522Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
