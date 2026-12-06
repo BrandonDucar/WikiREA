@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000262-06b8663b5d-review-8a640bd3d9",
+  "parentJobId": "research-000262-06b8663b5d",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "2229f1c362a8ea9c36f06c90e4f9bcf97f583d14751d7f7956e5f54f04a51e93",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Ludwig van Beethoven",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386678595",
+    "revision": "1386678595",
+    "observedAt": "2026-11-26T08:20:09.926Z",
+    "sourceTimestamp": "2026-11-19T22:52:55Z",
+    "sha256": "e776fe5b55b69093b92314222aa497d914bbfddc5cf86dae8be6c1ac92ab1fce",
+    "excerptSha256": "ed777f4bccbef7ab0981cbc7c55ff5ca34b262c53dfd3fc15c55699fa9d7046d",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 114411,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on Beethoven's life, periods, and musical significance",
+      "Mechanisms are supported by source descriptions of form expansion and patronage",
+      "Unknowns correctly identify gaps in source (exact birth date, hearing loss cause, compositional process, early reception details)",
+      "No invented mechanisms or unsupported claims detected",
+      "Qualifiers like 'traditionally divided' and 'noted for' appropriately reflect source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-020f77b9-1986-4ad6-8daf-753530240918",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4662,
+    "outputTokens": 99
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
