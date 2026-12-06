@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T01:24:43.096Z",
-  "sequence": 456,
+  "updatedAt": "2026-12-06T02:20:08.273Z",
+  "sequence": 457,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20952,6 +20952,20 @@
       "packet": "research/packets/research-000456-e03e9a7ffe.json",
       "packetDigest": "a706b4604ead83c5f5b12b776cf1ee14e0a57650dab7b25a3e8e28b357d22e16",
       "finishedAt": "2026-12-06T01:14:53.924Z"
+    },
+    {
+      "id": "research-000457-6f38dfc232",
+      "role": "runtime-researcher",
+      "topic": "Amaya (web editor)",
+      "day": "2026-12-06",
+      "runId": "47597667261",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T02:20:08.273Z",
+      "expiresAt": "2026-12-06T02:35:08.273Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
