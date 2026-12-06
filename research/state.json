@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T05:25:08.150Z",
-  "sequence": 459,
+  "updatedAt": "2026-12-06T06:22:18.236Z",
+  "sequence": 460,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21095,6 +21095,20 @@
       "packet": "research/packets/research-000459-19b03ec817.json",
       "packetDigest": "e0bac1b4a7499bc99b41f70fecbed4396c7146470ebd42f84ad1b4d27799e48b",
       "finishedAt": "2026-12-06T04:16:51.121Z"
+    },
+    {
+      "id": "research-000460-7fac491a29",
+      "role": "hardware-interoperability-scout",
+      "topic": "Acids",
+      "day": "2026-12-06",
+      "runId": "47617562170",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T06:22:18.236Z",
+      "expiresAt": "2026-12-06T06:37:18.236Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
