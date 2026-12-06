@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T09:25:20.415Z",
-  "sequence": 463,
+  "updatedAt": "2026-12-06T10:13:36.818Z",
+  "sequence": 464,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21283,6 +21283,20 @@
       "packet": "research/packets/research-000463-790f3a6613.json",
       "packetDigest": "4d83399d83da6df171e1307481e8198ba2b0a17cc423b57a6f24396eae93f2b2",
       "finishedAt": "2026-12-06T09:15:00.703Z"
+    },
+    {
+      "id": "research-000464-135a3c3c4b",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "American Academy of Arts and Sciences",
+      "day": "2026-12-06",
+      "runId": "47637282687",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T10:13:36.818Z",
+      "expiresAt": "2026-12-06T10:28:36.818Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
