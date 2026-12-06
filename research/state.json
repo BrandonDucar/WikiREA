@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T13:24:36.833Z",
-  "sequence": 466,
+  "updatedAt": "2026-12-06T14:13:18.703Z",
+  "sequence": 467,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21422,6 +21422,20 @@
       "packet": "research/packets/research-000466-754d1c4237.json",
       "packetDigest": "3a9599fbf09616be7e7674605ff790421358e625b22d038f26eb969083b12825",
       "finishedAt": "2026-12-06T13:13:18.736Z"
+    },
+    {
+      "id": "research-000467-b7d9d6185c",
+      "role": "runtime-researcher",
+      "topic": "Amazon Silk",
+      "day": "2026-12-06",
+      "runId": "47659530186",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T14:13:18.703Z",
+      "expiresAt": "2026-12-06T14:28:18.703Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
