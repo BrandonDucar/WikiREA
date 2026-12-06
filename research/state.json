@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T12:19:20.079Z",
-  "sequence": 465,
+  "updatedAt": "2026-12-06T13:13:02.711Z",
+  "sequence": 466,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21373,6 +21373,20 @@
       "packet": "research/packets/research-000465-7f1f9f0a88.json",
       "packetDigest": "f4e849cbfab20342011af76552d501eca5d51bb2bb336e5264e14ce922bed28f",
       "finishedAt": "2026-12-06T12:19:20.079Z"
+    },
+    {
+      "id": "research-000466-754d1c4237",
+      "role": "application-tracer",
+      "topic": "Brainstorming",
+      "day": "2026-12-06",
+      "runId": "47653662007",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T13:13:02.711Z",
+      "expiresAt": "2026-12-06T13:28:02.711Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
