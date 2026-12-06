@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-05T22:13:08.715Z",
-  "sequence": 454,
+  "updatedAt": "2026-12-06T00:37:29.382Z",
+  "sequence": 455,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20862,6 +20862,20 @@
       "packet": "research/packets/research-000454-a841753952.json",
       "packetDigest": "a0dbb24b092f644a5d534f5584054cea9e163dd42507ac28659581d130f4e893",
       "finishedAt": "2026-12-05T22:13:08.715Z"
+    },
+    {
+      "id": "research-000455-05fe489c96",
+      "role": "source-curator",
+      "topic": "CD-ROMs",
+      "day": "2026-12-06",
+      "runId": "47588727693",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T00:37:29.382Z",
+      "expiresAt": "2026-12-06T00:52:29.382Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
