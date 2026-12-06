@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T08:17:14.827Z",
+  "updatedAt": "2026-12-06T08:17:20.877Z",
   "sequence": 462,
   "jobs": [
     {
@@ -21196,13 +21196,44 @@
       "topic": "Computer data storage",
       "day": "2026-12-06",
       "runId": "47627072245",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T08:17:14.827Z",
       "expiresAt": "2026-12-06T08:32:14.827Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Computer data storage",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389321146",
+        "revision": "1389321146",
+        "observedAt": "2026-12-06T08:17:17.487Z",
+        "sourceTimestamp": "2026-12-03T01:52:50Z",
+        "sha256": "da6c6e3d93ddfdbe9e619f86d49cdef59caa8efd035ae55d6b019ae9a4540e44",
+        "excerptSha256": "0523c6ee6fb0346d18d06dbdb8a91fd7210a8a72542f38dd5f11d29008db801f",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 49166,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-d627eb60-9aba-41b9-aa2f-1a92cd333d0a",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3663,
+        "outputTokens": 514
+      },
+      "packet": "research/packets/research-000462-d84598e80a.json",
+      "packetDigest": "766cad4c12d4c64810f1e3d02cb0b46ef35e600f18adf4eccd652e0f1f845230",
+      "finishedAt": "2026-12-06T08:17:20.877Z"
     }
   ],
   "discovered": [
@@ -21390,11 +21421,6 @@
       "title": "Barium",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000047-9ebcec405a"
-    },
-    {
-      "title": "Computer data storage",
-      "role": "music-events",
-      "discoveredFrom": "research-000048-1c32dc0407"
     },
     {
       "title": "Digital synthesizer",
@@ -27962,11 +27988,6 @@
       "discoveredFrom": "research-000317-8321aa3ca6"
     },
     {
-      "title": "Computer data storage",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000317-8321aa3ca6"
-    },
-    {
       "title": "Graphics cards",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000317-8321aa3ca6"
@@ -31205,6 +31226,16 @@
       "title": "ASCII",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000461-ec27c24919"
+    },
+    {
+      "title": "1T-SRAM",
+      "role": "music-events",
+      "discoveredFrom": "research-000462-d84598e80a"
+    },
+    {
+      "title": "3D XPoint",
+      "role": "music-events",
+      "discoveredFrom": "research-000462-d84598e80a"
     }
   ],
   "reviewJobs": [

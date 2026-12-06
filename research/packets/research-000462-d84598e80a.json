@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000462-d84598e80a",
+  "topic": "Computer data storage",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Computer data storage retains digital data via technology components and recording media. Digital computers represent data using the binary numeral system, with the memory cell as the fundamental building block storing one bit. Storage is categorized by speed and persistence: faster, volatile memory (like RAM) holds data actively used by the CPU, while slower, persistent storage (like HDDs and SSDs) retains data when powered off. A memory hierarchy places memory close to the CPU and storage further away. Data encoding uses bit patterns assigned to characters or multimedia objects via standards like ASCII or JPEG. Storage devices include primary memory directly accessible to the CPU and secondary storage devices not directly CPU-accessible. Vulnerabilities include head crashes on mechanical drives and electronic component failure on flash storage. Redundancy methods like RAID and error detection via S.M.A.R.T. help mitigate data loss.",
+    "mechanisms": [
+      {
+        "title": "Binary Data Representation and Memory Cells",
+        "explanation": "Digital computers represent all information as strings of bits (0 or 1). The memory cell is the fundamental building block of computer memory, capable of storing one bit by being set to 1 or reset to 0 and accessed via reading. The most common unit of storage is the byte, equal to 8 bits. Many standards exist for encoding information, such as ASCII for text, JPEG for images, and MPEG-4 for video.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Memory Hierarchy and Storage Devices",
+        "explanation": "Computers use a memory hierarchy placing faster, volatile memory close to the CPU and slower, persistent storage further away. Primary storage (memory) includes volatile dynamic RAM, which requires refreshing, and static RAM, which does not. Secondary storage devices include hard disk drives (HDDs) and solid-state drives (SSDs). HDDs store data magnetically on rotating platters, while SSDs use flash memory. The CPU accesses data by sending memory addresses via a memory bus to memory cells, with a memory management unit translating virtual to physical addresses.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact physical mechanisms of flash memory cell charge trapping and retention over time",
+      "Detailed operation of memory management units in virtual memory abstraction",
+      "Specific error correction algorithms used in particular storage device models",
+      "Long-term reliability characteristics of specific optical disc formats and media degradation modes"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Computer data storage",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389321146",
+    "revision": "1389321146",
+    "observedAt": "2026-12-06T08:17:17.487Z",
+    "sourceTimestamp": "2026-12-03T01:52:50Z",
+    "sha256": "da6c6e3d93ddfdbe9e619f86d49cdef59caa8efd035ae55d6b019ae9a4540e44",
+    "excerptSha256": "0523c6ee6fb0346d18d06dbdb8a91fd7210a8a72542f38dd5f11d29008db801f",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 49166,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-d627eb60-9aba-41b9-aa2f-1a92cd333d0a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3663,
+    "outputTokens": 514
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b2e373b5a7add5cdd11846a45a8add9f090da4e2083c9815a55d7332bd1b3509",
+  "artifactDigest": "766cad4c12d4c64810f1e3d02cb0b46ef35e600f18adf4eccd652e0f1f845230"
+}
