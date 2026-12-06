@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000263-b508b6a2ce-review-8a640bd3d9",
+  "parentJobId": "research-000263-b508b6a2ce",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "f06891c21b88b591fb2ff3d5df02d1c9ce312188792a777dd6f71ead8172afac",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Absolute value",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383636972",
+    "revision": "1383636972",
+    "observedAt": "2026-11-26T09:17:30.547Z",
+    "sourceTimestamp": "2026-11-03T21:22:53Z",
+    "sha256": "2945653e9dbba9e6248e4de78cf5daefd49df9eaecd8044a3b629ae29baa0ed5",
+    "excerptSha256": "01383a9124392a9c7ef12280839fb2e5c41cb34350027a3642c8b7d8230b9fb0",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 33722,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition of absolute value for real and complex numbers",
+      "Mechanisms correctly capture piecewise definition for reals and Euclidean distance for complex numbers",
+      "Unknowns appropriately identify gaps not covered in source (non-archimedean contexts, programming implementations, notation scope, physical applications)",
+      "No unsupported mechanisms or invented execution details present",
+      "All claims traceable to source text with proper qualifiers"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-5486dad2-a284-4c00-91b7-c205a444341c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5119,
+    "outputTokens": 97
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
