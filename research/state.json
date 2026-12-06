@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T20:14:59.374Z",
-  "sequence": 472,
+  "updatedAt": "2026-12-06T21:13:16.659Z",
+  "sequence": 473,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21704,6 +21704,20 @@
       "packet": "research/packets/research-000472-2708c875e2.json",
       "packetDigest": "a19ad0555c2b4ddf6885a410bd3640f01e00bcdf9f5c3af62727d24a9e9040c8",
       "finishedAt": "2026-12-06T20:14:59.374Z"
+    },
+    {
+      "id": "research-000473-9f028da2d5",
+      "role": "adversarial-reviewer",
+      "topic": "Clifford Stein",
+      "day": "2026-12-06",
+      "runId": "47702494178",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T21:13:16.659Z",
+      "expiresAt": "2026-12-06T21:28:16.659Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
