@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T02:20:08.273Z",
+  "updatedAt": "2026-12-06T02:20:13.401Z",
   "sequence": 457,
   "jobs": [
     {
@@ -20959,13 +20959,44 @@
       "topic": "Amaya (web editor)",
       "day": "2026-12-06",
       "runId": "47597667261",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T02:20:08.273Z",
       "expiresAt": "2026-12-06T02:35:08.273Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Amaya (web editor)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388535318",
+        "revision": "1388535318",
+        "observedAt": "2026-12-06T02:20:10.724Z",
+        "sourceTimestamp": "2026-11-28T17:35:40Z",
+        "sha256": "87a5e95847833203017f6b77c9d28036ed905f7cf145759f7fabcbbb9d420d1a",
+        "excerptSha256": "87a5e95847833203017f6b77c9d28036ed905f7cf145759f7fabcbbb9d420d1a",
+        "inspectedCharacters": 11870,
+        "totalCharacters": 11870,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-ff8ed113-d38c-48e6-8e10-ec6dcf9fcfdd",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4138,
+        "outputTokens": 396
+      },
+      "packet": "research/packets/research-000457-6f38dfc232.json",
+      "packetDigest": "a337ca2684c832f8b036f1f91accb1bc9011949f10fc8f88038f46f34a812991",
+      "finishedAt": "2026-12-06T02:20:13.401Z"
     }
   ],
   "discovered": [
@@ -22168,11 +22199,6 @@
       "title": "ARM Cortex-A72",
       "role": "application-tracer",
       "discoveredFrom": "research-000116-ad048b955e"
-    },
-    {
-      "title": "Amaya (web editor)",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000117-1616f03ee3"
     },
     {
       "title": "Amazon Silk",
@@ -29605,11 +29631,6 @@
       "discoveredFrom": "research-000375-7cbf7f7b63"
     },
     {
-      "title": "Amaya (web editor)",
-      "role": "source-curator",
-      "discoveredFrom": "research-000375-7cbf7f7b63"
-    },
-    {
       "title": "Arena (web browser)",
       "role": "source-curator",
       "discoveredFrom": "research-000375-7cbf7f7b63"
@@ -30968,6 +30989,16 @@
       "title": "1988–1994 British broadcasting voice restrictions",
       "role": "application-tracer",
       "discoveredFrom": "research-000456-e03e9a7ffe"
+    },
+    {
+      "title": "AOLpress",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000457-6f38dfc232"
+    },
+    {
+      "title": "ARPANET",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000457-6f38dfc232"
     }
   ],
   "reviewJobs": [

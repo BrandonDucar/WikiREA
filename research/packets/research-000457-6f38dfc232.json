@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000457-6f38dfc232",
+  "topic": "Amaya (web editor)",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Amaya is a discontinued free and open-source WYSIWYG web authoring tool with browsing capabilities, originally developed at INRIA and later adopted by the W3C as a testbed for emerging web standards. It functions as both a lightweight HTML editor and web browser, designed to test new technologies such as CSS, MathML, SVG, RDF, and XPointer before their integration into mainstream browsers. The application was jointly developed by W3C and the INRIA Web, Adaptation and Multimedia project. Since its last release in January 2012, active development has ceased and the project is no longer supported by INRIA or the W3C.",
+    "mechanisms": [
+      {
+        "title": "WYSIWYG authoring and browsing integration",
+        "explanation": "Amaya combines a What You See Is What You Get web authoring environment with built-in web browsing, allowing users to edit and view documents within a single interface. It renders HTML, CSS, MathML, SVG, and other web formats while providing editing capabilities for structured documents.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Testbed for emerging web standards",
+        "explanation": "Amaya served as a reference implementation and testbed for web technologies not yet supported in major browsers, including RDF annotation via XPointer, MathML, SVG, and CSS. It was used to experiment with and validate new web standards during the browser's active development period.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact runtime architecture of the C-based rendering and editing engine",
+      "Details of the internal data structures for document model management",
+      "Mechanisms of the password management and spell checking features",
+      "Specific implementation of access key handling and caret navigation"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Amaya (web editor)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388535318",
+    "revision": "1388535318",
+    "observedAt": "2026-12-06T02:20:10.724Z",
+    "sourceTimestamp": "2026-11-28T17:35:40Z",
+    "sha256": "87a5e95847833203017f6b77c9d28036ed905f7cf145759f7fabcbbb9d420d1a",
+    "excerptSha256": "87a5e95847833203017f6b77c9d28036ed905f7cf145759f7fabcbbb9d420d1a",
+    "inspectedCharacters": 11870,
+    "totalCharacters": 11870,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-ff8ed113-d38c-48e6-8e10-ec6dcf9fcfdd",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4138,
+    "outputTokens": 396
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "7b7f343c82b783cc5a8e7ed9dadafffbf505fab345dc07a1829952d6f1e84439",
+  "artifactDigest": "a337ca2684c832f8b036f1f91accb1bc9011949f10fc8f88038f46f34a812991"
+}
