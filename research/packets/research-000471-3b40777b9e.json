@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000471-3b40777b9e",
+  "topic": "AAAI Conference on Artificial Intelligence",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The AAAI Conference on Artificial Intelligence is a leading annual international academic conference in AI, ranked 4th by H5 Index among top AI publications. It is supported by the Association for the Advancement of Artificial Intelligence and typically receives paper submissions from late August to early September, with the event held the following February. The conference rotates locations globally and features sponsorship from major technology companies who showcase research and recruit talent. The conference uses AI algorithms to assign papers to reviewers, and honors distinguished researchers as Fellows each year.",
+    "mechanisms": [
+      {
+        "title": "Paper Review Assignment",
+        "explanation": "AAAI employs an artificial-intelligence algorithm to assign submitted papers to reviewers, streamlining the peer-review process.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Fellow Honors Selection",
+        "explanation": "Distinguished researchers are honored as AAAI Fellows annually, recognizing significant contributions to the field of artificial intelligence.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical details of the AI review assignment algorithm",
+      "Specific criteria and weighting used for Fellow selection",
+      "Year-to-year variation in precise submission and conference dates",
+      "Detailed internal processes of sponsor recruitment and talent selection"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AAAI Conference on Artificial Intelligence",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382160231",
+    "revision": "1382160231",
+    "observedAt": "2026-12-06T19:12:04.978Z",
+    "sourceTimestamp": "2026-10-27T00:18:36Z",
+    "sha256": "a7ddc6d6887bdc46243a2e9258b3d5eb56aece340e48a81d644fcef066f27a80",
+    "excerptSha256": "a7ddc6d6887bdc46243a2e9258b3d5eb56aece340e48a81d644fcef066f27a80",
+    "inspectedCharacters": 8303,
+    "totalCharacters": 8303,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2a1e2c63-0bc8-41ea-b39d-6e753e457f7a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2733,
+    "outputTokens": 279
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "2d6c1dc69d5aea2932ac165271bf182db712c50a7af54c3e4153bb6e06432c38",
+  "artifactDigest": "cbade76983b891d571d2ba73e5c6e0356d94b1083f96787f97bd5deafa49ca18"
+}
