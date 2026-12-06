@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000460-7fac491a29",
+  "topic": "Acids",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Acids are chemical species that donate protons (H+) or accept electron pairs. Brønsted–Lowry acids transfer protons to bases, forming hydronium ions in water and creating sour solutions that turn litmus red and react with metals to form salts. Lewis acids accept electron pairs without proton transfer, such as boron trifluoride bonding with ammonia. The strength of an acid is measured by pH, where lower values indicate higher hydrogen cation concentration. Common examples include hydrochloric acid in gastric juice, acetic acid in vinegar, sulfuric acid in car batteries, and citric acid in citrus fruits. Strong or concentrated weak acids can be corrosive, though exceptions like carboranes and boric acid exist. The Arrhenius definition focuses on H+ increase in water, while Brønsted–Lowry extends this to non-aqueous solvents and gas-phase reactions.",
+    "mechanisms": [
+      {
+        "title": "Proton donation (Brønsted–Lowry)",
+        "explanation": "Acids donate a proton (H+) to a Brønsted–Lowry base. In aqueous solution this produces hydronium ions (H3O+), lowering pH and creating acidic properties such as sour taste, litmus reddening, and salt formation with metals.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Electron pair acceptance (Lewis acid)",
+        "explanation": "Lewis acids accept a covalent bond from an electron pair donor (Lewis base). Example: boron trifluoride accepts a lone pair from ammonia nitrogen. This mechanism operates without proton transfer and differs from Brønsted acid behavior.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact molecular mechanism of carborane and boric acid non-corrosiveness despite acid classification",
+      "Details of non-aqueous solvent behavior beyond the stated Brønsted–Lowry generalization",
+      "Specific conditions under which HCl and NH3 form solid ammonium chloride in benzene versus gas phase",
+      "Full scope of everyday acid applications beyond the listed common examples"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Acid",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383137800",
+    "revision": "1383137800",
+    "observedAt": "2026-12-06T06:22:21.252Z",
+    "sourceTimestamp": "2026-11-01T04:42:18Z",
+    "sha256": "7f49cc7cdf28e115aa538f9565d83cb1ca1b0373b6e39675538fad05e7f785a6",
+    "excerptSha256": "cf9d7b56b08c6d0be222415ce43bd915f3621893d6ae1fa523b1599a255f86b7",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 49679,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-37472941-6d13-4a2d-9ce8-0c126633fe70",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4119,
+    "outputTokens": 447
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "7c09c82ec2966f00def86088088decb2ec45b0f7ce2e81cf1bfd6f739a1da8ab",
+  "artifactDigest": "fe193ade3b4d2be6b0aa80c3cf4395cfe638571c68e00267cc9fe9dc15d9e4cd"
+}

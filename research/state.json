@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T06:22:18.236Z",
+  "updatedAt": "2026-12-06T06:22:24.418Z",
   "sequence": 460,
   "jobs": [
     {
@@ -21102,21 +21102,47 @@
       "topic": "Acids",
       "day": "2026-12-06",
       "runId": "47617562170",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T06:22:18.236Z",
       "expiresAt": "2026-12-06T06:37:18.236Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Acid",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383137800",
+        "revision": "1383137800",
+        "observedAt": "2026-12-06T06:22:21.252Z",
+        "sourceTimestamp": "2026-11-01T04:42:18Z",
+        "sha256": "7f49cc7cdf28e115aa538f9565d83cb1ca1b0373b6e39675538fad05e7f785a6",
+        "excerptSha256": "cf9d7b56b08c6d0be222415ce43bd915f3621893d6ae1fa523b1599a255f86b7",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 49679,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-37472941-6d13-4a2d-9ce8-0c126633fe70",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4119,
+        "outputTokens": 447
+      },
+      "packet": "research/packets/research-000460-7fac491a29.json",
+      "packetDigest": "fe193ade3b4d2be6b0aa80c3cf4395cfe638571c68e00267cc9fe9dc15d9e4cd",
+      "finishedAt": "2026-12-06T06:22:24.418Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Acids",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000039-b3bf8fba69"
-    },
     {
       "title": "Actinium(III) oxide",
       "role": "hardware-interoperability-scout",
@@ -31111,6 +31137,11 @@
       "title": "1000000000 (number)",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000459-19b03ec817"
+    },
+    {
+      "title": "Acid catalysis",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000460-7fac491a29"
     }
   ],
   "reviewJobs": [
