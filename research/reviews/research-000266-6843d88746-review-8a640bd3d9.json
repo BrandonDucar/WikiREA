@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000266-6843d88746-review-8a640bd3d9",
+  "parentJobId": "research-000266-6843d88746",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "a6d3ff2bcf784b48d6d09b4e5b0ad62f83777e7a1577608d3d84b8768dfbbf1b",
+  "sourcePin": {
+    "id": "S1",
+    "title": "ALIWEB",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383567172",
+    "revision": "1383567172",
+    "observedAt": "2026-11-26T13:16:05.996Z",
+    "sourceTimestamp": "2026-11-03T11:07:46Z",
+    "sha256": "696bb708bdcfdf790816295985728bf45be4f08534fc78d421f40c6fdf2a64d3",
+    "excerptSha256": "696bb708bdcfdf790816295985728bf45be4f08534fc78d421f40c6fdf2a64d3",
+    "inspectedCharacters": 4924,
+    "totalCharacters": 4924,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source claims about ALIWEB being first search engine, launch date, creator, and user-submitted index file mechanism",
+      "Mechanisms correctly capture the user-submitted index file approach and the database search limitation with later fix",
+      "Unknowns appropriately identify gaps not addressed in source (automated discovery, index format specs, post-launch timeline, weighting implementation details)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'early' and 'later developers' preserved from source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-a8b680ec-2534-4887-bed8-1eb1fd7bc641",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1987,
+    "outputTokens": 118
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
