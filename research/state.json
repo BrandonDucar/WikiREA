@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T18:16:24.560Z",
-  "sequence": 470,
+  "updatedAt": "2026-12-06T19:12:02.379Z",
+  "sequence": 471,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21610,6 +21610,20 @@
       "packet": "research/packets/research-000470-55050d2df6.json",
       "packetDigest": "1051c78a0bd5a7c5226dc05723722f47ad31831a5be28b2796859f6468a73f0c",
       "finishedAt": "2026-12-06T18:16:24.560Z"
+    },
+    {
+      "id": "research-000471-3b40777b9e",
+      "role": "market-data-researcher",
+      "topic": "AAAI Conference on Artificial Intelligence",
+      "day": "2026-12-06",
+      "runId": "47689931743",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T19:12:02.379Z",
+      "expiresAt": "2026-12-06T19:27:02.379Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
