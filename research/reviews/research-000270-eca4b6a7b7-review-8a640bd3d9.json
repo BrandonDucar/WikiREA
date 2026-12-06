@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000270-eca4b6a7b7-review-8a640bd3d9",
+  "parentJobId": "research-000270-eca4b6a7b7",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "d9ac8f537a54cd5c6a170a271d040445e58ed6a183b2b29bcf1aab33606095ff",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adolf Martens",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1311457384",
+    "revision": "1311457384",
+    "observedAt": "2026-11-26T18:18:01.790Z",
+    "sourceTimestamp": "2025-09-15T08:42:09Z",
+    "sha256": "f6dd5d42548d6e1e40280775b8b72721a135779ac1a1be373eae9182e24c0d7b",
+    "excerptSha256": "f6dd5d42548d6e1e40280775b8b72721a135779ac1a1be373eae9182e24c0d7b",
+    "inspectedCharacters": 2511,
+    "totalCharacters": 2511,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source claims about Martens as namesake of martensite and contributor to Stribeck curve foundations",
+      "Mechanisms correctly describe martensitic transformation as diffusionless solid-state phase transition and note Martens' 1888 friction experiments predating Stribeck",
+      "Unknowns appropriately identify gaps in mechanism details, experimental apparatus, and extent of tribology contributions",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'predating and contributing to' properly distinguish Martens' role from Stribeck's later formalization"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-02aa8e3f-69f8-4ddb-aeb2-dfa6cfd0e07a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1317,
+    "outputTokens": 128
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
