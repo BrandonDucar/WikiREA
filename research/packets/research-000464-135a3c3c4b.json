@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000464-135a3c3c4b",
+  "topic": "American Academy of Arts and Sciences",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The American Academy of Arts and Sciences is one of the oldest learned societies in the United States, founded in 1780 by Founding Fathers including John Adams and John Hancock. Headquartered in Cambridge, Massachusetts, it functions as an honorary society and independent research center with over 5,700 active members. The Academy advances knowledge through its quarterly journal Dædalus, multidisciplinary public policy research, and various fellowships and prizes. Membership is achieved through a nominating petition, review, and election process. The organization has launched notable initiatives such as the Humanities Indicators project and a visiting scholars program with Harvard University.",
+    "mechanisms": [
+      {
+        "title": "Membership election process",
+        "explanation": "Members are nominated through a petition, reviewed by peers, and elected by the membership body. This process has been in place since the Academy's founding and determines who joins the honorary society.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Journal publication and open access",
+        "explanation": "The Academy publishes the quarterly journal Dædalus through MIT Press. Since January 2021, the journal has been open-access, expanding its audience while maintaining the Academy's role in disseminating scholarly work.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact criteria and procedures for peer review of nominations",
+      "Details of internal governance structures beyond the president and membership",
+      "Specific funding mechanisms for research projects and initiatives",
+      "Operational specifics of the visiting scholars program with Harvard University"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "American Academy of Arts and Sciences",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383358513",
+    "revision": "1383358513",
+    "observedAt": "2026-12-06T10:13:39.847Z",
+    "sourceTimestamp": "2026-11-02T07:56:21Z",
+    "sha256": "1bd1150bd9d7f02984983f57a962db9b0512209efd09137b2b81eb47f279e0bb",
+    "excerptSha256": "f88db8278c409bbd312df9e78b867698307fcfbb0a77e7ca48c25f0f2a6f94e5",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 23106,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-7f989e8c-0cd3-4973-b4ad-d9f04fb2b4ea",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4261,
+    "outputTokens": 345
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "cd0e62233836abdd97776790cc31234f9607eef3c12cc3987a9ddef44f40041a",
+  "artifactDigest": "798752fdcaae7237dd1055186a3aeddc09e9aa6687baf5ca81bb61166405889a"
+}
