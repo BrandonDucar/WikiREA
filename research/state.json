@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T06:22:24.418Z",
-  "sequence": 460,
+  "updatedAt": "2026-12-06T07:14:56.554Z",
+  "sequence": 461,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21140,6 +21140,20 @@
       "packet": "research/packets/research-000460-7fac491a29.json",
       "packetDigest": "fe193ade3b4d2be6b0aa80c3cf4395cfe638571c68e00267cc9fe9dc15d9e4cd",
       "finishedAt": "2026-12-06T06:22:24.418Z"
+    },
+    {
+      "id": "research-000461-ec27c24919",
+      "role": "market-data-researcher",
+      "topic": "Bash (Unix shell)",
+      "day": "2026-12-06",
+      "runId": "47621893520",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T07:14:56.554Z",
+      "expiresAt": "2026-12-06T07:29:56.554Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
