@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000269-d9e08b014d-review-8a640bd3d9",
+  "parentJobId": "research-000269-d9e08b014d",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "e932516423e6ae04abc54345b2168f9e0bfe9626d9af3a942c84eb7aa9225800",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Assembly language",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385002538",
+    "revision": "1385002538",
+    "observedAt": "2026-11-26T16:16:31.434Z",
+    "sourceTimestamp": "2026-11-11T09:35:02Z",
+    "sha256": "e421df87ca6fb1bfcb164cba7246ce65a6dbd8f9ab3aef5ef80fae38a0439bc2",
+    "excerptSha256": "b42d4c1c768efcc2d709aa9f8b01120fc4f9dbbeef817869fb92e06427c26d46",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 93642,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on assembly language definition, 1947 origin, architecture-specific nature, assembler translation role, and modern limited usage (2% Linux kernel).",
+      "Mechanisms correctly capture mnemonic-to-machine-code translation and architecture-specific instruction mapping as described in source.",
+      "Unknowns are appropriate gaps not addressed in source (historical transition details, assembler output equivalence, future viability, inline assembler integration specifics).",
+      "No unsupported mechanisms, copied passages, or invented execution detected.",
+      "Qualifiers like 'often', 'typically', 'roughly' preserved from source."
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-4608387f-7cdb-4616-9bce-3f468763aa25",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4240,
+    "outputTokens": 135
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
