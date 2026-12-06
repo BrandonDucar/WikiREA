@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000455-05fe489c96",
+  "topic": "CD-ROMs",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "CD-ROM is a pre-pressed optical disc that stores computer data read-only, standardized in 1988 as ISO/IEC 10149 (Yellow Book). Data is encoded as microscopic pits and lands on a polycarbonate substrate with an aluminium reflective layer; a laser reads these patterns and converts intensity changes into binary data. Originally popular for software and game distribution in the 1990s, CD-ROMs have been largely replaced by DVDs and downloading. The format builds on the audio CD (Red Book) standard and defines file systems such as ISO 9660 and UDF.",
+    "mechanisms": [
+      {
+        "title": "Pit-and-land encoding",
+        "explanation": "Data is stored as a series of microscopic indentations called pits and non-indented spaces called lands on the disc surface. A laser is shone onto the reflective aluminium layer; because pit depth is approximately one-quarter to one-sixth of the laser wavelength, the reflected beam's phase shifts, causing destructive interference that reduces intensity. This intensity variation is converted into binary data representing stored information.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Optical readout via phase interference",
+        "explanation": "A laser diode (780 nm wavelength) scans the disc surface. The reflected beam's intensity change, caused by pit-induced phase shift, is detected and translated into computer-readable data. This optical method allows reading without physical contact, distinguishing CD-ROM from magnetic storage media.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact pit dimensions and tolerance ranges for reliable reading across drive models",
+      "Detailed modulation encoding beyond pit/land geometry (e.g., Eight-to-Fourteen Modulation)",
+      "Long-term degradation mechanisms specific to pre-pressed ROM substrates",
+      "Precise manufacturing tolerances for the aluminium reflective layer thickness"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "CD-ROM",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382268598",
+    "revision": "1382268598",
+    "observedAt": "2026-12-06T00:37:32.210Z",
+    "sourceTimestamp": "2026-10-27T17:58:22Z",
+    "sha256": "36e1d5ccccec48db37aa5e629c50b048ced41cd042544d356f697a55ba476e89",
+    "excerptSha256": "7985c32672351733fb32dd0031657abd595a56b861970750145002cef25fb19f",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 40423,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-68e121d6-0537-4f1d-925b-55917e70d565",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4642,
+    "outputTokens": 413
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "4981d54620b20442518ab29593daf50fb11e3c3f1fd9379f139e60d477b2c7b2",
+  "artifactDigest": "c179b2893267c5e19babd8926e50c6a033cf3eea484ccfa58e951248f0566ba5"
+}

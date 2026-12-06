@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T00:37:29.382Z",
+  "updatedAt": "2026-12-06T00:37:35.370Z",
   "sequence": 455,
   "jobs": [
     {
@@ -20869,13 +20869,44 @@
       "topic": "CD-ROMs",
       "day": "2026-12-06",
       "runId": "47588727693",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T00:37:29.382Z",
       "expiresAt": "2026-12-06T00:52:29.382Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "CD-ROM",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1382268598",
+        "revision": "1382268598",
+        "observedAt": "2026-12-06T00:37:32.210Z",
+        "sourceTimestamp": "2026-10-27T17:58:22Z",
+        "sha256": "36e1d5ccccec48db37aa5e629c50b048ced41cd042544d356f697a55ba476e89",
+        "excerptSha256": "7985c32672351733fb32dd0031657abd595a56b861970750145002cef25fb19f",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 40423,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-68e121d6-0537-4f1d-925b-55917e70d565",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4642,
+        "outputTokens": 413
+      },
+      "packet": "research/packets/research-000455-05fe489c96.json",
+      "packetDigest": "c179b2893267c5e19babd8926e50c6a033cf3eea484ccfa58e951248f0566ba5",
+      "finishedAt": "2026-12-06T00:37:35.370Z"
     }
   ],
   "discovered": [
@@ -21543,11 +21574,6 @@
       "title": "Comparison of free software for audio",
       "role": "music-events",
       "discoveredFrom": "research-000082-3295e49fa9"
-    },
-    {
-      "title": "CD-ROMs",
-      "role": "source-curator",
-      "discoveredFrom": "research-000085-91860ed1ac"
     },
     {
       "title": "A* search algorithm",
@@ -30878,6 +30904,11 @@
       "title": "15.ai",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000454-a841753952"
+    },
+    {
+      "title": "16 bytes boundary",
+      "role": "source-curator",
+      "discoveredFrom": "research-000455-05fe489c96"
     }
   ],
   "reviewJobs": [
