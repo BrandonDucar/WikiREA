@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000468-a15694eb5a",
+  "topic": "Action role-playing game",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An action role-playing game (ARPG) blends real-time action combat with role-playing mechanics such as character creation, skill trees, and level-based stat progression. Originating in 1984 with Japanese developers combining arcade-style action and RPG elements, early titles like Dragon Slayer and Hydlide established real-time hack-and-slash combat alongside traditional RPG systems. The Legend of Zelda later influenced the genre by introducing action-button attacks and open-world design, though it does not strictly meet later ARPG definitions. The genre evolved through the late 1980s with titles incorporating side-scrolling views, morality systems, and expanded quest content.",
+    "mechanisms": [
+      {
+        "title": "Real-time combat system",
+        "explanation": "ARPGs replace turn-based or menu-driven combat with real-time action requiring player coordination or reaction time, often using hack-and-slash or shooter-style inputs.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Character progression via stats and levels",
+        "explanation": "Player character stats determine strength and abilities, and increase through experience point accumulation and level gains, supporting customization through skill trees or team management.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact origin point of the genre beyond 1984 Japanese developments",
+      "Whether early ARPGs used permanent character growth or temporary power-ups",
+      "Implementation details of specific combat input methods in original hardware",
+      "Full scope of mechanics borrowed from action-adventure versus role-playing traditions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Action role-playing game",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386308093",
+    "revision": "1386308093",
+    "observedAt": "2026-12-06T15:13:02.839Z",
+    "sourceTimestamp": "2026-11-17T21:23:16Z",
+    "sha256": "caacfd6c0d1f1f19e0379a81012ce10e8d231061697e7aa777f985cbd7a0ec45",
+    "excerptSha256": "104dba2214aacfba906cb7dd244d057d83f88f6266ceba091905664343e70b0e",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 80352,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-fe6aa16c-877d-4a8d-a6ec-9506d24e4767",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4427,
+    "outputTokens": 341
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "63cf1205d97cef1053444bb55bf58ad6ef8a387ca7d3823fb6054a4b1810258e",
+  "artifactDigest": "83e5d0fe25831370dc35391362cf9e57030d90cb444fb85201ab3fbdd3245bcc"
+}

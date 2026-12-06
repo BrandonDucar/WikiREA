@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T15:13:00.311Z",
+  "updatedAt": "2026-12-06T15:13:06.980Z",
   "sequence": 468,
   "jobs": [
     {
@@ -21474,13 +21474,44 @@
       "topic": "Action role-playing game",
       "day": "2026-12-06",
       "runId": "47665524802",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T15:13:00.311Z",
       "expiresAt": "2026-12-06T15:28:00.311Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Action role-playing game",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386308093",
+        "revision": "1386308093",
+        "observedAt": "2026-12-06T15:13:02.839Z",
+        "sourceTimestamp": "2026-11-17T21:23:16Z",
+        "sha256": "caacfd6c0d1f1f19e0379a81012ce10e8d231061697e7aa777f985cbd7a0ec45",
+        "excerptSha256": "104dba2214aacfba906cb7dd244d057d83f88f6266ceba091905664343e70b0e",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 80352,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-fe6aa16c-877d-4a8d-a6ec-9506d24e4767",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4427,
+        "outputTokens": 341
+      },
+      "packet": "research/packets/research-000468-a15694eb5a.json",
+      "packetDigest": "83e5d0fe25831370dc35391362cf9e57030d90cb444fb85201ab3fbdd3245bcc",
+      "finishedAt": "2026-12-06T15:13:06.980Z"
     }
   ],
   "discovered": [
@@ -21498,11 +21529,6 @@
       "title": "Alchemy",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000039-b3bf8fba69"
-    },
-    {
-      "title": "Action role-playing game",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000041-c1ea4d135e"
     },
     {
       "title": "Activision",
@@ -31483,6 +31509,11 @@
       "title": "1-Click",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000467-b7d9d6185c"
+    },
+    {
+      "title": "5th Annual Interactive Achievement Awards",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000468-a15694eb5a"
     }
   ],
   "reviewJobs": [
