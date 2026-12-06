@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000467-b7d9d6185c",
+  "topic": "Amazon Silk",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Amazon Silk is a web browser for Amazon Fire devices that uses a split architecture to improve page loading performance. It dynamically assigns networking, HTML parsing, and rendering tasks to either the local device or Amazon's cloud servers. The browser is based on Chromium and uses the Blink and V8 engines. It employs the SPDY protocol to accelerate connections, routing traffic through Amazon EC2 servers when beneficial. Users can disable server-side processing via a privacy setting.",
+    "mechanisms": [
+      {
+        "title": "Split rendering architecture",
+        "explanation": "For each page request, Silk dynamically decides whether networking, HTML parsing, and rendering tasks are handled locally or offloaded to Amazon EC2 servers to improve loading performance.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "SPDY protocol acceleration",
+        "explanation": "Silk utilizes Google's SPDY protocol to enhance browsing speed, providing performance benefits to websites that do not natively support SPDY when pages are routed through Amazon's servers.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact criteria used by Silk to decide which tasks are offloaded to the cloud versus handled locally",
+      "Whether all webpages are routed through Amazon servers by default or only those benefiting from SPDY acceleration",
+      "Details of the user account association and how external web account access is mediated",
+      "The specific conditions under which Silk disables Google Search over HTTPS or the resolution status of that issue"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Amazon Silk",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388569061",
+    "revision": "1388569061",
+    "observedAt": "2026-12-06T14:13:21.369Z",
+    "sourceTimestamp": "2026-11-28T21:06:24Z",
+    "sha256": "94be07ae78d550b197229c00e23f8542c4991c8ebb82343dca48e392ccd6e481",
+    "excerptSha256": "94be07ae78d550b197229c00e23f8542c4991c8ebb82343dca48e392ccd6e481",
+    "inspectedCharacters": 7174,
+    "totalCharacters": 7174,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-60b0e135-2078-4f4e-a6a1-5c1db4b8d1e2",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2317,
+    "outputTokens": 324
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "66aab4bcebc0014f07ef430c233d4f44bf942ceaa6afedb408d54b6825e49f21",
+  "artifactDigest": "fae6003a91e508751420127b5293c9689c0196567c1da4587cd44d0046aca712"
+}

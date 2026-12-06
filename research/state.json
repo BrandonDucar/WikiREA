@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T14:13:18.703Z",
+  "updatedAt": "2026-12-06T14:13:23.970Z",
   "sequence": 467,
   "jobs": [
     {
@@ -21429,13 +21429,44 @@
       "topic": "Amazon Silk",
       "day": "2026-12-06",
       "runId": "47659530186",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T14:13:18.703Z",
       "expiresAt": "2026-12-06T14:28:18.703Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Amazon Silk",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388569061",
+        "revision": "1388569061",
+        "observedAt": "2026-12-06T14:13:21.369Z",
+        "sourceTimestamp": "2026-11-28T21:06:24Z",
+        "sha256": "94be07ae78d550b197229c00e23f8542c4991c8ebb82343dca48e392ccd6e481",
+        "excerptSha256": "94be07ae78d550b197229c00e23f8542c4991c8ebb82343dca48e392ccd6e481",
+        "inspectedCharacters": 7174,
+        "totalCharacters": 7174,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-60b0e135-2078-4f4e-a6a1-5c1db4b8d1e2",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2317,
+        "outputTokens": 324
+      },
+      "packet": "research/packets/research-000467-b7d9d6185c.json",
+      "packetDigest": "fae6003a91e508751420127b5293c9689c0196567c1da4587cd44d0046aca712",
+      "finishedAt": "2026-12-06T14:13:23.970Z"
     }
   ],
   "discovered": [
@@ -22593,11 +22624,6 @@
       "title": "ARM Cortex-A72",
       "role": "application-tracer",
       "discoveredFrom": "research-000116-ad048b955e"
-    },
-    {
-      "title": "Amazon Silk",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000117-1616f03ee3"
     },
     {
       "title": "App Store (iOS)",
@@ -31438,6 +31464,11 @@
       "title": ".design",
       "role": "application-tracer",
       "discoveredFrom": "research-000466-754d1c4237"
+    },
+    {
+      "title": "1-Click",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000467-b7d9d6185c"
     }
   ],
   "reviewJobs": [
