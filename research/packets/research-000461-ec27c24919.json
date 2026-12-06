@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000461-ec27c24919",
+  "topic": "Bash (Unix shell)",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Bash is a free software command interpreter and shell language developed for Unix-like systems in 1989 as a replacement for the Bourne shell. It is widely adopted as the default login shell on Linux distributions. Bash reads full command lines and breaks them into tokens using metacharacters. It supports variable assignment, arrays, and environment variables. The language syntax is a superset of the Bourne shell, allowing execution of legacy scripts. Bash provides interactive line editing via GNU Readline, supporting tab completion and command history search. It can execute commands from files (shell scripts) for automation. Control operators and redirection operators manage command flow and input/output streams. Vi and Emacs keybindings are available for interactive editing.",
+    "mechanisms": [
+      {
+        "title": "Tokenization and Metacharacter Parsing",
+        "explanation": "Bash reads a full command line and breaks it into tokens using metacharacters (space, tab, newline, !, &, ;, (, ), <, >). Unquoted metacharacters separate \"blanks,\" while quoted tokens form \"words.\" Words are further parsed into command names and variable assignments. This mechanism enables syntax interpretation, redirection, and control operator processing.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Interactive Editing via GNU Readline",
+        "explanation": "In interactive mode, Bash uses GNU Readline to provide line editing and history navigation. Keybindings (default Emacs style, vi可选) allow cursor movement, word deletion (Ctrl+w), history search (Ctrl+r), and tab completion. Control key combinations such as Ctrl+c (cancel) and Ctrl+z (stop process) operate within the shell environment.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact mechanism for subshell environment duplication during process creation",
+      "Internal representation of arrays beyond simple string storage in memory",
+      "Details of how Bash integrates with specific terminal emulator programs beyond Readline",
+      "Complete list of side effects and interaction patterns when combining subshells, pipelines, and redirection operators"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Bash (Unix shell)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389622766",
+    "revision": "1389622766",
+    "observedAt": "2026-12-06T07:14:58.901Z",
+    "sourceTimestamp": "2026-12-04T19:58:45Z",
+    "sha256": "73bf5c25d41af3b2c93c87fe507c1b05f26fea18f004b5032badad7764913156",
+    "excerptSha256": "d34fe4e322dfcdca832d57135d4b17ec1714ff429f078b5dedf651b6836f8be4",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 152028,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-f17e4681-b850-4451-bee2-1fb347937e4d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4330,
+    "outputTokens": 459
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "7006f709db583c67155a49095d22041d2ff1b0a6dc266e6f375caaa52150340a",
+  "artifactDigest": "1c74ec8fb12ca6cddd8dee1724ffb3ee603d8fbdbed23369e2b0f0f2c8423776"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T07:14:56.554Z",
+  "updatedAt": "2026-12-06T07:15:03.581Z",
   "sequence": 461,
   "jobs": [
     {
@@ -21147,13 +21147,44 @@
       "topic": "Bash (Unix shell)",
       "day": "2026-12-06",
       "runId": "47621893520",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T07:14:56.554Z",
       "expiresAt": "2026-12-06T07:29:56.554Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Bash (Unix shell)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389622766",
+        "revision": "1389622766",
+        "observedAt": "2026-12-06T07:14:58.901Z",
+        "sourceTimestamp": "2026-12-04T19:58:45Z",
+        "sha256": "73bf5c25d41af3b2c93c87fe507c1b05f26fea18f004b5032badad7764913156",
+        "excerptSha256": "d34fe4e322dfcdca832d57135d4b17ec1714ff429f078b5dedf651b6836f8be4",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 152028,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-f17e4681-b850-4451-bee2-1fb347937e4d",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4330,
+        "outputTokens": 459
+      },
+      "packet": "research/packets/research-000461-ec27c24919.json",
+      "packetDigest": "1c74ec8fb12ca6cddd8dee1724ffb3ee603d8fbdbed23369e2b0f0f2c8423776",
+      "finishedAt": "2026-12-06T07:15:03.581Z"
     }
   ],
   "discovered": [
@@ -22051,11 +22082,6 @@
       "title": "Altium Designer",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000100-879454f0e1"
-    },
-    {
-      "title": "Bash (Unix shell)",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000101-1aadab0ced"
     },
     {
       "title": "2XL (disambiguation)",
@@ -31156,6 +31182,11 @@
       "title": "Acid catalysis",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000460-7fac491a29"
+    },
+    {
+      "title": "ASCII",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000461-ec27c24919"
     }
   ],
   "reviewJobs": [
