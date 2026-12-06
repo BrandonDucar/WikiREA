@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T00:37:35.370Z",
-  "sequence": 455,
+  "updatedAt": "2026-12-06T01:14:49.238Z",
+  "sequence": 456,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -20907,6 +20907,20 @@
       "packet": "research/packets/research-000455-05fe489c96.json",
       "packetDigest": "c179b2893267c5e19babd8926e50c6a033cf3eea484ccfa58e951248f0566ba5",
       "finishedAt": "2026-12-06T00:37:35.370Z"
+    },
+    {
+      "id": "research-000456-e03e9a7ffe",
+      "role": "application-tracer",
+      "topic": "BBC World Service",
+      "day": "2026-12-06",
+      "runId": "47592057123",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T01:14:49.238Z",
+      "expiresAt": "2026-12-06T01:29:49.238Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
