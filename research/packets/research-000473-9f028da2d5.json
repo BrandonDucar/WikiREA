@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000473-9f028da2d5",
+  "topic": "Clifford Stein",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Clifford Seth Stein (born 1965) is a professor of industrial engineering and operations research at Columbia University, where he chairs the department. His research focuses on the design and analysis of algorithms, combinatorial optimization, and network algorithms. He has published extensively in leading venues and is a co-author of the widely used textbook Introduction to Algorithms. Stein has received multiple awards including an NSF Career Award and an Alfred Sloan Research Fellowship.",
+    "mechanisms": [
+      {
+        "title": "Algorithmic research contributions",
+        "explanation": "Stein designs and analyzes algorithms for combinatorial optimization, network problems, and scheduling. His work appears in top conferences and journals and has been cited over 87,000 times, with a significant portion attributed to his co-authored textbook Introduction to Algorithms.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Educational authorship",
+        "explanation": "Stein co-authored Introduction to Algorithms, a best-selling textbook translated into 8 languages, and Discrete Mathematics for Computer Science. The textbook has generated approximately 74,000 of his 87,000 total citations.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Specific details of his current research projects beyond the listed interests",
+      "Exact breakdown of citation sources beyond the textbook attribution",
+      "Private aspects of his professional service or editorial roles",
+      "Details of his specific award selection criteria or processes"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Clifford Stein",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383253017",
+    "revision": "1383253017",
+    "observedAt": "2026-12-06T21:13:19.329Z",
+    "sourceTimestamp": "2026-11-01T19:27:51Z",
+    "sha256": "170c2c7a54716e05d65eb382f351248ba036198700610c2317dce3ef4cfb7f0e",
+    "excerptSha256": "170c2c7a54716e05d65eb382f351248ba036198700610c2317dce3ef4cfb7f0e",
+    "inspectedCharacters": 4453,
+    "totalCharacters": 4453,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2cf902f5-76e2-41aa-be6e-3c35baf84746",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1412,
+    "outputTokens": 333
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "ef1027c393bdba5debb93734e6adedd462a61d9458d3001107419453186fd41b",
+  "artifactDigest": "3d2725ba38da3b4e1cbfba3fe94ba6116b093135616518cd7c2d7026cfaeefe3"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T21:13:16.659Z",
+  "updatedAt": "2026-12-06T21:13:21.672Z",
   "sequence": 473,
   "jobs": [
     {
@@ -21711,13 +21711,44 @@
       "topic": "Clifford Stein",
       "day": "2026-12-06",
       "runId": "47702494178",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T21:13:16.659Z",
       "expiresAt": "2026-12-06T21:28:16.659Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Clifford Stein",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383253017",
+        "revision": "1383253017",
+        "observedAt": "2026-12-06T21:13:19.329Z",
+        "sourceTimestamp": "2026-11-01T19:27:51Z",
+        "sha256": "170c2c7a54716e05d65eb382f351248ba036198700610c2317dce3ef4cfb7f0e",
+        "excerptSha256": "170c2c7a54716e05d65eb382f351248ba036198700610c2317dce3ef4cfb7f0e",
+        "inspectedCharacters": 4453,
+        "totalCharacters": 4453,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-2cf902f5-76e2-41aa-be6e-3c35baf84746",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1412,
+        "outputTokens": 333
+      },
+      "packet": "research/packets/research-000473-9f028da2d5.json",
+      "packetDigest": "3d2725ba38da3b4e1cbfba3fe94ba6116b093135616518cd7c2d7026cfaeefe3",
+      "finishedAt": "2026-12-06T21:13:21.672Z"
     }
   ],
   "discovered": [
@@ -22620,11 +22651,6 @@
       "title": "Choose Your Own Adventure",
       "role": "music-events",
       "discoveredFrom": "research-000102-4a8db0f48e"
-    },
-    {
-      "title": "Clifford Stein",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000103-85944fa71b"
     },
     {
       "title": "9P (protocol)",
@@ -31720,6 +31746,11 @@
       "title": "Access Virus",
       "role": "music-events",
       "discoveredFrom": "research-000472-2708c875e2"
+    },
+    {
+      "title": "B.S.E.",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000473-9f028da2d5"
     }
   ],
   "reviewJobs": [
