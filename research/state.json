@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T03:17:38.314Z",
+  "updatedAt": "2026-12-06T03:17:44.229Z",
   "sequence": 458,
   "jobs": [
     {
@@ -21004,13 +21004,44 @@
       "topic": "Action game",
       "day": "2026-12-06",
       "runId": "47602487335",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T03:17:38.314Z",
       "expiresAt": "2026-12-06T03:32:38.314Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Action game",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388520712",
+        "revision": "1388520712",
+        "observedAt": "2026-12-06T03:17:41.084Z",
+        "sourceTimestamp": "2026-11-28T15:39:47Z",
+        "sha256": "d5bdfa33d936292a759d1d5043344b5434785ee70326e2db6f2fffd514169130",
+        "excerptSha256": "75aa14dd66592af1a1ac11bd37c55637fe9f1d0c7318240f2f298cbc071b79ab",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 51681,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-b9e2c765-979e-42ce-97e6-75f04517f906",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3573,
+        "outputTokens": 452
+      },
+      "packet": "research/packets/research-000458-f1306488c9.json",
+      "packetDigest": "2ca323304fee569e28dc56f6c7c044d265fe87292f3a0f21c012c2e93fed676a",
+      "finishedAt": "2026-12-06T03:17:44.229Z"
     }
   ],
   "discovered": [
@@ -21033,11 +21064,6 @@
       "title": "Alchemy",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000039-b3bf8fba69"
-    },
-    {
-      "title": "Action game",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000041-c1ea4d135e"
     },
     {
       "title": "Action role-playing game",
@@ -31013,6 +31039,11 @@
       "title": "ARPANET",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000457-6f38dfc232"
+    },
+    {
+      "title": "2D graphics",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000458-f1306488c9"
     }
   ],
   "reviewJobs": [

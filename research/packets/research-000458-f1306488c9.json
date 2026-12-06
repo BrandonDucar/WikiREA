@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000458-f1306488c9",
+  "topic": "Action game",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Action games are video game genres emphasizing physical challenges such as hand–eye coordination and reaction time. Players control an avatar through levels, overcoming obstacles and enemies to reach goals, often defeating a boss at the end. Health and lives are depleted by hazards; running out results in game over. Levels may be linear or nonlinear, with time restrictions, secrets, and shortcuts. Progression is driven by defeating enemies, collecting power-ups, and managing health. Victory conditions vary: some games have discrete endings, while arcade-style games are often unbeatable, focusing on high scores. Subgenres include beat 'em ups, fighting games, shooters, rhythm games, and platform games, each emphasizing different physical or combat mechanics.",
+    "mechanisms": [
+      {
+        "title": "Level progression and obstacle navigation",
+        "explanation": "Players advance through themed levels by navigating environments, avoiding hazards, and defeating enemies. Levels may be linear or nonlinear, featuring hidden exits, secrets, and shortcuts. Obstacles and enemies often follow fixed patterns, though some newer games incorporate more complex AI. Progression is reinforced by checkpoints and saved games, allowing partial level restart upon death.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Health, lives, and defeat conditions",
+        "explanation": "Avatars have health depleted by enemy attacks and hazards. Upon exhaustion, the player loses a life and resumes from a checkpoint or start. Extra lives can be earned via score milestones or items. Arcade games limit lives and are often unbeatable, while home games typically offer unlimited lives and discrete victory conditions such as defeating a final boss.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How random enemy spawn points are algorithmically determined within a single play session",
+      "Whether AI-driven camera perspectives in 3D games adapt dynamically to player skill level",
+      "The specific criteria that classify a game as 'beat 'em up' versus 'hack and slash' beyond melee emphasis",
+      "Why some action games incorporate time-restricted penalties while others use indefinite difficulty scaling"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Action game",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388520712",
+    "revision": "1388520712",
+    "observedAt": "2026-12-06T03:17:41.084Z",
+    "sourceTimestamp": "2026-11-28T15:39:47Z",
+    "sha256": "d5bdfa33d936292a759d1d5043344b5434785ee70326e2db6f2fffd514169130",
+    "excerptSha256": "75aa14dd66592af1a1ac11bd37c55637fe9f1d0c7318240f2f298cbc071b79ab",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 51681,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-b9e2c765-979e-42ce-97e6-75f04517f906",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3573,
+    "outputTokens": 452
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3c534e3b5cf9b817f491650b20e2d025ed5dca331cbe8d1b8dee89c6b06ad755",
+  "artifactDigest": "2ca323304fee569e28dc56f6c7c044d265fe87292f3a0f21c012c2e93fed676a"
+}
