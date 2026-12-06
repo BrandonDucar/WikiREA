@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T19:24:23.296Z",
-  "sequence": 471,
+  "updatedAt": "2026-12-06T20:14:54.353Z",
+  "sequence": 472,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21659,6 +21659,20 @@
       "packet": "research/packets/research-000471-3b40777b9e.json",
       "packetDigest": "cbade76983b891d571d2ba73e5c6e0356d94b1083f96787f97bd5deafa49ca18",
       "finishedAt": "2026-12-06T19:12:08.374Z"
+    },
+    {
+      "id": "research-000472-2708c875e2",
+      "role": "music-events",
+      "topic": "Digital synthesizer",
+      "day": "2026-12-06",
+      "runId": "47696412295",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T20:14:54.353Z",
+      "expiresAt": "2026-12-06T20:29:54.353Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
