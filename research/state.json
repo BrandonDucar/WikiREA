@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T22:13:08.939Z",
+  "updatedAt": "2026-12-06T22:13:13.814Z",
   "sequence": 474,
   "jobs": [
     {
@@ -21760,13 +21760,44 @@
       "topic": "Amir Pnueli",
       "day": "2026-12-06",
       "runId": "47708715044",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T22:13:08.939Z",
       "expiresAt": "2026-12-06T22:28:08.939Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Amir Pnueli",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378329574",
+        "revision": "1378329574",
+        "observedAt": "2026-12-06T22:13:11.276Z",
+        "sourceTimestamp": "2026-10-04T00:40:51Z",
+        "sha256": "4e9c90c0ddda08fb8082a8f9e6b4abfcbae4b0abe2464e8795292a363f24c642",
+        "excerptSha256": "4e9c90c0ddda08fb8082a8f9e6b4abfcbae4b0abe2464e8795292a363f24c642",
+        "inspectedCharacters": 7713,
+        "totalCharacters": 7713,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-91c5bceb-ddf6-44bc-98cb-d8adbdd82570",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2563,
+        "outputTokens": 298
+      },
+      "packet": "research/packets/research-000474-959f0b3e32.json",
+      "packetDigest": "b86cc2b0dde5a5881539cdb1a110efdbc20aa48ae3b29f66642a5f96e58aca6b",
+      "finishedAt": "2026-12-06T22:13:13.814Z"
     }
   ],
   "discovered": [
@@ -22819,11 +22850,6 @@
       "title": "Arrowhead matrix",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000113-1521ddfec4"
-    },
-    {
-      "title": "Amir Pnueli",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000114-65951320f6"
     },
     {
       "title": "Abridged series",
@@ -31769,6 +31795,11 @@
       "title": "B.S.E.",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000473-9f028da2d5"
+    },
+    {
+      "title": "Andrew Barto",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000474-959f0b3e32"
     }
   ],
   "reviewJobs": [
