@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000463-790f3a6613",
+  "topic": "Charles E. Leiserson",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Charles Eric Leiserson (born 1953) is a computer scientist and professor at MIT, recognized for foundational contributions to parallel and distributed computing. His career spans academia, research leadership at MIT CSAIL, and industry roles at Akamai and Cilk Arts (acquired by Intel). He is known for creating the Cilk multithreaded programming language with work-stealing scheduling, conceiving cache-oblivious algorithms, and inventing the fat-tree interconnection network during a leave at Thinking Machines Corporation. Leiserson coauthored the widely used textbook Introduction to Algorithms and has received numerous awards including the ACM Kanellakis Award and the Taylor L. Booth Education Award.",
+    "mechanisms": [
+      {
+        "title": "Cilk and work-stealing scheduling",
+        "explanation": "Leiserson developed the Cilk language for multithreaded programming. Its scheduling strategy uses a provably good work-stealing algorithm to distribute tasks among processors, enabling efficient parallel execution without manual tuning.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Cache-oblivious algorithms",
+        "explanation": "He conceived the notion of cache-oblivious algorithms, which achieve near-optimal cache usage despite having no explicit tuning parameters for cache size or cache-line length.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact details of his role as faculty director of the MIT-Air Force AI Accelerator",
+      "Specific technical contributions during his tenure at Akamai Technologies beyond system architecture direction",
+      "The full scope of his doctoral research beyond the awarded Area-Efficient VLSI Computation thesis",
+      "Private internal implementations or proprietary developments associated with his various positions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Charles E. Leiserson",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371979386",
+    "revision": "1371979386",
+    "observedAt": "2026-12-06T09:14:58.238Z",
+    "sourceTimestamp": "2026-08-29T18:00:02Z",
+    "sha256": "65cf30b0aef37c89955ad164bea92f869b92a0c09991670c7e33ea8fd01f6e00",
+    "excerptSha256": "65cf30b0aef37c89955ad164bea92f869b92a0c09991670c7e33ea8fd01f6e00",
+    "inspectedCharacters": 8385,
+    "totalCharacters": 8385,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a815ba9a-0f71-4619-b319-8e3d13e8395a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2395,
+    "outputTokens": 384
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "245d839749f3de50b10058a5b30ef34bd8f2acab172f33ea85eca4e91d951f87",
+  "artifactDigest": "4d83399d83da6df171e1307481e8198ba2b0a17cc423b57a6f24396eae93f2b2"
+}

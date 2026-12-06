@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T09:14:55.047Z",
+  "updatedAt": "2026-12-06T09:15:00.703Z",
   "sequence": 463,
   "jobs": [
     {
@@ -21241,13 +21241,44 @@
       "topic": "Charles E. Leiserson",
       "day": "2026-12-06",
       "runId": "47632066835",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T09:14:55.047Z",
       "expiresAt": "2026-12-06T09:29:55.047Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Charles E. Leiserson",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1371979386",
+        "revision": "1371979386",
+        "observedAt": "2026-12-06T09:14:58.238Z",
+        "sourceTimestamp": "2026-08-29T18:00:02Z",
+        "sha256": "65cf30b0aef37c89955ad164bea92f869b92a0c09991670c7e33ea8fd01f6e00",
+        "excerptSha256": "65cf30b0aef37c89955ad164bea92f869b92a0c09991670c7e33ea8fd01f6e00",
+        "inspectedCharacters": 8385,
+        "totalCharacters": 8385,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a815ba9a-0f71-4619-b319-8e3d13e8395a",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2395,
+        "outputTokens": 384
+      },
+      "packet": "research/packets/research-000463-790f3a6613.json",
+      "packetDigest": "4d83399d83da6df171e1307481e8198ba2b0a17cc423b57a6f24396eae93f2b2",
+      "finishedAt": "2026-12-06T09:15:00.703Z"
     }
   ],
   "discovered": [
@@ -22180,11 +22211,6 @@
       "title": "Choose Your Own Adventure",
       "role": "music-events",
       "discoveredFrom": "research-000102-4a8db0f48e"
-    },
-    {
-      "title": "Charles E. Leiserson",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000103-85944fa71b"
     },
     {
       "title": "Clifford Stein",
@@ -31250,6 +31276,11 @@
       "title": "3D XPoint",
       "role": "music-events",
       "discoveredFrom": "research-000462-d84598e80a"
+    },
+    {
+      "title": "ACM Doctoral Dissertation Award",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000463-790f3a6613"
     }
   ],
   "reviewJobs": [
