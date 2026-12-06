@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000267-786bb70c86-review-8a640bd3d9",
+  "parentJobId": "research-000267-786bb70c86",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "a027777ee5938c37add62efc7ed2c76f63e61100aff3f762d834eaaeb87cd6d7",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Android (operating system)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387629279",
+    "revision": "1387629279",
+    "observedAt": "2026-11-26T14:16:44.218Z",
+    "sourceTimestamp": "2026-11-24T22:17:56Z",
+    "sha256": "76b157a0fd2738582becf871a301983f6845904c51ad35bb8fb0c53678f5cf78",
+    "excerptSha256": "2b98cf3b5bbabcc6e812ca166f88a5a27bbf859f89f6f62dec07745d9fdf5255",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 396540,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on licensing, architecture, and distribution",
+      "Mechanisms correctly describe APK sandboxing and Linux/Bionic userland from source",
+      "Unknowns appropriately identify gaps not covered in source text",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'most devices' and 'generally distributed' preserved from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-91d00338-3eae-4f01-b341-06ce8ad23404",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4711,
+    "outputTokens": 84
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
