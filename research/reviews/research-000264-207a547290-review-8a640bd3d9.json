@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000264-207a547290-review-8a640bd3d9",
+  "parentJobId": "research-000264-207a547290",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "3097908da22c37435da3f8d5314356f7d8660da29e3a948e35534a5bbcb04684",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Active object",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379555088",
+    "revision": "1379555088",
+    "observedAt": "2026-11-26T10:16:01.620Z",
+    "sourceTimestamp": "2026-10-10T17:58:57Z",
+    "sha256": "2554b7dfe1c29aac9414f6ac13a7121cb4238f616168c1c8769544b648dc59bf",
+    "excerptSha256": "2554b7dfe1c29aac9414f6ac13a7121cb4238f616168c1c8769544b648dc59bf",
+    "inspectedCharacters": 6284,
+    "totalCharacters": 6284,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source description of decoupling invocation from execution via proxy, queue, scheduler, and dedicated thread",
+      "Mechanisms correctly identify proxy/request queue and scheduler/dispatch thread roles as described in source's six elements",
+      "Unknowns appropriately flagged for scheduling policy, client ordering guarantees, exception handling, and return value mechanisms not detailed in source",
+      "No unsupported mechanisms or invented execution details introduced",
+      "Java examples in source illustrate pattern but draft correctly treats them as illustrative not definitive"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-576045c6-f9d0-4c1d-8a90-bb90daf4aebf",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2180,
+    "outputTokens": 111
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
