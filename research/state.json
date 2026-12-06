@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T20:14:54.353Z",
+  "updatedAt": "2026-12-06T20:14:59.374Z",
   "sequence": 472,
   "jobs": [
     {
@@ -21666,13 +21666,44 @@
       "topic": "Digital synthesizer",
       "day": "2026-12-06",
       "runId": "47696412295",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-06T20:14:54.353Z",
       "expiresAt": "2026-12-06T20:29:54.353Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Digital synthesizer",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385793485",
+        "revision": "1385793485",
+        "observedAt": "2026-12-06T20:14:56.636Z",
+        "sourceTimestamp": "2026-11-15T06:19:30Z",
+        "sha256": "b6765d42abe1bdae4fee399b6dcf8be78a19d36e2fca93d0a716f866c81f06e6",
+        "excerptSha256": "34bb323a295cc7c4bd42f746b46b1748c489c204da97dc6ea80baa2e4c63a403",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 26231,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-61aeb0d1-455d-44a7-83ab-976f8e9bd2fb",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4388,
+        "outputTokens": 313
+      },
+      "packet": "research/packets/research-000472-2708c875e2.json",
+      "packetDigest": "a19ad0555c2b4ddf6885a410bd3640f01e00bcdf9f5c3af62727d24a9e9040c8",
+      "finishedAt": "2026-12-06T20:14:59.374Z"
     }
   ],
   "discovered": [
@@ -21845,11 +21876,6 @@
       "title": "Barium",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000047-9ebcec405a"
-    },
-    {
-      "title": "Digital synthesizer",
-      "role": "music-events",
-      "discoveredFrom": "research-000048-1c32dc0407"
     },
     {
       "title": "Enya",
@@ -31675,6 +31701,11 @@
       "title": "Amazon (company)",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000471-3b40777b9e"
+    },
+    {
+      "title": "Access Virus",
+      "role": "music-events",
+      "discoveredFrom": "research-000472-2708c875e2"
     }
   ],
   "reviewJobs": [
