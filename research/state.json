@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T21:24:04.921Z",
-  "sequence": 473,
+  "updatedAt": "2026-12-06T22:13:08.939Z",
+  "sequence": 474,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21753,6 +21753,20 @@
       "packet": "research/packets/research-000473-9f028da2d5.json",
       "packetDigest": "3d2725ba38da3b4e1cbfba3fe94ba6116b093135616518cd7c2d7026cfaeefe3",
       "finishedAt": "2026-12-06T21:13:21.672Z"
+    },
+    {
+      "id": "research-000474-959f0b3e32",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Amir Pnueli",
+      "day": "2026-12-06",
+      "runId": "47708715044",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T22:13:08.939Z",
+      "expiresAt": "2026-12-06T22:28:08.939Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
