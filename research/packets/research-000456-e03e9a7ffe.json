@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000456-e03e9a7ffe",
+  "topic": "BBC World Service",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "BBC World Service is the BBC's international public radio broadcaster, reaching a global audience via shortwave, FM, DAB, satellite, and internet streaming. It operates language-specific regional feeds and offers 24-hour programming. Funded originally by government grant-in-aid, it now faces restrictions in Russia and China. The service aims to provide a balanced British perspective on international events.",
+    "mechanisms": [
+      {
+        "title": "Multi-platform shortwave and FM/DAB relay",
+        "explanation": "Programmes are distributed worldwide using a combination of analogue shortwave bands, FM and DAB digital radio relays, and satellite links to ensure broad coverage across different regions and reception conditions.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Regional language feeds and scheduling",
+        "explanation": "English programming is split into eight regional feeds (e.g., Africa, Asia, Americas) plus dedicated online streams, allowing localized scheduling and programme variations for specific audiences while maintaining a unified 24-hour broadcast cycle.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact funding breakdown between grant-in-aid and other sources post-2014",
+      "Technical details of real-time audience measurement across analogue and digital platforms",
+      "Internal editorial processes for balancing the \"balanced British view\" requirement",
+      "Specific routing logic for shortwave beam steering to target regions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "BBC World Service",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387627034",
+    "revision": "1387627034",
+    "observedAt": "2026-12-06T01:14:51.656Z",
+    "sourceTimestamp": "2026-11-24T22:06:40Z",
+    "sha256": "5b97311a8d7f5be7a47a8f1a6e909a92bf105a91a479581f6b85fee0eec038e3",
+    "excerptSha256": "4ceb8b0ea850165058b28898579fc664c2925c9d39efbde45aa3974e4582e378",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 121125,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0b3784c4-dd67-4250-996b-c67406bbc8dc",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4475,
+    "outputTokens": 312
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "e161b091d2ef2a645607725108d9f3bb21f1ccdf5447de3604f3515a807a6167",
+  "artifactDigest": "a706b4604ead83c5f5b12b776cf1ee14e0a57650dab7b25a3e8e28b357d22e16"
+}
