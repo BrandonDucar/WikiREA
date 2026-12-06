@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000261-c3608c614f-review-8a640bd3d9",
+  "parentJobId": "research-000261-c3608c614f",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "564a4f2f3cfde47923d9c447e81aac09b1bc4daa984ad9e9561b48a6c9f7e551",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Application software",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384815844",
+    "revision": "1384815844",
+    "observedAt": "2026-11-26T07:17:24.343Z",
+    "sourceTimestamp": "2026-11-10T04:36:55Z",
+    "sha256": "87fe3f7c891ea56f67283c7f82a4f27caa56ac2414b3310568da06ff62743eb2",
+    "excerptSha256": "0c6a843d1cf3739081f75d8629d1786e82a67ed9ddfe7896b464d89ba341c356",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 17921,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": false,
+    "reasons": [
+      "Draft claims 'Popularized by the 2008 iOS App Store, the term \\u2018app\\u2019 now encompasses end-user programs across platforms' but source states abbreviation 'app' became popular with 2008 iOS App Store 'to refer to applications for mobile devices' and 'Later... it began to be used to refer to end-user software in general' — draft omits the staged adoption and misrepresents timeline.",
+      "Draft states 'Applications may be proprietary or open-source, bundled with system software or published separately' as a flat assertion; source says 'Applications may be bundled... or published separately. Applications may be proprietary... or open-source' — acceptable but draft presents as single combined claim without preserving the two separate sentences.",
+      "Draft mechanism 'User-Centric Workflow Translation' cites sourceIds ['S1'] but source contains no explicit mechanism description matching 'abstract complex system capabilities into task-oriented workflows'; this is an invented synthesis not directly supported.",
+      "Draft mechanism 'Platform-Driven Distribution and Classification' cites sourceIds ['S1'] but source discusses classification by platform and legal aspects in separate sections without linking them as a unified mechanism; the mechanism is fabricated.",
+      "Draft unknowns list items like 'Precise internal architecture of individual application programs' which are not mentioned or implied as unknown in source; unknowns are invented rather than derived from source gaps."
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-c4acdff0-7d81-42f6-92cd-2c159a761770",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4036,
+    "outputTokens": 312
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
