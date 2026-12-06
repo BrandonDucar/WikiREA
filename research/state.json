@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T07:25:11.405Z",
-  "sequence": 461,
+  "updatedAt": "2026-12-06T08:17:14.827Z",
+  "sequence": 462,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21189,6 +21189,20 @@
       "packet": "research/packets/research-000461-ec27c24919.json",
       "packetDigest": "1c74ec8fb12ca6cddd8dee1724ffb3ee603d8fbdbed23369e2b0f0f2c8423776",
       "finishedAt": "2026-12-06T07:15:03.581Z"
+    },
+    {
+      "id": "research-000462-d84598e80a",
+      "role": "music-events",
+      "topic": "Computer data storage",
+      "day": "2026-12-06",
+      "runId": "47627072245",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-06T08:17:14.827Z",
+      "expiresAt": "2026-12-06T08:32:14.827Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
