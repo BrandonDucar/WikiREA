@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000280-31fa6985f1-review-8a640bd3d9",
+  "parentJobId": "research-000280-31fa6985f1",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "8729f69188b74ca8fdf82aa3736da6b68f939dcb9e5cafbf0a7a677f3da8e42a",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Age of Enlightenment",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384839351",
+    "revision": "1384839351",
+    "observedAt": "2026-11-27T06:25:00.419Z",
+    "sourceTimestamp": "2026-11-10T08:13:56Z",
+    "sha256": "b3cb3b9dd7522ca3c1d9ffc3f3044fe88ec84420e5fd7420dd15abca53a213e3",
+    "excerptSha256": "8600ea6d87a2f0ae6cf5c8d94ce0bf5b4b5247fba0b7d86087aa8235c4187d78",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 211574,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on Enlightenment definition, ideals, origins, and spread",
+      "Mechanisms correctly identify institutional circulation and philosophical foundations as described in source",
+      "Unknowns appropriately highlight gaps not addressed in source (print culture to reform mechanisms, non-European interactions, Industrial Revolution links, salon/coffeehouse internal structures)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'emphasizing', 'promoted', 'advocating' preserved from source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-0f6048df-1f8c-4f03-8497-d431973ceb81",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4601,
+    "outputTokens": 111
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
