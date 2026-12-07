@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T09:29:31.795Z",
-  "sequence": 483,
+  "updatedAt": "2026-12-07T10:16:10.459Z",
+  "sequence": 484,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22200,6 +22200,20 @@
       "packet": "research/packets/research-000483-a450cf0b3d.json",
       "packetDigest": "86665344f8b968f74de7c6c69cae52160ba6ed91521bb512fb71e7d9c310a825",
       "finishedAt": "2026-12-07T09:20:58.514Z"
+    },
+    {
+      "id": "research-000484-c63817dff2",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "51% attack",
+      "day": "2026-12-07",
+      "runId": "47798399812",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-07T10:16:10.459Z",
+      "expiresAt": "2026-12-07T10:31:10.459Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
