@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-06T22:13:13.814Z",
-  "sequence": 474,
+  "updatedAt": "2026-12-07T00:37:44.101Z",
+  "sequence": 475,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21798,6 +21798,20 @@
       "packet": "research/packets/research-000474-959f0b3e32.json",
       "packetDigest": "b86cc2b0dde5a5881539cdb1a110efdbc20aa48ae3b29f66642a5f96e58aca6b",
       "finishedAt": "2026-12-06T22:13:13.814Z"
+    },
+    {
+      "id": "research-000475-fd8b7e2dd9",
+      "role": "source-curator",
+      "topic": "Analysis",
+      "day": "2026-12-07",
+      "runId": "47723639189",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-07T00:37:44.101Z",
+      "expiresAt": "2026-12-07T00:52:44.101Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
