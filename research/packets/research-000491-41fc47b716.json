@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000491-41fc47b716",
+  "topic": "AlexNet",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "AlexNet is a 2012 deep convolutional neural network architecture that won the ImageNet Large Scale Visual Recognition Challenge by achieving a top-5 error rate of 15.3%, significantly outperforming prior systems. It contains 60 million parameters and 650,000 neurons across eight layers: five convolutional layers (with ReLU activation and local response normalization) interleaved with max-pooling, and three fully connected layers with dropout. The model was split across two GPUs due to memory constraints and trained on 1.2 million images using momentum gradient descent with data augmentation, achieving its breakthrough through depth enabled by GPU parallelism.",
+    "mechanisms": [
+      {
+        "title": "Depth via GPU parallelism",
+        "explanation": "The eight-layer architecture was made feasible by splitting the network across two GPUs, as a single GPU could not accommodate the full model. This depth was the primary factor behind the model's high performance, though it required distributed computation.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "ReLU activation and normalization",
+        "explanation": "AlexNet used the non-saturating ReLU activation function, which trained better than tanh or sigmoid. Convolutional layers 3, 4, and 5 were connected sequentially without pooling or normalization, and local response normalization was applied to stabilize training.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact contribution of each data augmentation technique to final performance",
+      "Details of the ensemble weighting scheme for the 7 AlexNet variants",
+      "Mechanism behind the specific weight initialization values chosen",
+      "Hardware-specific optimization details beyond GPU splitting"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AlexNet",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388583077",
+    "revision": "1388583077",
+    "observedAt": "2026-12-07T20:14:50.582Z",
+    "sourceTimestamp": "2026-11-28T22:31:32Z",
+    "sha256": "9a720544e03d4cb55e464bf0d6df327cf892e0cf6cd4b804ab65945aae476b2b",
+    "excerptSha256": "356f46c301d88b30b40e72c6d3426c50501059ca7e9d8bcbfc7a56b58d91dfcd",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 23245,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a694683e-59fb-478a-8b90-37665a89e1d4",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4535,
+    "outputTokens": 375
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "249c0e649385786dbb67164e5e8943cd8d79de2e8b53ee936d980f1f6b898c5b",
+  "artifactDigest": "ae87433a551756a428992f583710ae77127b32ca8cb9f1b30f80ce88b1949bab"
+}

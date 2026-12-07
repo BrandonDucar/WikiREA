@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T20:14:47.189Z",
+  "updatedAt": "2026-12-07T20:14:53.859Z",
   "sequence": 491,
   "jobs": [
     {
@@ -22530,13 +22530,44 @@
       "topic": "AlexNet",
       "day": "2026-12-07",
       "runId": "47909082240",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T20:14:47.189Z",
       "expiresAt": "2026-12-07T20:29:47.189Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AlexNet",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388583077",
+        "revision": "1388583077",
+        "observedAt": "2026-12-07T20:14:50.582Z",
+        "sourceTimestamp": "2026-11-28T22:31:32Z",
+        "sha256": "9a720544e03d4cb55e464bf0d6df327cf892e0cf6cd4b804ab65945aae476b2b",
+        "excerptSha256": "356f46c301d88b30b40e72c6d3426c50501059ca7e9d8bcbfc7a56b58d91dfcd",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 23245,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a694683e-59fb-478a-8b90-37665a89e1d4",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4535,
+        "outputTokens": 375
+      },
+      "packet": "research/packets/research-000491-41fc47b716.json",
+      "packetDigest": "ae87433a551756a428992f583710ae77127b32ca8cb9f1b30f80ce88b1949bab",
+      "finishedAt": "2026-12-07T20:14:53.859Z"
     }
   ],
   "discovered": [
@@ -23459,11 +23490,6 @@
       "title": "AR-15–style rifle",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000110-a6c8e54557"
-    },
-    {
-      "title": "AlexNet",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000111-9f9e754a87"
     },
     {
       "title": "Application security",
@@ -26572,11 +26598,6 @@
     },
     {
       "title": "Alanine transaminase",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000233-eb96a018f2"
-    },
-    {
-      "title": "AlexNet",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000233-eb96a018f2"
     },
@@ -32539,6 +32560,16 @@
       "title": "2012 phenomenon",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000490-b4c8063ed6"
+    },
+    {
+      "title": "15.ai",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000491-41fc47b716"
+    },
+    {
+      "title": "ACT-R",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000491-41fc47b716"
     }
   ],
   "reviewJobs": [
