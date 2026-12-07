@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000281-db8daa3765-review-8a640bd3d9",
+  "parentJobId": "research-000281-db8daa3765",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "ec58bd23311d7c95eae306ed217b7578df9ffcdb166a7bf0a407c56b12fc9859",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Business rule",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1358523678",
+    "revision": "1358523678",
+    "observedAt": "2026-11-27T07:17:18.572Z",
+    "sourceTimestamp": "2026-06-09T06:24:35Z",
+    "sha256": "dbbe01609aa89ed8d692401c7cd53ab1d89108646670220604ff786eafb48a2d",
+    "excerptSha256": "dbbe01609aa89ed8d692401c7cd53ab1d89108646670220604ff786eafb48a2d",
+    "inspectedCharacters": 9724,
+    "totalCharacters": 9724,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on business rule definition, categorization, and organizational value",
+      "Mechanisms correctly capture rule categorization (definitions, facts, constraints, derivations) and gathering methods (proactive vs incidental) with proper source attribution",
+      "Unknowns appropriately identify gaps in source regarding cost quantification, frequency of inconsistency, translation challenges, and automation distinction",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'may', 'can', 'often' preserved from source text"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-4794c61e-5ab6-40b5-849a-2be0b2d328c5",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2760,
+    "outputTokens": 114
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
