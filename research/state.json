@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T04:19:11.568Z",
+  "updatedAt": "2026-12-07T04:19:16.976Z",
   "sequence": 479,
   "jobs": [
     {
@@ -21970,13 +21970,44 @@
       "topic": "AMBER",
       "day": "2026-12-07",
       "runId": "47748411584",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T04:19:11.568Z",
       "expiresAt": "2026-12-07T04:34:11.568Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AMBER",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388532861",
+        "revision": "1388532861",
+        "observedAt": "2026-12-07T04:19:14.228Z",
+        "sourceTimestamp": "2026-11-28T17:21:36Z",
+        "sha256": "ae493001be81f69fa5fe4f322d0c1f777c31e53f0ed8148fdcd8139f30d0361a",
+        "excerptSha256": "12b2053eea455f1f14247020e9ce4a6e1180bbad0e36180af470221de1e17e92",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 17686,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-1234f942-b883-47de-b456-c7d332a2c708",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4250,
+        "outputTokens": 375
+      },
+      "packet": "research/packets/research-000479-21ce4615ad.json",
+      "packetDigest": "70148e3f0c6aac55f43df02253179f095fd01944fe1b056e947f2232f5a7f852",
+      "finishedAt": "2026-12-07T04:19:16.976Z"
     }
   ],
   "discovered": [
@@ -22074,11 +22105,6 @@
       "title": "Amplitude Studios",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000045-2c63cde39a"
-    },
-    {
-      "title": "AMBER",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000046-1f8c528ae6"
     },
     {
       "title": "Abalone (molecular mechanics)",
@@ -31979,6 +32005,11 @@
       "title": "2017 Wichita swatting",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000478-a600014a9f"
+    },
+    {
+      "title": "ABINIT",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000479-21ce4615ad"
     }
   ],
   "reviewJobs": [
