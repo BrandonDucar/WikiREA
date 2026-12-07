@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000475-fd8b7e2dd9",
+  "topic": "Analysis",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Analysis is the process of breaking a complex topic or substance into smaller parts to gain better understanding. Originating from Ancient Greek, it has been applied in mathematics and logic since before Aristotle. As a formal concept, it is variously ascribed to Descartes, Galileo, and Newton. The converse of analysis is synthesis: reassembling pieces into a new whole. Academic analysis employs systematic, methodological inquiry across disciplines to deconstruct ideas, texts, data, or systems, aiming for evidence-based understanding and critical examination. Methods vary by field: humanities use hermeneutic or discourse analysis; social sciences employ qualitative and quantitative methods; natural and formal sciences rely on hypothesis testing and mathematical modeling. A cornerstone is reflexivity, where scholars examine their own biases and theoretical position. The product is typically a sustained argument submitted to peer evaluation.",
+    "mechanisms": [
+      {
+        "title": "Decomposition into constituent parts",
+        "explanation": "Analysis involves breaking down a complex topic, substance, or system into smaller, manageable components to facilitate understanding. This decomposition allows examination of individual elements and their relationships.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Systematic methodological inquiry",
+        "explanation": "Academic analysis employs disciplined, field-specific methods—such as hypothesis testing, mathematical modeling, or discourse analysis—to investigate subjects rigorously. The process adheres to established conventions, peer review, and theoretical frameworks to produce evidence-based arguments.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The precise formal origin of analysis as a concept",
+      "Newton's unnamed practical method of physical discovery",
+      "The specific contribution of Descartes' Discourse on the Method to formal analysis",
+      "The extent to which Galilei's ascribed methods constitute formal analysis"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Analysis",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389278130",
+    "revision": "1389278130",
+    "observedAt": "2026-12-07T00:37:46.817Z",
+    "sourceTimestamp": "2026-12-02T20:32:23Z",
+    "sha256": "2bb94d62d8ac2e89126e5b26f5a560e3e85951b70164fc4890f6557f620f73c4",
+    "excerptSha256": "a4a9ed352c58000bf211e9a0f2f0b8205e324037b8841b0e7aca0ce27e49c18a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 36648,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3d51803b-68cc-4563-9708-ec2b7f6445d2",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4508,
+    "outputTokens": 386
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "2759c3b17ccaddde7bff282c5d88fd62d3b4eb97dfb439b0a445e4c23bb68a14",
+  "artifactDigest": "57a8316bab4cb5baa86f772f9f50628d6deb766204c938b8ca11d6af7ccc4d35"
+}
