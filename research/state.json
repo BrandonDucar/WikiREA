@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T17:25:19.151Z",
-  "sequence": 489,
+  "updatedAt": "2026-12-07T18:18:18.234Z",
+  "sequence": 490,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22474,6 +22474,20 @@
       "packet": "research/packets/research-000489-ef2c29cac1.json",
       "packetDigest": "bf4fea6ff8569927ec398ba3248928e85dfc3bf3c078909fdce00bf3240b04c0",
       "finishedAt": "2026-12-07T16:17:05.537Z"
+    },
+    {
+      "id": "research-000490-b4c8063ed6",
+      "role": "hardware-interoperability-scout",
+      "topic": "Alchemy",
+      "day": "2026-12-07",
+      "runId": "47888984419",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-07T18:18:18.234Z",
+      "expiresAt": "2026-12-07T18:33:18.234Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
