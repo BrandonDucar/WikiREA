@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000493-e88db3a5ac",
+  "topic": "Adjugate matrix",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The adjugate of a square matrix is the transpose of its cofactor matrix. It satisfies the identity A adj(A) = det(A) I, meaning that when the determinant is invertible, the inverse of A equals adj(A) divided by det(A). The construction involves computing minors, applying sign factors to form cofactors, and transposing the resulting matrix. The adjugate is a polynomial function of the matrix entries and commutes with matrices that commute with the original.",
+    "mechanisms": [
+      {
+        "title": "Cofactor transposition",
+        "explanation": "The adjugate is formed by first computing the cofactor matrix, where each entry is the signed minor of the original matrix, then transposing that matrix. This two-step process—minor calculation with sign adjustment followed by transposition—produces the adjugate.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Inverse relation via determinant",
+        "explanation": "When a matrix is invertible (determinant is a unit), the adjugate provides the inverse through the relation A^{-1} = adj(A) / det(A). This links the adjugate directly to matrix inversion and explains its role in solving linear systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How the adjugate behaves for matrices over rings where the determinant is not invertible",
+      "Whether the adjugate can be computed more efficiently than cofactor expansion",
+      "The adjugate's behavior for non-square matrices",
+      "Explicit formulas for the adjugate of matrices larger than 3×3 without resorting to cofactor expansion"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adjugate matrix",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383354042",
+    "revision": "1383354042",
+    "observedAt": "2026-12-07T22:14:54.056Z",
+    "sourceTimestamp": "2026-11-02T07:16:35Z",
+    "sha256": "daa8b08a791c5d36b1b82b1fb6888225b6a1b0fb0e8b6703763b32a5720e01d8",
+    "excerptSha256": "4cd13fa350b2f066eec3bfe31877b4be2f0fadf3acb1184a2391f4c7a4efedf0",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 29881,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e2fa477b-f455-477b-8b20-44697c27ec19",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4913,
+    "outputTokens": 370
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "8094fde57a0e09480ef5635b11a53e03634d0ca7e5678eafe19a64105dfa7b29",
+  "artifactDigest": "41a838997f9aa89cbfb1a219331620fe409e4cf9d4fc1deb05d545ef224fdcfb"
+}

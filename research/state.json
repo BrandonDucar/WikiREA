@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T22:14:51.690Z",
+  "updatedAt": "2026-12-07T22:14:57.246Z",
   "sequence": 493,
   "jobs": [
     {
@@ -22624,13 +22624,44 @@
       "topic": "Adjugate matrix",
       "day": "2026-12-07",
       "runId": "47931930988",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T22:14:51.690Z",
       "expiresAt": "2026-12-07T22:29:51.690Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Adjugate matrix",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383354042",
+        "revision": "1383354042",
+        "observedAt": "2026-12-07T22:14:54.056Z",
+        "sourceTimestamp": "2026-11-02T07:16:35Z",
+        "sha256": "daa8b08a791c5d36b1b82b1fb6888225b6a1b0fb0e8b6703763b32a5720e01d8",
+        "excerptSha256": "4cd13fa350b2f066eec3bfe31877b4be2f0fadf3acb1184a2391f4c7a4efedf0",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 29881,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-e2fa477b-f455-477b-8b20-44697c27ec19",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4913,
+        "outputTokens": 370
+      },
+      "packet": "research/packets/research-000493-e88db3a5ac.json",
+      "packetDigest": "41a838997f9aa89cbfb1a219331620fe409e4cf9d4fc1deb05d545ef224fdcfb",
+      "finishedAt": "2026-12-07T22:14:57.246Z"
     }
   ],
   "discovered": [
@@ -23573,11 +23604,6 @@
       "title": "Bernard Cousino",
       "role": "music-events",
       "discoveredFrom": "research-000112-53ff8e8db5"
-    },
-    {
-      "title": "Adjugate matrix",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000113-1521ddfec4"
     },
     {
       "title": "Algebraic graph theory",
@@ -32633,6 +32659,11 @@
       "title": "(I Can't Get No) Satisfaction",
       "role": "music-events",
       "discoveredFrom": "research-000492-be81dcb4f0"
+    },
+    {
+      "title": "Alston Scott Householder",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000493-e88db3a5ac"
     }
   ],
   "reviewJobs": [
