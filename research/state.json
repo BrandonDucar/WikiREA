@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T01:17:33.923Z",
+  "updatedAt": "2026-12-07T01:17:38.240Z",
   "sequence": 476,
   "jobs": [
     {
@@ -21850,13 +21850,44 @@
       "topic": "CmapTools",
       "day": "2026-12-07",
       "runId": "47728031970",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T01:17:33.923Z",
       "expiresAt": "2026-12-07T01:32:33.923Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "CmapTools",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1327119764",
+        "revision": "1327119764",
+        "observedAt": "2026-12-07T01:17:36.137Z",
+        "sourceTimestamp": "2025-12-12T18:59:25Z",
+        "sha256": "356e7bf4b7637ffd1864ec7796e3a0e6640ed97e3bdb563c5d121df4bcd29566",
+        "excerptSha256": "356e7bf4b7637ffd1864ec7796e3a0e6640ed97e3bdb563c5d121df4bcd29566",
+        "inspectedCharacters": 5506,
+        "totalCharacters": 5506,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-ce152735-23ba-4d3d-ad8f-b9bfaab61d97",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1972,
+        "outputTokens": 284
+      },
+      "packet": "research/packets/research-000476-ae1dbdc171.json",
+      "packetDigest": "15c7ff07b8017ac6bba4fa77e81d65c198caa0f3b526c8ca95d5d7d12d8a985f",
+      "finishedAt": "2026-12-07T01:17:38.240Z"
     }
   ],
   "discovered": [
@@ -22634,11 +22665,6 @@
       "title": "Behavioral analytics",
       "role": "source-curator",
       "discoveredFrom": "research-000095-c22e5b3064"
-    },
-    {
-      "title": "CmapTools",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000096-72085958da"
     },
     {
       "title": "Coggle",
@@ -31859,6 +31885,11 @@
       "title": "Academic writing",
       "role": "source-curator",
       "discoveredFrom": "research-000475-fd8b7e2dd9"
+    },
+    {
+      "title": "Analytical and Bioanalytical Chemistry",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000476-ae1dbdc171"
     }
   ],
   "reviewJobs": [
