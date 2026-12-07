@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000277-7734b343a9-review-8a640bd3d9",
+  "parentJobId": "research-000277-7734b343a9",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "ddc6732f755a92ec30d2a5625de4a736c8679581b93416d4c90cbf3318a0b0c8",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Application software",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384815844",
+    "revision": "1384815844",
+    "observedAt": "2026-11-27T02:20:29.786Z",
+    "sourceTimestamp": "2026-11-10T04:36:55Z",
+    "sha256": "87fe3f7c891ea56f67283c7f82a4f27caa56ac2414b3310568da06ff62743eb2",
+    "excerptSha256": "0c6a843d1cf3739081f75d8629d1786e82a67ed9ddfe7896b464d89ba341c356",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 17921,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": false,
+    "reasons": [
+      "Draft claims 'Application software represents the user-facing layer of computing systems' and 'designed to translate complex system capabilities into task-oriented, goal-driven workflows' - these interpretive phrases do not appear in source text",
+      "Mechanism 'User Interaction and Problem Abstraction' cites source S1 but source contains no such mechanistic explanation - only definitional statements about end-user use",
+      "Mechanism 'Platform-Dependent Execution Models' claims applications run 'either as native programs within an operating system environment or within web browsers' but source describes platform categorization (OS, web browser, cloud, mobile) not execution models",
+      "Draft summary states 'Popularized by the 2008 iOS App Store, the term 'app' now encompasses end-user programs across platforms' - source says abbreviation 'app' became popular with 2008 iOS App Store for mobile devices, later extended to general end-user software, not that it 'now encompasses' all platforms",
+      "Unknowns list includes 'Exact internal implementation details of application execution environments' and 'Specific mechanisms of platform-specific application optimization' - these are invented research gaps not identified in source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-7e5c5e00-d90b-497b-9b0e-9aaee816b4f6",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4020,
+    "outputTokens": 249
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
