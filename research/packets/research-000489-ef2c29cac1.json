@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000489-ef2c29cac1",
+  "topic": "Abalone (molecular mechanics)",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Abalone is a molecular dynamics and graphics program designed primarily for simulating bio-molecules under periodic boundary conditions using explicit SPC water models or implicit solvation. It supports building and editing chemical structures, offers a library of building blocks, and provides force fields such as AMBER (94, 96, 99SB, 03) and OPLS. The software includes geometry optimization, multiple time step molecular dynamics, hybrid Monte Carlo, replica exchange, and GPU acceleration. It also features an interface with quantum chemistry packages like ORCA, NWChem, Firefly, and CP2K.",
+    "mechanisms": [
+      {
+        "title": "Force Field and Solvation Modeling",
+        "explanation": "Abalone applies classical force fields such as AMBER and OPLS to describe intra- and intermolecular interactions. It supports explicit solvent using the flexible SPC water model and implicit solvation via a semianalytical treatment, enabling simulations of bio-molecules in periodic boundary conditions.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Enhanced Sampling and Integration Techniques",
+        "explanation": "The program employs multiple time step integrators, hybrid Monte Carlo moves, and replica exchange methods to improve conformational sampling. These techniques are designed to assist in protein folding and DNA-ligand complex simulations.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact proprietary implementation details of the force field parameterization",
+      "Specific GPU kernel architecture and optimization strategies used for acceleration",
+      "Internal algorithms for geometry optimization beyond general description",
+      "Detailed integration logic for the multiple time step scheme"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Abalone (molecular mechanics)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388560695",
+    "revision": "1388560695",
+    "observedAt": "2026-12-07T16:16:58.176Z",
+    "sourceTimestamp": "2026-11-28T20:13:37Z",
+    "sha256": "edf7312f7a7b45939db953777f4fb882fb354e24b14e5f232160ef9180592006",
+    "excerptSha256": "edf7312f7a7b45939db953777f4fb882fb354e24b14e5f232160ef9180592006",
+    "inspectedCharacters": 3917,
+    "totalCharacters": 3917,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-07fd7078-4ca7-4f58-b995-beefcb48bc64",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1389,
+    "outputTokens": 358
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3d6acc6bf3d06ffa9e859e17b5653656a0e3a55abdf5861ed68e1f80fe21eff9",
+  "artifactDigest": "bf4fea6ff8569927ec398ba3248928e85dfc3bf3c078909fdce00bf3240b04c0"
+}

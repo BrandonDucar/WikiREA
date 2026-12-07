@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T16:16:55.299Z",
+  "updatedAt": "2026-12-07T16:17:05.537Z",
   "sequence": 489,
   "jobs": [
     {
@@ -22432,13 +22432,44 @@
       "topic": "Abalone (molecular mechanics)",
       "day": "2026-12-07",
       "runId": "47864435711",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T16:16:55.299Z",
       "expiresAt": "2026-12-07T16:31:55.299Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Abalone (molecular mechanics)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388560695",
+        "revision": "1388560695",
+        "observedAt": "2026-12-07T16:16:58.176Z",
+        "sourceTimestamp": "2026-11-28T20:13:37Z",
+        "sha256": "edf7312f7a7b45939db953777f4fb882fb354e24b14e5f232160ef9180592006",
+        "excerptSha256": "edf7312f7a7b45939db953777f4fb882fb354e24b14e5f232160ef9180592006",
+        "inspectedCharacters": 3917,
+        "totalCharacters": 3917,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-07fd7078-4ca7-4f58-b995-beefcb48bc64",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1389,
+        "outputTokens": 358
+      },
+      "packet": "research/packets/research-000489-ef2c29cac1.json",
+      "packetDigest": "bf4fea6ff8569927ec398ba3248928e85dfc3bf3c078909fdce00bf3240b04c0",
+      "finishedAt": "2026-12-07T16:17:05.537Z"
     }
   ],
   "discovered": [
@@ -22526,11 +22557,6 @@
       "title": "Amplitude Studios",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000045-2c63cde39a"
-    },
-    {
-      "title": "Abalone (molecular mechanics)",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000046-1f8c528ae6"
     },
     {
       "title": "Ascalaph Designer",
@@ -32441,6 +32467,11 @@
       "title": "ABC-CLIO",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000488-ef1d7b087d"
+    },
+    {
+      "title": "ACD/ChemSketch",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000489-ef2c29cac1"
     }
   ],
   "reviewJobs": [
