@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000478-a600014a9f",
+  "topic": "Activision",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Activision Publishing, Inc. is an American video game publisher founded in 1979 by former Atari programmers David Crane, Alan Miller, Bob Whitehead, and Jim Levy. Emerging after a dispute over programmer recognition and royalties, it pioneered the concept of third-party console game development. After a 1983 market crash and financial restructuring under new ownership, the company expanded by acquiring studios and intellectual property, eventually merging into Activision Blizzard and later being acquired by Microsoft while retaining its publishing function.",
+    "mechanisms": [
+      {
+        "title": "Founding as third-party developer",
+        "explanation": "Four former Atari programmers left to form an independent studio after Atari refused to grant royalties or public credit. With legal counsel, they secured venture capital to develop games for the Atari VCS, establishing the first third-party console game model.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Acquisition and restructuring cycle",
+        "explanation": "Following financial distress after the 1983 crash, the company was acquired by Bobby Kotick and investors, restructured, relocated, and reverted to the Activision name. This enabled aggressive studio acquisition and IP expansion, including the Call of Duty and Guitar Hero series, forming the basis of its modern publishing scope.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact financial terms of the 1991 acquisition by Bobby Kotick",
+      "Internal decision-making processes behind specific studio acquisitions",
+      "Detailed mechanics of Activision's current revenue-sharing models with third-party studios",
+      "Specific technical implementation details of proprietary game engines"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Activision",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389519513",
+    "revision": "1389519513",
+    "observedAt": "2026-12-07T03:20:21.611Z",
+    "sourceTimestamp": "2026-12-04T04:46:35Z",
+    "sha256": "a37441ab229d5c831b7cbe0a543f5d474d84490298b52410df418ccab7ffd3f7",
+    "excerptSha256": "ecaa6472d289bf789e2eac4769b5edb1002a0326926e8aab53d91fe7f5ce4e70",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 92269,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-b0be0628-9e62-4f6d-95ef-36fc8be8bc35",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4381,
+    "outputTokens": 360
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "084f1cc662a9d5373ffe8779ac87d7fd3f899f8dc92d75d3fb525a76ca611b2c",
+  "artifactDigest": "1a48d62af212b03100640d4bdd012c6d363e639e1968d5b6523b128d22c0d83d"
+}
