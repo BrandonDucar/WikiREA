@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T14:16:56.425Z",
+  "updatedAt": "2026-12-07T14:17:05.209Z",
   "sequence": 487,
   "jobs": [
     {
@@ -22342,13 +22342,44 @@
       "topic": "16-bit",
       "day": "2026-12-07",
       "runId": "47839981324",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T14:16:56.425Z",
       "expiresAt": "2026-12-07T14:31:56.425Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "16-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381652031",
+        "revision": "1381652031",
+        "observedAt": "2026-12-07T14:17:00.605Z",
+        "sourceTimestamp": "2026-10-23T22:19:19Z",
+        "sha256": "ff584fbb70fec041e7195cfbdaac9926dfed2f4999be8035dc5297ba44d48448",
+        "excerptSha256": "ff584fbb70fec041e7195cfbdaac9926dfed2f4999be8035dc5297ba44d48448",
+        "inspectedCharacters": 13191,
+        "totalCharacters": 13191,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a18aff79-0fd9-41c7-a496-840d6b85cec7",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4646,
+        "outputTokens": 500
+      },
+      "packet": "research/packets/research-000487-5778ea9108.json",
+      "packetDigest": "d4ac16da4fe8d5da5e68735772ba7d150f34702da28d2dc53072c361e1af0ea8",
+      "finishedAt": "2026-12-07T14:17:05.209Z"
     }
   ],
   "discovered": [
@@ -22604,11 +22635,6 @@
     },
     {
       "title": ".info (magazine)",
-      "role": "music-events",
-      "discoveredFrom": "research-000052-0783a62649"
-    },
-    {
-      "title": "16-bit",
       "role": "music-events",
       "discoveredFrom": "research-000052-0783a62649"
     },
@@ -23701,11 +23727,6 @@
       "title": "ASIACRYPT",
       "role": "application-tracer",
       "discoveredFrom": "research-000126-41f80a2813"
-    },
-    {
-      "title": "16-bit",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000127-e80d0a192d"
     },
     {
       "title": "2024 CrowdStrike-related IT outages",
@@ -27946,11 +27967,6 @@
       "title": "C10k problem",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000287-541467df9c"
-    },
-    {
-      "title": "16-bit",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000288-448d4831db"
     },
     {
       "title": "8-bit",
@@ -32351,6 +32367,21 @@
       "title": "Collaborative software",
       "role": "application-tracer",
       "discoveredFrom": "research-000486-d7d833a934"
+    },
+    {
+      "title": "16-bit (disambiguation)",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000487-5778ea9108"
+    },
+    {
+      "title": "16-bit color",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000487-5778ea9108"
+    },
+    {
+      "title": "16-bit era",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000487-5778ea9108"
     }
   ],
   "reviewJobs": [

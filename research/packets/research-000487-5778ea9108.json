@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000487-5778ea9108",
+  "topic": "16-bit",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A 16-bit architecture uses 16-bit registers and data paths to process integers and instructions. The most common integer representations allow values from 0 to 65,535 (unsigned) or -32,768 to 32,767 (signed two's complement). With 16-bit memory addresses, a system can directly address 64 KiB of byte-addressable memory; segmentation techniques can extend this range. The term '16-bit' often describes internal word size, but address bus width and arithmetic implementation may differ, as seen in the Motorola 68000 (32-bit internal, 16-bit external bus) and Intel 8088 (16-bit registers, 8-bit bus). Early 16-bit systems emerged in the 1960s–70s on minicomputers and microprocessors, and while largely supplanted in personal computers, 16-bit microcontrollers remain in use due to low cost.",
+    "mechanisms": [
+      {
+        "title": "Integer representation and range",
+        "explanation": "A 16-bit register stores 2^16 values. Unsigned representation yields a range of 0 to 65,535; signed two's complement yields -32,768 to 32,767. The actual range depends on the representation chosen.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Memory addressing limits",
+        "explanation": "16-bit memory addresses can directly access 64 KiB (65,536 bytes) of byte-addressable memory. Systems using segmentation with 16-bit segment offsets can access beyond this limit, as was common in MS-DOS and early Windows environments.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How specific processor designs balance internal register width versus external address bus width",
+      "The exact reasons for the near-total replacement of 16-bit CPUs in personal computers by 32-bit and 64-bit architectures",
+      "Whether segmentation overhead complexity limited 16-bit application adoption beyond early OS environments",
+      "The long-term viability and performance characteristics of modern 16-bit microcontrollers in embedded contexts"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "16-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381652031",
+    "revision": "1381652031",
+    "observedAt": "2026-12-07T14:17:00.605Z",
+    "sourceTimestamp": "2026-10-23T22:19:19Z",
+    "sha256": "ff584fbb70fec041e7195cfbdaac9926dfed2f4999be8035dc5297ba44d48448",
+    "excerptSha256": "ff584fbb70fec041e7195cfbdaac9926dfed2f4999be8035dc5297ba44d48448",
+    "inspectedCharacters": 13191,
+    "totalCharacters": 13191,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a18aff79-0fd9-41c7-a496-840d6b85cec7",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4646,
+    "outputTokens": 500
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "484cb598dfe5d9072be7ea8a3103eeb751d92f0b08228d7d79ad91aaf44382da",
+  "artifactDigest": "d4ac16da4fe8d5da5e68735772ba7d150f34702da28d2dc53072c361e1af0ea8"
+}
