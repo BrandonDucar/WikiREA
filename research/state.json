@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T18:18:18.234Z",
+  "updatedAt": "2026-12-07T18:18:25.095Z",
   "sequence": 490,
   "jobs": [
     {
@@ -22481,21 +22481,47 @@
       "topic": "Alchemy",
       "day": "2026-12-07",
       "runId": "47888984419",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T18:18:18.234Z",
       "expiresAt": "2026-12-07T18:33:18.234Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Alchemy",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386468423",
+        "revision": "1386468423",
+        "observedAt": "2026-12-07T18:18:21.052Z",
+        "sourceTimestamp": "2026-11-18T18:33:31Z",
+        "sha256": "9155ea035178151cd067fc4fdecdc71dd4d0248cc86a8abb8af35077898e9a38",
+        "excerptSha256": "3590b047ea63c24d1f7af8bb86cc2be3c9ab1900e32d69a5fba227900464a613",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 123695,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-891c7af2-fec9-44c9-aae8-40169d197594",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4442,
+        "outputTokens": 326
+      },
+      "packet": "research/packets/research-000490-b4c8063ed6.json",
+      "packetDigest": "98af3792c103ee6b8862dcdf6067208ff34386568eb15e0660c06c6acc6830f8",
+      "finishedAt": "2026-12-07T18:18:25.095Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Alchemy",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000039-b3bf8fba69"
-    },
     {
       "title": "AWG (disambiguation)",
       "role": "hardware-interoperability-scout",
@@ -32490,6 +32516,11 @@
       "title": "ACD/ChemSketch",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000489-ef2c29cac1"
+    },
+    {
+      "title": "2012 phenomenon",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000490-b4c8063ed6"
     }
   ],
   "reviewJobs": [
