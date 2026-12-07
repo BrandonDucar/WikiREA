@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000492-be81dcb4f0",
+  "topic": "Fatboy Slim",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Fatboy Slim is the stage name of English musician Norman Quentin Cook, who rose to prominence in the 1990s by popularizing the big beat genre. His career spans decades of work in indie rock, hip-hop influenced dance music, and house, using eclectic samples, processed rhythms, and sloganistic vocals to create anthemic tracks. He transitioned from being the bassist for The Housemartins to DJing and producing, releasing successful albums like Better Living Through Chemistry and You've Come a Long Way Baby, which featured hits such as The Rockafeller Skank and Praise You. A highly decorated artist with multiple Grammy, MTV, Brit, and Ivor Novello awards, he is also known for massive free concerts like Big Beach Boutique II and collaborations with David Byrne. While focusing increasingly on DJ performances in later years, his work remains defined by sample-based composition and energetic live showmanship.",
+    "mechanisms": [
+      {
+        "title": "Sample-based composition and genre hybridity",
+        "explanation": "Fatboy Slim's music is built on extensive use of samples drawn from eclectic genres combined with pop structures and processed rhythms. This approach allows him to blend disparate musical elements—such as rock, hip-hop, and house—into cohesive big beat tracks that appeal to broad audiences.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Live performance and event-scale concerts",
+        "explanation": "He is known for large-scale, free public concerts such as Big Beach Boutique II on Brighton beach, which drew approximately 250,000 attendees. These events function as music-events that emphasize DJ performance and crowd engagement over studio production, cementing his reputation as a live act.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact production techniques for individual tracks beyond documented sampling",
+      "Details of his internal creative process during the peak big beat era",
+      "Specific reasons for the declining popularity of dance music cited for later albums",
+      "Full scope of his contributions to community projects and charities beyond ambassador roles"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Fatboy Slim",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389757244",
+    "revision": "1389757244",
+    "observedAt": "2026-12-07T21:14:17.512Z",
+    "sourceTimestamp": "2026-12-05T13:30:21Z",
+    "sha256": "a801adb7d621a3ae0617699eaaafe07d4d2f9f66b6ddbeaf95e0bb322b86db75",
+    "excerptSha256": "06251c1c9da4b150c048b5e02b7862f5be35b994908052d50b2d676441f94ede",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 68825,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e21e2982-5e57-40df-a831-96a3d87a7d40",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4487,
+    "outputTokens": 454
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "c980e1e6c52150d7a93f4ef7d8d7f44c3711bc5a86a9860e17d0ed81164fc4a9",
+  "artifactDigest": "bbc85b0b389c3f4413b999a167c4cb5a5c2b1acba0fe9e9f92b9c2876d10d52a"
+}
