@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000271-f8b05c9178-review-8a640bd3d9",
+  "parentJobId": "research-000271-f8b05c9178",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "54f5034012ad54df8b2e30332ee4a60d1293e586ff3e5a2987cdb95e0047e4ae",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Business intelligence",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380650098",
+    "revision": "1380650098",
+    "observedAt": "2026-11-26T19:13:18.109Z",
+    "sourceTimestamp": "2026-10-17T01:48:01Z",
+    "sha256": "fd5323dcdc8e6ab7670572c75b78ccef91a1bec6afbd0b41727bc4ca99e1a759",
+    "excerptSha256": "755edfbf1693dfd66480863061ddf4b76ef957ca0130a08488e78c1c4d35db62",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 28477,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition of BI as strategies, methodologies, and technologies for data analysis and business information management",
+      "Mechanisms correctly capture data integration from external/internal sources via warehouses/marts and analytical functions like reporting, OLAP, dashboards, and predictive analytics",
+      "Unknowns appropriately identify proprietary technical details not covered in source",
+      "Source supports competitive advantage claim as 'assumed to potentially provide' rather than guaranteed",
+      "No unsupported mechanisms or invented execution details present"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-efa51fd9-79df-4679-ba14-9981e95860de",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4257,
+    "outputTokens": 109
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
