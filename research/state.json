@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T12:21:41.609Z",
-  "sequence": 485,
+  "updatedAt": "2026-12-07T13:17:27.634Z",
+  "sequence": 486,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22290,6 +22290,20 @@
       "packet": "research/packets/research-000485-312d010712.json",
       "packetDigest": "7bac408da9ea26b39139a2c44d78694e45b7ae6b03dd8c099ce7ea1e6cc6726b",
       "finishedAt": "2026-12-07T12:21:41.609Z"
+    },
+    {
+      "id": "research-000486-d7d833a934",
+      "role": "application-tracer",
+      "topic": "Coggle",
+      "day": "2026-12-07",
+      "runId": "47828893591",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-07T13:17:27.634Z",
+      "expiresAt": "2026-12-07T13:32:27.634Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
