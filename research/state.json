@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T00:37:49.966Z",
-  "sequence": 475,
+  "updatedAt": "2026-12-07T01:17:33.923Z",
+  "sequence": 476,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -21843,6 +21843,20 @@
       "packet": "research/packets/research-000475-fd8b7e2dd9.json",
       "packetDigest": "57a8316bab4cb5baa86f772f9f50628d6deb766204c938b8ca11d6af7ccc4d35",
       "finishedAt": "2026-12-07T00:37:49.966Z"
+    },
+    {
+      "id": "research-000476-ae1dbdc171",
+      "role": "application-tracer",
+      "topic": "CmapTools",
+      "day": "2026-12-07",
+      "runId": "47728031970",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-07T01:17:33.923Z",
+      "expiresAt": "2026-12-07T01:32:33.923Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
