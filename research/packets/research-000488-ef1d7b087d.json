@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000488-ef1d7b087d",
+  "topic": "Adventure game",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Adventure games are a video game genre where players assume a protagonist's role in an interactive story, driven by exploration and puzzle-solving. Originating in the 1970s with text-based formats, the genre evolved toward graphical point-and-click interfaces. While narrative and exploration are central, combat and action are limited, distinguishing these games from action titles and RPGs. The genre experienced Western popularity peaks in the late 1980s to mid-1990s, a niche decline in the 2000s, and a recent resurgence via independent development and digital distribution. In Asian markets, the genre persists largely as visual novels, which differ in pacing and design from Western counterparts.",
+    "mechanisms": [
+      {
+        "title": "Puzzle-solving progression",
+        "explanation": "Solving puzzles unlocks new areas and reveals story content. Puzzles include item use, decoding messages, and environmental manipulation, requiring conceptual reasoning or lateral thinking. Some solutions are criticized for obscurity or requiring blind guessing, but well-designed puzzles are those that belong within the game's narrative world.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Inventory-based interaction",
+        "explanation": "Players gather and use items from an inventory screen to progress. Many games employ a \"pixel hunt\" method where players search small on-screen areas for interactable objects. Modern designs often highlight items or snap the cursor to them to avoid tedious searching.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact design rationale behind specific puzzle solutions criticized for narrative disconnect",
+      "Internal decision-making processes of developers regarding genre hybrid classification",
+      "Long-term market sustainability of adventure games outside crowdfunding and digital distribution channels",
+      "Detailed technical evolution from text parsers to modern graphical interfaces beyond surface-level description"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adventure game",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388521987",
+    "revision": "1388521987",
+    "observedAt": "2026-12-07T15:15:35.916Z",
+    "sourceTimestamp": "2026-11-28T15:49:40Z",
+    "sha256": "9e593f26815ec3c16b92de9d7fc5abeb3282f4cc4da0468dbf36159e5e42961b",
+    "excerptSha256": "55af88ff4f956fbb40606a830f10be157eeb55e6ca0342b7b2946a8055f47cec",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 130526,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-b9ca74e5-93c0-4799-a938-4d95baf814f5",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4115,
+    "outputTokens": 403
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "5a9f2e3b78e4ff3c90d8df22ec0492cce1e2f60fa4646f32b5a15f4836ad3b7d",
+  "artifactDigest": "67dc2c87229320b072503169b9e5d9e2dd9fbb38df1870ba0e1918759d7c495b"
+}
