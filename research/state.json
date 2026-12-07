@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T20:14:53.859Z",
-  "sequence": 491,
+  "updatedAt": "2026-12-07T21:14:14.699Z",
+  "sequence": 492,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22568,6 +22568,20 @@
       "packet": "research/packets/research-000491-41fc47b716.json",
       "packetDigest": "ae87433a551756a428992f583710ae77127b32ca8cb9f1b30f80ce88b1949bab",
       "finishedAt": "2026-12-07T20:14:53.859Z"
+    },
+    {
+      "id": "research-000492-be81dcb4f0",
+      "role": "music-events",
+      "topic": "Fatboy Slim",
+      "day": "2026-12-07",
+      "runId": "47920514279",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-07T21:14:14.699Z",
+      "expiresAt": "2026-12-07T21:29:14.699Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
