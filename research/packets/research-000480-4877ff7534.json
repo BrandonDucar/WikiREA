@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000480-4877ff7534",
+  "topic": "Adams' catalyst",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Adams' catalyst is a commercially available dark brown powder of platinum(IV) oxide, typically hydrated. In its oxide form it is catalytically inactive; it becomes active only after exposure to hydrogen gas, which reduces it to finely divided platinum metal (platinum black). This reduced form is responsible for catalyzing hydrogenation and hydrogenolysis reactions in organic synthesis. The catalyst is prepared by fusing chloroplatinic acid or ammonium chloroplatinate with sodium nitrate, followed by washing to remove nitrates. Its activity is heterogeneous, and the resulting platinum black can be pyrophoric, requiring handling under oxygen-free conditions.",
+    "mechanisms": [
+      {
+        "title": "Inactive oxide precursor",
+        "explanation": "The platinum(IV) oxide itself does not catalyze reactions. It must first be reduced by hydrogen gas to generate the active catalytic phase.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Formation of platinum black",
+        "explanation": "Upon hydrogen reduction, the oxide converts to platinum black, which is the active heterogeneous catalyst responsible for hydrogenation and hydrogenolysis.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact hydration state (x) of the oxide in the commercial product",
+      "Whether the reduction to platinum black occurs uniformly across all batches",
+      "The detailed surface structure of the active platinum black phase under reaction conditions",
+      "The role of acetic acid or solvent pH in modulating catalyst activity beyond simple proton effects"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adams' catalyst",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380095952",
+    "revision": "1380095952",
+    "observedAt": "2026-12-07T06:33:14.032Z",
+    "sourceTimestamp": "2026-10-13T19:28:06Z",
+    "sha256": "84ae194d1419966630ca06b647ef4aa5f9ca0a83495aa8448ffb1e217e13f2e0",
+    "excerptSha256": "84ae194d1419966630ca06b647ef4aa5f9ca0a83495aa8448ffb1e217e13f2e0",
+    "inspectedCharacters": 8469,
+    "totalCharacters": 8469,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-9ed31ae4-fda0-421d-a379-1ddfccdb2ba2",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3069,
+    "outputTokens": 329
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "8a1dc69c179e4b7561af546dd387ad3bcfad097c82bb2d972a61d12605fca9c4",
+  "artifactDigest": "684ff1ac69c49892a4610380718f60fd222719a831a7779ae9e52eaa7eef371c"
+}
