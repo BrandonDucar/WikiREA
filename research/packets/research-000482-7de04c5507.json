@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000482-7de04c5507",
+  "topic": "Enya",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Enya is an Irish singer and composer who emerged from the folk band Clannad in 1982 to forge a solo career defined by multi-layered vocal harmonies, extensive reverb, and Celtic-inflected instrumentation. Her recordings blend synthesized textures with piano and saxophone, creating an atmospheric, meditative sound that has achieved global commercial success, with over 80 million albums sold. Enya writes and produces most of her material independently, often layering her own voice to construct intricate arrangements.",
+    "mechanisms": [
+      {
+        "title": "Vocal layering and reverb",
+        "explanation": "Enya constructs tracks by overdubbing her soprano voice multiple times, then applying pronounced reverb to create a spacious, ethereal ambience that defines her signature sound.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Synthesiser and instrumental blending",
+        "explanation": "She combines piano, synthesisers, and saxophone with traditional Celtic elements, using electronic textures to complement rather than dominate the organic folk foundations.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact production techniques for multi-track vocal stacking",
+      "Whether Enya personally operates the recording technology or delegates to engineers",
+      "The specific creative role of the Ryan family in shaping her arrangements",
+      "How her composition process translates live performance material into studio recordings"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Enya",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389400894",
+    "revision": "1389400894",
+    "observedAt": "2026-12-07T08:22:17.489Z",
+    "sourceTimestamp": "2026-12-03T13:25:08Z",
+    "sha256": "190eb7b9b55ce6c495abedd72389e52951a36bae751458f7dd73b37222b038f5",
+    "excerptSha256": "a516a036b7be5e9dabd81e3c0245aa7455b6d8cc1993b7e199e788316e91dce6",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 108235,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-f61b1a37-986b-4c78-ae8f-09ecafdb22cb",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4722,
+    "outputTokens": 308
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "bf7f9e426fb4a3cb5831e0f11a4742c2be21fc3d266a7173b89e6f88b873ef31",
+  "artifactDigest": "4161bdf3911a83719869f7e18d1059a3ce4a2c05c1b3b8525bde09bcafcf0c3b"
+}
