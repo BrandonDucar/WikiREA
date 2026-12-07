@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T12:21:36.301Z",
+  "updatedAt": "2026-12-07T12:21:41.609Z",
   "sequence": 485,
   "jobs": [
     {
@@ -22252,13 +22252,44 @@
       "topic": "Analytic applications",
       "day": "2026-12-07",
       "runId": "47819226167",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T12:21:36.301Z",
       "expiresAt": "2026-12-07T12:36:36.301Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Analytic applications",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1380649822",
+        "revision": "1380649822",
+        "observedAt": "2026-12-07T12:21:38.899Z",
+        "sourceTimestamp": "2026-10-17T01:46:09Z",
+        "sha256": "ccc178e4a15aa712a37c3decc26a32cef13f114d7b5df34df1790a42d372b8a7",
+        "excerptSha256": "ccc178e4a15aa712a37c3decc26a32cef13f114d7b5df34df1790a42d372b8a7",
+        "inspectedCharacters": 2099,
+        "totalCharacters": 2099,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-3da77061-b870-4c55-9705-30fa083ade44",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 635,
+        "outputTokens": 355
+      },
+      "packet": "research/packets/research-000485-312d010712.json",
+      "packetDigest": "7bac408da9ea26b39139a2c44d78694e45b7ae6b03dd8c099ce7ea1e6cc6726b",
+      "finishedAt": "2026-12-07T12:21:41.609Z"
     }
   ],
   "discovered": [
@@ -22986,11 +23017,6 @@
       "title": "Analog electronics",
       "role": "music-events",
       "discoveredFrom": "research-000092-ae38ab61a5"
-    },
-    {
-      "title": "Analytic applications",
-      "role": "source-curator",
-      "discoveredFrom": "research-000095-c22e5b3064"
     },
     {
       "title": "Analytics (disambiguation)",
@@ -27434,11 +27460,6 @@
     },
     {
       "title": "Agile business intelligence",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000271-f8b05c9178"
-    },
-    {
-      "title": "Analytic applications",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000271-f8b05c9178"
     },
@@ -32261,6 +32282,16 @@
       "title": "$CAR",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000484-c63817dff2"
+    },
+    {
+      "title": "Business software",
+      "role": "source-curator",
+      "discoveredFrom": "research-000485-312d010712"
+    },
+    {
+      "title": "Dashboards (management information systems)",
+      "role": "source-curator",
+      "discoveredFrom": "research-000485-312d010712"
     }
   ],
   "reviewJobs": [

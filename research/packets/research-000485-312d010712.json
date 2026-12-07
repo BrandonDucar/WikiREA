@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000485-312d010712",
+  "topic": "Analytic applications",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Analytic applications are business intelligence tools that use historical operational data to help users improve business functions. They are considered a mature stage of business intelligence, positioned above dashboards and below predictive analytics. To qualify as an application rather than a mere data warehousing tool, they must promote some form of automation. This automation typically progresses from simply reading data from operational systems, to generating reports and dashboards, and finally to enabling what-if analysis and scenario modeling, though these stages often function as discrete components within a single product.",
+    "mechanisms": [
+      {
+        "title": "Data Integration and Automation",
+        "explanation": "These tools promote automation by reading data from nominated operational systems such as ERP, CRM, or SCM into a data warehouse optimized for analysis. This represents the foundational level of automation where data is moved into a structured environment for further processing.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Reporting and Visualization Layer",
+        "explanation": "Building on the integrated data, the system generates reports, dashboards, and scorecards based on the data structure. This layer provides business users with information and tools to make improvements in business functions, serving as the primary interface for decision support.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The specific mechanisms enabling what-if analysis and scenario modeling within analytic applications",
+      "How the discrete automation levels are technically orchestrated within a single product interface",
+      "The precise criteria that distinguish analytic applications from other business intelligence tools beyond the automation qualification",
+      "The extent to which predictive analytics is inherently integrated versus optionally appended to analytic applications"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Analytic applications",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380649822",
+    "revision": "1380649822",
+    "observedAt": "2026-12-07T12:21:38.899Z",
+    "sourceTimestamp": "2026-10-17T01:46:09Z",
+    "sha256": "ccc178e4a15aa712a37c3decc26a32cef13f114d7b5df34df1790a42d372b8a7",
+    "excerptSha256": "ccc178e4a15aa712a37c3decc26a32cef13f114d7b5df34df1790a42d372b8a7",
+    "inspectedCharacters": 2099,
+    "totalCharacters": 2099,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3da77061-b870-4c55-9705-30fa083ade44",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 635,
+    "outputTokens": 355
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "ab7afd5f1221c5a17da6f8bb5ddfca1c07b1830d38319f40e088757e66f5a346",
+  "artifactDigest": "7bac408da9ea26b39139a2c44d78694e45b7ae6b03dd8c099ce7ea1e6cc6726b"
+}
