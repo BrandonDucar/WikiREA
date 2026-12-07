@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000481-52917902c3",
+  "topic": "Adware",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Adware is software that generates revenue by automatically displaying online advertisements within the user interface or during installation. It may track online behavior to personalize ads, operating on display or pay-per-click revenue models. While some adware is bundled legitimately with free software to offset development costs, other instances function as spyware, collecting user data for targeted advertising. The practice raises privacy, security, and ethical concerns, particularly regarding consent and psychological impact on vulnerable users.",
+    "mechanisms": [
+      {
+        "title": "Revenue-generating ad display",
+        "explanation": "Software automatically presents advertisements in formats such as static boxes, banners, full-screen overlays, video, or pop-ups. Revenue is earned per display or per user click, providing developers with income to offset development costs.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Behavioral tracking for personalization",
+        "explanation": "Certain adware variants track users' online behavior to deliver targeted advertisements. This data may also be reported and sold for user profiling, blurring the line between adware and spyware depending on disclosure and consent.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact methods of user consent disclosure and effectiveness",
+      "Distinction between legitimate ad-funded software and malicious variants",
+      "Long-term privacy implications of aggregated behavioral data",
+      "Technical details of specific ad delivery and tracking implementations"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adware",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386202341",
+    "revision": "1386202341",
+    "observedAt": "2026-12-07T07:21:24.242Z",
+    "sourceTimestamp": "2026-11-17T06:36:42Z",
+    "sha256": "37cadb720f532bda66b78b0db3f8ac2bdde0c6166d86a139784ff905d649362c",
+    "excerptSha256": "b23cbb8f4ce97f0e8a7697f0a0fe7b40b3a2a1dd60ed0a6ebeb100ffe842c5bc",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 24224,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-443aa378-b956-4dee-b7c3-5e6bf76569a0",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4202,
+    "outputTokens": 313
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "cdbbaaac316a2dd667712fac159d11189854a8e88923b57e3b9ca63f75c4ef81",
+  "artifactDigest": "d2e00e44db5fb68b209da309bfb905ecd49a3e0cf47059dc16311f57f89f69b2"
+}
