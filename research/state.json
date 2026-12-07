@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T10:16:10.459Z",
+  "updatedAt": "2026-12-07T10:16:17.362Z",
   "sequence": 484,
   "jobs": [
     {
@@ -22207,13 +22207,44 @@
       "topic": "51% attack",
       "day": "2026-12-07",
       "runId": "47798399812",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T10:16:10.459Z",
       "expiresAt": "2026-12-07T10:31:10.459Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Double-spending",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388253653",
+        "revision": "1388253653",
+        "observedAt": "2026-12-07T10:16:13.086Z",
+        "sourceTimestamp": "2026-11-27T08:05:36Z",
+        "sha256": "22f0d2e64d3cace31c743b80748b8b115c41f0a1b416e057f4d0e3346bc82fbd",
+        "excerptSha256": "22f0d2e64d3cace31c743b80748b8b115c41f0a1b416e057f4d0e3346bc82fbd",
+        "inspectedCharacters": 10386,
+        "totalCharacters": 10386,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-a17c4f99-5ddf-43da-b015-6263084367da",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3157,
+        "outputTokens": 371
+      },
+      "packet": "research/packets/research-000484-c63817dff2.json",
+      "packetDigest": "c12922afc5433815b1836826a2585072491e979c0bf0d47da71579c5aa14bdc3",
+      "finishedAt": "2026-12-07T10:16:17.362Z"
     }
   ],
   "discovered": [
@@ -23471,11 +23502,6 @@
       "title": "Al-Khwarizmi",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000123-3077e526fe"
-    },
-    {
-      "title": "51% attack",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000124-70e6f775d4"
     },
     {
       "title": "AI safety",
@@ -32216,6 +32242,11 @@
       "title": "Analysis of variance",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000483-a450cf0b3d"
+    },
+    {
+      "title": "$CAR",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000484-c63817dff2"
     }
   ],
   "reviewJobs": [
