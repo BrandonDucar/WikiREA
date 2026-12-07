@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T06:33:17.255Z",
-  "sequence": 480,
+  "updatedAt": "2026-12-07T07:21:21.375Z",
+  "sequence": 481,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22057,6 +22057,20 @@
       "packet": "research/packets/research-000480-4877ff7534.json",
       "packetDigest": "684ff1ac69c49892a4610380718f60fd222719a831a7779ae9e52eaa7eef371c",
       "finishedAt": "2026-12-07T06:33:17.255Z"
+    },
+    {
+      "id": "research-000481-52917902c3",
+      "role": "market-data-researcher",
+      "topic": "Adware",
+      "day": "2026-12-07",
+      "runId": "47771109938",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-07T07:21:21.375Z",
+      "expiresAt": "2026-12-07T07:36:21.375Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
