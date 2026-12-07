@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000274-ce11a8ff50",
+  "title": "Active record pattern",
+  "role": "glossary-and-mechanics-editor",
+  "createdAt": "2026-12-07T05:28:52.065Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "The Active Record pattern is an architectural pattern that stores in-memory object data in relational databases. It was named by Martin Fowler in 2003. Objects conforming to this pattern include functions such as Insert, Update, and Delete, with properties corresponding to database columns. The pattern acts as a Data Access Layer performing bidirectional transfer between a persistent data store and an in-memory representation. A database table or view is wrapped into a class, tying an object instance to a single row. Upon creation, a new row is added to the table upon save; loaded objects retrieve information from the database. Updates modify the corresponding row. The wrapper class implements accessor methods or properties for each column. Foreign key relationships are often exposed as object instances of the appropriate type. The pattern is commonly used by object persistence tools and in object–relational mapping (ORM).",
+  "mechanisms": [
+    {
+      "title": "Bidirectional Data Transfer",
+      "explanation": "The pattern performs bidirectional transfer of data between a persistent data store (often a relational database) and an in-memory data representation (the domain layer).",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "Row-to-Object Mapping",
+      "explanation": "A database table or view is wrapped into a class, tying an object instance to a single row. The wrapper class implements accessor methods or properties for each column in the table or view.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Exact implementation details of foreign key relationship exposure beyond typical ORM behavior",
+    "Specific SQL generation logic for all supported database systems",
+    "Complete reverse engineering of private internals in specific framework implementations",
+    "Verification of correctness or comprehensive test coverage for all Active Record variants"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Active record pattern",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1338854499",
+      "revision": "1338854499",
+      "observedAt": "2026-11-26T22:14:28.400Z",
+      "sourceTimestamp": "2026-02-17T17:00:55Z",
+      "sha256": "58414daf8b670c8e60078c62288138df45ee5f7939a39be70f2f15413b85a285",
+      "excerptSha256": "58414daf8b670c8e60078c62288138df45ee5f7939a39be70f2f15413b85a285",
+      "inspectedCharacters": 8620,
+      "totalCharacters": 8620,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition and scope",
+      "Mechanisms correctly capture bidirectional transfer and row-to-object mapping from source",
+      "Unknowns appropriately identify gaps not covered in source",
+      "No unsupported mechanisms or invented execution details",
+      "Preserves qualifiers like 'often' and 'typically' from source"
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-19f6adf7-4a59-4bf1-83b7-dadc042b645a",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 2207,
+      "outputTokens": 381
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-7f5ac41e-a3ae-4092-8f46-320cf1680527",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 2697,
+      "outputTokens": 73
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "17b286f6d23156bb9bcd1ed090fa8b88c8748b943324d8b7cf218f4c6655f7c3",
+    "artifactDigest": "8c0279297f1536bf9578a125ebf7f2fdcd665d8898e8618d248df044dd9e4d50",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000274-ce11a8ff50.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000274-ce11a8ff50-review-8a640bd3d9",
+  "parentJobId": "research-000274-ce11a8ff50",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "8c0279297f1536bf9578a125ebf7f2fdcd665d8898e8618d248df044dd9e4d50",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Active record pattern",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1338854499",
+    "revision": "1338854499",
+    "observedAt": "2026-11-26T22:14:28.400Z",
+    "sourceTimestamp": "2026-02-17T17:00:55Z",
+    "sha256": "58414daf8b670c8e60078c62288138df45ee5f7939a39be70f2f15413b85a285",
+    "excerptSha256": "58414daf8b670c8e60078c62288138df45ee5f7939a39be70f2f15413b85a285",
+    "inspectedCharacters": 8620,
+    "totalCharacters": 8620,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition and scope",
+      "Mechanisms correctly capture bidirectional transfer and row-to-object mapping from source",
+      "Unknowns appropriately identify gaps not covered in source",
+      "No unsupported mechanisms or invented execution details",
+      "Preserves qualifiers like 'often' and 'typically' from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-7f5ac41e-a3ae-4092-8f46-320cf1680527",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2697,
+    "outputTokens": 73
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
