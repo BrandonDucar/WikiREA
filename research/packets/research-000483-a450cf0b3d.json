@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000483-a450cf0b3d",
+  "topic": "(0,1)-matrix",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A (0,1)-matrix, also called a logical or binary matrix, encodes truth values 0 and 1 to represent relationships between finite sets. Rows and columns index elements of the sets, with a 1 indicating the relation holds and 0 otherwise. Operations such as Boolean matrix multiplication correspond to relation composition, and row/column sums give point and block degrees in incidence structures. The set of all such matrices forms a Boolean algebra under component-wise AND/OR, ordered by inclusion, and every matrix corresponds to a binary relation. These matrices appear in diverse applications including graph adjacency, bipartite graphs, incidence structures, and the quadratic sieve algorithm.",
+    "mechanisms": [
+      {
+        "title": "Relation encoding via row-column indexing",
+        "explanation": "A binary relation R between finite sets X and Y is represented by a matrix M where row index i corresponds to element x_i of X and column index j to element y_j of Y. Entry m_{i,j} is 1 if (x_i, y_j) ∈ R, else 0. This direct mapping allows the matrix to capture any binary relation as a structured array of truth values.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Boolean algebra structure and operations",
+        "explanation": "The collection of all m×n logical matrices forms a Boolean algebra under component-wise AND and OR operations. Matrix multiplication using Boolean arithmetic (AND for multiplication, OR for addition) computes the composition of relations. Row and column sums correspond to point and block degrees in incidence geometry, with the total sum of row sums equaling the total sum of column sums, a fact formalized by the Gale–Ryser theorem.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How specific adversarial-reviewer protocols exploit (0,1)-matrix properties for evaluation",
+      "Whether the matrix representation preserves structural properties under adversarial transformation",
+      "The extent to which (0,1)-matrix operations can model reviewer acceptance/rejection decisions",
+      "Implementation-specific details of how such matrices are generated or manipulated in review systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Logical matrix",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1318503788",
+    "revision": "1318503788",
+    "observedAt": "2026-12-07T09:20:55.365Z",
+    "sourceTimestamp": "2025-10-24T07:14:36Z",
+    "sha256": "3a75e369ed528f8267f854b5ad2a6346213d9690960047b23cb60a18ac0c7431",
+    "excerptSha256": "753fb4ce0ff5299253f067780e9b8c7d9c0dd0c88a4e24dc8da062d6fb3b1f8b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 15058,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3967debb-f0c5-40ed-85da-57adaa6769e0",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4546,
+    "outputTokens": 455
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "735468281b0122241f03bf5b0b2bb9ff52c0b8e81726189398b348d69047f690",
+  "artifactDigest": "86665344f8b968f74de7c6c69cae52160ba6ed91521bb512fb71e7d9c310a825"
+}
