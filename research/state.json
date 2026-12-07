@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T05:28:52.066Z",
-  "sequence": 479,
+  "updatedAt": "2026-12-07T06:33:10.860Z",
+  "sequence": 480,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22012,6 +22012,20 @@
       "packet": "research/packets/research-000479-21ce4615ad.json",
       "packetDigest": "70148e3f0c6aac55f43df02253179f095fd01944fe1b056e947f2232f5a7f852",
       "finishedAt": "2026-12-07T04:19:16.976Z"
+    },
+    {
+      "id": "research-000480-4877ff7534",
+      "role": "hardware-interoperability-scout",
+      "topic": "Adams' catalyst",
+      "day": "2026-12-07",
+      "runId": "47764645119",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-07T06:33:10.860Z",
+      "expiresAt": "2026-12-07T06:48:10.860Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
