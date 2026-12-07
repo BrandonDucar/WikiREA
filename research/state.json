@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T13:17:27.634Z",
+  "updatedAt": "2026-12-07T13:17:33.225Z",
   "sequence": 486,
   "jobs": [
     {
@@ -22297,13 +22297,44 @@
       "topic": "Coggle",
       "day": "2026-12-07",
       "runId": "47828893591",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-07T13:17:27.634Z",
       "expiresAt": "2026-12-07T13:32:27.634Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Coggle",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388572758",
+        "revision": "1388572758",
+        "observedAt": "2026-12-07T13:17:30.069Z",
+        "sourceTimestamp": "2026-11-28T21:32:48Z",
+        "sha256": "3302c1c170c002213e78e19ee2e84ff47e043a56ed6084decd15b106d7310046",
+        "excerptSha256": "3302c1c170c002213e78e19ee2e84ff47e043a56ed6084decd15b106d7310046",
+        "inspectedCharacters": 4157,
+        "totalCharacters": 4157,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-6a8f0f30-49e2-4a27-8020-a3c165090486",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1359,
+        "outputTokens": 296
+      },
+      "packet": "research/packets/research-000486-d7d833a934.json",
+      "packetDigest": "c8f29e664b4ccb3a09349888f5aeaa8631747403f5aeb11bdcd0e329c7968e2f",
+      "finishedAt": "2026-12-07T13:17:33.225Z"
     }
   ],
   "discovered": [
@@ -23056,11 +23087,6 @@
       "title": "Behavioral analytics",
       "role": "source-curator",
       "discoveredFrom": "research-000095-c22e5b3064"
-    },
-    {
-      "title": "Coggle",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000096-72085958da"
     },
     {
       "title": "Compendium (software)",
@@ -32306,6 +32332,11 @@
       "title": "Dashboards (management information systems)",
       "role": "source-curator",
       "discoveredFrom": "research-000485-312d010712"
+    },
+    {
+      "title": "Collaborative software",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000486-d7d833a934"
     }
   ],
   "reviewJobs": [
