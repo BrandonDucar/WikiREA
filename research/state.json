@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-07T15:27:54.126Z",
-  "sequence": 488,
+  "updatedAt": "2026-12-07T16:16:55.299Z",
+  "sequence": 489,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22425,6 +22425,20 @@
       "packet": "research/packets/research-000488-ef1d7b087d.json",
       "packetDigest": "67dc2c87229320b072503169b9e5d9e2dd9fbb38df1870ba0e1918759d7c495b",
       "finishedAt": "2026-12-07T15:15:42.842Z"
+    },
+    {
+      "id": "research-000489-ef2c29cac1",
+      "role": "simulation-researcher",
+      "topic": "Abalone (molecular mechanics)",
+      "day": "2026-12-07",
+      "runId": "47864435711",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-07T16:16:55.299Z",
+      "expiresAt": "2026-12-07T16:31:55.299Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
