@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T07:26:40.345Z",
-  "sequence": 500,
+  "updatedAt": "2026-12-08T08:19:16.242Z",
+  "sequence": 501,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22931,6 +22931,20 @@
       "packet": "research/packets/research-000500-6a846b2387.json",
       "packetDigest": "4b547b7ebf4e666afad02bad90dda0d01c228793ba1ad739adcc872c13898203",
       "finishedAt": "2026-12-08T07:16:36.609Z"
+    },
+    {
+      "id": "research-000501-e3cd2047d7",
+      "role": "music-events",
+      "topic": "\"Weird Al\" Yankovic",
+      "day": "2026-12-08",
+      "runId": "48018424399",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T08:19:16.242Z",
+      "expiresAt": "2026-12-08T08:34:16.242Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
