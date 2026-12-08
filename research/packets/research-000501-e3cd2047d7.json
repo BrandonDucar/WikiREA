@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000501-e3cd2047d7",
+  "topic": "\"Weird Al\" Yankovic",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Alfred Matthew \"Weird Al\" Yankovic is an American comedy musician born in 1959 who rose to prominence after a 1976 radio debut. He is known for parody songs, style pastiches, and polka medleys featuring accordion. His career spans over 2,000 live shows and 150+ recordings, with sales exceeding 12 million albums and five Grammy wins. He leveraged music videos and later YouTube to enhance parodies and sustain relevance after traditional music television declined, shifting to timely single releases amid touring.",
+    "mechanisms": [
+      {
+        "title": "Parody and pastiche construction",
+        "explanation": "Yankovic creates comedy songs that parody existing tracks and original songs in the style of other artists, frequently featuring his trademark accordion. He also assembles polka medleys of popular songs.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Music video and media strategy",
+        "explanation": "He effectively uses music videos to amplify parody impact, directing videos for himself and other artists. After the decline of music television, he turned to YouTube and video sites to publish content, which boosted later album sales.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal creative process for selecting target songs",
+      "Details of early career breakthrough beyond the 1976 radio debut",
+      "Long-term audience retention strategies beyond media shifts",
+      "Specific reasons for shifting from full albums to single releases"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "\"Weird Al\" Yankovic",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389880316",
+    "revision": "1389880316",
+    "observedAt": "2026-12-08T08:19:18.966Z",
+    "sourceTimestamp": "2026-12-06T06:45:13Z",
+    "sha256": "b499f5bc4255768e6ea9630aa6d6a04b1dcbd53785a4ffebbb8fde609ca0c8ef",
+    "excerptSha256": "be1f374b0d3fab7abd85ba17e79d23fcdaf84d8a1add78b6d2699b62294ec163",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 260816,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-a482dbee-cd80-4388-a6d8-f162a7288ef2",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4872,
+    "outputTokens": 342
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "14ec5b875632d349f13a9c50a2764ec1c0187bdabc80270c4cce9fd238f7a90f",
+  "artifactDigest": "bdeca79dd63c8e469803190cfa20e7761be0100b521869ceb6dfe1566f3a0cf4"
+}
