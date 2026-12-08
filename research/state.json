@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T12:21:25.400Z",
+  "updatedAt": "2026-12-08T12:21:31.716Z",
   "sequence": 504,
   "jobs": [
     {
@@ -23077,13 +23077,44 @@
       "topic": "Architectural analytics",
       "day": "2026-12-08",
       "runId": "48058753416",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T12:21:25.400Z",
       "expiresAt": "2026-12-08T12:36:25.400Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Architectural analytics",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1296583263",
+        "revision": "1296583263",
+        "observedAt": "2026-12-08T12:21:28.139Z",
+        "sourceTimestamp": "2025-06-20T22:14:41Z",
+        "sha256": "4aa74dc7bda2072e869916ea2e4f0ddf5964926db0ad79199846b9cf2c337188",
+        "excerptSha256": "4aa74dc7bda2072e869916ea2e4f0ddf5964926db0ad79199846b9cf2c337188",
+        "inspectedCharacters": 1423,
+        "totalCharacters": 1423,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-9350ec9b-09a0-4844-a9ea-b71415336315",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 533,
+        "outputTokens": 296
+      },
+      "packet": "research/packets/research-000504-95288aac19.json",
+      "packetDigest": "036d76d908119843d02f8c5de03b32ca0cf20fdf2a41e176d512ca25743fda0d",
+      "finishedAt": "2026-12-08T12:21:31.716Z"
     }
   ],
   "discovered": [
@@ -23766,11 +23797,6 @@
       "title": "Analog electronics",
       "role": "music-events",
       "discoveredFrom": "research-000092-ae38ab61a5"
-    },
-    {
-      "title": "Architectural analytics",
-      "role": "source-curator",
-      "discoveredFrom": "research-000095-c22e5b3064"
     },
     {
       "title": "Artificial neural network",
@@ -33086,6 +33112,11 @@
       "title": "2026 cyberattacks by rogue OpenAI agents",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000503-d39be2b6a6"
+    },
+    {
+      "title": "Active reviews for intermediate designs",
+      "role": "source-curator",
+      "discoveredFrom": "research-000504-95288aac19"
     }
   ],
   "reviewJobs": [
