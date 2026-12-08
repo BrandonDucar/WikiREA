@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T10:15:39.073Z",
+  "updatedAt": "2026-12-08T10:15:45.962Z",
   "sequence": 503,
   "jobs": [
     {
@@ -23032,13 +23032,44 @@
       "topic": "AI safety",
       "day": "2026-12-08",
       "runId": "48037825436",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T10:15:39.073Z",
       "expiresAt": "2026-12-08T10:30:39.073Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AI safety",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388546044",
+        "revision": "1388546044",
+        "observedAt": "2026-12-08T10:15:41.933Z",
+        "sourceTimestamp": "2026-11-28T18:32:59Z",
+        "sha256": "bd12040fa0c481a7d3437f14da8c40762a9f12859b93fa148d95973714f0c43c",
+        "excerptSha256": "b0a42637c6fea3c99cf8510a1ac821b37edb1d3607e3c0f703344e69b5fe56f4",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 118457,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-4b94d1bb-9701-4911-b98b-b50668c8e2eb",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4943,
+        "outputTokens": 300
+      },
+      "packet": "research/packets/research-000503-d39be2b6a6.json",
+      "packetDigest": "fd0f7328a4cc0205cff78827c6cc35b3e7182eec131d6baeedb66b5f83c5c9cb",
+      "finishedAt": "2026-12-08T10:15:45.962Z"
     }
   ],
   "discovered": [
@@ -24211,11 +24242,6 @@
       "title": "Al-Khwarizmi",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000123-3077e526fe"
-    },
-    {
-      "title": "AI safety",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000124-70e6f775d4"
     },
     {
       "title": "ARINC",
@@ -33041,6 +33067,11 @@
       "title": "Algebraic combinatorics",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000502-8201a24dd0"
+    },
+    {
+      "title": "2026 cyberattacks by rogue OpenAI agents",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000503-d39be2b6a6"
     }
   ],
   "reviewJobs": [
