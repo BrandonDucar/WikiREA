@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T06:24:08.859Z",
+  "updatedAt": "2026-12-08T06:24:11.218Z",
   "sequence": 499,
   "jobs": [
     {
@@ -22873,13 +22873,15 @@
       "topic": "AWG (disambiguation)",
       "day": "2026-12-08",
       "runId": "48001905961",
-      "status": "RESERVED",
+      "status": "FAILED",
       "reservedAt": "2026-12-08T06:24:08.859Z",
       "expiresAt": "2026-12-08T06:39:08.859Z",
       "callsReserved": 2,
       "callsAttempted": 0,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "error": "DISAMBIGUATION_REQUIRES_CURATOR",
+      "finishedAt": "2026-12-08T06:24:11.218Z"
     }
   ],
   "discovered": [
