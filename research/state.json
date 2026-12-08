@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T07:16:28.849Z",
+  "updatedAt": "2026-12-08T07:16:36.609Z",
   "sequence": 500,
   "jobs": [
     {
@@ -22889,21 +22889,47 @@
       "topic": "Application security",
       "day": "2026-12-08",
       "runId": "48009183470",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T07:16:28.849Z",
       "expiresAt": "2026-12-08T07:31:28.849Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Application security",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390118334",
+        "revision": "1390118334",
+        "observedAt": "2026-12-08T07:16:31.715Z",
+        "sourceTimestamp": "2026-12-07T16:43:23Z",
+        "sha256": "673ac5fb5cbed08c48c5c74cbf7184dff573490fd5a7eb6ea3a574fd1f858f3a",
+        "excerptSha256": "673ac5fb5cbed08c48c5c74cbf7184dff573490fd5a7eb6ea3a574fd1f858f3a",
+        "inspectedCharacters": 10919,
+        "totalCharacters": 10919,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-59676cb9-93aa-47c7-bf44-42f9d705b083",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2864,
+        "outputTokens": 400
+      },
+      "packet": "research/packets/research-000500-6a846b2387.json",
+      "packetDigest": "4b547b7ebf4e666afad02bad90dda0d01c228793ba1ad739adcc872c13898203",
+      "finishedAt": "2026-12-08T07:16:36.609Z"
     }
   ],
   "discovered": [
-    {
-      "title": "AWG (disambiguation)",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000043-81b5d14c30"
-    },
     {
       "title": "Acre",
       "role": "hardware-interoperability-scout",
@@ -23793,11 +23819,6 @@
       "title": "AR-15–style rifle",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000110-a6c8e54557"
-    },
-    {
-      "title": "Application security",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000111-9f9e754a87"
     },
     {
       "title": "Audio recording format",
@@ -25178,11 +25199,6 @@
       "title": "ANSI escape code",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000164-5e297a40df"
-    },
-    {
-      "title": "Application security",
-      "role": "source-curator",
-      "discoveredFrom": "research-000165-c56f2595ec"
     },
     {
       "title": "ArXiv",
@@ -27445,11 +27461,6 @@
       "discoveredFrom": "research-000253-b091c93f0c"
     },
     {
-      "title": "Application security",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000253-b091c93f0c"
-    },
-    {
       "title": "Arbitrary code execution",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000253-b091c93f0c"
@@ -28176,11 +28187,6 @@
     },
     {
       "title": "Antique",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000279-d8e93edef1"
-    },
-    {
-      "title": "Application security",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000279-d8e93edef1"
     },
@@ -32898,6 +32904,31 @@
       "title": "ACES (computational chemistry)",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000498-aa9503b804"
+    },
+    {
+      "title": "2600: The Hacker Quarterly",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000500-6a846b2387"
+    },
+    {
+      "title": "Anonymous (group)",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000500-6a846b2387"
+    },
+    {
+      "title": "Arbitrary code execution",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000500-6a846b2387"
+    },
+    {
+      "title": "Authorization",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000500-6a846b2387"
+    },
+    {
+      "title": "Automotive security",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000500-6a846b2387"
     }
   ],
   "reviewJobs": [

@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000500-6a846b2387",
+  "topic": "Application security",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Application security (AppSec) encompasses measures to improve software security throughout the development lifecycle, from design to maintenance. It integrates security practices to identify, fix, and prevent vulnerabilities across mobile, web, and API contexts. The OWASP Top 10 framework categorizes critical risks such as broken access control, cryptographic failures, injection flaws, and insecure design. Security controls include proper access control, input validation, secure defaults, and logging. Testing techniques range from static analysis (SAST) of source code to dynamic analysis (DAST) of running applications, with interactive testing (IAST) combining both approaches. Runtime protection and dependency scanning further address risks from third‑party components.",
+    "mechanisms": [
+      {
+        "title": "Static and Dynamic Analysis",
+        "explanation": "SAST examines source code before execution to catch coding‑level flaws, while DAST probes running applications to detect runtime vulnerabilities such as injection flaws. Both methods are typically integrated into CI/CD pipelines to provide continuous feedback during development.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "OWASP Proactive Controls and Secure Design",
+        "explanation": "The OWASP Top 10 Proactive Controls guide developers to implement access control, input validation, secure configurations, and logging from the start of the lifecycle. Addressing security early, using secure by default settings, and maintaining up‑to‑date components are emphasized to prevent common risks like broken access control and vulnerable components.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact false‑positive rates for SAST/DAST tools in production environments",
+      "Effectiveness of runtime application self‑protection against novel attack vectors",
+      "Specific implementation details of IAST instrumentation and its performance overhead",
+      "Long‑term impact of dependency scanning on reducing supply‑chain vulnerabilities"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Application security",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390118334",
+    "revision": "1390118334",
+    "observedAt": "2026-12-08T07:16:31.715Z",
+    "sourceTimestamp": "2026-12-07T16:43:23Z",
+    "sha256": "673ac5fb5cbed08c48c5c74cbf7184dff573490fd5a7eb6ea3a574fd1f858f3a",
+    "excerptSha256": "673ac5fb5cbed08c48c5c74cbf7184dff573490fd5a7eb6ea3a574fd1f858f3a",
+    "inspectedCharacters": 10919,
+    "totalCharacters": 10919,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-59676cb9-93aa-47c7-bf44-42f9d705b083",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2864,
+    "outputTokens": 400
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "a8cb3384a06dc6f4c42ae2396057f3fdac66fadfdde53a19e4e315a701f3229d",
+  "artifactDigest": "4b547b7ebf4e666afad02bad90dda0d01c228793ba1ad739adcc872c13898203"
+}
