@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T13:26:36.181Z",
-  "sequence": 505,
+  "updatedAt": "2026-12-08T14:15:41.623Z",
+  "sequence": 506,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23164,6 +23164,20 @@
       "packet": "research/packets/research-000505-90a5221f0f.json",
       "packetDigest": "f012a9a671021cbacc0055763830abb00425a32d9d6b70867daaae7c484e2c95",
       "finishedAt": "2026-12-08T13:16:04.631Z"
+    },
+    {
+      "id": "research-000506-8e5012d6d1",
+      "role": "runtime-researcher",
+      "topic": "ACM-AAAI Allen Newell Award",
+      "day": "2026-12-08",
+      "runId": "48079287810",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T14:15:41.623Z",
+      "expiresAt": "2026-12-08T14:30:41.623Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
