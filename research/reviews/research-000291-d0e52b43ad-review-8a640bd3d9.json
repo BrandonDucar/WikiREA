@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000291-d0e52b43ad-review-8a640bd3d9",
+  "parentJobId": "research-000291-d0e52b43ad",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "7e3b89a8b3e50fb2e35cc6176dbb87f75d66a60b5eb8665e02eb78b6d96e0170",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Check digit",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388263937",
+    "revision": "1388263937",
+    "observedAt": "2026-11-27T19:11:52.130Z",
+    "sourceTimestamp": "2026-11-27T09:37:35Z",
+    "sha256": "589e96fb6d80623def5a135d736b766d740e52bddcf540e090ca77f1427b3799",
+    "excerptSha256": "fb4cab16ec3e6186a8111e2393f83637956ae97c1107664e2c2e0575f7c07146",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 20134,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on check digit purpose, computation, and error detection trade-offs",
+      "Mechanisms correctly describe weighted sum modulo 10 and modulo 11 systems with proper error coverage claims",
+      "Source IDs reference the single provided source document appropriately",
+      "Unknowns identify genuine gaps in the source material regarding specific error pattern limitations and algorithm internals",
+      "No unsupported mechanisms, copied passages, or invented execution details detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-57f1688c-7f26-47b0-bcd3-698f45cc4a89",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4810,
+    "outputTokens": 100
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
