@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T02:21:00.628Z",
-  "sequence": 496,
+  "updatedAt": "2026-12-08T03:17:06.940Z",
+  "sequence": 497,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22768,6 +22768,20 @@
       "packet": "research/packets/research-000496-85490f6fe1.json",
       "packetDigest": "d560a22c5488428bfb28a0910595ae38d6a62b109c08dbae1dd05ef94012e386",
       "finishedAt": "2026-12-08T02:21:00.628Z"
+    },
+    {
+      "id": "research-000497-27553cf841",
+      "role": "game-mechanic-researcher",
+      "topic": "2024 cyberattack on Kadokawa and Niconico",
+      "day": "2026-12-08",
+      "runId": "47977551533",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T03:17:06.940Z",
+      "expiresAt": "2026-12-08T03:32:06.940Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
