@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000283-a3b56cab29-review-8a640bd3d9",
+  "parentJobId": "research-000283-a3b56cab29",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "daf5f7fc280b3d917fe136deedc652913d616136c1c7befaf8968e4a6bfcd0f8",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Abstract algebra",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386672401",
+    "revision": "1386672401",
+    "observedAt": "2026-11-27T09:17:18.762Z",
+    "sourceTimestamp": "2026-11-19T21:52:40Z",
+    "sha256": "7d76d77ea4651ac580b3fab049cec46b3760f659ca94b4723fd40405af9a73f3",
+    "excerptSha256": "7044350784ac354d4bc65e3b0ed6142eb1ff7c921e510f21d45452d565c85b14",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 34315,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on algebraic structures and historical emergence",
+      "Mechanisms correctly capture axiomatic unification and concrete-to-abstract development described in source",
+      "Unknowns appropriately identify gaps not addressed in source text",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'emerging' and 'unified' preserved from source narrative"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-920df68a-6c17-4709-8253-7117f5820deb",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4483,
+    "outputTokens": 85
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
