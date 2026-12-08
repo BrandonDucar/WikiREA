@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T20:15:18.363Z",
+  "updatedAt": "2026-12-08T20:15:52.932Z",
   "sequence": 511,
   "jobs": [
     {
@@ -23408,13 +23408,44 @@
       "topic": ".info (magazine)",
       "day": "2026-12-08",
       "runId": "48151582925",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T20:15:18.363Z",
       "expiresAt": "2026-12-08T20:30:18.363Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": ".info (magazine)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387718052",
+        "revision": "1387718052",
+        "observedAt": "2026-12-08T20:15:21.216Z",
+        "sourceTimestamp": "2026-11-25T05:37:31Z",
+        "sha256": "bdc34df7ec1beca83529480b7dd676d79b0b867a67c5387980d1702a2dfc3146",
+        "excerptSha256": "bdc34df7ec1beca83529480b7dd676d79b0b867a67c5387980d1702a2dfc3146",
+        "inspectedCharacters": 8166,
+        "totalCharacters": 8166,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-e9765179-6ac3-4e2a-ae49-a8fef32f1128",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2432,
+        "outputTokens": 440
+      },
+      "packet": "research/packets/research-000511-c099228fa1.json",
+      "packetDigest": "4328920efccbe20f30e29bfd4086a46074fd69e9e5f54da0404bd12e97a24655",
+      "finishedAt": "2026-12-08T20:15:52.932Z"
     }
   ],
   "discovered": [
@@ -23612,11 +23643,6 @@
       "title": "Monthly Notices of the Royal Astronomical Society",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000051-14b168413b"
-    },
-    {
-      "title": ".info (magazine)",
-      "role": "music-events",
-      "discoveredFrom": "research-000052-0783a62649"
     },
     {
       "title": "24-bit",
@@ -33417,6 +33443,11 @@
       "title": "Anthony D. Williams (author)",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000510-86ad6849ab"
+    },
+    {
+      "title": "135 film",
+      "role": "music-events",
+      "discoveredFrom": "research-000511-c099228fa1"
     }
   ],
   "reviewJobs": [

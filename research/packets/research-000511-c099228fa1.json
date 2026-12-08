@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000511-c099228fa1",
+  "topic": ".info (magazine)",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": ".info (originally INFO=64) was a computer magazine covering Commodore 8-bit computers and later the Amiga, published monthly from September 1983 to April 1992 by Info Publications Ltd. It began as a newsletter in a home office and expanded into a commercial magazine with circulation under 50,000. The publication transitioned from 8-bit Commodore coverage to exclusive Amiga focus in 1990, changing its name to .info coincidentally matching Amiga icon file extensions. It was recognized as a Runner-Up for Best Computer Magazine by the Computer Press Association in 1992, though it ceased operations due to financial trouble that same year. The magazine absorbed three defunct Commodore publications during its run. A full run is archived at the State Historical Society of Iowa and Internet Archive.",
+    "mechanisms": [
+      {
+        "title": "Name-evolution and platform pivot",
+        "explanation": "The magazine changed its name from INFO=64 to INFO (issue 8, 1985) to reflect expanded Commodore coverage, then to .info (issue 32, 1990) when shifting focus to Amiga, coinciding with Amiga icon file extensions.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Production method and aesthetic",
+        "explanation": "Early issues were typeset on a Commodore 64 with a dot-matrix printer using lay equipment, giving a hand-crafted appearance; later issues used laser printers with GEOS or The Newsroom software for a more professional layout.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact monthly circulation figures beyond the <50,000 range",
+      "Whether the name change to .info was deliberately chosen for the file extension coincidence or incidental",
+      "Details of the financial collapse and auction process beyond the April 1992 closure and September asset sale",
+      "Specific contributor roles for writers beyond their listed titles"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": ".info (magazine)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387718052",
+    "revision": "1387718052",
+    "observedAt": "2026-12-08T20:15:21.216Z",
+    "sourceTimestamp": "2026-11-25T05:37:31Z",
+    "sha256": "bdc34df7ec1beca83529480b7dd676d79b0b867a67c5387980d1702a2dfc3146",
+    "excerptSha256": "bdc34df7ec1beca83529480b7dd676d79b0b867a67c5387980d1702a2dfc3146",
+    "inspectedCharacters": 8166,
+    "totalCharacters": 8166,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e9765179-6ac3-4e2a-ae49-a8fef32f1128",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2432,
+    "outputTokens": 440
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "1c91e2154ead18f8a7a78bbd2e9502650f9f9bb1dde139441e769a0335d4f3e7",
+  "artifactDigest": "4328920efccbe20f30e29bfd4086a46074fd69e9e5f54da0404bd12e97a24655"
+}
