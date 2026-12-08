@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000507-334ddf6a83",
+  "topic": "ASCII",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ASCII is a 7-bit character encoding standard defining 128 code points: 95 printable characters (English letters, digits, punctuation) and 33 control codes derived from Teletype devices. It serves as the foundation for modern character sets, with the first 128 Unicode code points being identical to ASCII. The encoding stores each character as an integer from 0 to 127. ASCII lacks native support for diacritical marks, though some software may render them via overlay characters. The Internet Assigned Numbers Authority prefers the name US-ASCII.",
+    "mechanisms": [
+      {
+        "title": "7-bit integer encoding",
+        "explanation": "Each ASCII character is mapped to a numeric value between 0 and 127, storable as a seven-bit integer. This fixed-width binary format allows consistent representation and processing of printable and control characters across systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Control character specification",
+        "explanation": "ASCII defines 33 non-printing control codes originating from Teletype devices, including carriage return, line feed, and tab. These characters govern text processing and formatting, though many are now obsolete.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How hardware and software specifically render diacritical marks via character overlay",
+      "The complete list of originally proposed but unassigned code positions from the 1963 standard",
+      "Details of case-insensitive matching implementation beyond the single-bit difference between upper and lower case",
+      "The specific technical reasons for the removal of the RU control character during standardization"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ASCII",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389316694",
+    "revision": "1389316694",
+    "observedAt": "2026-12-08T15:15:23.317Z",
+    "sourceTimestamp": "2026-12-03T01:27:16Z",
+    "sha256": "1dddb9dfd35da129a752e875abfb5730bb19e0070bc4d936ae534cd878a85264",
+    "excerptSha256": "770b4a66d7c3e7ca3b91ba9a6634d9a3c789718955b2fb71a3350127daa34d9b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 111251,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-7e08b119-46e6-4e17-ba1d-d15619f84ea1",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4964,
+    "outputTokens": 367
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "7d467bbf9a2c246a7c82d649d5b57f999222523fbb4ee7730f3de755445080cf",
+  "artifactDigest": "68f676dadb23e1bf210c1358448c2662f78e1bbbd338f21377d9004552c9aab8"
+}

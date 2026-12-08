@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T15:15:20.577Z",
+  "updatedAt": "2026-12-08T15:15:29.444Z",
   "sequence": 507,
   "jobs": [
     {
@@ -23216,13 +23216,44 @@
       "topic": "ASCII",
       "day": "2026-12-08",
       "runId": "48091245171",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T15:15:20.577Z",
       "expiresAt": "2026-12-08T15:30:20.577Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ASCII",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389316694",
+        "revision": "1389316694",
+        "observedAt": "2026-12-08T15:15:23.317Z",
+        "sourceTimestamp": "2026-12-03T01:27:16Z",
+        "sha256": "1dddb9dfd35da129a752e875abfb5730bb19e0070bc4d936ae534cd878a85264",
+        "excerptSha256": "770b4a66d7c3e7ca3b91ba9a6634d9a3c789718955b2fb71a3350127daa34d9b",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 111251,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-7e08b119-46e6-4e17-ba1d-d15619f84ea1",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4964,
+        "outputTokens": 367
+      },
+      "packet": "research/packets/research-000507-334ddf6a83.json",
+      "packetDigest": "68f676dadb23e1bf210c1358448c2662f78e1bbbd338f21377d9004552c9aab8",
+      "finishedAt": "2026-12-08T15:15:29.444Z"
     }
   ],
   "discovered": [
@@ -23260,11 +23291,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "ASCII",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000045-2c63cde39a"
     },
     {
       "title": "ASCII (magazine)",
@@ -23863,11 +23889,6 @@
     },
     {
       "title": "AS-Interface",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000090-2e103f58c7"
-    },
-    {
-      "title": "ASCII",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000090-2e103f58c7"
     },
@@ -25488,11 +25509,6 @@
     },
     {
       "title": "8.3 filename",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000166-f8991dec00"
-    },
-    {
-      "title": "ASCII",
       "role": "application-tracer",
       "discoveredFrom": "research-000166-f8991dec00"
     },
@@ -28042,11 +28058,6 @@
       "discoveredFrom": "research-000264-207a547290"
     },
     {
-      "title": "ASCII",
-      "role": "source-curator",
-      "discoveredFrom": "research-000265-e39c64d38d"
-    },
-    {
       "title": "A Symbolic Analysis of Relay and Switching Circuits",
       "role": "source-curator",
       "discoveredFrom": "research-000265-e39c64d38d"
@@ -29943,11 +29954,6 @@
     },
     {
       "title": "ASA film speed",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000324-4125e9e78f"
-    },
-    {
-      "title": "ASCII",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000324-4125e9e78f"
     },
@@ -32907,11 +32913,6 @@
       "discoveredFrom": "research-000460-7fac491a29"
     },
     {
-      "title": "ASCII",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000461-ec27c24919"
-    },
-    {
       "title": "1T-SRAM",
       "role": "music-events",
       "discoveredFrom": "research-000462-d84598e80a"
@@ -33225,6 +33226,36 @@
       "title": "Alan Mackworth",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000506-8e5012d6d1"
+    },
+    {
+      "title": "!",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000507-334ddf6a83"
+    },
+    {
+      "title": "\"",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000507-334ddf6a83"
+    },
+    {
+      "title": "$",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000507-334ddf6a83"
+    },
+    {
+      "title": "%",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000507-334ddf6a83"
+    },
+    {
+      "title": "&",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000507-334ddf6a83"
+    },
+    {
+      "title": "'",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000507-334ddf6a83"
     }
   ],
   "reviewJobs": [
