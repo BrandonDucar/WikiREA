@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T13:15:57.267Z",
+  "updatedAt": "2026-12-08T13:16:04.631Z",
   "sequence": 505,
   "jobs": [
     {
@@ -23122,13 +23122,44 @@
       "topic": "26-bit",
       "day": "2026-12-08",
       "runId": "48068205810",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T13:15:57.267Z",
       "expiresAt": "2026-12-08T13:30:57.267Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "26-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1334047952",
+        "revision": "1334047952",
+        "observedAt": "2026-12-08T13:16:00.083Z",
+        "sourceTimestamp": "2026-01-21T05:55:12Z",
+        "sha256": "3e3eaa1f27abe57df922817efdded3ff59d4d9bc269e30beda9e327de386ddac",
+        "excerptSha256": "3e3eaa1f27abe57df922817efdded3ff59d4d9bc269e30beda9e327de386ddac",
+        "inspectedCharacters": 5284,
+        "totalCharacters": 5284,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-52c28101-852b-499e-a7b7-1c4c034537f9",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1524,
+        "outputTokens": 448
+      },
+      "packet": "research/packets/research-000505-90a5221f0f.json",
+      "packetDigest": "f012a9a671021cbacc0055763830abb00425a32d9d6b70867daaae7c484e2c95",
+      "finishedAt": "2026-12-08T13:16:04.631Z"
     }
   ],
   "discovered": [
@@ -23966,11 +23997,6 @@
       "title": "Amiga Fast File System",
       "role": "source-curator",
       "discoveredFrom": "research-000105-df33de0d43"
-    },
-    {
-      "title": "26-bit",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000106-88d3584ddb"
     },
     {
       "title": ".410 bore",
@@ -27221,11 +27247,6 @@
       "title": "3D graphics pipelines",
       "role": "application-tracer",
       "discoveredFrom": "research-000236-dd309c821a"
-    },
-    {
-      "title": "26-bit",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000237-f0af40d9b3"
     },
     {
       "title": "32-bit",
@@ -33131,6 +33152,16 @@
       "title": "Active reviews for intermediate designs",
       "role": "source-curator",
       "discoveredFrom": "research-000504-95288aac19"
+    },
+    {
+      "title": "36-bit computing",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000505-90a5221f0f"
+    },
+    {
+      "title": "4-bit computing",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000505-90a5221f0f"
     }
   ],
   "reviewJobs": [

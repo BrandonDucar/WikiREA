@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000505-90a5221f0f",
+  "topic": "26-bit",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "In computer architecture, 26-bit refers to data units or addresses 26 bits wide, capable of representing unsigned values up to 67 million. Historically, it appeared in two distinct processor lines: certain IBM System/370 mainframes from 1981, which used 26-bit physical addressing to expand memory beyond 24-bit limits, and early ARM processors, where a combined 32-bit register held a 26-bit program counter and status flags, enabling efficient subroutine calls but limiting addressable memory to 64 MiB.",
+    "mechanisms": [
+      {
+        "title": "IBM System/370 Extended Real Addressing",
+        "explanation": "IBM's second-generation System/370 models introduced 26-bit real memory addressing as a short-term solution to expand physical memory beyond the 24-bit limit of 16 MB. This mode was later superseded by 31-bit addressing.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Early ARM Combined PC/PSR Design",
+        "explanation": "Original ARM processors combined the program counter and processor status register into one 32-bit register, with the lower 26 bits used for the program counter (taking advantage of word-alignment) and the high 6 bits for status flags. This design allowed saving and restoring both with a single operation, improving subroutine call and interrupt response efficiency, though it limited addressable memory to 64 MiB.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The extent of software exploitation of 26-bit mode in IBM mainframes before the transition to 31-bit addressing.",
+      "The specific reasons for the brief adoption period of 26-bit addressing in IBM's mainframe lineage.",
+      "The technical details of how the two unused low bits in the ARM PC/PSR register were repurposed for mode bits.",
+      "The architectural motivations behind ARM's eventual removal of 26-bit addressing modes in version 5 onwards."
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "26-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1334047952",
+    "revision": "1334047952",
+    "observedAt": "2026-12-08T13:16:00.083Z",
+    "sourceTimestamp": "2026-01-21T05:55:12Z",
+    "sha256": "3e3eaa1f27abe57df922817efdded3ff59d4d9bc269e30beda9e327de386ddac",
+    "excerptSha256": "3e3eaa1f27abe57df922817efdded3ff59d4d9bc269e30beda9e327de386ddac",
+    "inspectedCharacters": 5284,
+    "totalCharacters": 5284,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-52c28101-852b-499e-a7b7-1c4c034537f9",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1524,
+    "outputTokens": 448
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "ea38122a60b3e7618840f17022575d3ade11117417bfbb483d201246dbcfc5cc",
+  "artifactDigest": "f012a9a671021cbacc0055763830abb00425a32d9d6b70867daaae7c484e2c95"
+}
