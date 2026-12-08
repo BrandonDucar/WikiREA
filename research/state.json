@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T08:19:22.386Z",
-  "sequence": 501,
+  "updatedAt": "2026-12-08T09:17:12.159Z",
+  "sequence": 502,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22976,6 +22976,20 @@
       "packet": "research/packets/research-000501-e3cd2047d7.json",
       "packetDigest": "bdeca79dd63c8e469803190cfa20e7761be0100b521869ceb6dfe1566f3a0cf4",
       "finishedAt": "2026-12-08T08:19:22.386Z"
+    },
+    {
+      "id": "research-000502-8201a24dd0",
+      "role": "adversarial-reviewer",
+      "topic": "Algebraic graph theory",
+      "day": "2026-12-08",
+      "runId": "48027808138",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T09:17:12.159Z",
+      "expiresAt": "2026-12-08T09:32:12.159Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
