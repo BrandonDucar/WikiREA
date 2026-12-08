@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000509-ff6d08721e",
+  "topic": "Acre",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The acre is a unit of land area in the British imperial and US customary systems, traditionally defined as the area tillable by one man with eight oxen in a day. It equals 43,560 square feet, 4,840 square yards, 1/640 of a square mile, or approximately 4,047 square metres. While the international acre and US survey acre differ by only four parts per million, the acre remains in use across many Commonwealth nations and the United States for land measurement, though it is no longer a statutory measure in the UK, Australia, New Zealand, or South Africa. Its size may be visualized as a square roughly 69.57 yards on a side.",
+    "mechanisms": [
+      {
+        "title": "Traditional agricultural definition",
+        "explanation": "Historically, an acre was defined as the area of land that one man could plough in one day using a team of eight oxen. This origin ties the unit to medieval farming practices rather than geometric precision.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Modern standardized equivalence",
+        "explanation": "Today the acre is legally defined as exactly 43,560 square feet, 4,840 square yards, or 1/640 of a square mile. Its size in square metres varies slightly depending on whether the international or US survey yard is used, but the difference is negligible for most practical purposes.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact physical teardown or hardware-level interoperability of the acre as a concept",
+      "Whether the acre's medieval agricultural origin directly determines its modern legal definition",
+      "The precise engineering rationale behind the 1959 international yard agreement's treatment of the survey acre",
+      "How the acre's informal status in former metrication countries affects land survey interoperability today"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Acre",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387587521",
+    "revision": "1387587521",
+    "observedAt": "2026-12-08T18:18:32.084Z",
+    "sourceTimestamp": "2026-11-24T18:08:11Z",
+    "sha256": "20044316740e2c5596ff906f32c2579867ad0e94879b38048a452607a93ce0df",
+    "excerptSha256": "1bb5ea13bfde28445da5f40033605dc1e63cf7603595c47b2909a179e49f1ed9",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 38621,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-ce119321-7888-4675-b799-661aca8f91fe",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4655,
+    "outputTokens": 425
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "edb21e5616288af678eaf84ec79d5780102f5f4372e377b270e32401da62af51",
+  "artifactDigest": "d9fccaa2008193466fac707b852b10baa7065d8fe970a94d9f501b0fad4dcc3e"
+}

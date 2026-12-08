@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T18:18:29.419Z",
+  "updatedAt": "2026-12-08T18:18:35.998Z",
   "sequence": 509,
   "jobs": [
     {
@@ -23314,21 +23314,47 @@
       "topic": "Acre",
       "day": "2026-12-08",
       "runId": "48128576993",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T18:18:29.419Z",
       "expiresAt": "2026-12-08T18:33:29.419Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Acre",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387587521",
+        "revision": "1387587521",
+        "observedAt": "2026-12-08T18:18:32.084Z",
+        "sourceTimestamp": "2026-11-24T18:08:11Z",
+        "sha256": "20044316740e2c5596ff906f32c2579867ad0e94879b38048a452607a93ce0df",
+        "excerptSha256": "1bb5ea13bfde28445da5f40033605dc1e63cf7603595c47b2909a179e49f1ed9",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 38621,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-ce119321-7888-4675-b799-661aca8f91fe",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4655,
+        "outputTokens": 425
+      },
+      "packet": "research/packets/research-000509-ff6d08721e.json",
+      "packetDigest": "d9fccaa2008193466fac707b852b10baa7065d8fe970a94d9f501b0fad4dcc3e",
+      "finishedAt": "2026-12-08T18:18:35.998Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Acre",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000043-81b5d14c30"
-    },
     {
       "title": "Acre-foot",
       "role": "hardware-interoperability-scout",
@@ -33323,6 +33349,11 @@
       "title": "AIMAll",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000508-feddd59c95"
+    },
+    {
+      "title": "Acre (Cheshire)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000509-ff6d08721e"
     }
   ],
   "reviewJobs": [
