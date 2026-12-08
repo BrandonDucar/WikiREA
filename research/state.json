@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T18:18:35.998Z",
-  "sequence": 509,
+  "updatedAt": "2026-12-08T19:14:17.865Z",
+  "sequence": 510,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23352,6 +23352,20 @@
       "packet": "research/packets/research-000509-ff6d08721e.json",
       "packetDigest": "d9fccaa2008193466fac707b852b10baa7065d8fe970a94d9f501b0fad4dcc3e",
       "finishedAt": "2026-12-08T18:18:35.998Z"
+    },
+    {
+      "id": "research-000510-86ad6849ab",
+      "role": "market-data-researcher",
+      "topic": "Apache Software Foundation",
+      "day": "2026-12-08",
+      "runId": "48139634853",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T19:14:17.865Z",
+      "expiresAt": "2026-12-08T19:29:17.865Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
