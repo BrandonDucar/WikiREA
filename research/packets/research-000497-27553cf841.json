@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000497-27553cf841",
+  "topic": "2024 cyberattack on Kadokawa and Niconico",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "In June 2024, the Russian-linked ransomware group BlackSuit targeted Kadokawa and Niconico, encrypting systems and exfiltrating data. Kadokawa physically disconnected servers after observing attackers remotely restarting them to persist malware. Services were offline for approximately two months before restoration in early August. The group demanded ransom for 1.5 TB of stolen data, and Kadokawa ultimately paid approximately $3 million in cryptocurrency. Personal information of 254,241 individuals was later confirmed leaked, including 186,269 from the Kadokawa Dwango Educational Institute. BlackSuit's infrastructure was disrupted by U.S. law enforcement in mid-2025.",
+    "mechanisms": [
+      {
+        "title": "Initial intrusion and ransomware deployment",
+        "explanation": "The attack began with a phishing vector that led to ransomware encryption of Kadokawa and Niconico systems. Upon remote service shutdown, attackers were observed restarting servers to continue spreading malware, prompting Kadokawa to physically disconnect power and communication cables to halt persistence.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Data exfiltration and leak threat",
+        "explanation": "BlackSuit exfiltrated approximately 1.5 terabytes of business partner and user data, threatening to publish it unless a ransom was paid by July 1. The leaked dataset included personal information from 254,241 individuals, confirmed later by Kadokawa's investigation.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact initial access method beyond the reported phishing vector",
+      "Specific encryption algorithms or ransomware variant used by BlackSuit",
+      "Details of the cryptocurrency payment negotiation and transfer",
+      "Whether additional persistence mechanisms were embedded beyond server restarts"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "2024 cyberattack on Kadokawa and Niconico",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385775046",
+    "revision": "1385775046",
+    "observedAt": "2026-12-08T03:17:09.300Z",
+    "sourceTimestamp": "2026-11-15T04:10:59Z",
+    "sha256": "b880130023e5956c81f643c490345eb1ffd66538247e68a39f8893ebd7cf194f",
+    "excerptSha256": "bbb83d633736b26c9819a1c382ebe805b58af7f3d89ff8d477e532c650c3e20a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 14322,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-bd986651-ba7e-4f5f-8ce9-b4ad4b2dea2d",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5082,
+    "outputTokens": 423
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "fb995ee4a123348f87e6024f96e607f2736ab89c140d4634c58838a654f2f50f",
+  "artifactDigest": "d214cba4afc457974c4dd64011436a196ee0234a4ce78f39b133368c23f33cf4"
+}

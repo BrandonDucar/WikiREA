@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T03:17:06.940Z",
+  "updatedAt": "2026-12-08T03:17:13.014Z",
   "sequence": 497,
   "jobs": [
     {
@@ -22775,13 +22775,44 @@
       "topic": "2024 cyberattack on Kadokawa and Niconico",
       "day": "2026-12-08",
       "runId": "47977551533",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T03:17:06.940Z",
       "expiresAt": "2026-12-08T03:32:06.940Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "2024 cyberattack on Kadokawa and Niconico",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385775046",
+        "revision": "1385775046",
+        "observedAt": "2026-12-08T03:17:09.300Z",
+        "sourceTimestamp": "2026-11-15T04:10:59Z",
+        "sha256": "b880130023e5956c81f643c490345eb1ffd66538247e68a39f8893ebd7cf194f",
+        "excerptSha256": "bbb83d633736b26c9819a1c382ebe805b58af7f3d89ff8d477e532c650c3e20a",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 14322,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-bd986651-ba7e-4f5f-8ce9-b4ad4b2dea2d",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5082,
+        "outputTokens": 423
+      },
+      "packet": "research/packets/research-000497-27553cf841.json",
+      "packetDigest": "d214cba4afc457974c4dd64011436a196ee0234a4ce78f39b133368c23f33cf4",
+      "finishedAt": "2026-12-08T03:17:13.014Z"
     }
   ],
   "discovered": [
@@ -22824,11 +22855,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "2024 cyberattack on Kadokawa and Niconico",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000045-2c63cde39a"
     },
     {
       "title": "ASCII",
@@ -32779,6 +32805,16 @@
       "title": "ACM Doctoral Dissertation Award",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000496-85490f6fe1"
+    },
+    {
+      "title": "2020 Twitter account hijacking",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000497-27553cf841"
+    },
+    {
+      "title": "2020 United States federal government data breach",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000497-27553cf841"
     }
   ],
   "reviewJobs": [
