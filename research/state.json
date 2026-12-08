@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T20:15:52.932Z",
-  "sequence": 511,
+  "updatedAt": "2026-12-08T21:14:09.025Z",
+  "sequence": 512,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23446,6 +23446,20 @@
       "packet": "research/packets/research-000511-c099228fa1.json",
       "packetDigest": "4328920efccbe20f30e29bfd4086a46074fd69e9e5f54da0404bd12e97a24655",
       "finishedAt": "2026-12-08T20:15:52.932Z"
+    },
+    {
+      "id": "research-000512-2a7a3036e6",
+      "role": "adversarial-reviewer",
+      "topic": "Alternant matrix",
+      "day": "2026-12-08",
+      "runId": "48162773546",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T21:14:09.025Z",
+      "expiresAt": "2026-12-08T21:29:09.025Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
