@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T09:27:40.453Z",
-  "sequence": 502,
+  "updatedAt": "2026-12-08T10:15:39.073Z",
+  "sequence": 503,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23025,6 +23025,20 @@
       "packet": "research/packets/research-000502-8201a24dd0.json",
       "packetDigest": "473620e59487a7b9fe7d7190490fc5d88b854d2787b7d8221b74de280fc53569",
       "finishedAt": "2026-12-08T09:17:22.896Z"
+    },
+    {
+      "id": "research-000503-d39be2b6a6",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "AI safety",
+      "day": "2026-12-08",
+      "runId": "48037825436",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T10:15:39.073Z",
+      "expiresAt": "2026-12-08T10:30:39.073Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
