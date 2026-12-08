@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000285-60d6380434-review-8a640bd3d9",
+  "parentJobId": "research-000285-60d6380434",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "abe22460134eaae8b5d237b10c2c3019731c6a3c1c21cf0ba3c6eddfd02df228",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Bootstrappable builds",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1363909272",
+    "revision": "1363909272",
+    "observedAt": "2026-11-27T12:21:48.652Z",
+    "sourceTimestamp": "2026-07-13T06:44:35Z",
+    "sha256": "9a9376457504874e398ab582c928fa7cc0ae57564f66126cd27c11f4cec3e7fa",
+    "excerptSha256": "9a9376457504874e398ab582c928fa7cc0ae57564f66126cd27c11f4cec3e7fa",
+    "inspectedCharacters": 4887,
+    "totalCharacters": 4887,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source claims about bootstrappable builds definition, purpose, methods, and history",
+      "Mechanisms correctly capture the two core approaches described: successive stage building from a minimal seed and reducing initial binary size to 357 bytes",
+      "Unknowns appropriately identify gaps not addressed in source: technical construction of the 357-byte seed, resource requirements, universal applicability, and maintenance feasibility",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'often possible', 'can be reduced', and 'sometimes requires' are preserved from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-bcc10f26-5b73-4e1a-bb78-9c043aaf3920",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1832,
+    "outputTokens": 129
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
