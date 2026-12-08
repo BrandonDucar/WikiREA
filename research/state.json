@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T19:14:17.865Z",
+  "updatedAt": "2026-12-08T19:14:23.056Z",
   "sequence": 510,
   "jobs": [
     {
@@ -23359,13 +23359,44 @@
       "topic": "Apache Software Foundation",
       "day": "2026-12-08",
       "runId": "48139634853",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T19:14:17.865Z",
       "expiresAt": "2026-12-08T19:29:17.865Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "The Apache Software Foundation",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383297217",
+        "revision": "1383297217",
+        "observedAt": "2026-12-08T19:14:20.200Z",
+        "sourceTimestamp": "2026-11-02T00:17:08Z",
+        "sha256": "f81a752e7d3f1a4f1e3c7643cc23202cb212c788776e4235dd5c6279d2e7c08c",
+        "excerptSha256": "f81a752e7d3f1a4f1e3c7643cc23202cb212c788776e4235dd5c6279d2e7c08c",
+        "inspectedCharacters": 13667,
+        "totalCharacters": 13667,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-d041b4b5-2207-4b92-b334-8a1ebe8260f2",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4256,
+        "outputTokens": 354
+      },
+      "packet": "research/packets/research-000510-86ad6849ab.json",
+      "packetDigest": "beccc6a192ce2934706d6f330865dcbda074b1d1c7881b10cf4bda7c0b032d9e",
+      "finishedAt": "2026-12-08T19:14:23.056Z"
     }
   ],
   "discovered": [
@@ -24405,11 +24436,6 @@
       "discoveredFrom": "research-000120-692efd4cd9"
     },
     {
-      "title": "Apache Software Foundation",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000121-cf18ac6385"
-    },
-    {
       "title": "Apache Spark",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000121-cf18ac6385"
@@ -24781,11 +24807,6 @@
     },
     {
       "title": "Amazon S3",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000134-1a10ad904f"
-    },
-    {
-      "title": "Apache Software Foundation",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000134-1a10ad904f"
     },
@@ -33368,6 +33389,16 @@
       "title": "Acre (Cheshire)",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000509-ff6d08721e"
+    },
+    {
+      "title": "501(c)(3) organization",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000510-86ad6849ab"
+    },
+    {
+      "title": "Anthony D. Williams (author)",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000510-86ad6849ab"
     }
   ],
   "reviewJobs": [

@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000510-86ad6849ab",
+  "topic": "Apache Software Foundation",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Apache Software Foundation (ASF) is a US 501(c)(3) nonprofit that supports a decentralized open-source community producing software under the permissive Apache License. Formed in 1999 from the Apache HTTP Server developer group, it operates as a meritocratic meritocracy granting membership to active volunteers. ASF provides legal protection to contributors and controls use of its brand. It manages development through self-selected technical teams per project and holds annual Community Over Code conferences. Revenue and expenses in 2023 were $2.31 million and $2.01 million respectively.",
+    "mechanisms": [
+      {
+        "title": "Meritocratic membership and project governance",
+        "explanation": "Membership is granted only to volunteers who have actively contributed to Apache projects. Each project is managed by a self-selected team of technical experts who are active contributors, maintaining technical decision-making authority independent of the board.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Legal entity and brand control",
+        "explanation": "ASF is a 501(c)(3) nonprofit that provides legal protection to volunteers and prevents unauthorized use of the 'Apache' brand. Before hosting a project, ASF requires a license or contributor agreement to gain necessary intellectual property rights for development and distribution.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal governance voting procedures for board elections",
+      "Detailed financial breakdown of revenue sources beyond total figures",
+      "Specific technical processes for contributor agreement execution",
+      "Operational details of Community Over Code conference organization"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "The Apache Software Foundation",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383297217",
+    "revision": "1383297217",
+    "observedAt": "2026-12-08T19:14:20.200Z",
+    "sourceTimestamp": "2026-11-02T00:17:08Z",
+    "sha256": "f81a752e7d3f1a4f1e3c7643cc23202cb212c788776e4235dd5c6279d2e7c08c",
+    "excerptSha256": "f81a752e7d3f1a4f1e3c7643cc23202cb212c788776e4235dd5c6279d2e7c08c",
+    "inspectedCharacters": 13667,
+    "totalCharacters": 13667,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-d041b4b5-2207-4b92-b334-8a1ebe8260f2",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4256,
+    "outputTokens": 354
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "339be59a367f6803b56d8f9467f99efd5c2d1461545d57a9ab8c0310151ba4ea",
+  "artifactDigest": "beccc6a192ce2934706d6f330865dcbda074b1d1c7881b10cf4bda7c0b032d9e"
+}
