@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000496-85490f6fe1",
+  "topic": "AAAI/ACM Conference on AI, Ethics, and Society",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The AAAI/ACM Conference on AI, Ethics, and Society (AIES) is an annual peer-reviewed series established in 2018 that convenes computer scientists, philosophers, policymakers, and industry representatives to address ethical and societal dimensions of artificial intelligence. The conference aims to move discourse toward concrete actions ensuring responsible AI deployment. It is jointly organized by the Association for Computing Machinery (SIGAI) and the Association for the Advancement of Artificial Intelligence. As of 2025, sponsorship includes the National Science Foundation and major technology firms such as Google, Lenovo, and IBM Research, with recent sponsors also encompassing Sony, eBay, Salesforce, DeepMind, and Meta.",
+    "mechanisms": [
+      {
+        "title": "Peer-reviewed selection and interdisciplinary programming",
+        "explanation": "Accepted papers undergo academic peer review, and the program intentionally blends perspectives from computer science, philosophy, public policy, economics, law, and human-computer interaction to shape the conversation on AI ethics.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Sponsor-driven operational support",
+        "explanation": "The conference receives financial and organizational support from the National Science Foundation and various large technology companies, which fund the event and influence its scale and reach.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact criteria used for paper acceptance beyond standard academic review",
+      "Details of sponsor influence on conference topics or outcomes",
+      "Specific mechanisms for translating conference discourse into concrete societal actions",
+      "Operational logistics of the virtual and in-person event formats across years"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AAAI/ACM Conference on AI, Ethics, and Society",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369217959",
+    "revision": "1369217959",
+    "observedAt": "2026-12-08T02:20:57.872Z",
+    "sourceTimestamp": "2026-08-13T15:57:01Z",
+    "sha256": "b95959b2137d2201300a01c65ecb7a4a2eb500b839c0e7c4bf8e3e2201ebb3e1",
+    "excerptSha256": "b95959b2137d2201300a01c65ecb7a4a2eb500b839c0e7c4bf8e3e2201ebb3e1",
+    "inspectedCharacters": 7744,
+    "totalCharacters": 7744,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-1e8221ac-7c7b-472d-b9cd-f473151eb0f2",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2569,
+    "outputTokens": 356
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "a94d819c2ef783ac96fec3faefe719e6c3a055ec10611668595feea9ea223c4b",
+  "artifactDigest": "d560a22c5488428bfb28a0910595ae38d6a62b109c08dbae1dd05ef94012e386"
+}

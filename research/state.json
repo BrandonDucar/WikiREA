@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T02:20:55.409Z",
+  "updatedAt": "2026-12-08T02:21:00.628Z",
   "sequence": 496,
   "jobs": [
     {
@@ -22730,13 +22730,44 @@
       "topic": "AAAI/ACM Conference on AI, Ethics, and Society",
       "day": "2026-12-08",
       "runId": "47970024014",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T02:20:55.409Z",
       "expiresAt": "2026-12-08T02:35:55.409Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AAAI/ACM Conference on AI, Ethics, and Society",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1369217959",
+        "revision": "1369217959",
+        "observedAt": "2026-12-08T02:20:57.872Z",
+        "sourceTimestamp": "2026-08-13T15:57:01Z",
+        "sha256": "b95959b2137d2201300a01c65ecb7a4a2eb500b839c0e7c4bf8e3e2201ebb3e1",
+        "excerptSha256": "b95959b2137d2201300a01c65ecb7a4a2eb500b839c0e7c4bf8e3e2201ebb3e1",
+        "inspectedCharacters": 7744,
+        "totalCharacters": 7744,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-1e8221ac-7c7b-472d-b9cd-f473151eb0f2",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2569,
+        "outputTokens": 356
+      },
+      "packet": "research/packets/research-000496-85490f6fe1.json",
+      "packetDigest": "d560a22c5488428bfb28a0910595ae38d6a62b109c08dbae1dd05ef94012e386",
+      "finishedAt": "2026-12-08T02:21:00.628Z"
     }
   ],
   "discovered": [
@@ -24279,11 +24310,6 @@
       "title": "Closed system",
       "role": "source-curator",
       "discoveredFrom": "research-000135-b475a168df"
-    },
-    {
-      "title": "AAAI/ACM Conference on AI, Ethics, and Society",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000137-4b03a99ab9"
     },
     {
       "title": "ACM-AAAI Allen Newell Award",
@@ -30141,11 +30167,6 @@
       "discoveredFrom": "research-000342-a49b874917"
     },
     {
-      "title": "AAAI/ACM Conference on AI, Ethics, and Society",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000343-51beb6110a"
-    },
-    {
       "title": "ACM-AAAI Allen Newell Award",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000343-51beb6110a"
@@ -32086,11 +32107,6 @@
       "discoveredFrom": "research-000408-d03f056bea"
     },
     {
-      "title": "AAAI/ACM Conference on AI, Ethics, and Society",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000409-929374dc42"
-    },
-    {
       "title": "ACM-AAAI Allen Newell Award",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000409-929374dc42"
@@ -32739,6 +32755,16 @@
       "title": "Action item",
       "role": "application-tracer",
       "discoveredFrom": "research-000495-73b5074462"
+    },
+    {
+      "title": "ACM Digital Library",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000496-85490f6fe1"
+    },
+    {
+      "title": "ACM Doctoral Dissertation Award",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000496-85490f6fe1"
     }
   ],
   "reviewJobs": [
