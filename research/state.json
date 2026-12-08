@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T04:16:56.727Z",
+  "updatedAt": "2026-12-08T04:17:02.895Z",
   "sequence": 498,
   "jobs": [
     {
@@ -22824,13 +22824,44 @@
       "topic": "Ascalaph Designer",
       "day": "2026-12-08",
       "runId": "47985321968",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T04:16:56.727Z",
       "expiresAt": "2026-12-08T04:31:56.727Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Ascalaph Designer",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388560842",
+        "revision": "1388560842",
+        "observedAt": "2026-12-08T04:16:59.506Z",
+        "sourceTimestamp": "2026-11-28T20:14:30Z",
+        "sha256": "f424cf34493e625bacb2842290617db3282362db4a780bb9957a1d6ee55f8bb9",
+        "excerptSha256": "f424cf34493e625bacb2842290617db3282362db4a780bb9957a1d6ee55f8bb9",
+        "inspectedCharacters": 7698,
+        "totalCharacters": 7698,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-6229a5d3-ad20-4948-ab3e-bbc65889d505",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2862,
+        "outputTokens": 342
+      },
+      "packet": "research/packets/research-000498-aa9503b804.json",
+      "packetDigest": "ba33984dba7e7f1e4de929ee0e63011c2cb07369cf83953b59b9d65c0a568885",
+      "finishedAt": "2026-12-08T04:17:02.895Z"
     }
   ],
   "discovered": [
@@ -22908,11 +22939,6 @@
       "title": "Amplitude Studios",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000045-2c63cde39a"
-    },
-    {
-      "title": "Ascalaph Designer",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000046-1f8c528ae6"
     },
     {
       "title": "CHARMM",
@@ -32833,6 +32859,11 @@
       "title": "2020 United States federal government data breach",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000497-27553cf841"
+    },
+    {
+      "title": "ACES (computational chemistry)",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000498-aa9503b804"
     }
   ],
   "reviewJobs": [

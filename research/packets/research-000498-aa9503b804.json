@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000498-aa9503b804",
+  "topic": "Ascalaph Designer",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Ascalaph Designer is a free, open-source molecular modelling program for general-purpose simulation and design. It provides a graphical interface to connect with quantum and classical engines such as ORCA, NWChem, Firefly, CP2K, and MDynaMix. Users can build molecular models including polymers, proteins, nucleic acids, and lipid bilayers, and perform geometry optimization, molecular dynamics, and quantum chemistry calculations using various force fields and water models.",
+    "mechanisms": [
+      {
+        "title": "Graphical integration with external simulation engines",
+        "explanation": "The software acts as a graphical front-end that interfaces with external quantum and classical chemistry packages. It provides the user interface and model-building tools while delegating the underlying computational tasks to connected engines such as ORCA for quantum chemistry or MDynaMix for molecular dynamics.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Molecular model building and force field application",
+        "explanation": "Ascalaph Designer includes tools for constructing molecular models such as proteins, nucleic acids, polymers, and lipid bilayers. It supports application of force fields including AMBER-OPLS families and the Flexible SPC water model for simulation setups.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal architecture of the graphical-to-engine communication layer",
+      "Proprietary or undocumented components within the licensed software bundle",
+      "Details of how specific quantum chemistry methods are selected or configured within the interface",
+      "Whether the program includes automated workflow generation or manual setup requirements"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Ascalaph Designer",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388560842",
+    "revision": "1388560842",
+    "observedAt": "2026-12-08T04:16:59.506Z",
+    "sourceTimestamp": "2026-11-28T20:14:30Z",
+    "sha256": "f424cf34493e625bacb2842290617db3282362db4a780bb9957a1d6ee55f8bb9",
+    "excerptSha256": "f424cf34493e625bacb2842290617db3282362db4a780bb9957a1d6ee55f8bb9",
+    "inspectedCharacters": 7698,
+    "totalCharacters": 7698,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-6229a5d3-ad20-4948-ab3e-bbc65889d505",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2862,
+    "outputTokens": 342
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "2313a64ee06e35d12d164f466bcdb4504c0cfab5f22d40dde2aeb9e253d298c0",
+  "artifactDigest": "ba33984dba7e7f1e4de929ee0e63011c2cb07369cf83953b59b9d65c0a568885"
+}
