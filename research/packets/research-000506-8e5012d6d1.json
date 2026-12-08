@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000506-8e5012d6d1",
+  "topic": "ACM-AAAI Allen Newell Award",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The ACM-AAAI Allen Newell Award is an endowed $10,000 prize presented to an individual for career contributions that have breadth within computer science or bridge computer science and other disciplines. It is supported by the Association for the Advancement of Artificial Intelligence (AAAI), the Association for Computing Machinery (ACM), and individual contributors. The award has been given annually since 1994 to notable figures in AI, robotics, and related fields, reflecting a tradition of recognizing interdisciplinary impact rather than narrow specialization.",
+    "mechanisms": [
+      {
+        "title": "Selection criteria",
+        "explanation": "The award recognizes individuals whose career contributions have broad impact within computer science or cross disciplinary boundaries. It is not limited to AI specialists but honors work that bridges fields or provides wide-ranging influence across the discipline.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Award structure and support",
+        "explanation": "The prize is an endowed award of $10,000, jointly supported by AAAI, ACM, and individual contributions. The award is presented annually, with a new recipient selected each year from a pool of distinguished nominees.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The specific selection process and nomination procedures used to choose recipients",
+      "Whether the award considers only published research or also includes broader societal contributions",
+      "The exact criteria used to determine \"breadth within computer science\" versus deep specialization",
+      "Whether recipients are expected to have made contributions specifically to AI or may come from adjacent fields"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Association for the Advancement of Artificial Intelligence",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388955694",
+    "revision": "1388955694",
+    "observedAt": "2026-12-08T14:15:44.600Z",
+    "sourceTimestamp": "2026-12-01T02:34:05Z",
+    "sha256": "702a000b96ea74c253b8ed75877ada4c0be013ad589bf179b8ba74d5335595ce",
+    "excerptSha256": "702a000b96ea74c253b8ed75877ada4c0be013ad589bf179b8ba74d5335595ce",
+    "inspectedCharacters": 10159,
+    "totalCharacters": 10159,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e2b9ed5d-e834-4576-a3cf-40e2ff092bd5",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3148,
+    "outputTokens": 349
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b922b013eeaab7c324fc2fe4be57054f030be8ef14d930c749e5327f65b50cc9",
+  "artifactDigest": "4bb1ced9e9959d915ebeb677471dc8a0df7870bbcf5f19d796be0ca6f183f54b"
+}

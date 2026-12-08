@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T14:15:41.623Z",
+  "updatedAt": "2026-12-08T14:15:50.712Z",
   "sequence": 506,
   "jobs": [
     {
@@ -23171,13 +23171,44 @@
       "topic": "ACM-AAAI Allen Newell Award",
       "day": "2026-12-08",
       "runId": "48079287810",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T14:15:41.623Z",
       "expiresAt": "2026-12-08T14:30:41.623Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Association for the Advancement of Artificial Intelligence",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388955694",
+        "revision": "1388955694",
+        "observedAt": "2026-12-08T14:15:44.600Z",
+        "sourceTimestamp": "2026-12-01T02:34:05Z",
+        "sha256": "702a000b96ea74c253b8ed75877ada4c0be013ad589bf179b8ba74d5335595ce",
+        "excerptSha256": "702a000b96ea74c253b8ed75877ada4c0be013ad589bf179b8ba74d5335595ce",
+        "inspectedCharacters": 10159,
+        "totalCharacters": 10159,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-e2b9ed5d-e834-4576-a3cf-40e2ff092bd5",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3148,
+        "outputTokens": 349
+      },
+      "packet": "research/packets/research-000506-8e5012d6d1.json",
+      "packetDigest": "4bb1ced9e9959d915ebeb677471dc8a0df7870bbcf5f19d796be0ca6f183f54b",
+      "finishedAt": "2026-12-08T14:15:50.712Z"
     }
   ],
   "discovered": [
@@ -24675,11 +24706,6 @@
       "title": "Closed system",
       "role": "source-curator",
       "discoveredFrom": "research-000135-b475a168df"
-    },
-    {
-      "title": "ACM-AAAI Allen Newell Award",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000137-4b03a99ab9"
     },
     {
       "title": "ACM-W",
@@ -30512,11 +30538,6 @@
       "discoveredFrom": "research-000342-a49b874917"
     },
     {
-      "title": "ACM-AAAI Allen Newell Award",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000343-51beb6110a"
-    },
-    {
       "title": "ACM-W",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000343-51beb6110a"
@@ -32452,11 +32473,6 @@
       "discoveredFrom": "research-000408-d03f056bea"
     },
     {
-      "title": "ACM-AAAI Allen Newell Award",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000409-929374dc42"
-    },
-    {
       "title": "ACM-W",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000409-929374dc42"
@@ -33180,6 +33196,21 @@
       "title": "4-bit computing",
       "role": "application-tracer",
       "discoveredFrom": "research-000505-90a5221f0f"
+    },
+    {
+      "title": "AAAI Fellow",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000506-8e5012d6d1"
+    },
+    {
+      "title": "AAAI Squirrel AI Award for Artificial Intelligence for the Benefit of Humanity",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000506-8e5012d6d1"
+    },
+    {
+      "title": "Alan Mackworth",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000506-8e5012d6d1"
     }
   ],
   "reviewJobs": [
