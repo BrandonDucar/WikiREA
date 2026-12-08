@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000513-5286e07b9a",
+  "topic": "ARINC",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ARINC (Aeronautical Radio, Incorporated), active 1929–2018, was a major provider of transport communications and systems engineering solutions. It developed and maintained industry standards for avionics hardware, data buses, and ground-based radio infrastructure. After acquisition by Rockwell Collins and subsequent merger into Collins Aerospace, ARINC's standardization and services operations continue under new ownership, serving aviation, defense, healthcare, and transportation sectors globally.",
+    "mechanisms": [
+      {
+        "title": "ARINC Standards Development",
+        "explanation": "ARINC standards are prepared by the Airlines Electronic Engineering Committee (AEEC), where aviation suppliers contribute in support of airline customers. These standards define data bus characteristics, installation guidelines, form factors, and data transmission protocols used across aircraft systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Ground-Based Radio Coordination and Compliance",
+        "explanation": "ARINC served as the airline industry's single licensee and coordinator of radio communication outside government, managing ground-based aeronautical radio stations and ensuring compliance with regulatory rules. This role formed the base technology for its later expansion into broader transport communications.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The exact technical implementation of ARINC's proprietary data loading protocols over various bus types",
+      "Details of ARINC's internal software architecture for its global data network services",
+      "The specific technical mechanisms governing ARINC's cybersecurity solutions for critical infrastructure",
+      "How ARINC's line-replaceable unit tray and box standards were technically engineered for rapid electronics replacement"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ARINC",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389790024",
+    "revision": "1389790024",
+    "observedAt": "2026-12-08T22:13:14.260Z",
+    "sourceTimestamp": "2026-12-05T18:36:45Z",
+    "sha256": "ef85e312bad25cb79f631bdf636812e11fd045e340dd34c47581ebf7ff357dff",
+    "excerptSha256": "bf07032e124653322be11b01919b3278806700160cea703e9ec113891e21f1c9",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 22584,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-c7349c7b-ba31-4942-b7da-1487c0fa0b37",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3966,
+    "outputTokens": 361
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "378f0a9e729d4741d99eda742ea1c90f142a450ba4e108231a2eebc74ec5a9d3",
+  "artifactDigest": "ce058f7f31ca70169fb73d948c3052bf19cc08796e131d08be4415d6f1798358"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T22:13:11.695Z",
+  "updatedAt": "2026-12-08T22:13:16.792Z",
   "sequence": 513,
   "jobs": [
     {
@@ -23502,13 +23502,44 @@
       "topic": "ARINC",
       "day": "2026-12-08",
       "runId": "48173928763",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T22:13:11.695Z",
       "expiresAt": "2026-12-08T22:28:11.695Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ARINC",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389790024",
+        "revision": "1389790024",
+        "observedAt": "2026-12-08T22:13:14.260Z",
+        "sourceTimestamp": "2026-12-05T18:36:45Z",
+        "sha256": "ef85e312bad25cb79f631bdf636812e11fd045e340dd34c47581ebf7ff357dff",
+        "excerptSha256": "bf07032e124653322be11b01919b3278806700160cea703e9ec113891e21f1c9",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 22584,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-c7349c7b-ba31-4942-b7da-1487c0fa0b37",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3966,
+        "outputTokens": 361
+      },
+      "packet": "research/packets/research-000513-5286e07b9a.json",
+      "packetDigest": "ce058f7f31ca70169fb73d948c3052bf19cc08796e131d08be4415d6f1798358",
+      "finishedAt": "2026-12-08T22:13:16.792Z"
     }
   ],
   "discovered": [
@@ -24636,11 +24667,6 @@
       "title": "Al-Khwarizmi",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000123-3077e526fe"
-    },
-    {
-      "title": "ARINC",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000124-70e6f775d4"
     },
     {
       "title": "Aircraft Information Management System",
@@ -33511,6 +33537,11 @@
       "title": "Alexander Aitken",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000512-2a7a3036e6"
+    },
+    {
+      "title": "AN/ART-13",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000513-5286e07b9a"
     }
   ],
   "reviewJobs": [
