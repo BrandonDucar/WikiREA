@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000284-7e21c9c555-review-8a640bd3d9",
+  "parentJobId": "research-000284-7e21c9c555",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "70cc08f3c96a3b806b6ee8d7c1aa49052f23515810904b8bf552435a9df3108d",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adapter pattern",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388149812",
+    "revision": "1388149812",
+    "observedAt": "2026-11-27T10:16:06.593Z",
+    "sourceTimestamp": "2026-11-26T20:30:48Z",
+    "sha256": "1dc10c8099408bbf1b0770fde1a60cc14f08379be517e4f161897bd3b7e843e4",
+    "excerptSha256": "1dc10c8099408bbf1b0770fde1a60cc14f08379be517e4f161897bd3b7e843e4",
+    "inspectedCharacters": 8765,
+    "totalCharacters": 8765,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition of adapter pattern resolving interface incompatibility via separate adapter class",
+      "Mechanisms correctly distinguish object adapter (delegation at runtime) and class adapter (inheritance at compile-time) as described in source",
+      "Unknowns appropriately identify implementation-specific concerns not covered in source material",
+      "No unsupported mechanisms or invented execution details present",
+      "Source citations align with referenced content from GoF and Head First Design Patterns"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-448f88f7-7ff0-4b6e-a20c-18c6a76c167a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2778,
+    "outputTokens": 100
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
