@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T10:15:45.962Z",
-  "sequence": 503,
+  "updatedAt": "2026-12-08T12:21:25.400Z",
+  "sequence": 504,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23070,6 +23070,20 @@
       "packet": "research/packets/research-000503-d39be2b6a6.json",
       "packetDigest": "fd0f7328a4cc0205cff78827c6cc35b3e7182eec131d6baeedb66b5f83c5c9cb",
       "finishedAt": "2026-12-08T10:15:45.962Z"
+    },
+    {
+      "id": "research-000504-95288aac19",
+      "role": "source-curator",
+      "topic": "Architectural analytics",
+      "day": "2026-12-08",
+      "runId": "48058753416",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T12:21:25.400Z",
+      "expiresAt": "2026-12-08T12:36:25.400Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
