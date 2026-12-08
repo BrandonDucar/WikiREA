@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T09:17:12.159Z",
+  "updatedAt": "2026-12-08T09:17:22.896Z",
   "sequence": 502,
   "jobs": [
     {
@@ -22983,13 +22983,44 @@
       "topic": "Algebraic graph theory",
       "day": "2026-12-08",
       "runId": "48027808138",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T09:17:12.159Z",
       "expiresAt": "2026-12-08T09:32:12.159Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Algebraic graph theory",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1328248521",
+        "revision": "1328248521",
+        "observedAt": "2026-12-08T09:17:14.820Z",
+        "sourceTimestamp": "2025-12-18T19:13:37Z",
+        "sha256": "324eedf10b02afbdb48533b60deb3b0b64fdbb55233ba8c713d270975acd2a8d",
+        "excerptSha256": "324eedf10b02afbdb48533b60deb3b0b64fdbb55233ba8c713d270975acd2a8d",
+        "inspectedCharacters": 7004,
+        "totalCharacters": 7004,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-cc33b385-fa87-4b62-83ee-5ba3ad9f99fb",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2194,
+        "outputTokens": 355
+      },
+      "packet": "research/packets/research-000502-8201a24dd0.json",
+      "packetDigest": "473620e59487a7b9fe7d7190490fc5d88b854d2787b7d8221b74de280fc53569",
+      "finishedAt": "2026-12-08T09:17:22.896Z"
     }
   ],
   "discovered": [
@@ -23897,11 +23928,6 @@
       "title": "Bernard Cousino",
       "role": "music-events",
       "discoveredFrom": "research-000112-53ff8e8db5"
-    },
-    {
-      "title": "Algebraic graph theory",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000113-1521ddfec4"
     },
     {
       "title": "Alternant matrix",
@@ -32992,6 +33018,11 @@
       "title": "\"Weird Al\" Yankovic's Greatest Hits",
       "role": "music-events",
       "discoveredFrom": "research-000501-e3cd2047d7"
+    },
+    {
+      "title": "Algebraic combinatorics",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000502-8201a24dd0"
     }
   ],
   "reviewJobs": [

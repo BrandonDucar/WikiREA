@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000502-8201a24dd0",
+  "topic": "Algebraic graph theory",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Algebraic graph theory applies algebraic methods to graph problems, distinct from geometric, combinatorial, or algorithmic approaches. It has three main branches: using linear algebra to study graph spectra (especially adjacency and Laplacian matrices), using group theory to analyze symmetry and automorphism groups, and studying graph invariants like chromatic and Tutte polynomials. The field connects symmetry to spectral properties and has historically motivated attempts to prove the four color theorem.",
+    "mechanisms": [
+      {
+        "title": "Spectral analysis via linear algebra",
+        "explanation": "Studies the spectrum of a graph's adjacency or Laplacian matrix to relate spectral properties to graph structure. For example, a connected graph with diameter D has at least D+1 distinct spectral values, and highly symmetrical graphs like the Petersen graph have few distinct spectral values reflecting their symmetry.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Group-theoretic symmetry analysis",
+        "explanation": "Examines graphs through automorphism groups and Cayley graphs constructed from group structure. All groups can be represented as automorphism groups of connected graphs, and Cayley graphs encode group properties in their spectrum via irreducible characters. Symmetry properties of a graph are reflected in its spectral values.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Characterization of graphs sharing identical chromatic polynomials",
+      "Determination of which polynomials qualify as chromatic polynomials",
+      "Precise mechanisms linking specific group structures to spectral properties beyond general reflections of symmetry",
+      "Complete classification of which vertex-transitive graphs are Cayley graphs versus those with non-group symmetry origins"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Algebraic graph theory",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1328248521",
+    "revision": "1328248521",
+    "observedAt": "2026-12-08T09:17:14.820Z",
+    "sourceTimestamp": "2025-12-18T19:13:37Z",
+    "sha256": "324eedf10b02afbdb48533b60deb3b0b64fdbb55233ba8c713d270975acd2a8d",
+    "excerptSha256": "324eedf10b02afbdb48533b60deb3b0b64fdbb55233ba8c713d270975acd2a8d",
+    "inspectedCharacters": 7004,
+    "totalCharacters": 7004,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-cc33b385-fa87-4b62-83ee-5ba3ad9f99fb",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2194,
+    "outputTokens": 355
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "7b8b2305318a6dcd2ae5f49516b2e01830a634db4e69734309edde9f923f23a2",
+  "artifactDigest": "473620e59487a7b9fe7d7190490fc5d88b854d2787b7d8221b74de280fc53569"
+}
