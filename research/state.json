@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T03:28:15.452Z",
-  "sequence": 497,
+  "updatedAt": "2026-12-08T04:16:56.727Z",
+  "sequence": 498,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22817,6 +22817,20 @@
       "packet": "research/packets/research-000497-27553cf841.json",
       "packetDigest": "d214cba4afc457974c4dd64011436a196ee0234a4ce78f39b133368c23f33cf4",
       "finishedAt": "2026-12-08T03:17:13.014Z"
+    },
+    {
+      "id": "research-000498-aa9503b804",
+      "role": "simulation-researcher",
+      "topic": "Ascalaph Designer",
+      "day": "2026-12-08",
+      "runId": "47985321968",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T04:16:56.727Z",
+      "expiresAt": "2026-12-08T04:31:56.727Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
