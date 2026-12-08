@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T17:25:22.078Z",
-  "sequence": 508,
+  "updatedAt": "2026-12-08T18:18:29.419Z",
+  "sequence": 509,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23307,6 +23307,20 @@
       "packet": "research/packets/research-000508-feddd59c95.json",
       "packetDigest": "a4951749978fd1464cac378025a9abc01912aec73068441ae87dece90646b570",
       "finishedAt": "2026-12-08T16:18:05.700Z"
+    },
+    {
+      "id": "research-000509-ff6d08721e",
+      "role": "hardware-interoperability-scout",
+      "topic": "Acre",
+      "day": "2026-12-08",
+      "runId": "48128576993",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T18:18:29.419Z",
+      "expiresAt": "2026-12-08T18:33:29.419Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
