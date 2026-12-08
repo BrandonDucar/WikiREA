@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T12:21:31.716Z",
-  "sequence": 504,
+  "updatedAt": "2026-12-08T13:15:57.267Z",
+  "sequence": 505,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23115,6 +23115,20 @@
       "packet": "research/packets/research-000504-95288aac19.json",
       "packetDigest": "036d76d908119843d02f8c5de03b32ca0cf20fdf2a41e176d512ca25743fda0d",
       "finishedAt": "2026-12-08T12:21:31.716Z"
+    },
+    {
+      "id": "research-000505-90a5221f0f",
+      "role": "application-tracer",
+      "topic": "26-bit",
+      "day": "2026-12-08",
+      "runId": "48068205810",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T13:15:57.267Z",
+      "expiresAt": "2026-12-08T13:30:57.267Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
