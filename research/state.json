@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T01:26:32.037Z",
-  "sequence": 495,
+  "updatedAt": "2026-12-08T02:20:55.409Z",
+  "sequence": 496,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22723,6 +22723,20 @@
       "packet": "research/packets/research-000495-73b5074462.json",
       "packetDigest": "7a0bb75d09793c2a85117a720bba2cfef9a97bba7f6fa3f1e59a73a9d2bf824e",
       "finishedAt": "2026-12-08T01:17:23.359Z"
+    },
+    {
+      "id": "research-000496-85490f6fe1",
+      "role": "runtime-researcher",
+      "topic": "AAAI/ACM Conference on AI, Ethics, and Society",
+      "day": "2026-12-08",
+      "runId": "47970024014",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T02:20:55.409Z",
+      "expiresAt": "2026-12-08T02:35:55.409Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
