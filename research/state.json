@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T16:17:59.132Z",
+  "updatedAt": "2026-12-08T16:18:05.700Z",
   "sequence": 508,
   "jobs": [
     {
@@ -23265,13 +23265,44 @@
       "topic": "CHARMM",
       "day": "2026-12-08",
       "runId": "48104107952",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T16:17:59.132Z",
       "expiresAt": "2026-12-08T16:32:59.132Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "CHARMM",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388742346",
+        "revision": "1388742346",
+        "observedAt": "2026-12-08T16:18:01.541Z",
+        "sourceTimestamp": "2026-11-29T21:55:25Z",
+        "sha256": "bfe4a863833b6e0d4cfcfd4341b1fe4e547591c0504cc3f7ca78c4d755cded7f",
+        "excerptSha256": "faf3a831d9a73fe915b4a6e22388e518e531a8df2e0a18af4f17c0d0cb7c425f",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 17499,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-fd786dc4-b75a-4409-933d-4e84c1b0e840",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4603,
+        "outputTokens": 393
+      },
+      "packet": "research/packets/research-000508-feddd59c95.json",
+      "packetDigest": "a4951749978fd1464cac378025a9abc01912aec73068441ae87dece90646b570",
+      "finishedAt": "2026-12-08T16:18:05.700Z"
     }
   ],
   "discovered": [
@@ -23339,11 +23370,6 @@
       "title": "Amplitude Studios",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000045-2c63cde39a"
-    },
-    {
-      "title": "CHARMM",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000046-1f8c528ae6"
     },
     {
       "title": "CP2K",
@@ -33274,6 +33300,11 @@
       "title": "'",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000507-334ddf6a83"
+    },
+    {
+      "title": "AIMAll",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000508-feddd59c95"
     }
   ],
   "reviewJobs": [

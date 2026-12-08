@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000508-feddd59c95",
+  "topic": "CHARMM",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "CHARMM is a widely used molecular dynamics software package and associated force fields developed since 1983 under Martin Karplus at Harvard. It provides tools for energy minimization, production dynamics, and advanced methods such as free energy perturbation and QM/MM. The package includes additive and polarizable force fields for proteins, nucleic acids, lipids, and drug-like molecules, with parameters downloadable from the Mackerell website.",
+    "mechanisms": [
+      {
+        "title": "Classical force field terms",
+        "explanation": "CHARMM uses bonded terms (bond stretching, angle bending, dihedral rotation, improper out-of-plane bending, and Urey-Bradley cross-terms) and nonbonded terms (Lennard-Jones 12-6 and Coulombic electrostatics with a distance-dependent dielectric) to compute potential energy. The dihedral term employs a periodic cosine function with periodicity and phase shift.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Force field parametrization and variants",
+        "explanation": "Protein force fields such as CHARMM19, CHARMM22, and CHARMM36 are parametrized from quantum chemical calculations and validated against biomolecular data. Specialized variants include CHARMM22/CMAP for nucleic acids, CHARMM36m for membrane systems, and CHARMM36IDPSFF for implicit solvent. Polarizable extensions use either a fluctuating charge (CHEQ) model or a Drude oscillator model.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact implementation details of the source code internals",
+      "Complete reverse engineering of the executable program",
+      "Physical teardown or low-level debugging of the software",
+      "Assertions of correctness or guaranteed accuracy for all molecular systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "CHARMM",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388742346",
+    "revision": "1388742346",
+    "observedAt": "2026-12-08T16:18:01.541Z",
+    "sourceTimestamp": "2026-11-29T21:55:25Z",
+    "sha256": "bfe4a863833b6e0d4cfcfd4341b1fe4e547591c0504cc3f7ca78c4d755cded7f",
+    "excerptSha256": "faf3a831d9a73fe915b4a6e22388e518e531a8df2e0a18af4f17c0d0cb7c425f",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 17499,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-fd786dc4-b75a-4409-933d-4e84c1b0e840",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4603,
+    "outputTokens": 393
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "6c3380afdbcdfb88fcb46119a823d274de2c8f3a922e765d8e5cd04b5c28a639",
+  "artifactDigest": "a4951749978fd1464cac378025a9abc01912aec73068441ae87dece90646b570"
+}
