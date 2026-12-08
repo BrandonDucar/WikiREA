@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000287-541467df9c-review-8a640bd3d9",
+  "parentJobId": "research-000287-541467df9c",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "f2f57a5ffe71622a8bee0ca175b27b2369662692823c3c64eed9a737aae20581",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Asynchronous I/O",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386866695",
+    "revision": "1386866695",
+    "observedAt": "2026-11-27T14:15:50.744Z",
+    "sourceTimestamp": "2026-11-21T02:58:53Z",
+    "sha256": "bcc5154302266dc3c9cdc1a881f40dc8e385147059ee5bc0f9afd3d8519a88f4",
+    "excerptSha256": "87d803b64320ee1c42c995ccbd19478e18c77297f0f17a4c4d41403d7a54de1b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 25590,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definitions of asynchronous I/O vs synchronous/non-blocking I/O",
+      "Mechanisms correctly capture polling/select loops and completion queues/ports as described in source",
+      "Unknowns properly identify gaps not addressed in source (hardware interrupt/DMA interaction, callback vs queue trade-offs, emulation mapping, workload impact)",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'may increase latency' and 'can waste CPU cycles' preserved from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-344e5fd4-2904-480f-8430-0bf331f00362",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3668,
+    "outputTokens": 111
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
