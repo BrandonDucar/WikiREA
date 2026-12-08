@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T06:24:11.218Z",
-  "sequence": 499,
+  "updatedAt": "2026-12-08T07:16:28.849Z",
+  "sequence": 500,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22882,6 +22882,20 @@
       "costUsdReported": null,
       "error": "DISAMBIGUATION_REQUIRES_CURATOR",
       "finishedAt": "2026-12-08T06:24:11.218Z"
+    },
+    {
+      "id": "research-000500-6a846b2387",
+      "role": "market-data-researcher",
+      "topic": "Application security",
+      "day": "2026-12-08",
+      "runId": "48009183470",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T07:16:28.849Z",
+      "expiresAt": "2026-12-08T07:31:28.849Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
