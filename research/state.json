@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T05:26:09.841Z",
-  "sequence": 498,
+  "updatedAt": "2026-12-08T06:24:08.859Z",
+  "sequence": 499,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22866,6 +22866,20 @@
       "packet": "research/packets/research-000498-aa9503b804.json",
       "packetDigest": "ba33984dba7e7f1e4de929ee0e63011c2cb07369cf83953b59b9d65c0a568885",
       "finishedAt": "2026-12-08T04:17:02.895Z"
+    },
+    {
+      "id": "research-000499-9b35c9ab28",
+      "role": "hardware-interoperability-scout",
+      "topic": "AWG (disambiguation)",
+      "day": "2026-12-08",
+      "runId": "48001905961",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T06:24:08.859Z",
+      "expiresAt": "2026-12-08T06:39:08.859Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
