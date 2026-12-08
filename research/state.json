@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T01:17:17.217Z",
+  "updatedAt": "2026-12-08T01:17:23.359Z",
   "sequence": 495,
   "jobs": [
     {
@@ -22685,13 +22685,44 @@
       "topic": "Compendium (software)",
       "day": "2026-12-08",
       "runId": "47961242858",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-08T01:17:17.217Z",
       "expiresAt": "2026-12-08T01:32:17.217Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Compendium (software)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388560392",
+        "revision": "1388560392",
+        "observedAt": "2026-12-08T01:17:19.921Z",
+        "sourceTimestamp": "2026-11-28T20:11:33Z",
+        "sha256": "8ec53892d481afa43fadf07ce95698be6337ba697a7e52b294508d9cadda2528",
+        "excerptSha256": "b76542cfeecf0f86380002c13ac9419494efd6ebb61cb4f402cfd129e1347519",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 14800,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-bff49ef7-f27c-4194-8d75-f65ba4bac94f",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4442,
+        "outputTokens": 364
+      },
+      "packet": "research/packets/research-000495-73b5074462.json",
+      "packetDigest": "7a0bb75d09793c2a85117a720bba2cfef9a97bba7f6fa3f1e59a73a9d2bf824e",
+      "finishedAt": "2026-12-08T01:17:23.359Z"
     }
   ],
   "discovered": [
@@ -23396,11 +23427,6 @@
       "discoveredFrom": "research-000092-ae38ab61a5"
     },
     {
-      "title": "Analytics (disambiguation)",
-      "role": "source-curator",
-      "discoveredFrom": "research-000095-c22e5b3064"
-    },
-    {
       "title": "Architectural analytics",
       "role": "source-curator",
       "discoveredFrom": "research-000095-c22e5b3064"
@@ -23419,11 +23445,6 @@
       "title": "Behavioral analytics",
       "role": "source-curator",
       "discoveredFrom": "research-000095-c22e5b3064"
-    },
-    {
-      "title": "Compendium (software)",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000096-72085958da"
     },
     {
       "title": ".NET Compact Framework controls",
@@ -32694,6 +32715,16 @@
       "title": "Alston Scott Householder",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000493-e88db3a5ac"
+    },
+    {
+      "title": "ATLAS.ti",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000495-73b5074462"
+    },
+    {
+      "title": "Action item",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000495-73b5074462"
     }
   ],
   "reviewJobs": [

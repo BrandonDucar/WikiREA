@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000495-73b5074462",
+  "topic": "Compendium (software)",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Compendium is a discontinued, open-source Java social science program that visualizes ideas and arguments as node-link diagrams. It operationalizes the IBIS issue-based mapping structure, augmented with hypertext and database interoperability. Users collaboratively map questions, answers, arguments, and decisions using default node types and relationship categories. The application supports drag-and-drop media, keyword tagging, and dialogue mapping for group facilitation. It can operate with internal Apache Derby or external MySQL databases, enabling networked concurrency. Development originated in the 1990s from IBIS and earlier hypertext tools, with source code released under GNU LGPL in 2009. The CompendiumNG community continues development.",
+    "mechanisms": [
+      {
+        "title": "IBIS-based node-link mapping",
+        "explanation": "Compendium structures user input as nodes (questions, answers, arguments, decisions) connected by associative, transitive, or categorical relationships, operationalizing the Issue-Based Information System notation first developed by Horst Rittel.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Database-backed concurrency and views",
+        "explanation": "The software supports concurrent multi-user editing and differing visual perspectives when configured with an external MySQL database; an internal Apache Derby option is also available for single-user or offline use.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal data structures for node persistence",
+      "Details of the concurrency control mechanism in MySQL mode",
+      "Whether the discontinued status reflects unresolved bugs or intentional abandonment",
+      "Full scope of third-party template compatibility beyond documented argumentation schemes"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Compendium (software)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388560392",
+    "revision": "1388560392",
+    "observedAt": "2026-12-08T01:17:19.921Z",
+    "sourceTimestamp": "2026-11-28T20:11:33Z",
+    "sha256": "8ec53892d481afa43fadf07ce95698be6337ba697a7e52b294508d9cadda2528",
+    "excerptSha256": "b76542cfeecf0f86380002c13ac9419494efd6ebb61cb4f402cfd129e1347519",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 14800,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-bff49ef7-f27c-4194-8d75-f65ba4bac94f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4442,
+    "outputTokens": 364
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "8aa8fc5b6844b8e35fa080491524c8059b47028ef5439b13108ef615b15ae71a",
+  "artifactDigest": "7a0bb75d09793c2a85117a720bba2cfef9a97bba7f6fa3f1e59a73a9d2bf824e"
+}
