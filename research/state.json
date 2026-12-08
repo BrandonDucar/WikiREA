@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T00:34:32.156Z",
-  "sequence": 494,
+  "updatedAt": "2026-12-08T01:17:17.217Z",
+  "sequence": 495,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -22678,6 +22678,20 @@
       "costUsdReported": null,
       "error": "DISAMBIGUATION_REQUIRES_CURATOR",
       "finishedAt": "2026-12-08T00:34:32.156Z"
+    },
+    {
+      "id": "research-000495-73b5074462",
+      "role": "application-tracer",
+      "topic": "Compendium (software)",
+      "day": "2026-12-08",
+      "runId": "47961242858",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T01:17:17.217Z",
+      "expiresAt": "2026-12-08T01:32:17.217Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
