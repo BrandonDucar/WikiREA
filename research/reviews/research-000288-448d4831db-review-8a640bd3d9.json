@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000288-448d4831db-review-8a640bd3d9",
+  "parentJobId": "research-000288-448d4831db",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "b12edcd8a6e842bcdf22f0216268c536d17741cb6e4f14d9ef3d198ec55ea766",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Adventure Game Interpreter",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373073835",
+    "revision": "1373073835",
+    "observedAt": "2026-11-27T15:15:26.127Z",
+    "sourceTimestamp": "2026-09-03T22:36:31Z",
+    "sha256": "854484767eec7f7d0af5eb2696b1b151a8317745fc221fe413549b46dafb6c43",
+    "excerptSha256": "f4f87d017d6096d6e8e54d7f052038512d7b80d5f5edfcb78e88c816819aec60",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 14709,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content about AGI development, technical design, and replacement by SCI",
+      "Mechanisms correctly describe Game Adaptation Language compilation and off-screen buffer/bit-blit approach with proper source attribution",
+      "Unknowns appropriately identify gaps not covered in source material",
+      "No unsupported mechanisms or invented execution details present",
+      "Preserves qualifiers like 'principally developed for 16-bit' and 'beginning with AGI version 2' from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-5a0fa27d-722b-4405-8d15-1373b9114dfc",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5018,
+    "outputTokens": 109
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
