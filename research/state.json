@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T15:26:03.376Z",
-  "sequence": 507,
+  "updatedAt": "2026-12-08T16:17:59.132Z",
+  "sequence": 508,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23258,6 +23258,20 @@
       "packet": "research/packets/research-000507-334ddf6a83.json",
       "packetDigest": "68f676dadb23e1bf210c1358448c2662f78e1bbbd338f21377d9004552c9aab8",
       "finishedAt": "2026-12-08T15:15:29.444Z"
+    },
+    {
+      "id": "research-000508-feddd59c95",
+      "role": "simulation-researcher",
+      "topic": "CHARMM",
+      "day": "2026-12-08",
+      "runId": "48104107952",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T16:17:59.132Z",
+      "expiresAt": "2026-12-08T16:32:59.132Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
