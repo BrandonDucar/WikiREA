@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000286-d919fc3e30-review-8a640bd3d9",
+  "parentJobId": "research-000286-d919fc3e30",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "31f4b8bc8c21bc0c6c313bb6ed5accd72e100bde00171da5bfa1fcf8f2f8b1b2",
+  "sourcePin": {
+    "id": "S1",
+    "title": "AMSD Ariadna",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386927525",
+    "revision": "1386927525",
+    "observedAt": "2026-11-27T13:15:30.619Z",
+    "sourceTimestamp": "2026-11-21T13:58:53Z",
+    "sha256": "fe5a5e322a35f1f418a9b24cd0ec70910bbc49b98477cdace11273d561a070ca",
+    "excerptSha256": "fe5a5e322a35f1f418a9b24cd0ec70910bbc49b98477cdace11273d561a070ca",
+    "inspectedCharacters": 3251,
+    "totalCharacters": 3251,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source claims about release year, developer, platform, features, and market outcome",
+      "Mechanisms correctly capture platform/feature details and market positioning from source",
+      "Unknowns appropriately identify gaps not addressed in source",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'struggled to compete' and 'eventual discontinuation' match source language"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-d7d7ec9f-e476-4770-ba99-4f912c2a695a",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1457,
+    "outputTokens": 90
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
