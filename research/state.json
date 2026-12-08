@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T21:25:13.915Z",
-  "sequence": 512,
+  "updatedAt": "2026-12-08T22:13:11.695Z",
+  "sequence": 513,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23495,6 +23495,20 @@
       "packet": "research/packets/research-000512-2a7a3036e6.json",
       "packetDigest": "25c7a48cc5749d8a13be62a44f182b6aec0cc22902475cb4cfeba3350a4ff07d",
       "finishedAt": "2026-12-08T21:14:15.089Z"
+    },
+    {
+      "id": "research-000513-5286e07b9a",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "ARINC",
+      "day": "2026-12-08",
+      "runId": "48173928763",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-08T22:13:11.695Z",
+      "expiresAt": "2026-12-08T22:28:11.695Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
