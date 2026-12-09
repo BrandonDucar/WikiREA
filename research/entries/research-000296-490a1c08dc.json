@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000296-490a1c08dc",
+  "title": "AMosaic",
+  "role": "application-tracer",
+  "createdAt": "2026-12-09T09:31:59.734Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "AMosaic is a discontinued 1993 AmigaOS web browser port of Mosaic, notable as the first graphical browser for the Amiga platform. It introduced user-customizable interfaces via the Magic User Interface system, supported extensible image decoding through AmigaOS Datatypes, and featured an ARexx scripting interface for inter-application communication. The browser relied on Amiga networking stacks such as DNet, AmiTCP, or AS225 for connectivity.",
+  "mechanisms": [
+    {
+      "title": "User-customizable interface via Magic User Interface",
+      "explanation": "The MUI system enabled full user customization of fonts, colors, and background patterns, going beyond standard Mosaic capabilities at the time.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "Extensible image decoding via AmigaOS Datatypes",
+      "explanation": "AMosaic used AmigaOS Datatypes for external and inline image decoding, allowing users to add support for new image formats by installing operating system plugins.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Exact implementation details of the ARexx inter-application communication interface beyond documented scripting capabilities",
+    "Whether the browser included support for inline image formats beyond those covered by available Datatypes plugins",
+    "Specific networking stack configuration requirements for stable page rendering across different AmigaOS versions",
+    "The full extent of user-extensibility features demonstrated in the 1994 conference presentation versus those present in released versions"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "AMosaic",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384671936",
+      "revision": "1384671936",
+      "observedAt": "2026-11-28T01:16:23.928Z",
+      "sourceTimestamp": "2026-11-09T13:46:09Z",
+      "sha256": "0da888121a21aae8f9837ee2fa44cab89ef13bc7783e8100950b109dde076613",
+      "excerptSha256": "0da888121a21aae8f9837ee2fa44cab89ef13bc7783e8100950b109dde076613",
+      "inspectedCharacters": 6186,
+      "totalCharacters": 6186,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content about AMosaic being a 1993 AmigaOS port of Mosaic and first graphical browser for Amiga",
+      "Mechanism 1 correctly describes MUI enabling user customization of fonts, colors, and background patterns per source",
+      "Mechanism 2 correctly describes AmigaOS Datatypes for extensible image decoding per source",
+      "Unknowns appropriately identify gaps in source documentation about ARexx implementation details, inline image format support, networking stack specifics, and conference presentation vs released features",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-f8c8af9b-b7bc-43e8-8ad8-e6d5cf4631d5",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 2170,
+      "outputTokens": 339
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-7e850170-0589-4414-9fd6-dc37de4f24d7",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 2470,
+      "outputTokens": 136
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "1387af7fba34830de7e1ced1abc83bb7588c05db9d48e926fe94b5830c647bf5",
+    "artifactDigest": "2943a0e58395aab25377a7fabddaa9656ec4b5a8b5a91ff15835adbed426b657",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000296-490a1c08dc.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000296-490a1c08dc-review-8a640bd3d9",
+  "parentJobId": "research-000296-490a1c08dc",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "2943a0e58395aab25377a7fabddaa9656ec4b5a8b5a91ff15835adbed426b657",
+  "sourcePin": {
+    "id": "S1",
+    "title": "AMosaic",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384671936",
+    "revision": "1384671936",
+    "observedAt": "2026-11-28T01:16:23.928Z",
+    "sourceTimestamp": "2026-11-09T13:46:09Z",
+    "sha256": "0da888121a21aae8f9837ee2fa44cab89ef13bc7783e8100950b109dde076613",
+    "excerptSha256": "0da888121a21aae8f9837ee2fa44cab89ef13bc7783e8100950b109dde076613",
+    "inspectedCharacters": 6186,
+    "totalCharacters": 6186,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content about AMosaic being a 1993 AmigaOS port of Mosaic and first graphical browser for Amiga",
+      "Mechanism 1 correctly describes MUI enabling user customization of fonts, colors, and background patterns per source",
+      "Mechanism 2 correctly describes AmigaOS Datatypes for extensible image decoding per source",
+      "Unknowns appropriately identify gaps in source documentation about ARexx implementation details, inline image format support, networking stack specifics, and conference presentation vs released features",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-7e850170-0589-4414-9fd6-dc37de4f24d7",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2470,
+    "outputTokens": 136
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
