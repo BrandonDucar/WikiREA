@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000530-e5d222a3f8",
+  "topic": "Column-oriented DBMS",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Column-oriented DBMS stores data by writing each column contiguously in memory rather than storing rows together. This layout groups values of the same attribute, enabling efficient compression and vectorized processing. It is predominantly used in analytical workloads (OLAP) where queries scan few columns over many rows. Market-data researchers benefit from smaller storage footprints and faster aggregation over large historical price or trade datasets, though row-oriented formats remain preferable for frequent single-record updates.",
+    "mechanisms": [
+      {
+        "title": "Contiguous column storage",
+        "explanation": "Each column of a table is stored as a consecutive sequence of values in linear memory. This arrangement allows compression algorithms and vectorized engines to operate on homogeneous data types within a single column, reducing I/O and leveraging SIMD instructions for analytics.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Projection-oriented query execution",
+        "explanation": "Column-oriented formats excel when queries access only a subset of attributes (projection). Because values of interest are co-located, the system reads fewer pages/blocks than row-oriented stores, resulting in fewer cache misses and faster scan performance for analytical filters.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact compression pipeline per format (e.g., ORC vs Parquet)",
+      "Runtime conversion costs between row and column orientation",
+      "Interaction with specific hardware caching hierarchies",
+      "Support for transactional workloads (OLTP) in column stores"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Data orientation",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384656217",
+    "revision": "1384656217",
+    "observedAt": "2026-12-09T19:14:02.848Z",
+    "sourceTimestamp": "2026-11-09T10:51:49Z",
+    "sha256": "6bfc5347713b1fcaf121d8250335bf1c858cc29b3d0c337a57061b591431c230",
+    "excerptSha256": "6bfc5347713b1fcaf121d8250335bf1c858cc29b3d0c337a57061b591431c230",
+    "inspectedCharacters": 8733,
+    "totalCharacters": 8733,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-bafd88e3-483d-40b6-a612-c79c62b7a7e5",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2705,
+    "outputTokens": 327
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "151a567403b0531c9d3f1a50ee579ac40c6edfcdbe3bf0c23361904084da507e",
+  "artifactDigest": "30e9788409e8f94d87f8a0195932a7b2d3d5a16d04f672d0caf050c2c94a7548"
+}

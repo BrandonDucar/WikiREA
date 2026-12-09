@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T19:14:00.142Z",
+  "updatedAt": "2026-12-09T19:14:07.098Z",
   "sequence": 530,
   "jobs": [
     {
@@ -24295,13 +24295,44 @@
       "topic": "Column-oriented DBMS",
       "day": "2026-12-09",
       "runId": "48383377329",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T19:14:00.142Z",
       "expiresAt": "2026-12-09T19:29:00.142Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Data orientation",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384656217",
+        "revision": "1384656217",
+        "observedAt": "2026-12-09T19:14:02.848Z",
+        "sourceTimestamp": "2026-11-09T10:51:49Z",
+        "sha256": "6bfc5347713b1fcaf121d8250335bf1c858cc29b3d0c337a57061b591431c230",
+        "excerptSha256": "6bfc5347713b1fcaf121d8250335bf1c858cc29b3d0c337a57061b591431c230",
+        "inspectedCharacters": 8733,
+        "totalCharacters": 8733,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-bafd88e3-483d-40b6-a612-c79c62b7a7e5",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2705,
+        "outputTokens": 327
+      },
+      "packet": "research/packets/research-000530-e5d222a3f8.json",
+      "packetDigest": "30e9788409e8f94d87f8a0195932a7b2d3d5a16d04f672d0caf050c2c94a7548",
+      "finishedAt": "2026-12-09T19:14:07.098Z"
     }
   ],
   "discovered": [
@@ -25269,11 +25300,6 @@
       "title": "CC-BY-ND",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000120-692efd4cd9"
-    },
-    {
-      "title": "Column-oriented DBMS",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000121-cf18ac6385"
     },
     {
       "title": "Computing platform",
@@ -34304,6 +34330,11 @@
       "title": "International Electrotechnical Commission",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000529-e0d38a873e"
+    },
+    {
+      "title": "Amazon Redshift",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000530-e5d222a3f8"
     }
   ],
   "reviewJobs": [
