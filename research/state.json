@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T07:20:48.284Z",
+  "updatedAt": "2026-12-09T07:20:57.211Z",
   "sequence": 520,
   "jobs": [
     {
@@ -23829,13 +23829,44 @@
       "topic": "Apache Spark",
       "day": "2026-12-09",
       "runId": "48251192459",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T07:20:48.284Z",
       "expiresAt": "2026-12-09T07:35:48.284Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Apache Spark",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388574547",
+        "revision": "1388574547",
+        "observedAt": "2026-12-09T07:20:51.216Z",
+        "sourceTimestamp": "2026-11-28T21:45:54Z",
+        "sha256": "b66c6d3d21d73f522a7ddc08900127e5beb32c9d657f3bf6936bec8a36ead745",
+        "excerptSha256": "2766956ea8122826d3900f38c476ac403d23e22c5ba20c6da14cfe5a85f58f04",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 40516,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-bedbecf8-2a01-4398-a4de-acf2f62f90c0",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4339,
+        "outputTokens": 531
+      },
+      "packet": "research/packets/research-000520-af18157bcf.json",
+      "packetDigest": "0ae128ffd4ec3e4752a62cd7f90ca9f4113d9a69b4288417a3dc66b3745cb077",
+      "finishedAt": "2026-12-09T07:20:57.211Z"
     }
   ],
   "discovered": [
@@ -24838,11 +24869,6 @@
       "title": "CC-BY-ND",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000120-692efd4cd9"
-    },
-    {
-      "title": "Apache Spark",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000121-cf18ac6385"
     },
     {
       "title": "Column-oriented DBMS",
@@ -27843,11 +27869,6 @@
       "title": "4-bit computing",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000237-f0af40d9b3"
-    },
-    {
-      "title": "Apache Spark",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000239-dc13eb30a9"
     },
     {
       "title": "Arimaa",
@@ -33838,6 +33859,16 @@
       "title": "Annum",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000519-3f0047c35c"
+    },
+    {
+      "title": "AMPLab",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000520-af18157bcf"
+    },
+    {
+      "title": "Accord.NET",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000520-af18157bcf"
     }
   ],
   "reviewJobs": [

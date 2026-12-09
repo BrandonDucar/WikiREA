@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000520-af18157bcf",
+  "topic": "Apache Spark",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Apache Spark is an open-source unified analytics engine for large-scale data processing, originally developed at UC Berkeley's AMPLab and donated to the Apache Software Foundation in 2013. It provides an interface for programming clusters with implicit data parallelism and fault tolerance. Spark's architecture is built on the resilient distributed dataset (RDD), a fault-tolerant multiset of data distributed across a cluster, which serves as a working set for distributed programs offering a restricted form of shared memory. The workflow is managed as a directed acyclic graph (DAG) where nodes represent RDDs and edges represent operations. Spark facilitates iterative algorithms and interactive data analysis, reducing latency by orders of magnitude compared to Hadoop MapReduce. It requires a cluster manager and distributed storage system, supporting standalone native Spark, Hadoop YARN, Apache Mesos, or Kubernetes. Spark Core provides distributed task dispatching, scheduling, and basic I/O functionalities through a functional programming model centered on the RDD abstraction. It supports restricted shared variables like broadcast variables and accumulators. The Python API, PySpark, allows writing Spark applications in Python with an interactive shell for exploratory analysis.",
+    "mechanisms": [
+      {
+        "title": "Resilient Distributed Datasets (RDDs)",
+        "explanation": "RDDs are read-only multisets of data items distributed over a cluster, maintained in a fault-tolerant way by tracking lineage of operations. They serve as a working set for distributed programs offering a restricted form of shared memory. RDD operations are lazy; fault tolerance is achieved by reconstructing data from the sequence of operations that produced it (lineage) in case of data loss.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Directed Acyclic Graph (DAG) scheduling",
+        "explanation": "Inside Apache Spark, the workflow is managed as a directed acyclic graph where nodes represent RDDs and edges represent operations on the RDDs. This structure allows Spark to optimize execution plans for iterative algorithms and interactive data analysis, improving performance over MapReduce's linear dataflow.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact physical implementation details of the cluster manager integration",
+      "Specific internal mechanics of Py4J communication between Python user code and Spark's JVM-based core",
+      "Complete details of how Spark's lazy evaluation interacts with fault tolerance beyond lineage tracking",
+      "Granular specifics of distributed storage system interfacing beyond listed supported systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Apache Spark",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388574547",
+    "revision": "1388574547",
+    "observedAt": "2026-12-09T07:20:51.216Z",
+    "sourceTimestamp": "2026-11-28T21:45:54Z",
+    "sha256": "b66c6d3d21d73f522a7ddc08900127e5beb32c9d657f3bf6936bec8a36ead745",
+    "excerptSha256": "2766956ea8122826d3900f38c476ac403d23e22c5ba20c6da14cfe5a85f58f04",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 40516,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-bedbecf8-2a01-4398-a4de-acf2f62f90c0",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4339,
+    "outputTokens": 531
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "97b9f745d896b47501cf566acd3caa0eb99b4b2bb482d08cfd39ebc0b3e0585c",
+  "artifactDigest": "0ae128ffd4ec3e4752a62cd7f90ca9f4113d9a69b4288417a3dc66b3745cb077"
+}
