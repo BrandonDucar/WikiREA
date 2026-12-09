@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T10:18:47.673Z",
-  "sequence": 523,
+  "updatedAt": "2026-12-09T12:25:31.724Z",
+  "sequence": 524,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24010,6 +24010,20 @@
       "packet": "research/packets/research-000523-b12f4f7805.json",
       "packetDigest": "328bebf6fada4bf13331c4672a5ae25fe1e8d181a28e36bd4c49d7d150696f79",
       "finishedAt": "2026-12-09T10:18:47.673Z"
+    },
+    {
+      "id": "research-000524-45606869f4",
+      "role": "source-curator",
+      "topic": "Bank",
+      "day": "2026-12-09",
+      "runId": "48301412553",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T12:25:31.724Z",
+      "expiresAt": "2026-12-09T12:40:31.724Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
