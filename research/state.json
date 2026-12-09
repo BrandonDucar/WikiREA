@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T01:24:26.557Z",
-  "sequence": 515,
+  "updatedAt": "2026-12-09T02:20:21.169Z",
+  "sequence": 516,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23634,6 +23634,20 @@
       "packet": "research/packets/research-000515-84587da614.json",
       "packetDigest": "de8a1db5c2df676a83a00a8d8888215a8428303d6e714ceb4d7900326505a875",
       "finishedAt": "2026-12-09T01:15:37.387Z"
+    },
+    {
+      "id": "research-000516-c67838aad6",
+      "role": "runtime-researcher",
+      "topic": "ACM-W",
+      "day": "2026-12-09",
+      "runId": "48212222998",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T02:20:21.169Z",
+      "expiresAt": "2026-12-09T02:35:21.169Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
