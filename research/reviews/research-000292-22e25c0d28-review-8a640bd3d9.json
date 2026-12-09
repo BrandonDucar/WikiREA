@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000292-22e25c0d28-review-8a640bd3d9",
+  "parentJobId": "research-000292-22e25c0d28",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "e357972eeb37ea0877caf2e64dad36edc377986b24c3a117b16c2452ae42d1e5",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Deep learning",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387808860",
+    "revision": "1387808860",
+    "observedAt": "2026-11-27T20:15:21.238Z",
+    "sourceTimestamp": "2026-11-25T15:22:33Z",
+    "sha256": "b6be1d53af22be0e82905c4ee9964a72dfd3e5d93d8209c8af528345daa4b1fb",
+    "excerptSha256": "0543cca2393e58af2b74a1afa65d4a7539f04f68e7e27869c7f7e8987415efb2",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 177619,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definitions of deep learning as multilayered neural networks with automatic feature discovery",
+      "Mechanisms correctly describe layered representation learning and credit assignment paths (CAP) with proper qualifiers like 'may' and 'potentially'",
+      "Unknowns appropriately identify gaps in source regarding biological inspiration specifics, depth thresholds, recurrent network advantages, and unsupervised training mechanisms",
+      "No unsupported mechanisms or invented execution details present",
+      "Source citations in draft (S1) align with source content about CAP depth, feature learning, and layer hierarchies"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-65e2a22d-b2da-4604-b348-b291929e1a3c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4996,
+    "outputTokens": 122
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
