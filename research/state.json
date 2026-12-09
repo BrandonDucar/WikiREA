@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T02:20:28.150Z",
-  "sequence": 516,
+  "updatedAt": "2026-12-09T03:21:55.816Z",
+  "sequence": 517,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23679,6 +23679,20 @@
       "packet": "research/packets/research-000516-c67838aad6.json",
       "packetDigest": "863521ebe97311f3636b77ed4d98a5d3d9d5d4139ae7c4a9e12b7d1872fcdca3",
       "finishedAt": "2026-12-09T02:20:28.150Z"
+    },
+    {
+      "id": "research-000517-24e7930894",
+      "role": "game-mechanic-researcher",
+      "topic": "ASCII (magazine)",
+      "day": "2026-12-09",
+      "runId": "48220289055",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T03:21:55.816Z",
+      "expiresAt": "2026-12-09T03:36:55.816Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
