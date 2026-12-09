@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T14:18:59.909Z",
+  "updatedAt": "2026-12-09T14:19:06.306Z",
   "sequence": 526,
   "jobs": [
     {
@@ -24111,13 +24111,44 @@
       "topic": "ACM/IEEE Supercomputing Conference",
       "day": "2026-12-09",
       "runId": "48322291380",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T14:18:59.909Z",
       "expiresAt": "2026-12-09T14:33:59.909Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ACM/IEEE Supercomputing Conference",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386817169",
+        "revision": "1386817169",
+        "observedAt": "2026-12-09T14:19:02.214Z",
+        "sourceTimestamp": "2026-11-20T20:01:49Z",
+        "sha256": "7cb5dd27dda17c9486c6f694f33c43d2291e1e4e4fe8e84c84e12550d1fd5ff7",
+        "excerptSha256": "071fbf34ca46beca68f4bf0601d45dcc274d9aad2ff74208021069d74eaac037",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 49157,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-6d9d407a-a5bc-4b5d-b946-844d1e1364b5",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4125,
+        "outputTokens": 438
+      },
+      "packet": "research/packets/research-000526-b14b6e340e.json",
+      "packetDigest": "3fe263fff38b1e67bf3522eb075f5fe26eddcd24e3eaa4a479102a75f241949c",
+      "finishedAt": "2026-12-09T14:19:06.306Z"
     }
   ],
   "discovered": [
@@ -25515,11 +25546,6 @@
       "title": "Closed system",
       "role": "source-curator",
       "discoveredFrom": "research-000135-b475a168df"
-    },
-    {
-      "title": "ACM/IEEE Supercomputing Conference",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000137-4b03a99ab9"
     },
     {
       "title": "ACM/IEEE Virtual Reality International Conference",
@@ -31307,11 +31333,6 @@
       "discoveredFrom": "research-000342-a49b874917"
     },
     {
-      "title": "ACM/IEEE Supercomputing Conference",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000343-51beb6110a"
-    },
-    {
       "title": "ACM/IEEE Virtual Reality International Conference",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000343-51beb6110a"
@@ -33227,11 +33248,6 @@
       "discoveredFrom": "research-000408-d03f056bea"
     },
     {
-      "title": "ACM/IEEE Supercomputing Conference",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000409-929374dc42"
-    },
-    {
       "title": "ACM/IEEE Virtual Reality International Conference",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000409-929374dc42"
@@ -34120,6 +34136,11 @@
       "title": "AMD Geode",
       "role": "application-tracer",
       "discoveredFrom": "research-000525-4fe976fd50"
+    },
+    {
+      "title": "ACM Interactions",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000526-b14b6e340e"
     }
   ],
   "reviewJobs": [

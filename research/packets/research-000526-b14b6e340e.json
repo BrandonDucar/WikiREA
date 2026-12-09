@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000526-b14b6e340e",
+  "topic": "ACM/IEEE Supercomputing Conference",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "SC is the annual International Conference for High Performance Computing, Networking, Storage and Analysis, established in 1988 by ACM and IEEE. It is a non-profit event governed by a volunteer steering committee of approximately 600 people who organize the conference over roughly three years. The conference features a competitive technical program (acceptance ~20%), a large exhibition, student programs, and awards including the Gordon Bell Prize and Ken Kennedy Award. Attendance reached about 13,950 in 2019 and dropped to 11,830 in 2022, with both in-person and online participation. The conference name evolved from \"ACM/IEEE Supercomputing Conference\" to \"SC\" in 1997, reflecting a shift toward networking and computing breadth.",
+    "mechanisms": [
+      {
+        "title": "Steering Committee Governance",
+        "explanation": "The conference is governed by a volunteer steering committee that includes representatives from sponsoring societies, past and future general chairs, and elected members. This committee selects the general chair, approves the budget, and sets policy and strategy. Only the two society representatives are paid employees; all others volunteer.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Technical Program and Awards Structure",
+        "explanation": "The technical program is competitive, with ~20% acceptance for papers, and includes invited talks, panels, tutorials, workshops, posters, and BoF sessions. A separate awards program presents society and conference awards such as the Gordon Bell Prize, Ken Kennedy Award, and various SIGHPC fellowships and dissertation awards.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact budget allocation and funding mechanisms beyond volunteer organization",
+      "Detailed criteria for paper acceptance beyond the stated ~20% rate",
+      "Specific operational logistics of SCinet network provisioning each year",
+      "Long-term trajectory of ACM SIGARCH to SIGHPC sponsorship transition effects"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ACM/IEEE Supercomputing Conference",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386817169",
+    "revision": "1386817169",
+    "observedAt": "2026-12-09T14:19:02.214Z",
+    "sourceTimestamp": "2026-11-20T20:01:49Z",
+    "sha256": "7cb5dd27dda17c9486c6f694f33c43d2291e1e4e4fe8e84c84e12550d1fd5ff7",
+    "excerptSha256": "071fbf34ca46beca68f4bf0601d45dcc274d9aad2ff74208021069d74eaac037",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 49157,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-6d9d407a-a5bc-4b5d-b946-844d1e1364b5",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4125,
+    "outputTokens": 438
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "b6b0561ce7545f953558da11647f336cd590f9cc1d7c2a67d26c2979efdb8f10",
+  "artifactDigest": "3fe263fff38b1e67bf3522eb075f5fe26eddcd24e3eaa4a479102a75f241949c"
+}
