@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T17:29:18.417Z",
-  "sequence": 528,
+  "updatedAt": "2026-12-09T18:19:13.667Z",
+  "sequence": 529,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24243,6 +24243,20 @@
       "packet": "research/packets/research-000528-d701dea069.json",
       "packetDigest": "76f6016792c01e619fc8a8d6f868a85d6d650114c7b814c71410d012916d6d26",
       "finishedAt": "2026-12-09T16:20:46.805Z"
+    },
+    {
+      "id": "research-000529-e0d38a873e",
+      "role": "hardware-interoperability-scout",
+      "topic": "Ampacity",
+      "day": "2026-12-09",
+      "runId": "48372329812",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T18:19:13.667Z",
+      "expiresAt": "2026-12-09T18:34:13.667Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
