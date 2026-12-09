@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T19:25:43.023Z",
-  "sequence": 530,
+  "updatedAt": "2026-12-09T20:17:11.819Z",
+  "sequence": 531,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24333,6 +24333,20 @@
       "packet": "research/packets/research-000530-e5d222a3f8.json",
       "packetDigest": "30e9788409e8f94d87f8a0195932a7b2d3d5a16d04f672d0caf050c2c94a7548",
       "finishedAt": "2026-12-09T19:14:07.098Z"
+    },
+    {
+      "id": "research-000531-82075dd485",
+      "role": "music-events",
+      "topic": "24-bit color",
+      "day": "2026-12-09",
+      "runId": "48395845529",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T20:17:11.819Z",
+      "expiresAt": "2026-12-09T20:32:11.819Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
