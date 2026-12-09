@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T13:19:05.590Z",
+  "updatedAt": "2026-12-09T13:19:14.961Z",
   "sequence": 525,
   "jobs": [
     {
@@ -24062,13 +24062,44 @@
       "topic": "AES instruction set",
       "day": "2026-12-09",
       "runId": "48310911076",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T13:19:05.590Z",
       "expiresAt": "2026-12-09T13:34:05.590Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "AES instruction set",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388458802",
+        "revision": "1388458802",
+        "observedAt": "2026-12-09T13:19:08.015Z",
+        "sourceTimestamp": "2026-11-28T07:44:18Z",
+        "sha256": "6a017d94a24960e676fc7410620f7879463f9e804e7fc024b9a49566f8b0a7ea",
+        "excerptSha256": "3c707a2ebac1af02cafa413cca6e8a88fa621215585fb91236767eaf0a6ed2fd",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 33034,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-0dcc6a3a-1262-4a61-87fe-c7800ca6df65",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4706,
+        "outputTokens": 435
+      },
+      "packet": "research/packets/research-000525-4fe976fd50.json",
+      "packetDigest": "43241138f9233b669ca30aa57e5b7d2b751c131bf39a70c920a7c1c80ee0db34",
+      "finishedAt": "2026-12-09T13:19:14.961Z"
     }
   ],
   "discovered": [
@@ -24961,11 +24992,6 @@
       "title": "Afflatus",
       "role": "source-curator",
       "discoveredFrom": "research-000115-3a9bfdcc26"
-    },
-    {
-      "title": "AES instruction set",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000116-ad048b955e"
     },
     {
       "title": "ARM Cortex-A34",
@@ -31853,11 +31879,6 @@
       "discoveredFrom": "research-000361-e46afc1148"
     },
     {
-      "title": "AES instruction set",
-      "role": "music-events",
-      "discoveredFrom": "research-000362-aa72a82682"
-    },
-    {
       "title": "AGESA",
       "role": "music-events",
       "discoveredFrom": "research-000362-aa72a82682"
@@ -34071,6 +34092,16 @@
       "title": "ABN-AMRO",
       "role": "source-curator",
       "discoveredFrom": "research-000524-45606869f4"
+    },
+    {
+      "title": "AMD Dragon",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000525-4fe976fd50"
+    },
+    {
+      "title": "AMD Geode",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000525-4fe976fd50"
     }
   ],
   "reviewJobs": [

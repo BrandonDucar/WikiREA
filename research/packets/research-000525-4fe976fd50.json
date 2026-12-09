@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000525-4fe976fd50",
+  "topic": "AES instruction set",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "AES instruction sets are specialized extensions in modern processors that accelerate Advanced Encryption Standard operations through dedicated hardware instructions. Major implementations include Intel's AES-NI in x86 and ARM's Cryptographic Extension. These instructions handle key expansion, single-round encryption/decryption, and final-round operations, reducing software overhead and minimizing side-channel attack surface when used instead of pure software implementations.",
+    "mechanisms": [
+      {
+        "title": "AES-NI (x86 processors)",
+        "explanation": "AES-NI is an x86 instruction set extension that provides dedicated instructions for AES key expansion, encryption, and decryption. It includes AESENC and AESENCLAST for encryption rounds, AESDEC and AESDECLAST for decryption rounds, and AESKEYGENASSIST to assist with round key generation. These instructions can perform a complete AES round ending with AddRoundKey, enabling efficient hardware-accelerated cryptographic operations across Intel and AMD processor families.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "ARM Cryptographic Extension",
+        "explanation": "ARM's optional Cryptographic Extension adds AES instructions (AESE, AESD, AESMC, AESIMC) to the ARMv8-A architecture. Unlike Intel's single-round approach, ARM divides encryption rounds between paired instructions (AESE followed by AESMC) with the round key applied at the start. The extension also includes carry-less multiplication instructions (PMULL, PMULL2) for Galois/Counter Mode operations, but availability depends on licensed implementation and varies across ARM core designs.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact microarchitectural implementation details of how AES instructions are executed within processor pipelines",
+      "Performance characteristics and latency variations across different processor families and revisions",
+      "Whether all processor models within a family consistently support the full instruction set without BIOS or configuration restrictions",
+      "Interaction effects between AES instructions and other concurrent operations in out-of-order execution environments"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "AES instruction set",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388458802",
+    "revision": "1388458802",
+    "observedAt": "2026-12-09T13:19:08.015Z",
+    "sourceTimestamp": "2026-11-28T07:44:18Z",
+    "sha256": "6a017d94a24960e676fc7410620f7879463f9e804e7fc024b9a49566f8b0a7ea",
+    "excerptSha256": "3c707a2ebac1af02cafa413cca6e8a88fa621215585fb91236767eaf0a6ed2fd",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 33034,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0dcc6a3a-1262-4a61-87fe-c7800ca6df65",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4706,
+    "outputTokens": 435
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "81098bce0b0cb560b67a401751ad3707b2bba53c99468ae45ebb24591d39d36b",
+  "artifactDigest": "43241138f9233b669ca30aa57e5b7d2b751c131bf39a70c920a7c1c80ee0db34"
+}
