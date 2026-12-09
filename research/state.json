@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T04:20:34.858Z",
+  "updatedAt": "2026-12-09T04:20:40.305Z",
   "sequence": 518,
   "jobs": [
     {
@@ -23735,13 +23735,44 @@
       "topic": "CP2K",
       "day": "2026-12-09",
       "runId": "48227723135",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T04:20:34.858Z",
       "expiresAt": "2026-12-09T04:35:34.858Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "CP2K",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388559412",
+        "revision": "1388559412",
+        "observedAt": "2026-12-09T04:20:37.317Z",
+        "sourceTimestamp": "2026-11-28T20:04:51Z",
+        "sha256": "78f249336db59f41edaa8bff6e587b2f97dd24c97f445f3ac71aa4a8f1cd4678",
+        "excerptSha256": "78f249336db59f41edaa8bff6e587b2f97dd24c97f445f3ac71aa4a8f1cd4678",
+        "inspectedCharacters": 7598,
+        "totalCharacters": 7598,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-73af864a-2715-4c0b-b03b-8cc6b9c10239",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2779,
+        "outputTokens": 401
+      },
+      "packet": "research/packets/research-000518-fe7c48dab9.json",
+      "packetDigest": "37e861752c99e04386824af1bd0f6640cfb2e60523c3f9cf2c83026cf39824b7",
+      "finishedAt": "2026-12-09T04:20:40.305Z"
     }
   ],
   "discovered": [
@@ -23799,11 +23830,6 @@
       "title": "Amplitude Studios",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000045-2c63cde39a"
-    },
-    {
-      "title": "CP2K",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000046-1f8c528ae6"
     },
     {
       "title": "Cartesian coordinates",
@@ -33744,6 +33770,11 @@
       "title": "Aoyama, Minato, Tokyo",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000517-24e7930894"
+    },
+    {
+      "title": "AMPAC",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000518-fe7c48dab9"
     }
   ],
   "reviewJobs": [

@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000518-fe7c48dab9",
+  "topic": "CP2K",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "CP2K is a free quantum chemistry and solid-state physics program released in 2000, written in Fortran 2008, that performs atomistic simulations of solids, liquids, molecules, crystals, and biological systems. It supports multiple electronic structure methods including DFT (LDA, GGA, MP2, RPA), semi-empirical Hamiltonians, tight-binding, and QM/MM hybrid schemes using Gaussian electrostatic potential expansion. The package enables molecular dynamics (Born-Oppenheimer and Car-Parrinello), metadynamics, Monte Carlo, vibrational analysis, core-level spectroscopy, energy minimization, and transition state optimization via NEB or dimer methods. It includes editor plugins for Vim and Emacs and tools for input/output processing.",
+    "mechanisms": [
+      {
+        "title": "Mixed Gaussian and Plane Waves DFT (GPW)",
+        "explanation": "CP2K uses a mixed Gaussian and plane waves approach for density functional theory calculations, allowing efficient treatment of periodic systems while maintaining accuracy for molecular systems. This GPW method forms the core of its electronic structure capabilities.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "QM/MM Hybrid Schemes via GEEP",
+        "explanation": "The package supports Quantum Mechanics/Molecular Mechanics hybrid schemes that rely on the Gaussian Expansion of the Electrostatic Potential (GEEP) to couple quantum and mechanical regions in simulations of biological and materials systems.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact implementation details of the Gaussian and Augmented Plane Waves (GAPW) extension",
+      "Specific algorithmic steps for metadynamics and Monte Carlo integration within CP2K",
+      "Internal details of the tight-binding Hamiltonian formalism used",
+      "Complete reverse-engineered source code mechanics or private internals"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "CP2K",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388559412",
+    "revision": "1388559412",
+    "observedAt": "2026-12-09T04:20:37.317Z",
+    "sourceTimestamp": "2026-11-28T20:04:51Z",
+    "sha256": "78f249336db59f41edaa8bff6e587b2f97dd24c97f445f3ac71aa4a8f1cd4678",
+    "excerptSha256": "78f249336db59f41edaa8bff6e587b2f97dd24c97f445f3ac71aa4a8f1cd4678",
+    "inspectedCharacters": 7598,
+    "totalCharacters": 7598,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-73af864a-2715-4c0b-b03b-8cc6b9c10239",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2779,
+    "outputTokens": 401
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "2e5b6fd35f600bd2ff11f7b5efd27d0b6c1f8484871775dc2653584f2eb5247e",
+  "artifactDigest": "37e861752c99e04386824af1bd0f6640cfb2e60523c3f9cf2c83026cf39824b7"
+}
