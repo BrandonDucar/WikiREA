@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T03:33:52.679Z",
-  "sequence": 517,
+  "updatedAt": "2026-12-09T04:20:34.858Z",
+  "sequence": 518,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23728,6 +23728,20 @@
       "packet": "research/packets/research-000517-24e7930894.json",
       "packetDigest": "0cf2717e60a42a8c83be2b6ddd79ec91d17e3e838dff0e844d94f0e4b9cbd462",
       "finishedAt": "2026-12-09T03:22:01.924Z"
+    },
+    {
+      "id": "research-000518-fe7c48dab9",
+      "role": "simulation-researcher",
+      "topic": "CP2K",
+      "day": "2026-12-09",
+      "runId": "48227723135",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T04:20:34.858Z",
+      "expiresAt": "2026-12-09T04:35:34.858Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
