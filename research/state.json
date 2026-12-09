@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T15:29:47.987Z",
-  "sequence": 527,
+  "updatedAt": "2026-12-09T16:20:33.333Z",
+  "sequence": 528,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24198,6 +24198,20 @@
       "packet": "research/packets/research-000527-180f4ea5d2.json",
       "packetDigest": "66dcf37ea7110406c387a47dac1c47486f2f728828ca6dd45c4c4109b288edf2",
       "finishedAt": "2026-12-09T15:18:34.067Z"
+    },
+    {
+      "id": "research-000528-d701dea069",
+      "role": "simulation-researcher",
+      "topic": "Cartesian coordinates",
+      "day": "2026-12-09",
+      "runId": "48347748955",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T16:20:33.333Z",
+      "expiresAt": "2026-12-09T16:35:33.333Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
