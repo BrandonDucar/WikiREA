@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T09:31:59.735Z",
-  "sequence": 522,
+  "updatedAt": "2026-12-09T10:18:41.755Z",
+  "sequence": 523,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23965,6 +23965,20 @@
       "packet": "research/packets/research-000522-3c6434c7bf.json",
       "packetDigest": "7c85bd3c5bf1ef525c94b275b3705da6ed759314f959c7ab97b3353cf073e346",
       "finishedAt": "2026-12-09T09:20:28.011Z"
+    },
+    {
+      "id": "research-000523-b12f4f7805",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Aircraft Information Management System",
+      "day": "2026-12-09",
+      "runId": "48279743834",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T10:18:41.755Z",
+      "expiresAt": "2026-12-09T10:33:41.755Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
