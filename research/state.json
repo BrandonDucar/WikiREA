@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T10:18:41.755Z",
+  "updatedAt": "2026-12-09T10:18:47.673Z",
   "sequence": 523,
   "jobs": [
     {
@@ -23972,13 +23972,44 @@
       "topic": "Aircraft Information Management System",
       "day": "2026-12-09",
       "runId": "48279743834",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T10:18:41.755Z",
       "expiresAt": "2026-12-09T10:33:41.755Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Airplane Information Management System",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385189147",
+        "revision": "1385189147",
+        "observedAt": "2026-12-09T10:18:44.344Z",
+        "sourceTimestamp": "2026-11-12T08:01:11Z",
+        "sha256": "9d0d24f9e226233f5dbe298f7b744295422cbf1af9decaea7cbbe950d3c1ec21",
+        "excerptSha256": "9d0d24f9e226233f5dbe298f7b744295422cbf1af9decaea7cbbe950d3c1ec21",
+        "inspectedCharacters": 4375,
+        "totalCharacters": 4375,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-d8dfa393-882e-4a78-b3bd-f2c38516835b",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1615,
+        "outputTokens": 403
+      },
+      "packet": "research/packets/research-000523-b12f4f7805.json",
+      "packetDigest": "328bebf6fada4bf13331c4672a5ae25fe1e8d181a28e36bd4c49d7d150696f79",
+      "finishedAt": "2026-12-09T10:18:47.673Z"
     }
   ],
   "discovered": [
@@ -25066,11 +25097,6 @@
       "title": "Al-Khwarizmi",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000123-3077e526fe"
-    },
-    {
-      "title": "Aircraft Information Management System",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000124-70e6f775d4"
     },
     {
       "title": "Albania",
@@ -33981,6 +34007,11 @@
       "title": "Augmented matrix",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000522-3c6434c7bf"
+    },
+    {
+      "title": "ACARS",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000523-b12f4f7805"
     }
   ],
   "reviewJobs": [

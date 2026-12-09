@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000523-b12f4f7805",
+  "topic": "Aircraft Information Management System",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The Airplane Information Management System (AIMS) is the integrated avionics suite of the Boeing 777, developed by Honeywell Aerospace. It entered service with the aircraft in 1995 (AIMS-1) and received an updated version (AIMS-2) in 2003. The system centers on four ARINC 629 buses moving data between two primary avionics cabinets under the cockpit. Its primary functions include cockpit displays (primary flight display, multifunction display, EICAS), flight and thrust management, aircraft condition monitoring, ACARS/CPDLC datalink, flight deck communication, and central maintenance. A subset of these capabilities feeds aircraft condition monitoring and flight data recording functions.",
+    "mechanisms": [
+      {
+        "title": "ARINC 629 bus architecture",
+        "explanation": "Data moves across the system via four ARINC 629 buses connecting the two primary avionics cabinets located under the cockpit in the avionics bay. This bus structure forms the backbone for inter-component communication.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Centralized function integration",
+        "explanation": "AIMS consolidates multiple flight deck and maintenance functions—including flight management, thrust management, EICAS, ACARS/CPDLC, and central maintenance—into a single integrated avionics system. These functions share the bus infrastructure and cabinets.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact data flow paths and priority arbitration between simultaneous function requests",
+      "Detailed software architecture of the flight management and thrust management subsystems",
+      "Specific hardware implementation of the Aircraft Condition Monitoring System within AIMS",
+      "How ACARS/CPDLC datalink messages are formatted and transmitted over the ARINC 629 buses"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Airplane Information Management System",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385189147",
+    "revision": "1385189147",
+    "observedAt": "2026-12-09T10:18:44.344Z",
+    "sourceTimestamp": "2026-11-12T08:01:11Z",
+    "sha256": "9d0d24f9e226233f5dbe298f7b744295422cbf1af9decaea7cbbe950d3c1ec21",
+    "excerptSha256": "9d0d24f9e226233f5dbe298f7b744295422cbf1af9decaea7cbbe950d3c1ec21",
+    "inspectedCharacters": 4375,
+    "totalCharacters": 4375,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-d8dfa393-882e-4a78-b3bd-f2c38516835b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1615,
+    "outputTokens": 403
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "96e83b43c2aa39e7a435266071958482b653667eedf82c529ec52c8670b8187e",
+  "artifactDigest": "328bebf6fada4bf13331c4672a5ae25fe1e8d181a28e36bd4c49d7d150696f79"
+}
