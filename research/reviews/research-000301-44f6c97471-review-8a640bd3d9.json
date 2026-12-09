@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000301-44f6c97471-review-8a640bd3d9",
+  "parentJobId": "research-000301-44f6c97471",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "051be6fd10c65a3162c4caaf7919ef34da2aedf9b0cc0941b08ea0575ae2a19d",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Chief data officer",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1352642239",
+    "revision": "1352642239",
+    "observedAt": "2026-11-28T07:15:06.737Z",
+    "sourceTimestamp": "2026-05-05T12:09:57Z",
+    "sha256": "b6ee12dc3da3a0b16d2426810590094e5cc48707946c889a2849a2cbe4cd3783",
+    "excerptSha256": "b6ee12dc3da3a0b16d2426810590094e5cc48707946c889a2849a2cbe4cd3783",
+    "inspectedCharacters": 10617,
+    "totalCharacters": 10617,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition of CDO role and reporting structure",
+      "Mechanisms correctly capture strategic governance and operational enablement themes from source",
+      "Unknowns appropriately identify gaps in reporting line variations and technical details",
+      "Statistics on CDO adoption (67.9% by 2019) properly sourced from Forbes citation",
+      "No unsupported mechanisms or invented execution details present"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-feac2d19-ea76-4a32-b49f-c91b4f4d5168",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3267,
+    "outputTokens": 91
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
