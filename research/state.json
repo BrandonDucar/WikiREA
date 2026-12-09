@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T18:19:21.236Z",
-  "sequence": 529,
+  "updatedAt": "2026-12-09T19:14:00.142Z",
+  "sequence": 530,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24288,6 +24288,20 @@
       "packet": "research/packets/research-000529-e0d38a873e.json",
       "packetDigest": "bd6ef40b801655961acef8bcd8bb80d645dced0e25217143fb975620d01ffcbb",
       "finishedAt": "2026-12-09T18:19:21.236Z"
+    },
+    {
+      "id": "research-000530-e5d222a3f8",
+      "role": "market-data-researcher",
+      "topic": "Column-oriented DBMS",
+      "day": "2026-12-09",
+      "runId": "48383377329",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T19:14:00.142Z",
+      "expiresAt": "2026-12-09T19:29:00.142Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
