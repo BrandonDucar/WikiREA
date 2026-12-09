@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000521-5e9506afdd",
+  "topic": "24-bit",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "24-bit refers to a data width of 24 bits (three octets) used in various computer architectures. It represents unsigned integers from 0 to 16,777,215 and signed integers from -8,388,608 to 8,388,607. Historically, 24-bit systems appeared in mainframes and minicomputers like the CDC and SDS series, and in early personal computers such as the IBM PC/AT and Macintosh, often combined with 32-bit registers or 16-bit addressing. In digital signal processing, 24-bit data buses are selected for reasonable audio precision. Some processors, like the ARM1 and eZ80, support 24-bit memory addressing, while others, like the 65816, use 24-bit bank switching. OpenCL includes a mul24() intrinsic for fast 24-bit multiplication. The term SWORD sometimes describes a 24-bit data type. A noted design rationale for early 24-bit drum machines was navigation accuracy relative to Earth's diameter.",
+    "mechanisms": [
+      {
+        "title": "Integer representation and range",
+        "explanation": "A 24-bit word can represent unsigned integers from 0 to 16,777,215 and signed integers from -8,388,608 to 8,388,607. This range is determined by the 24 binary positions of the word.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Addressing and architecture usage",
+        "explanation": "Twenty-four-bit addressing was used in systems like the IBM System/360, early personal computers (IBM PC/AT, Macintosh), and microcontrollers (ARM1, eZ80) to access memory spaces, sometimes in combination with wider registers or bank-switching techniques.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The exact rationale for selecting 24-bit word length in the UNIVAC drum memory machines beyond the stated Earth diameter and navigation accuracy claim.",
+      "Whether the SWORD terminology is consistently applied across all 24-bit implementations.",
+      "The degree to which byte-level operations are natively supported versus handled by pack/unpack instructions in specific 24-bit architectures.",
+      "The long-term prevalence and current usage of 24-bit data paths in modern signal processing versus other word sizes."
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "24-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1334048326",
+    "revision": "1334048326",
+    "observedAt": "2026-12-09T08:23:13.032Z",
+    "sourceTimestamp": "2026-01-21T05:58:41Z",
+    "sha256": "2a408c689b6a3cb164a96a473ca44c034540fa921fc475a00b20089cc63dd893",
+    "excerptSha256": "2a408c689b6a3cb164a96a473ca44c034540fa921fc475a00b20089cc63dd893",
+    "inspectedCharacters": 5749,
+    "totalCharacters": 5749,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-181310d3-5a71-4932-90b0-58393f16a87e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2053,
+    "outputTokens": 543
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "5b30652c126d6116cd566c9b5a93556263002fb5df8a8cc2ee3fdd5b40f93fb7",
+  "artifactDigest": "6685933d49c81b116079c8b14fa0fa594d9ac6db73a18d7374836d0636376325"
+}

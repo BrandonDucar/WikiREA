@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T08:23:09.988Z",
+  "updatedAt": "2026-12-09T08:23:18.615Z",
   "sequence": 521,
   "jobs": [
     {
@@ -23878,13 +23878,44 @@
       "topic": "24-bit",
       "day": "2026-12-09",
       "runId": "48260312948",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T08:23:09.988Z",
       "expiresAt": "2026-12-09T08:38:09.988Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "24-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1334048326",
+        "revision": "1334048326",
+        "observedAt": "2026-12-09T08:23:13.032Z",
+        "sourceTimestamp": "2026-01-21T05:58:41Z",
+        "sha256": "2a408c689b6a3cb164a96a473ca44c034540fa921fc475a00b20089cc63dd893",
+        "excerptSha256": "2a408c689b6a3cb164a96a473ca44c034540fa921fc475a00b20089cc63dd893",
+        "inspectedCharacters": 5749,
+        "totalCharacters": 5749,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-181310d3-5a71-4932-90b0-58393f16a87e",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2053,
+        "outputTokens": 543
+      },
+      "packet": "research/packets/research-000521-5e9506afdd.json",
+      "packetDigest": "6685933d49c81b116079c8b14fa0fa594d9ac6db73a18d7374836d0636376325",
+      "finishedAt": "2026-12-09T08:23:18.615Z"
     }
   ],
   "discovered": [
@@ -24067,11 +24098,6 @@
       "title": "Monthly Notices of the Royal Astronomical Society",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000051-14b168413b"
-    },
-    {
-      "title": "24-bit",
-      "role": "music-events",
-      "discoveredFrom": "research-000052-0783a62649"
     },
     {
       "title": "24-bit color",
@@ -27640,11 +27666,6 @@
     },
     {
       "title": "2,147,483,647",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000227-9167a56e53"
-    },
-    {
-      "title": "24-bit",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000227-9167a56e53"
     },
@@ -33887,6 +33908,16 @@
       "title": "Accord.NET",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000520-af18157bcf"
+    },
+    {
+      "title": "24-bit (disambiguation)",
+      "role": "music-events",
+      "discoveredFrom": "research-000521-5e9506afdd"
+    },
+    {
+      "title": "36-bit computing",
+      "role": "music-events",
+      "discoveredFrom": "research-000521-5e9506afdd"
     }
   ],
   "reviewJobs": [
