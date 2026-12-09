@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000532-c903bc73f2",
+  "topic": "Anti-diagonal matrix",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An anti-diagonal matrix is a square matrix where all entries are zero except those on the diagonal running from the lower left to the upper right corner. These matrices are persymmetric, and their product with another anti-diagonal matrix yields a diagonal matrix. An anti-diagonal matrix is invertible precisely when all entries on that diagonal are nonzero; its inverse remains anti-diagonal. The determinant's absolute value equals the product of the diagonal entries, but its sign alternates based on the parity of the permutation required to rearrange the indices, which correlates with triangular number parity. These matrices can reverse array elements when used as a column matrix multiplied on the left.",
+    "mechanisms": [
+      {
+        "title": "Structural zero pattern and persistence",
+        "explanation": "The matrix enforces zeros across all positions where row and column indices do not sum to n+1, creating a mirrored non-zero line. This pattern inherently makes the matrix persymmetric, meaning it is symmetric about its anti-diagonal.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Determinant sign variation via permutation parity",
+        "explanation": "The determinant's sign is not fixed; it depends on whether the permutation mapping the anti-diagonal entries to the main diagonal is even or odd. This parity follows the pattern of triangular numbers, causing the sign to alternate as matrix size increases.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How the sign pattern scales for matrix sizes beyond those explicitly listed in the source",
+      "Whether the matrix can be efficiently used for general array reversal beyond the specific column matrix example provided",
+      "The computational complexity of multiplying two anti-diagonal matrices in practical implementations",
+      "Physical hardware or system-level implementations of anti-diagonal matrix operations"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Anti-diagonal matrix",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364626952",
+    "revision": "1364626952",
+    "observedAt": "2026-12-09T21:16:14.687Z",
+    "sourceTimestamp": "2026-07-17T16:38:49Z",
+    "sha256": "10d165ada31d07b67d0229f4df6c677b89d9b7677bef4b80acff3fc1d7890bca",
+    "excerptSha256": "10d165ada31d07b67d0229f4df6c677b89d9b7677bef4b80acff3fc1d7890bca",
+    "inspectedCharacters": 3605,
+    "totalCharacters": 3605,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-70f0bdc5-b57f-4a14-90e1-0c993791e0c2",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1326,
+    "outputTokens": 385
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "4f6cdb9a73632b4ce88da9eecd5ff97a0f31d53a15f67948ba0df56c0939f338",
+  "artifactDigest": "cb2c05b5860af2cb167083d84ef5822804bd2ac40bbd76196b7b704d61e28984"
+}
