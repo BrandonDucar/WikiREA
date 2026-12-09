@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T12:25:37.787Z",
-  "sequence": 524,
+  "updatedAt": "2026-12-09T13:19:05.590Z",
+  "sequence": 525,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24055,6 +24055,20 @@
       "packet": "research/packets/research-000524-45606869f4.json",
       "packetDigest": "559aa6a77e17d2feafa9aa6fca49590e1911b3c74e0a698adb3bb60fd1130f2b",
       "finishedAt": "2026-12-09T12:25:37.787Z"
+    },
+    {
+      "id": "research-000525-4fe976fd50",
+      "role": "application-tracer",
+      "topic": "AES instruction set",
+      "day": "2026-12-09",
+      "runId": "48310911076",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T13:19:05.590Z",
+      "expiresAt": "2026-12-09T13:34:05.590Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
