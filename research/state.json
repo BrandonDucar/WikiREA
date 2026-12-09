@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T14:19:06.306Z",
-  "sequence": 526,
+  "updatedAt": "2026-12-09T15:18:22.426Z",
+  "sequence": 527,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24149,6 +24149,20 @@
       "packet": "research/packets/research-000526-b14b6e340e.json",
       "packetDigest": "3fe263fff38b1e67bf3522eb075f5fe26eddcd24e3eaa4a479102a75f241949c",
       "finishedAt": "2026-12-09T14:19:06.306Z"
+    },
+    {
+      "id": "research-000527-180f4ea5d2",
+      "role": "game-mechanic-researcher",
+      "topic": "ASCII Media Works",
+      "day": "2026-12-09",
+      "runId": "48334565527",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T15:18:22.426Z",
+      "expiresAt": "2026-12-09T15:33:22.426Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
