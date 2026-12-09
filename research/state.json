@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T20:17:11.819Z",
+  "updatedAt": "2026-12-09T20:17:18.419Z",
   "sequence": 531,
   "jobs": [
     {
@@ -24340,13 +24340,44 @@
       "topic": "24-bit color",
       "day": "2026-12-09",
       "runId": "48395845529",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T20:17:11.819Z",
       "expiresAt": "2026-12-09T20:32:11.819Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Color depth",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386978124",
+        "revision": "1386978124",
+        "observedAt": "2026-12-09T20:17:14.366Z",
+        "sourceTimestamp": "2026-11-21T20:31:20Z",
+        "sha256": "1c198ea558a23969fe650c22833a7da323e4e44bb8fea6dbf7a79c29041eb47d",
+        "excerptSha256": "26c5f6203b41d88a79b75531950e1b8e3d052e92b4fdb929ba10bd1a8fff2b24",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 32674,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-12a13d17-72da-4eba-92fc-65ebe59027a3",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4441,
+        "outputTokens": 361
+      },
+      "packet": "research/packets/research-000531-82075dd485.json",
+      "packetDigest": "9b5d7965a6aef8e2b915c0d7df38b8f60f8093c340460a2e171b0044b3c1298f",
+      "finishedAt": "2026-12-09T20:17:18.419Z"
     }
   ],
   "discovered": [
@@ -24514,11 +24545,6 @@
       "title": "Monthly Notices of the Royal Astronomical Society",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000051-14b168413b"
-    },
-    {
-      "title": "24-bit color",
-      "role": "music-events",
-      "discoveredFrom": "research-000052-0783a62649"
     },
     {
       "title": "32-bit",
@@ -34349,6 +34375,11 @@
       "title": "Amazon Redshift",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000530-e5d222a3f8"
+    },
+    {
+      "title": "8-bit color",
+      "role": "music-events",
+      "discoveredFrom": "research-000531-82075dd485"
     }
   ],
   "reviewJobs": [

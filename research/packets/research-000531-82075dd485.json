@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000531-82075dd485",
+  "topic": "24-bit color",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "24-bit color uses 8 bits each for red, green, and blue per pixel, producing 16,777,216 color variations. It is the standard depth for modern computer and phone displays and most image formats. The human eye can discriminate up to ten million colors, but display gamuts are typically smaller than human vision, so 24 bits is sufficient for differentiating perceptible colors. Most 32-bit-per-pixel formats allocate 24 bits to color and reserve the remaining 8 bits for an alpha channel or leave them unused.",
+    "mechanisms": [
+      {
+        "title": "Per-channel bit allocation",
+        "explanation": "Each of the three primary color channels (red, green, blue) receives 8 bits, allowing 256 discrete intensity levels per channel. The combined 24-bit value selects one of 16,777,216 possible colors.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Alpha channel integration",
+        "explanation": "In 32-bit-per-pixel formats, the additional 8 bits are typically assigned to an alpha channel for transparency (alpha compositing) or left unused, while the lower 24 bits carry the color information.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact bit layout in non-standard file formats",
+      "Hardware-specific dithering or frame rate control implementations",
+      "Whether alpha channel bits are always used for transparency or sometimes repurposed",
+      "Precise mapping of 24-bit values to display phosphors or sub-pixel arrangements"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Color depth",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386978124",
+    "revision": "1386978124",
+    "observedAt": "2026-12-09T20:17:14.366Z",
+    "sourceTimestamp": "2026-11-21T20:31:20Z",
+    "sha256": "1c198ea558a23969fe650c22833a7da323e4e44bb8fea6dbf7a79c29041eb47d",
+    "excerptSha256": "26c5f6203b41d88a79b75531950e1b8e3d052e92b4fdb929ba10bd1a8fff2b24",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 32674,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-12a13d17-72da-4eba-92fc-65ebe59027a3",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4441,
+    "outputTokens": 361
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "707c5d8caed8b659b175a658d57e82dc35d23e9771bb5545d801ffbb8b0a9716",
+  "artifactDigest": "9b5d7965a6aef8e2b915c0d7df38b8f60f8093c340460a2e171b0044b3c1298f"
+}
