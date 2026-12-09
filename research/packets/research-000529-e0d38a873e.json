@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000529-e0d38a873e",
+  "topic": "Ampacity",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Ampacity quantifies the maximum continuous electric current a conductor can carry without exceeding its temperature rating or causing damage. It is a portmanteau of 'ampere capacity' defined by the US National Electrical Code. The rating depends on conductor material, diameter, insulation temperature rating, ambient temperature, and installation conditions affecting heat dissipation. Higher temperatures, grouping of cables, or restricted airflow reduce the allowable current. Standard maximum conductor surface temperatures are typically 60°C to 90°C, with derating applied when multiple conductors share a conduit or enclosure, as each contributes heat and limits external cooling.",
+    "mechanisms": [
+      {
+        "title": "Thermal dissipation limits",
+        "explanation": "Ampacity is determined by a conductor's ability to dissipate generated heat. Electric current flow causes Joule heating; if heat production exceeds the conductor's capacity to transfer it to the surroundings, insulation or the conductor itself can be damaged. The rating balances electrical resistance and insulation temperature limits against ambient conditions.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Installation and environmental derating",
+        "explanation": "The allowable current is reduced by factors such as conductor grouping in conduits or cables, high ambient temperature, wet or oily locations, and proximity of multiple conductors. These conditions diminish external cooling or add collective heat, requiring a lower current rating to stay within safe temperature limits.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact thermal time constants for specific conductor-insulation combinations under all possible installation scenarios",
+      "Precise derating multipliers for every possible cable configuration not explicitly listed in standard tables",
+      "Long-term aging effects on insulation material temperature ratings in diverse environments",
+      "Real-time monitoring thresholds for short-term overcurrent endurance in underground transmission systems"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Ampacity",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1321960471",
+    "revision": "1321960471",
+    "observedAt": "2026-12-09T18:19:16.145Z",
+    "sourceTimestamp": "2025-11-13T16:38:13Z",
+    "sha256": "cca37861b3275a9cd200fb5be7caad24f7cf5c04c1121ae02a9acbb3c4a14692",
+    "excerptSha256": "cca37861b3275a9cd200fb5be7caad24f7cf5c04c1121ae02a9acbb3c4a14692",
+    "inspectedCharacters": 4541,
+    "totalCharacters": 4541,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-b8def20a-aa6d-4ce0-bae9-d9d611a99602",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1293,
+    "outputTokens": 396
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "bd1252544067e8a22bcbadb02336d36993e64ab2b3c75d809a6e16626e963229",
+  "artifactDigest": "bd6ef40b801655961acef8bcd8bb80d645dced0e25217143fb975620d01ffcbb"
+}

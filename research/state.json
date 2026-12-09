@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T18:19:13.667Z",
+  "updatedAt": "2026-12-09T18:19:21.236Z",
   "sequence": 529,
   "jobs": [
     {
@@ -24250,21 +24250,47 @@
       "topic": "Ampacity",
       "day": "2026-12-09",
       "runId": "48372329812",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T18:19:13.667Z",
       "expiresAt": "2026-12-09T18:34:13.667Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Ampacity",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1321960471",
+        "revision": "1321960471",
+        "observedAt": "2026-12-09T18:19:16.145Z",
+        "sourceTimestamp": "2025-11-13T16:38:13Z",
+        "sha256": "cca37861b3275a9cd200fb5be7caad24f7cf5c04c1121ae02a9acbb3c4a14692",
+        "excerptSha256": "cca37861b3275a9cd200fb5be7caad24f7cf5c04c1121ae02a9acbb3c4a14692",
+        "inspectedCharacters": 4541,
+        "totalCharacters": 4541,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-b8def20a-aa6d-4ce0-bae9-d9d611a99602",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1293,
+        "outputTokens": 396
+      },
+      "packet": "research/packets/research-000529-e0d38a873e.json",
+      "packetDigest": "bd6ef40b801655961acef8bcd8bb80d645dced0e25217143fb975620d01ffcbb",
+      "finishedAt": "2026-12-09T18:19:21.236Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Ampacity",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000043-81b5d14c30"
-    },
     {
       "title": "Area",
       "role": "hardware-interoperability-scout",
@@ -34259,6 +34285,11 @@
       "title": "6-sphere coordinates",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000528-d701dea069"
+    },
+    {
+      "title": "International Electrotechnical Commission",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000529-e0d38a873e"
     }
   ],
   "reviewJobs": [
