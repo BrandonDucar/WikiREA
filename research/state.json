@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T12:25:31.724Z",
+  "updatedAt": "2026-12-09T12:25:37.787Z",
   "sequence": 524,
   "jobs": [
     {
@@ -24017,13 +24017,44 @@
       "topic": "Bank",
       "day": "2026-12-09",
       "runId": "48301412553",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T12:25:31.724Z",
       "expiresAt": "2026-12-09T12:40:31.724Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Bank",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389672918",
+        "revision": "1389672918",
+        "observedAt": "2026-12-09T12:25:34.628Z",
+        "sourceTimestamp": "2026-12-05T01:13:56Z",
+        "sha256": "ce1c03b4e9266b1e09153b29720d7427b0af40fbba729b1429c006d8a4be6cb2",
+        "excerptSha256": "c2f6d250e50b85eddf0d3fb5c81ac52360c16ae3af81c7aacbe04bd077913323",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 72271,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-586f9b05-2bd9-43bb-97d6-2bd7d12d6479",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3812,
+        "outputTokens": 343
+      },
+      "packet": "research/packets/research-000524-45606869f4.json",
+      "packetDigest": "559aa6a77e17d2feafa9aa6fca49590e1911b3c74e0a698adb3bb60fd1130f2b",
+      "finishedAt": "2026-12-09T12:25:37.787Z"
     }
   ],
   "discovered": [
@@ -24661,11 +24692,6 @@
       "title": "Analog electronics",
       "role": "music-events",
       "discoveredFrom": "research-000092-ae38ab61a5"
-    },
-    {
-      "title": "Bank",
-      "role": "source-curator",
-      "discoveredFrom": "research-000095-c22e5b3064"
     },
     {
       "title": "Behavioral analytics",
@@ -34026,6 +34052,11 @@
       "title": "ACARS",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000523-b12f4f7805"
+    },
+    {
+      "title": "ABN-AMRO",
+      "role": "source-curator",
+      "discoveredFrom": "research-000524-45606869f4"
     }
   ],
   "reviewJobs": [

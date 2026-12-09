@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000524-45606869f4",
+  "topic": "Bank",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A bank is a financial institution that accepts public deposits and creates demand deposits while extending loans. Operating under fractional-reserve banking, banks hold liquid assets equal to only a portion of current liabilities. They generate revenue primarily through the interest spread between the cost of funds and lending rates, supplemented by fees and financial advice. Modern banking evolved in 14th-century Renaissance Italy, building on ancient credit concepts, and is now heavily regulated via Basel Accords and capital requirements to ensure stability.",
+    "mechanisms": [
+      {
+        "title": "Deposit-taking and lending",
+        "explanation": "Banks accept deposits from the public and use those funds to make loans, creating demand deposits in the process. This core activity is conducted under fractional-reserve banking, where banks hold liquid assets equal to only a portion of current liabilities.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Interest spread revenue model",
+        "explanation": "Banks profit from the difference between the interest paid on deposits and other funding sources, and the interest charged on loans. This net interest spread is the traditionally most significant revenue method, though fees and financial advice provide a more stable supplementary stream.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "The specific internal allocation process of reserve funds across loan portfolios",
+      "The exact mechanics of how banks create new money through loan origination in practice",
+      "The detailed risk-assessment algorithms used for risk-based pricing of consumer lending",
+      "The proprietary system-level interactions between payment channels and ledger updating"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Bank",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389672918",
+    "revision": "1389672918",
+    "observedAt": "2026-12-09T12:25:34.628Z",
+    "sourceTimestamp": "2026-12-05T01:13:56Z",
+    "sha256": "ce1c03b4e9266b1e09153b29720d7427b0af40fbba729b1429c006d8a4be6cb2",
+    "excerptSha256": "c2f6d250e50b85eddf0d3fb5c81ac52360c16ae3af81c7aacbe04bd077913323",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 72271,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-586f9b05-2bd9-43bb-97d6-2bd7d12d6479",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3812,
+    "outputTokens": 343
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "0c7ee431e09d2a9cd201d0fb97cd97accdd814bf42987e0b77d3309aed30ef85",
+  "artifactDigest": "559aa6a77e17d2feafa9aa6fca49590e1911b3c74e0a698adb3bb60fd1130f2b"
+}
