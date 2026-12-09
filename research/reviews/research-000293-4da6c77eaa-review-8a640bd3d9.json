@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000293-4da6c77eaa-review-8a640bd3d9",
+  "parentJobId": "research-000293-4da6c77eaa",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "746359b37bd22188150588d2866733570f9bbe3a81e508884a1e22da54824cb6",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Addition",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384589507",
+    "revision": "1384589507",
+    "observedAt": "2026-11-27T21:13:22.975Z",
+    "sourceTimestamp": "2026-11-09T01:01:08Z",
+    "sha256": "0c3ed488e1db880100c965a455ae0117749e324501f8f05e6df1ec7875840d66",
+    "excerptSha256": "00a25e596d16eaf1c8786418f28ac1dc50bdcfe5b51ec08ab01f6561fccc5ea0",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 90094,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on addition definition, properties, and interpretations",
+      "Mechanisms correctly capture the two main interpretations (combining sets and extending length) with proper source attribution",
+      "Unknowns appropriately identify genuine gaps in the source material regarding fractional/negative extensions, cognitive mechanisms, computer implementations, and historical evolution",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'typically denoted' and 'can be interpreted' properly preserved from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-7579ddfe-ee47-444b-811d-c378f4efc418",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4795,
+    "outputTokens": 106
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
