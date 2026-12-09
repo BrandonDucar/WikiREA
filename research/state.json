@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-08T22:13:16.792Z",
-  "sequence": 513,
+  "updatedAt": "2026-12-09T00:34:32.171Z",
+  "sequence": 514,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23540,6 +23540,20 @@
       "packet": "research/packets/research-000513-5286e07b9a.json",
       "packetDigest": "ce058f7f31ca70169fb73d948c3052bf19cc08796e131d08be4415d6f1798358",
       "finishedAt": "2026-12-08T22:13:16.792Z"
+    },
+    {
+      "id": "research-000514-404cb86d49",
+      "role": "source-curator",
+      "topic": "Artificial neural network",
+      "day": "2026-12-09",
+      "runId": "48197220936",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T00:34:32.171Z",
+      "expiresAt": "2026-12-09T00:49:32.171Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
