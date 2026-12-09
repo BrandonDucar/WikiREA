@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000528-d701dea069",
+  "topic": "Cartesian coordinates",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Cartesian coordinates specify points via signed distances to perpendicular axes from a shared origin. In two dimensions, an ordered pair (x, y) locates a point; in three dimensions, a triplet (x, y, z) does so. The axes form an orthogonal basis, and the origin (0,0) or (0,0,0) anchors the system. Coordinates enable algebraic description of geometric shapes, such as circles defined by equations like x² + y² = r². The system is foundational to analytic geometry and widely used in applied fields and computer graphics, though its implementation varies by context.",
+    "mechanisms": [
+      {
+        "title": "Perpendicular axis specification",
+        "explanation": "Each point's position is determined by signed distances to two (or three) mutually perpendicular axes. The axes intersect at the origin, and coordinates are read along these axes in a chosen order.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Algebraic description of geometric shapes",
+        "explanation": "Geometric figures can be expressed as equations involving coordinates. For example, a circle of radius r centered at the origin is defined by x² + y² = r², allowing computation of area, perimeter, and tangent lines via calculus.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How the coordinate orientation (e.g., axis direction conventions) is chosen for specific application domains",
+      "Whether the system's basis vectors are always orthonormal or may be scaled differently in non-standard implementations",
+      "The precise historical emergence of the two-axis convention after Descartes' original single-axis treatments",
+      "How coordinate assignment handles non-Euclidean or curved spaces beyond the stated Euclidean framework"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Cartesian coordinate system",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380824743",
+    "revision": "1380824743",
+    "observedAt": "2026-12-09T16:20:36.029Z",
+    "sourceTimestamp": "2026-10-18T04:08:37Z",
+    "sha256": "a9045789dd0907fe50e3b0f5af0da0e2f79c2488b4827383bb6649f1cac0f1eb",
+    "excerptSha256": "9b236e0dfee9cfd716d7e3355e9a229435e3b9f216e91b8db592493242458586",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 41729,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-92c4a479-f44f-48ab-92c8-9cda66eb803b",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3807,
+    "outputTokens": 381
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "c289b0db183c090a8a870dc99392afd8c4d8668fc7a69515059958f8e40c7074",
+  "artifactDigest": "76f6016792c01e619fc8a8d6f868a85d6d650114c7b814c71410d012916d6d26"
+}
