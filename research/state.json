@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T22:16:10.362Z",
+  "updatedAt": "2026-12-09T22:16:17.776Z",
   "sequence": 533,
   "jobs": [
     {
@@ -24434,13 +24434,44 @@
       "topic": "Albania",
       "day": "2026-12-09",
       "runId": "48418305311",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T22:16:10.362Z",
       "expiresAt": "2026-12-09T22:31:10.362Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Albania",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390511942",
+        "revision": "1390511942",
+        "observedAt": "2026-12-09T22:16:13.515Z",
+        "sourceTimestamp": "2026-12-09T18:23:36Z",
+        "sha256": "24a2531db293b9b1b2278cbbf586273e1f1973297991fafdef8f4840071c7a80",
+        "excerptSha256": "a1db891c5614173fa11b9ea00d9c9b9908edb517f7ae063329c6c20a2a237e54",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 275380,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-450d9a6d-f3e1-4305-9722-16ea05be25a3",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4635,
+        "outputTokens": 408
+      },
+      "packet": "research/packets/research-000533-2fe023baae.json",
+      "packetDigest": "9479247f918626dbb747cd0eac7e3313c7cf0956149e04d6d3a487a765aa9106",
+      "finishedAt": "2026-12-09T22:16:17.776Z"
     }
   ],
   "discovered": [
@@ -25488,11 +25519,6 @@
       "title": "Al-Khwarizmi",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000123-3077e526fe"
-    },
-    {
-      "title": "Albania",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000124-70e6f775d4"
     },
     {
       "title": "Allegory",
@@ -34443,6 +34469,11 @@
       "title": "Anti-diagonal",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000532-c903bc73f2"
+    },
+    {
+      "title": ".al",
+      "role": "glossary-and-mechanics-editor",
+      "discoveredFrom": "research-000533-2fe023baae"
     }
   ],
   "reviewJobs": [
