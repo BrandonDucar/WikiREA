@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000517-24e7930894",
+  "topic": "ASCII (magazine)",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ASCII was a monthly Japanese microcomputer magazine founded in 1977 by Kazuhiko Nishi, targeting business users of personal computers. It occasionally featured computer games and music, rebranded as Business ASCII in 2008, and ceased publication in 2010. Its circulation peaked at 170,000 copies in 1999.",
+    "mechanisms": [
+      {
+        "title": "Founding and market positioning",
+        "explanation": "Kazuhiko Nishi founded ASCII Publishing Corporation in 1977 after observing the personal computer revolution on the US West Coast, distinguishing the magazine from hobbyist-focused I/O by targeting business users of personal computers in home and office settings.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Content evolution and rebranding",
+        "explanation": "The magazine initially introduced computer games and music alongside business computing, grew to a circulation of 170,000 by 1999, and was rebranded as Business ASCII in 2008 before final cessation in 2010, with its news website and Weekly ASCII continuing separately.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact technical specifications of featured computer games and music content",
+      "Detailed internal editorial decision-making processes for game selection",
+      "Specific reader demographics and feedback mechanisms",
+      "Precise causes for the 2008 rebranding and 2010 cessation beyond stated market shifts"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ASCII (magazine)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387696538",
+    "revision": "1387696538",
+    "observedAt": "2026-12-09T03:21:58.670Z",
+    "sourceTimestamp": "2026-11-25T03:59:46Z",
+    "sha256": "f680153691481c5e1f2c8b0eb098c4004ab34528015dd37fdb56f95937c577ad",
+    "excerptSha256": "f680153691481c5e1f2c8b0eb098c4004ab34528015dd37fdb56f95937c577ad",
+    "inspectedCharacters": 6670,
+    "totalCharacters": 6670,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-5f3854a0-8220-4a97-aaa0-0bde193a3125",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2390,
+    "outputTokens": 345
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "e01104809b16a96cf38cbe86576f64f65e5a20fadf40fa0aea18e797e79221a6",
+  "artifactDigest": "0cf2717e60a42a8c83be2b6ddd79ec91d17e3e838dff0e844d94f0e4b9cbd462"
+}

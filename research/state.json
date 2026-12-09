@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T03:21:55.816Z",
+  "updatedAt": "2026-12-09T03:22:01.924Z",
   "sequence": 517,
   "jobs": [
     {
@@ -23686,13 +23686,44 @@
       "topic": "ASCII (magazine)",
       "day": "2026-12-09",
       "runId": "48220289055",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T03:21:55.816Z",
       "expiresAt": "2026-12-09T03:36:55.816Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ASCII (magazine)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387696538",
+        "revision": "1387696538",
+        "observedAt": "2026-12-09T03:21:58.670Z",
+        "sourceTimestamp": "2026-11-25T03:59:46Z",
+        "sha256": "f680153691481c5e1f2c8b0eb098c4004ab34528015dd37fdb56f95937c577ad",
+        "excerptSha256": "f680153691481c5e1f2c8b0eb098c4004ab34528015dd37fdb56f95937c577ad",
+        "inspectedCharacters": 6670,
+        "totalCharacters": 6670,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-5f3854a0-8220-4a97-aaa0-0bde193a3125",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2390,
+        "outputTokens": 345
+      },
+      "packet": "research/packets/research-000517-24e7930894.json",
+      "packetDigest": "0cf2717e60a42a8c83be2b6ddd79ec91d17e3e838dff0e844d94f0e4b9cbd462",
+      "finishedAt": "2026-12-09T03:22:01.924Z"
     }
   ],
   "discovered": [
@@ -23725,11 +23756,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "ASCII (magazine)",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000045-2c63cde39a"
     },
     {
       "title": "ASCII Media Works",
@@ -33690,6 +33716,16 @@
       "title": "ACM Fellow",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000516-c67838aad6"
+    },
+    {
+      "title": "ASCII Corporation",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000517-24e7930894"
+    },
+    {
+      "title": "Aoyama, Minato, Tokyo",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000517-24e7930894"
     }
   ],
   "reviewJobs": [
