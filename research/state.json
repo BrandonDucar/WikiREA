@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T06:29:37.349Z",
-  "sequence": 519,
+  "updatedAt": "2026-12-09T07:20:48.284Z",
+  "sequence": 520,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23822,6 +23822,20 @@
       "packet": "research/packets/research-000519-3f0047c35c.json",
       "packetDigest": "058b0952abca66a90213c661c7b9e1964c822a221aa7138bbf3d12c327c8278a",
       "finishedAt": "2026-12-09T06:29:37.349Z"
+    },
+    {
+      "id": "research-000520-af18157bcf",
+      "role": "market-data-researcher",
+      "topic": "Apache Spark",
+      "day": "2026-12-09",
+      "runId": "48251192459",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T07:20:48.284Z",
+      "expiresAt": "2026-12-09T07:35:48.284Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
