@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000300-8e89a2d342-review-8a640bd3d9",
+  "parentJobId": "research-000300-8e89a2d342",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "5bbdd044ac228a9eee8b4ba9060fb9f9980c85a934057fd9ea001c7a419ed524",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Skin (aeronautics)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378640139",
+    "revision": "1378640139",
+    "observedAt": "2026-11-28T06:22:17.796Z",
+    "sourceTimestamp": "2026-10-05T11:23:14Z",
+    "sha256": "9b2ca402d3325d0526371a0f687989fcd2bfcc98739006c549897d1fcca017a0",
+    "excerptSha256": "9b2ca402d3325d0526371a0f687989fcd2bfcc98739006c549897d1fcca017a0",
+    "inspectedCharacters": 1309,
+    "totalCharacters": 1309,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": false,
+    "reasons": [
+      "Mechanism 'Structural Load Distribution' claims skin 'forms part of the aircraft's structural shell that distributes aerodynamic loads across the airframe' — source only says 'outer surface which covers much of its wings and fuselage' with no mention of structural load distribution",
+      "Mechanism 'Material Composition and Properties' states 'Most skins use aluminum-based alloys combined with metals like zinc, magnesium, and copper' — source says 'The most commonly used materials are aluminum and aluminium alloys with other metals, including zinc, magnesium and copper' (qualifier 'most commonly used' vs absolute 'Most skins use')",
+      "Summary claims 'primarily constructed from aluminum alloys mixed with zinc, magnesium, and copper' — source lists these as included metals in alloys, not that skins are 'primarily constructed from' this specific mixture",
+      "Summary states 'Modern advances explore hybrid material approaches to optimize fuel efficiency' — source only mentions 'Advances in hybrid materials promise to balance the benefits' in a single cited journal article, not established exploration",
+      "Unknowns include 'Exact manufacturing processes for advanced hybrid material skins' and 'Long-term durability performance of composite-metal hybrid skins' — these are not identified as unknowns in source; source only cites one 2023 journal article on fuel economy impact"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-b3b52dad-9f8a-47f2-9956-0d49d20ab02e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 716,
+    "outputTokens": 274
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
