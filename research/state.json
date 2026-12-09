@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T15:18:22.426Z",
+  "updatedAt": "2026-12-09T15:18:34.067Z",
   "sequence": 527,
   "jobs": [
     {
@@ -24156,13 +24156,44 @@
       "topic": "ASCII Media Works",
       "day": "2026-12-09",
       "runId": "48334565527",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T15:18:22.426Z",
       "expiresAt": "2026-12-09T15:33:22.426Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ASCII Media Works",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1374591022",
+        "revision": "1374591022",
+        "observedAt": "2026-12-09T15:18:25.119Z",
+        "sourceTimestamp": "2026-09-13T00:08:56Z",
+        "sha256": "827be838f27e84fec9553a74a75bf88d17d86d6558b759ff32bcdcb86464b1c0",
+        "excerptSha256": "872a3b445a306f4a811cc488abb269eb8689e71be06ab27fd19ee19d4ac25f84",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 19715,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-4debdc06-a159-4c21-948f-60815c24a627",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4671,
+        "outputTokens": 386
+      },
+      "packet": "research/packets/research-000527-180f4ea5d2.json",
+      "packetDigest": "66dcf37ea7110406c387a47dac1c47486f2f728828ca6dd45c4c4109b288edf2",
+      "finishedAt": "2026-12-09T15:18:34.067Z"
     }
   ],
   "discovered": [
@@ -24190,11 +24221,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "ASCII Media Works",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000045-2c63cde39a"
     },
     {
       "title": "Acquire (company)",
@@ -34155,6 +34181,21 @@
       "title": "ACM Interactions",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000526-b14b6e340e"
+    },
+    {
+      "title": "Anime Festival Asia",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000527-180f4ea5d2"
+    },
+    {
+      "title": "Armored Core",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000527-180f4ea5d2"
+    },
+    {
+      "title": "Asmik Ace",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000527-180f4ea5d2"
     }
   ],
   "reviewJobs": [

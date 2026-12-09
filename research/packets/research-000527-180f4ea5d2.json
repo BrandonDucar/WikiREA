@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000527-180f4ea5d2",
+  "topic": "ASCII Media Works",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ASCII Media Works is a Japanese publisher and brand under Kadokawa Corporation, formed in 2008 by merging ASCII Corporation and MediaWorks. It publishes books, magazines, manga, and video games under the Dengeki imprint, targeting male otaku audiences with titles like Dengeki Daioh and Dengeki G's Magazine, while also producing female-oriented magazines such as Sylph and Character Parfait. The company runs yearly submission contests like the Dengeki Novel Prize. It ceased being a kabushiki gaisha in 2013 to become an internal division of Kadokawa Corporation.",
+    "mechanisms": [
+      {
+        "title": "Merger-driven brand formation",
+        "explanation": "ASCII Media Works was created on April 1, 2008, when ASCII Corporation and MediaWorks merged, with MediaWorks legally absorbing ASCII. The former ASCII president became the first president of the new entity, establishing a combined publishing brand under Kadokawa Group.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Imprint and contest strategy",
+        "explanation": "The company operates multiple specialized imprints (Dengeki Bunko, Dengeki Comics, Sylph Comics) and holds yearly submission contests such as the Dengeki Novel Prize to discover new talent and sustain reader engagement across manga, light novels, and hobby genres.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal management structure after 2013 divisional integration",
+      "Details of revenue distribution across the various magazine and imprint lines",
+      "Whether the Dengeki Novel Prize selection process is algorithm-assisted or editor-driven",
+      "Full scope of IT and computing product lines beyond Weekly ASCII and related magazines"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ASCII Media Works",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374591022",
+    "revision": "1374591022",
+    "observedAt": "2026-12-09T15:18:25.119Z",
+    "sourceTimestamp": "2026-09-13T00:08:56Z",
+    "sha256": "827be838f27e84fec9553a74a75bf88d17d86d6558b759ff32bcdcb86464b1c0",
+    "excerptSha256": "872a3b445a306f4a811cc488abb269eb8689e71be06ab27fd19ee19d4ac25f84",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 19715,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-4debdc06-a159-4c21-948f-60815c24a627",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4671,
+    "outputTokens": 386
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "49f2ae024d7b318db246c1a94eb7271708b94b241f8d6d5ab884006da5d9bbab",
+  "artifactDigest": "66dcf37ea7110406c387a47dac1c47486f2f728828ca6dd45c4c4109b288edf2"
+}
