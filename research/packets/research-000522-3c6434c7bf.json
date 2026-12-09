@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000522-3c6434c7bf",
+  "topic": "Alternating sign matrix",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "An alternating sign matrix is a square grid of 0, 1, and -1 where each row and column sums to 1 and nonzero entries alternate in sign. It generalizes permutation matrices and emerges from Dodgson condensation used in determinant computation. The count of n×n matrices follows a specific product formula, first proven by Zeilberger in 1992. These objects connect to the six-vertex model in statistical mechanics and arise in loop model conjectures linking spin chains to matrix enumeration.",
+    "mechanisms": [
+      {
+        "title": "Row and column sign alternation constraint",
+        "explanation": "Each row and column must sum to exactly 1, and the nonzero entries within any row or column must alternate between 1 and -1. This structural rule forces a specific pattern of positive and negative entries that distinguishes these matrices from standard permutation matrices.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Dodgson condensation connection",
+        "explanation": "These matrices arise naturally when applying Dodgson condensation, a method for computing determinants, thereby generalizing permutation matrices which correspond to matrices without -1 entries. The condensation process links the algebraic operation to this combinatorial structure.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact algorithmic generation method for large matrices beyond the formula",
+      "Physical implementation details of the six-vertex model mapping",
+      "Complete characterization of all equivalence classes under matrix transformations",
+      "Mechanism behind the Razumov-Stroganov conjecture's loop model correspondence"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Alternating sign matrix",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390027541",
+    "revision": "1390027541",
+    "observedAt": "2026-12-09T09:20:25.275Z",
+    "sourceTimestamp": "2026-12-07T02:58:44Z",
+    "sha256": "0270e9e1640a2162b0eaf28edb607f8a56a780635cb8505258936b6822aee53a",
+    "excerptSha256": "0270e9e1640a2162b0eaf28edb607f8a56a780635cb8505258936b6822aee53a",
+    "inspectedCharacters": 6779,
+    "totalCharacters": 6779,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-6c279920-c9ea-42d1-a240-74f86396b4b7",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2623,
+    "outputTokens": 344
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "f3772a2c57b673b2dcd12eccdf399309bd9795ae6e76d5096f52f26a805847ac",
+  "artifactDigest": "7c85bd3c5bf1ef525c94b275b3705da6ed759314f959c7ab97b3353cf073e346"
+}
