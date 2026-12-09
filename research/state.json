@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T20:17:18.419Z",
-  "sequence": 531,
+  "updatedAt": "2026-12-09T21:16:11.393Z",
+  "sequence": 532,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24378,6 +24378,20 @@
       "packet": "research/packets/research-000531-82075dd485.json",
       "packetDigest": "9b5d7965a6aef8e2b915c0d7df38b8f60f8093c340460a2e171b0044b3c1298f",
       "finishedAt": "2026-12-09T20:17:18.419Z"
+    },
+    {
+      "id": "research-000532-c903bc73f2",
+      "role": "adversarial-reviewer",
+      "topic": "Anti-diagonal matrix",
+      "day": "2026-12-09",
+      "runId": "48407129286",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T21:16:11.393Z",
+      "expiresAt": "2026-12-09T21:31:11.393Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
