@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000297-e48080b80d-review-8a640bd3d9",
+  "parentJobId": "research-000297-e48080b80d",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "644e99581d5a3fd5305d61950c7c694ccc2e80f2eb77dab05517b4fa47a8d9fb",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Berkeley sockets",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381165892",
+    "revision": "1381165892",
+    "observedAt": "2026-11-28T02:19:33.557Z",
+    "sourceTimestamp": "2026-10-20T11:47:42Z",
+    "sha256": "7b8e2d3266fd7e45812ce7b1eb5b88bb06100f849a94e2fa2ca10e212fd5de8a",
+    "excerptSha256": "6dbe23e8047f9abab934ab2367a15edf782a8d4383faf558065d9bf31a4f8480",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 30665,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on origin, purpose, and evolution of Berkeley sockets",
+      "Mechanisms correctly describe socket() function arguments and return values per source",
+      "Connection lifecycle mechanism matches source description of bind, listen, accept, connect flow",
+      "Unknowns appropriately identify gaps not covered in source (kernel structures, implementation variations)",
+      "No unsupported mechanisms or invented execution details present"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-5c1c3dc6-ffe5-4ddc-9bdb-b59dd60fffdd",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4171,
+    "outputTokens": 89
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
