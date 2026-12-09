@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T00:34:37.743Z",
-  "sequence": 514,
+  "updatedAt": "2026-12-09T01:15:30.894Z",
+  "sequence": 515,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23585,6 +23585,20 @@
       "packet": "research/packets/research-000514-404cb86d49.json",
       "packetDigest": "6b2d9871c95383226c640af20f6fdce6fc79eebd9f1d27951accc0fc61c700db",
       "finishedAt": "2026-12-09T00:34:37.743Z"
+    },
+    {
+      "id": "research-000515-84587da614",
+      "role": "application-tracer",
+      "topic": "3DNow!",
+      "day": "2026-12-09",
+      "runId": "48203240422",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T01:15:30.894Z",
+      "expiresAt": "2026-12-09T01:30:30.894Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
