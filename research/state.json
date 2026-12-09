@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T05:30:40.083Z",
-  "sequence": 518,
+  "updatedAt": "2026-12-09T06:29:30.362Z",
+  "sequence": 519,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23777,6 +23777,20 @@
       "packet": "research/packets/research-000518-fe7c48dab9.json",
       "packetDigest": "37e861752c99e04386824af1bd0f6640cfb2e60523c3f9cf2c83026cf39824b7",
       "finishedAt": "2026-12-09T04:20:40.305Z"
+    },
+    {
+      "id": "research-000519-3f0047c35c",
+      "role": "hardware-interoperability-scout",
+      "topic": "Acre-foot",
+      "day": "2026-12-09",
+      "runId": "48244124421",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T06:29:30.362Z",
+      "expiresAt": "2026-12-09T06:44:30.362Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
