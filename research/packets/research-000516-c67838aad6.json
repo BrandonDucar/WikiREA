@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000516-c67838aad6",
+  "topic": "ACM-W",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "ACM-W is the Association for Computing Machinery's Council on Women in Computing, supporting and advocating for women's full engagement in computing globally. With over 36,000 members, it provides programs and services to ACM members and works to advance the contributions of technical women. ACM-W organizes regional celebrations of women in computing, ranging from the annual Grace Hopper Celebration to numerous regional conferences such as womENcourage and Inspire events. It supports these events with seed funding and corporate sponsorship. The organization also maintains nearly 200 professional and student chapters that enhance networking and support recruitment and retention in computing fields. Since 2006, ACM-W has presented the Athena Lecturer Award annually to honor outstanding women researchers who have made fundamental contributions to computer science.",
+    "mechanisms": [
+      {
+        "title": "Event Organization and Funding",
+        "explanation": "ACM-W sponsors annual celebrations of women in computing, providing up to $3,000 seed funding per event and raising corporate sponsorship. Regional organizing committees handle additional fundraising. These celebrations include the Grace Hopper Celebration and regional conferences such as womENcourage and Inspire events.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Chapter Network and Awards",
+        "explanation": "ACM-W maintains nearly 200 professional, virtual, and student chapters globally. Professional chapters enhance communications networks and provide support for women in the workforce, while student chapters aim to increase recruitment and retention of women in computing at the university level. Since 2006, ACM-W has annually awarded the Athena Lecturer Award to honor outstanding women researchers who have made fundamental contributions to computer science.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact mechanisms by which ACM-W influences policy or hiring practices in the broader computing industry",
+      "Detailed internal governance structures beyond the stated purpose and chapter roles",
+      "Specific metrics or evaluation methods for measuring the impact of ACM-W programs on women's participation in computing",
+      "Whether ACM-W's advocacy efforts directly cause changes in academic or industry representation of women"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ACM-W",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383269257",
+    "revision": "1383269257",
+    "observedAt": "2026-12-09T02:20:23.995Z",
+    "sourceTimestamp": "2026-11-01T21:05:48Z",
+    "sha256": "ee8bc22b24b54b376c63bf9afb4200da8aad5080470c209653e73b7c7fed028f",
+    "excerptSha256": "bed43d179ac9597d12123230812241a0b28af947af43f24add36888071083e8b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 17378,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-6f26beac-bd49-4b01-88f9-cb3cd6be2a0e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4997,
+    "outputTokens": 466
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "2ffd574216ddd1c50509f65eff115975be790e3eac8644b9f791774090f5c3dd",
+  "artifactDigest": "863521ebe97311f3636b77ed4d98a5d3d9d5d4139ae7c4a9e12b7d1872fcdca3"
+}
