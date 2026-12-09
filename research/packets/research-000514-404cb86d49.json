@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000514-404cb86d49",
+  "topic": "Artificial neural network",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Artificial neural networks are computational models inspired by biological neurons, consisting of interconnected artificial neurons that process real-valued signals through weighted connections and non-linear activation functions. Information flows from an input layer through optional hidden layers to an output layer, with deep networks using multiple hidden layers to learn hierarchical representations. Training adjusts connection weights using large datasets and compute-intensive methods, often accelerated by GPUs. Architectural variants like CNNs, RNNs, and Transformers specialize the architecture for vision, sequential data, and long-range dependencies respectively, enabling applications from chatbots to robotics.",
+    "mechanisms": [
+      {
+        "title": "Neuron computation and signal flow",
+        "explanation": "Each artificial neuron receives weighted inputs from connected neurons or data nodes, sums them, and applies a non-linear activation function to produce an output signal. These outputs propagate through layers—from input to hidden to output—forming directed computational pathways that model complex relationships.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Weight adjustment during training",
+        "explanation": "Connection weights are adjusted iteratively during training using optimization techniques on large datasets. This process minimizes prediction error by strengthening or weakening signal pathways, enabling the network to learn patterns such as visual features or linguistic structures.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact biological equivalence of artificial neuron models to real neurons",
+      "Specific optimization algorithms used in all training regimes",
+      "Deterministic mapping from architectural choices to performance gains",
+      "Complete understanding of emergent behaviors in deep networks"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Neural network (machine learning)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390235148",
+    "revision": "1390235148",
+    "observedAt": "2026-12-09T00:34:35.127Z",
+    "sourceTimestamp": "2026-12-08T06:19:52Z",
+    "sha256": "a4279e3de434dafbd8943a57fbd496ec761bc18425770a5785a2483300d805ee",
+    "excerptSha256": "85311686687e439e3b992b382fbde9b64012e682ef7eb2f88695e9dd6c2e2ad1",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 168179,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-da3820db-e353-48e9-858a-4a102d8c8c76",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4516,
+    "outputTokens": 343
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "761169a8984b44fa47a208d29427a1252ebd9f7de512d69473ef6009a0c9edc2",
+  "artifactDigest": "6b2d9871c95383226c640af20f6fdce6fc79eebd9f1d27951accc0fc61c700db"
+}

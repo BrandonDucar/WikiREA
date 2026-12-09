@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T00:34:32.171Z",
+  "updatedAt": "2026-12-09T00:34:37.743Z",
   "sequence": 514,
   "jobs": [
     {
@@ -23547,13 +23547,44 @@
       "topic": "Artificial neural network",
       "day": "2026-12-09",
       "runId": "48197220936",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T00:34:32.171Z",
       "expiresAt": "2026-12-09T00:49:32.171Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Neural network (machine learning)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390235148",
+        "revision": "1390235148",
+        "observedAt": "2026-12-09T00:34:35.127Z",
+        "sourceTimestamp": "2026-12-08T06:19:52Z",
+        "sha256": "a4279e3de434dafbd8943a57fbd496ec761bc18425770a5785a2483300d805ee",
+        "excerptSha256": "85311686687e439e3b992b382fbde9b64012e682ef7eb2f88695e9dd6c2e2ad1",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 168179,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-da3820db-e353-48e9-858a-4a102d8c8c76",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4516,
+        "outputTokens": 343
+      },
+      "packet": "research/packets/research-000514-404cb86d49.json",
+      "packetDigest": "6b2d9871c95383226c640af20f6fdce6fc79eebd9f1d27951accc0fc61c700db",
+      "finishedAt": "2026-12-09T00:34:37.743Z"
     }
   ],
   "discovered": [
@@ -24211,11 +24242,6 @@
       "title": "Analog electronics",
       "role": "music-events",
       "discoveredFrom": "research-000092-ae38ab61a5"
-    },
-    {
-      "title": "Artificial neural network",
-      "role": "source-curator",
-      "discoveredFrom": "research-000095-c22e5b3064"
     },
     {
       "title": "Bank",
@@ -27468,11 +27494,6 @@
       "discoveredFrom": "research-000233-eb96a018f2"
     },
     {
-      "title": "Artificial neural network",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000233-eb96a018f2"
-    },
-    {
       "title": "Aspartate transaminase",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000233-eb96a018f2"
@@ -30553,11 +30574,6 @@
       "discoveredFrom": "research-000334-6adaaf508c"
     },
     {
-      "title": "Artificial neural network",
-      "role": "glossary-and-mechanics-editor",
-      "discoveredFrom": "research-000334-6adaaf508c"
-    },
-    {
       "title": "Automation and Remote Control",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000334-6adaaf508c"
@@ -33556,6 +33572,21 @@
       "title": "AN/ART-13",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000513-5286e07b9a"
+    },
+    {
+      "title": "3Blue1Brown",
+      "role": "source-curator",
+      "discoveredFrom": "research-000514-404cb86d49"
+    },
+    {
+      "title": "3D reconstruction",
+      "role": "source-curator",
+      "discoveredFrom": "research-000514-404cb86d49"
+    },
+    {
+      "title": "ACT-R",
+      "role": "source-curator",
+      "discoveredFrom": "research-000514-404cb86d49"
     }
   ],
   "reviewJobs": [
