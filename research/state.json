@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T08:23:18.615Z",
-  "sequence": 521,
+  "updatedAt": "2026-12-09T09:20:22.767Z",
+  "sequence": 522,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -23916,6 +23916,20 @@
       "packet": "research/packets/research-000521-5e9506afdd.json",
       "packetDigest": "6685933d49c81b116079c8b14fa0fa594d9ac6db73a18d7374836d0636376325",
       "finishedAt": "2026-12-09T08:23:18.615Z"
+    },
+    {
+      "id": "research-000522-3c6434c7bf",
+      "role": "adversarial-reviewer",
+      "topic": "Alternating sign matrix",
+      "day": "2026-12-09",
+      "runId": "48269676946",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-09T09:20:22.767Z",
+      "expiresAt": "2026-12-09T09:35:22.767Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
