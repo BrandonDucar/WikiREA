@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000515-84587da614",
+  "topic": "3DNow!",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "3DNow! is a deprecated AMD x86 extension introduced in 1998 that adds SIMD instructions for single-precision floating-point vector operations. It enables the CPU to perform vector processing on data stored in MMX registers, improving performance in graphics and multimedia workloads. The first implementation shipped with the AMD K6-2, offering up to 4x speedup in appropriate applications. AMD deprecated the instruction set in 2010, retaining only PREFETCH and PREFETCHW, and it was fully dropped with the Zen-based Ryzen and Epyc processor lines released starting in 2017.",
+    "mechanisms": [
+      {
+        "title": "SIMD floating-point vector operations on MMX registers",
+        "explanation": "3DNow! extends the base x86 instruction set with SIMD instructions that operate on single-precision floating-point data using MMX registers. This allows the CPU to perform operations such as addition, multiplication, and comparison on vectors of data in a single instruction, improving throughput for multimedia and graphics workloads without requiring new register files.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Faster MMX-to-floating-point state switching",
+        "explanation": "The 3DNow! instruction set includes the FEMMS instruction, which provides a faster entry and exit from MMX or floating-point state. Because MMX and x87 FPU registers are aliased, this mechanism allows operating systems to support 3DNow! with no explicit modifications, unlike SSE which requires new FXSAVE/FXRSTOR support.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Official trade name and version numbering for the second generation of 3DNow! extensions",
+      "Whether Enhanced 3DNow! or 3DNow!+ was ever formally documented or marketed by AMD",
+      "Exact extent of DSP instruction support across different processor models",
+      "Details of horizontal multiply/add capability specific to 3DNow! versus SSE3"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "3DNow!",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1361515682",
+    "revision": "1361515682",
+    "observedAt": "2026-12-09T01:15:33.224Z",
+    "sourceTimestamp": "2026-06-28T11:48:12Z",
+    "sha256": "0d4495b0bd1f808e03dcaccbce001aa5e0dddb57abd31499f2aa941bad1b9c21",
+    "excerptSha256": "6cd4ca00ca3f1248a9af4da639eebd7f87af81bf247e4a4bde6c212de2abc62a",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 17103,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-e7da01e9-a229-483b-a8c5-0d00f4e90bee",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4552,
+    "outputTokens": 450
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "62a8b412767141b12525de7b3a39d51f1e9ec509a86cb72bd906cca758a90f8e",
+  "artifactDigest": "de8a1db5c2df676a83a00a8d8888215a8428303d6e714ceb4d7900326505a875"
+}
