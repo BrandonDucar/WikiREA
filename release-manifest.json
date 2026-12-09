@@ -1427,6 +1427,11 @@
       "sha256": "d54ea222be5fef9c45b9f7df0337206bad763986b294e378506c0408d38f3e0a"
     },
     {
+      "path": "research/entries/research-000294-e00c6cd7de.json",
+      "sizeBytes": 4684,
+      "sha256": "6933f08cefc13ab71e702bbfdbda503b622fc359e4992d0479a27a4d06e55b18"
+    },
+    {
       "path": "research/packets/research-000009-96ee7b2932.json",
       "sizeBytes": 4231,
       "sha256": "4cb06772fcf2dd60033262f8d68704c38b05fbbf4f7d6e6050f88a8a971dc735"
@@ -5202,9 +5207,14 @@
       "sha256": "b8df2be956498319dcfd91a53be47a47f1d668d104ffcfe6e87c09b8c875005d"
     },
     {
+      "path": "research/reviews/research-000294-e00c6cd7de-review-8a640bd3d9.json",
+      "sizeBytes": 2000,
+      "sha256": "c1528e8ed3c6d2427c0747b2df9a2f70f98d767bbfb5fd54bde06fcf04ce5ef3"
+    },
+    {
       "path": "research/state.json",
-      "sizeBytes": 1518070,
-      "sha256": "50f7cd71ca0bda8a7593fc0de15185ac73421efaeef0d3cae0cca1dbe72b4708"
+      "sizeBytes": 1518442,
+      "sha256": "9f2a5887c3b40da6aae65ce08eea7be648ab89dc43765a3ce94bb2ec72a35b78"
     },
     {
       "path": "scripts/build-site.mjs",
