@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000298-698175d4f3-review-8a640bd3d9",
+  "parentJobId": "research-000298-698175d4f3",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "673b2c073eef0477bae1eb2a02ad1eacf6c73148ab39bb17ebc6d83cd72693ce",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Image",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380595299",
+    "revision": "1380595299",
+    "observedAt": "2026-11-28T03:17:08.374Z",
+    "sourceTimestamp": "2026-10-16T18:28:40Z",
+    "sha256": "0d9b7a5cc29a31c289f0c5965c871f8e51d78ec9cdd0656497c8af9e39fed699",
+    "excerptSha256": "b27d2a95ea68d9ea7d4ac4dad5359d6d5427801ec051c4c96a77660c05f6863d",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 23869,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definitions of image as visual representation and distributed color amplitude",
+      "Mechanism 1 correctly captures optics definition and signal processing view with proper qualifiers",
+      "Mechanism 2 accurately describes sequential frame display and acknowledges cognitive processing over persistence of vision",
+      "Unknowns appropriately identify genuine gaps in visual perception mechanisms and cultural interpretation",
+      "No unsupported mechanisms, copied passages, or invented execution detected"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-cb032128-7698-46d7-a0e2-6399a1c4f276",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3851,
+    "outputTokens": 95
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
