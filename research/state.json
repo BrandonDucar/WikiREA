@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T06:29:30.362Z",
+  "updatedAt": "2026-12-09T06:29:37.349Z",
   "sequence": 519,
   "jobs": [
     {
@@ -23784,21 +23784,47 @@
       "topic": "Acre-foot",
       "day": "2026-12-09",
       "runId": "48244124421",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-09T06:29:30.362Z",
       "expiresAt": "2026-12-09T06:44:30.362Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Acre-foot",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1370393302",
+        "revision": "1370393302",
+        "observedAt": "2026-12-09T06:29:33.107Z",
+        "sourceTimestamp": "2026-08-20T21:45:02Z",
+        "sha256": "c905e899eafd59c4cafde2cfd9483ec50fa5c998badd3e5f201b846daf217868",
+        "excerptSha256": "c905e899eafd59c4cafde2cfd9483ec50fa5c998badd3e5f201b846daf217868",
+        "inspectedCharacters": 6986,
+        "totalCharacters": 6986,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-c0c06c36-a0a7-4821-b03e-c5a3937218d7",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2506,
+        "outputTokens": 479
+      },
+      "packet": "research/packets/research-000519-3f0047c35c.json",
+      "packetDigest": "058b0952abca66a90213c661c7b9e1964c822a221aa7138bbf3d12c327c8278a",
+      "finishedAt": "2026-12-09T06:29:37.349Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Acre-foot",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000043-81b5d14c30"
-    },
     {
       "title": "Ampacity",
       "role": "hardware-interoperability-scout",
@@ -33793,6 +33819,11 @@
       "title": "AMPAC",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000518-fe7c48dab9"
+    },
+    {
+      "title": "Annum",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000519-3f0047c35c"
     }
   ],
   "reviewJobs": [

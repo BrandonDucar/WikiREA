@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000519-3f0047c35c",
+  "topic": "Acre-foot",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The acre-foot is a non-SI unit of volume used in the United States to measure large-scale water resources such as reservoirs, aqueducts, and irrigation. It is defined as the volume covering one acre of surface area to a depth of one foot, equivalent to 43,560 cubic feet. In water management, it often serves as a rule-of-thumb for annual household usage, though actual consumption varies by region and conservation practices. Reservoir capacities are commonly expressed in thousands of acre-feet (TAF or KAF). The unit has two minor historical definitions differing by 0.0006% based on international or survey foot standards, with the survey foot deprecated as of 2022. One acre-foot per hour equates to 121 cubic feet per second, and the related acre-inch per hour approximates one cubic foot per second.",
+    "mechanisms": [
+      {
+        "title": "Volume definition via area-depth product",
+        "explanation": "An acre-foot is defined as the volume of water that covers one acre of surface area to a depth of one foot. This equals 43,560 cubic feet, derived from the area of an acre (chain by furlong) multiplied by one foot depth.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Water management usage conventions",
+        "explanation": "In US water management, one acre-foot is commonly used as a rule-of-thumb for the planned annual water usage of a suburban family household. Actual residential use varies, with some desert regions reporting as low as 0.25 acre-feet per year per household. Reservoir capacities are frequently given in thousands of acre-feet (TAF/KAF).",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact physical hardware-interoperability mechanisms for meter-based SCADA systems converting acre-foot inputs",
+      "Whether the deprecated survey foot definition is still actively used in any operational water accounting software",
+      "The specific algorithmic mapping between acre-foot per hour and cubic feet per second in all existing pump control firmware",
+      "How metric-system jurisdictions express equivalent large-scale water volumes without using acre-foot terminology"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Acre-foot",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370393302",
+    "revision": "1370393302",
+    "observedAt": "2026-12-09T06:29:33.107Z",
+    "sourceTimestamp": "2026-08-20T21:45:02Z",
+    "sha256": "c905e899eafd59c4cafde2cfd9483ec50fa5c998badd3e5f201b846daf217868",
+    "excerptSha256": "c905e899eafd59c4cafde2cfd9483ec50fa5c998badd3e5f201b846daf217868",
+    "inspectedCharacters": 6986,
+    "totalCharacters": 6986,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-c0c06c36-a0a7-4821-b03e-c5a3937218d7",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2506,
+    "outputTokens": 479
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "9e83fcae31529046dc6ad9e7a6e85b6e5e38b0ef0d26ffebe4ca38074513e4a6",
+  "artifactDigest": "058b0952abca66a90213c661c7b9e1964c822a221aa7138bbf3d12c327c8278a"
+}
