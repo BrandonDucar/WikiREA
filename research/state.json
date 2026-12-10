@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T03:34:38.453Z",
-  "sequence": 537,
+  "updatedAt": "2026-12-10T04:21:11.582Z",
+  "sequence": 538,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24660,6 +24660,20 @@
       "packet": "research/packets/research-000537-123db160fb.json",
       "packetDigest": "f53afbbf735973a7333d5291ec394c85447db6336fc9c5b15b3f9094c6c20f4a",
       "finishedAt": "2026-12-10T03:22:49.959Z"
+    },
+    {
+      "id": "research-000538-304fc0706e",
+      "role": "simulation-researcher",
+      "topic": "64-bit",
+      "day": "2026-12-10",
+      "runId": "48471287489",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T04:21:11.582Z",
+      "expiresAt": "2026-12-10T04:36:11.582Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
