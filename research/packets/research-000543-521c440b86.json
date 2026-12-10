@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000543-521c440b86",
+  "topic": "Allegory",
+  "role": "glossary-and-mechanics-editor",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Allegory is a literary or artistic device using symbolic figures, actions, or imagery to convey hidden or complex moral, spiritual, or political meanings. Originating from Greek via Latin, it ranges from naive, one-to-one mappings of abstraction to characters, to more intricate, private interpretations. Well-known examples include Plato's Cave and biblical extended metaphors, where literal narratives serve as veiled commentary on broader ideas.",
+    "mechanisms": [
+      {
+        "title": "Symbolic substitution of abstraction",
+        "explanation": "Creators map abstract concepts such as virtue, vice, or political ideas onto characters, events, or settings, so that surface narrative elements stand in for deeper intended meanings.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Allegorical reading framework",
+        "explanation": "Readers or interpreters are guided by established conventions—such as classical, biblical, or medieval frameworks—to decode symbolic layers, often relying on personification of abstract ideas and recognized typologies.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How individual authors select which concrete details flesh out an allegory versus serve as mere ornament",
+      "The extent to which modern private allegories diverge from classical interpretive conventions",
+      "Whether the 'naive' allegory model fully accounts for multi-layered or ironic subversions of the device",
+      "The precise cognitive or rhetorical mechanisms that make allegory 'comprehensible or striking' to audiences across different historical periods"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Allegory",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387697979",
+    "revision": "1387697979",
+    "observedAt": "2026-12-10T10:18:36.749Z",
+    "sourceTimestamp": "2026-11-25T04:06:26Z",
+    "sha256": "b875370ea2a5ee149e820190c6efc3da5a67db087f049e602629a2761f2565fa",
+    "excerptSha256": "d729e7be8a6523eec96eb8a363823442cd65abbe6242eda45a24be23e1dd400b",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 34377,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-0890ba24-bd53-4648-a057-e27b6986f8bd",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4467,
+    "outputTokens": 331
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "8f29f38d5c30456f37a448454cfabc25b4fa6597c62b058d5b397dc590c2160d",
+  "artifactDigest": "94aab16be32c590c7ac47321b805d704f2686690dc600856fd0e08c93ef79294"
+}
