@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000309-c6ce1d0f2e",
+  "title": "Bible",
+  "role": "simulation-researcher",
+  "createdAt": "2026-12-10T17:29:29.204Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "The Bible is an anthology of religious texts central to Judaism and Christianity, compiled over centuries from oral traditions into written collections. Its oldest parts date to approximately 1200 BCE. The text was transmitted via scribal copying on papyrus scrolls, with later vowel markings and standardization by the Masoretes. Canons vary by tradition: 24-book Hebrew Bible, 66-book Protestant, 73-book Catholic, and 76-81 book Orthodox editions. Translations exist in roughly half the world's languages. The term derives from Greek 'ta biblia' ('the books').",
+  "mechanisms": [
+    {
+      "title": "Scribal transmission and canonization",
+      "explanation": "Texts were originally oral, then written on papyrus scrolls by hand. Scribes preserved and modified texts through script updates and corrections. Religious communities later compiled official canons, finalizing collections such as the Torah, Nevi'im, and Ketuvim.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "Linguistic and script evolution",
+      "explanation": "The text shifted from Paleo-Hebrew abjad to square Aramaic script during the Babylonian exile. Vowel signs were added by the Masoretes by the eighth century CE. These orthographic changes aided reading and preservation across generations.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Exact methods of oral-to-written transition",
+    "Details of individual authorial intent",
+    "Processes behind canon variation among traditions",
+    "Fully reliable criteria for textual authenticity"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bible",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388419761",
+      "revision": "1388419761",
+      "observedAt": "2026-11-28T16:15:17.944Z",
+      "sourceTimestamp": "2026-11-28T03:32:51Z",
+      "sha256": "e1559459815e0b2fe2c012f7e3b0c0d24d8c289da9ed21c348ac65f8d7cf97cb",
+      "excerptSha256": "d7c6f47ad2422fbcc5bdfe7996c830c7c2c92ee8c42f5fe9f72a3a686465b169",
+      "inspectedCharacters": 14000,
+      "totalCharacters": 208372,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on anthology nature, dating, transmission, canon variation, and etymology",
+      "Mechanisms correctly describe scribal transmission, canonization, and linguistic/script evolution with proper source attribution",
+      "Unknowns appropriately identify genuine gaps in knowledge about oral-to-written transition, authorial intent, canon variation processes, and textual authenticity criteria",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'approximately' and 'roughly' preserved from source"
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-037cd77f-d9d9-4246-8837-008f9efc53cd",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4304,
+      "outputTokens": 354
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-0dfb980c-e4cb-4a54-b34a-db0eebf5abb4",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4622,
+      "outputTokens": 110
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "1744540b06d488025bac715b22962d1165247ac13f72220882d311366aa73169",
+    "artifactDigest": "682b17fdbef6d31f71debab9de1b04b2e3159c17fc360470c410e84026aa35b3",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000309-c6ce1d0f2e.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}
