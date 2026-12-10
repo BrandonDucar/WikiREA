@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000547-8d33bb8117",
+  "topic": "Agetec",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Agetec Inc. was an American video game publisher active from 1998 to 2018, headquartered in Sunnyvale, California. The company specialized in localizing and publishing Japanese titles for North American and European markets, including notable series such as R-Type Delta, Armored Core, King's Field, and the RPG Maker and Fighter Maker 'designer series'. Their catalog also encompassed fishing titles, survival horror, and niche RPGs. By approximately May 2018, all Agetec titles were delisted from the Nintendo eShop, their website reverted to a server default page, and the company became quietly defunct. Their last published title was Touch Battle Ninja for Nintendo 3DS in 2014.",
+    "mechanisms": [
+      {
+        "title": "Japanese title localization and publishing",
+        "explanation": "Agetec functioned primarily as a bridge between Japanese developers and Western audiences, acquiring rights to bring titles such as R-Type Delta, Armored Core, King's Field, and Echo Night to PlayStation and other platforms in North America and Europe.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Designer tool publishing",
+        "explanation": "The publisher released the 'designer series' RPG Maker and Fighter Maker, which were developed by Kuusoukagaku Corporation and ASCII Entertainment respectively, offering users tools to create their own games on PC and console platforms.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal decision-making processes leading to delisting from Nintendo eShop",
+      "Details of contractual relationships with individual Japanese developers",
+      "Specific financial performance or revenue data for published titles",
+      "Post-2018 status of intellectual property or brand rights"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Agetec",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390490026",
+    "revision": "1390490026",
+    "observedAt": "2026-12-10T15:17:24.922Z",
+    "sourceTimestamp": "2026-12-09T16:11:38Z",
+    "sha256": "eac15957cbce0a2b92f25c004889ec45b5f2cff6aeaad706e9e602d5aca089a5",
+    "excerptSha256": "eac15957cbce0a2b92f25c004889ec45b5f2cff6aeaad706e9e602d5aca089a5",
+    "inspectedCharacters": 10004,
+    "totalCharacters": 10004,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-b8025d19-0755-4a17-b8fc-e8f557a8bf76",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3892,
+    "outputTokens": 388
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "5ff5f4417ca173b9a09cbb941c72bd4367077a674fe346a9d60390d1b7386cc4",
+  "artifactDigest": "737eea81702241619700426bddff5c3db313267e366fdc74498ee41eb1f01539"
+}

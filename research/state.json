@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T15:17:21.201Z",
+  "updatedAt": "2026-12-10T15:17:29.863Z",
   "sequence": 547,
   "jobs": [
     {
@@ -25088,13 +25088,44 @@
       "topic": "Agetec",
       "day": "2026-12-10",
       "runId": "48578324499",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T15:17:21.201Z",
       "expiresAt": "2026-12-10T15:32:21.201Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Agetec",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390490026",
+        "revision": "1390490026",
+        "observedAt": "2026-12-10T15:17:24.922Z",
+        "sourceTimestamp": "2026-12-09T16:11:38Z",
+        "sha256": "eac15957cbce0a2b92f25c004889ec45b5f2cff6aeaad706e9e602d5aca089a5",
+        "excerptSha256": "eac15957cbce0a2b92f25c004889ec45b5f2cff6aeaad706e9e602d5aca089a5",
+        "inspectedCharacters": 10004,
+        "totalCharacters": 10004,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-b8025d19-0755-4a17-b8fc-e8f557a8bf76",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3892,
+        "outputTokens": 388
+      },
+      "packet": "research/packets/research-000547-8d33bb8117.json",
+      "packetDigest": "737eea81702241619700426bddff5c3db313267e366fdc74498ee41eb1f01539",
+      "finishedAt": "2026-12-10T15:17:29.863Z"
     }
   ],
   "discovered": [
@@ -25112,11 +25143,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "Agetec",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000045-2c63cde39a"
     },
     {
       "title": "Akiba's Trip",
@@ -35087,6 +35113,21 @@
       "title": "ACM Prize in Computing",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000546-fe310ee880"
+    },
+    {
+      "title": "ASCII Entertainment",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000547-8d33bb8117"
+    },
+    {
+      "title": "Access (company)",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000547-8d33bb8117"
+    },
+    {
+      "title": "Armored Core: Formula Front",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000547-8d33bb8117"
     }
   ],
   "reviewJobs": [
