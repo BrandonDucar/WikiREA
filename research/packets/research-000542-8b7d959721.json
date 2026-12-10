@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000542-8b7d959721",
+  "topic": "Arrowhead matrix",
+  "role": "adversarial-reviewer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Arrowhead matrices are square matrices with zeros everywhere except the first row, first column, and main diagonal. They arise in molecular transition descriptions and oscillator models. Their structure enables specialized eigenvalue algorithms via secular equations and inverse formulas, though numerical orthogonality of eigenvectors may require careful treatment.",
+    "mechanisms": [
+      {
+        "title": "Secular equation eigenvalue computation",
+        "explanation": "The eigenvalues of an irreducible real symmetric arrowhead matrix are found as zeros of a secular equation involving a rational function of the diagonal and off-diagonal entries. This reduces the problem to finding roots of a one-dimensional function, which can be solved using bisection methods.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Inverse as diagonal-plus-rank-one update",
+        "explanation": "When all diagonal entries are nonzero, the matrix inverse takes the form of a diagonal matrix plus a rank-one outer product. This structure enables efficient computation and preserves the arrowhead pattern in the inverse, with explicit formulas for the rank-one term.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Numerical orthogonality of eigenvectors computed via the secular formula",
+      "Behavior when diagonal entries are zero and inverse structure changes",
+      "Applicability to non-symmetric or permuted variants beyond the documented cases",
+      "Extension to generalized eigenvalue problems beyond the standard symmetric form"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Arrowhead matrix",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1330149349",
+    "revision": "1330149349",
+    "observedAt": "2026-12-10T09:20:39.078Z",
+    "sourceTimestamp": "2025-12-29T19:21:33Z",
+    "sha256": "5618e6cc9053831139c86a7d83bece74a2d10718cc53d8f2f4d1b9366fe8050f",
+    "excerptSha256": "5618e6cc9053831139c86a7d83bece74a2d10718cc53d8f2f4d1b9366fe8050f",
+    "inspectedCharacters": 6909,
+    "totalCharacters": 6909,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-19bc0871-938d-4b0f-928f-0d5a47dfda90",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2602,
+    "outputTokens": 309
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "530ecd9c9f42eb3c59855810e9cf4405b1ab0db027790ffd943288e33a6eac0b",
+  "artifactDigest": "e681dcd19e497eb27d58c8ff2fcfff3ffb5aef690cec5963b4cfa261a70939ce"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T09:20:36.292Z",
+  "updatedAt": "2026-12-10T09:20:41.906Z",
   "sequence": 542,
   "jobs": [
     {
@@ -24855,13 +24855,44 @@
       "topic": "Arrowhead matrix",
       "day": "2026-12-10",
       "runId": "48513508922",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T09:20:36.292Z",
       "expiresAt": "2026-12-10T09:35:36.292Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Arrowhead matrix",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1330149349",
+        "revision": "1330149349",
+        "observedAt": "2026-12-10T09:20:39.078Z",
+        "sourceTimestamp": "2025-12-29T19:21:33Z",
+        "sha256": "5618e6cc9053831139c86a7d83bece74a2d10718cc53d8f2f4d1b9366fe8050f",
+        "excerptSha256": "5618e6cc9053831139c86a7d83bece74a2d10718cc53d8f2f4d1b9366fe8050f",
+        "inspectedCharacters": 6909,
+        "totalCharacters": 6909,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-19bc0871-938d-4b0f-928f-0d5a47dfda90",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 2602,
+        "outputTokens": 309
+      },
+      "packet": "research/packets/research-000542-8b7d959721.json",
+      "packetDigest": "e681dcd19e497eb27d58c8ff2fcfff3ffb5aef690cec5963b4cfa261a70939ce",
+      "finishedAt": "2026-12-10T09:20:41.906Z"
     }
   ],
   "discovered": [
@@ -25659,11 +25690,6 @@
       "title": "Bernard Cousino",
       "role": "music-events",
       "discoveredFrom": "research-000112-53ff8e8db5"
-    },
-    {
-      "title": "Arrowhead matrix",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000113-1521ddfec4"
     },
     {
       "title": "Abridged series",
@@ -34864,6 +34890,11 @@
       "title": "4-bit computing",
       "role": "music-events",
       "discoveredFrom": "research-000541-4fe2ef4535"
+    },
+    {
+      "title": "Band matrix",
+      "role": "adversarial-reviewer",
+      "discoveredFrom": "research-000542-8b7d959721"
     }
   ],
   "reviewJobs": [
