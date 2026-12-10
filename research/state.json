@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T15:27:19.946Z",
-  "sequence": 547,
+  "updatedAt": "2026-12-10T16:18:29.784Z",
+  "sequence": 548,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -25130,6 +25130,20 @@
       "packet": "research/packets/research-000547-8d33bb8117.json",
       "packetDigest": "737eea81702241619700426bddff5c3db313267e366fdc74498ee41eb1f01539",
       "finishedAt": "2026-12-10T15:17:29.863Z"
+    },
+    {
+      "id": "research-000548-71b55c0450",
+      "role": "simulation-researcher",
+      "topic": "Ab initio quantum chemistry methods",
+      "day": "2026-12-10",
+      "runId": "48591025556",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T16:18:29.784Z",
+      "expiresAt": "2026-12-10T16:33:29.784Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
