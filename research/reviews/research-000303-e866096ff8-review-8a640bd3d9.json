@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000303-e866096ff8-review-8a640bd3d9",
+  "parentJobId": "research-000303-e866096ff8",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "123d912088bfd5c899e5fb540fc1e9814913991633cfee462868b5a7f2d2f4a8",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Affine space",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388212117",
+    "revision": "1388212117",
+    "observedAt": "2026-11-28T09:15:16.265Z",
+    "sourceTimestamp": "2026-11-27T02:28:51Z",
+    "sha256": "1382f34a582c2df6ac304ebea0d2e61f789ab4c0be1c7abfd94a117573643de7",
+    "excerptSha256": "e9b0b47e891cac73e24e03e6d910184957dd42e583bacd7d4b0c3f902b46e81c",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 51633,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on affine space definition, properties, and relationship to vector spaces",
+      "Mechanisms correctly capture point-vector duality via subtraction/addition and affine subspaces as translated linear subspaces",
+      "Unknowns appropriately identify gaps not addressed in source (coordinate systems, infinite-dimensional extension, barycentric generalization, isometric embedding)",
+      "No unsupported mechanisms or invented execution present",
+      "All claims traceable to source text with proper qualifiers preserved"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-6fb6131c-5117-4baf-bb8c-7843df947ea9",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4477,
+    "outputTokens": 107
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
