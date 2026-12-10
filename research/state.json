@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T07:31:25.139Z",
-  "sequence": 540,
+  "updatedAt": "2026-12-10T08:23:51.176Z",
+  "sequence": 541,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24803,6 +24803,20 @@
       "packet": "research/packets/research-000540-697dc583ac.json",
       "packetDigest": "cd0bbbbe1c8092bb411bb0f45ae1c1bf28d4153cc093f16ae35205384f251624",
       "finishedAt": "2026-12-10T07:22:05.289Z"
+    },
+    {
+      "id": "research-000541-4fe2ef4535",
+      "role": "music-events",
+      "topic": "32-bit",
+      "day": "2026-12-10",
+      "runId": "48504177579",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T08:23:51.176Z",
+      "expiresAt": "2026-12-10T08:38:51.176Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
