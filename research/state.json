@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T02:26:26.621Z",
-  "sequence": 536,
+  "updatedAt": "2026-12-10T03:22:45.276Z",
+  "sequence": 537,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24611,6 +24611,20 @@
       "packet": "research/packets/research-000536-1d9b76bb5f.json",
       "packetDigest": "b432d996bb973f50b7d40ba2520dde7fb78dd54d399ba169640f5160ca7c7fc4",
       "finishedAt": "2026-12-10T02:26:26.621Z"
+    },
+    {
+      "id": "research-000537-123db160fb",
+      "role": "game-mechanic-researcher",
+      "topic": "Acquire (company)",
+      "day": "2026-12-10",
+      "runId": "48463860993",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T03:22:45.276Z",
+      "expiresAt": "2026-12-10T03:37:45.276Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
