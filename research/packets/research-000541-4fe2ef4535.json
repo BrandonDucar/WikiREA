@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000541-4fe2ef4535",
+  "topic": "32-bit",
+  "role": "music-events",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "32-bit computing uses 32-bit units for processor registers, memory addressing, and data buses. Compared to narrower widths, it can process more data per clock cycle and, with a 32-bit address bus, typically accesses up to 4 GiB of RAM. The architecture became dominant in the 1990s, enabling early mass adoption of the World Wide Web. While still used in embedded systems, general-purpose PCs and smartphones have largely transitioned to 64-bit architectures since the mid-2000s, as installed memory often exceeds the 4 GiB address limit inherent to 32-bit addressing. Some 32-bit processors use wider external buses or PAE to access more than 4 GiB, but the core register and instruction width remains 32 bits.",
+    "mechanisms": [
+      {
+        "title": "Register and ALU width",
+        "explanation": "The processor's internal registers and arithmetic logic unit operate on 32-bit values, allowing 2^32 distinct states and efficient manipulation of 32-bit integers using common representations such as unsigned binary (0 to 4,294,967,295) or two's complement (-2,147,483,648 to 2,147,483,647).",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Address bus width",
+        "explanation": "A 32-bit address bus can uniquely address 2^32 memory locations. In byte-addressable systems, this yields a maximum directly addressable space of 4 GiB of RAM or main memory. Some implementations use wider physical address buses or extensions like PAE to exceed this limit, but the standard logical address space remains 4 GiB.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Why early 32-bit processor families frequently compromised ALU width or bus width to reduce cost",
+      "How the transition from 16-bit segmented addressing to 32-bit linear addressing was implemented in specific operating systems",
+      "The exact reasons for the mid-2000s industry shift from 32-bit to 64-bit architectures in general-purpose computing",
+      "Whether all 32-bit processors strictly use 32-bit physical addresses or if implementations vary"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "32-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383428639",
+    "revision": "1383428639",
+    "observedAt": "2026-12-10T08:23:53.959Z",
+    "sourceTimestamp": "2026-11-02T17:02:33Z",
+    "sha256": "4f7b8f305fd7bb7b9fa5f14003e2b48bf1938eb667a67c582dc7366876fa99e2",
+    "excerptSha256": "4f7b8f305fd7bb7b9fa5f14003e2b48bf1938eb667a67c582dc7366876fa99e2",
+    "inspectedCharacters": 10890,
+    "totalCharacters": 10890,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-3f58f827-9dc0-4975-a529-ce01ac40fd01",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3564,
+    "outputTokens": 517
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3b5b9d5886745f922976f16500ec0e5006ab58d74cd052c20eb300197083f06d",
+  "artifactDigest": "591d4eff1b9a1ad98808bcc16f2d12eff607077d4e0482dd8aa9d83dc057b6ae"
+}

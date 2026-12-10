@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T08:23:51.176Z",
+  "updatedAt": "2026-12-10T08:23:58.233Z",
   "sequence": 541,
   "jobs": [
     {
@@ -24810,13 +24810,44 @@
       "topic": "32-bit",
       "day": "2026-12-10",
       "runId": "48504177579",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T08:23:51.176Z",
       "expiresAt": "2026-12-10T08:38:51.176Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "32-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383428639",
+        "revision": "1383428639",
+        "observedAt": "2026-12-10T08:23:53.959Z",
+        "sourceTimestamp": "2026-11-02T17:02:33Z",
+        "sha256": "4f7b8f305fd7bb7b9fa5f14003e2b48bf1938eb667a67c582dc7366876fa99e2",
+        "excerptSha256": "4f7b8f305fd7bb7b9fa5f14003e2b48bf1938eb667a67c582dc7366876fa99e2",
+        "inspectedCharacters": 10890,
+        "totalCharacters": 10890,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-3f58f827-9dc0-4975-a529-ce01ac40fd01",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3564,
+        "outputTokens": 517
+      },
+      "packet": "research/packets/research-000541-4fe2ef4535.json",
+      "packetDigest": "591d4eff1b9a1ad98808bcc16f2d12eff607077d4e0482dd8aa9d83dc057b6ae",
+      "finishedAt": "2026-12-10T08:23:58.233Z"
     }
   ],
   "discovered": [
@@ -24969,11 +25000,6 @@
       "title": "Monthly Notices of the Royal Astronomical Society",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000051-14b168413b"
-    },
-    {
-      "title": "32-bit",
-      "role": "music-events",
-      "discoveredFrom": "research-000052-0783a62649"
     },
     {
       "title": "6502",
@@ -26364,11 +26390,6 @@
       "title": "Google Scholar",
       "role": "source-curator",
       "discoveredFrom": "research-000145-c8ac6bc4f7"
-    },
-    {
-      "title": "32-bit",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000146-9dfa3ac978"
     },
     {
       "title": "AIM (software)",
@@ -28689,11 +28710,6 @@
       "title": "3D graphics pipelines",
       "role": "application-tracer",
       "discoveredFrom": "research-000236-dd309c821a"
-    },
-    {
-      "title": "32-bit",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000237-f0af40d9b3"
     },
     {
       "title": "4-bit computing",
@@ -33976,11 +33992,6 @@
       "discoveredFrom": "research-000421-77053a1f8b"
     },
     {
-      "title": "32-bit",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000423-716257caaf"
-    },
-    {
       "title": "AA tree",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000423-716257caaf"
@@ -34819,6 +34830,26 @@
       "title": "A/UX",
       "role": "market-data-researcher",
       "discoveredFrom": "research-000540-697dc583ac"
+    },
+    {
+      "title": "2,147,483,647",
+      "role": "music-events",
+      "discoveredFrom": "research-000541-4fe2ef4535"
+    },
+    {
+      "title": "31-bit",
+      "role": "music-events",
+      "discoveredFrom": "research-000541-4fe2ef4535"
+    },
+    {
+      "title": "4,294,967,295",
+      "role": "music-events",
+      "discoveredFrom": "research-000541-4fe2ef4535"
+    },
+    {
+      "title": "4-bit computing",
+      "role": "music-events",
+      "discoveredFrom": "research-000541-4fe2ef4535"
     }
   ],
   "reviewJobs": [
