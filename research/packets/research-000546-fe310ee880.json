@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000546-fe310ee880",
+  "topic": "ACM Conference on Fairness, Accountability, and Transparency",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The ACM Conference on Fairness, Accountability, and Transparency (FAccT) is an annual peer-reviewed series that convenes computer scientists, statisticians, social scientists, and legal scholars to address ethics in computing systems. Sponsored by major technology firms and foundations, the conference explores algorithmic transparency, fairness in machine learning, bias, and AI ethics. Research presented has informed policy development and corporate practices, though critics argue its theoretical focus may limit real-world impact and question its independence due to industry funding.",
+    "mechanisms": [
+      {
+        "title": "Interdisciplinary peer review",
+        "explanation": "The conference employs a peer-review process drawing on computer science, statistics, social science, and legal scholarship to evaluate submissions on algorithmic fairness, transparency, and bias.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Policy and industry influence",
+        "explanation": "Research outputs from the conference have been used by governments and organizations to shape guidelines, hiring practices, and AI regulations such as the EU AI Act, though sponsors contribute to a general fund without control over selection or content.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact criteria for sponsor influence on conference structure",
+      "Detailed mechanisms of how conference research translates into specific policy changes",
+      "Internal review processes for determining acceptance of submissions",
+      "Long-term outcomes of industry-sponsored research directions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ACM Conference on Fairness, Accountability, and Transparency",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382095939",
+    "revision": "1382095939",
+    "observedAt": "2026-12-10T14:19:25.192Z",
+    "sourceTimestamp": "2026-10-26T15:55:29Z",
+    "sha256": "60289936c0cd319a06b4b88b1520954f38ada01ee0543bbc4186a6c6f9e53720",
+    "excerptSha256": "60289936c0cd319a06b4b88b1520954f38ada01ee0543bbc4186a6c6f9e53720",
+    "inspectedCharacters": 9880,
+    "totalCharacters": 9880,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-6ada9231-c758-4bdc-95e3-bdd7ee93ae9c",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3169,
+    "outputTokens": 314
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "03050f8181391103967ca97994d60fdadd0f6a746e13c5dfb247849ce3e7b5c1",
+  "artifactDigest": "0c8c6efd97426fef032915ce12c991067f39154851fcfda7bc834f2f9aa7d135"
+}

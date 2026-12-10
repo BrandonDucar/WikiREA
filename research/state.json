@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T14:19:22.257Z",
+  "updatedAt": "2026-12-10T14:19:31.502Z",
   "sequence": 546,
   "jobs": [
     {
@@ -25043,13 +25043,44 @@
       "topic": "ACM Conference on Fairness, Accountability, and Transparency",
       "day": "2026-12-10",
       "runId": "48566317018",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T14:19:22.257Z",
       "expiresAt": "2026-12-10T14:34:22.257Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ACM Conference on Fairness, Accountability, and Transparency",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1382095939",
+        "revision": "1382095939",
+        "observedAt": "2026-12-10T14:19:25.192Z",
+        "sourceTimestamp": "2026-10-26T15:55:29Z",
+        "sha256": "60289936c0cd319a06b4b88b1520954f38ada01ee0543bbc4186a6c6f9e53720",
+        "excerptSha256": "60289936c0cd319a06b4b88b1520954f38ada01ee0543bbc4186a6c6f9e53720",
+        "inspectedCharacters": 9880,
+        "totalCharacters": 9880,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-6ada9231-c758-4bdc-95e3-bdd7ee93ae9c",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3169,
+        "outputTokens": 314
+      },
+      "packet": "research/packets/research-000546-fe310ee880.json",
+      "packetDigest": "0c8c6efd97426fef032915ce12c991067f39154851fcfda7bc834f2f9aa7d135",
+      "finishedAt": "2026-12-10T14:19:31.502Z"
     }
   ],
   "discovered": [
@@ -26357,11 +26388,6 @@
       "title": "Closed system",
       "role": "source-curator",
       "discoveredFrom": "research-000135-b475a168df"
-    },
-    {
-      "title": "ACM Conference on Fairness, Accountability, and Transparency",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000137-4b03a99ab9"
     },
     {
       "title": "ACM Conference on Recommender Systems",
@@ -32114,11 +32140,6 @@
       "discoveredFrom": "research-000343-51beb6110a"
     },
     {
-      "title": "ACM Conference on Fairness, Accountability, and Transparency",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000343-51beb6110a"
-    },
-    {
       "title": "ACM Conference on Recommender Systems",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000343-51beb6110a"
@@ -34014,11 +34035,6 @@
       "discoveredFrom": "research-000408-d03f056bea"
     },
     {
-      "title": "ACM Conference on Fairness, Accountability, and Transparency",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000409-929374dc42"
-    },
-    {
       "title": "ACM Conference on Recommender Systems",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000409-929374dc42"
@@ -35052,6 +35068,11 @@
       "title": "ARM C1",
       "role": "application-tracer",
       "discoveredFrom": "research-000545-7c0acad6bd"
+    },
+    {
+      "title": "ACM Prize in Computing",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000546-fe310ee880"
     }
   ],
   "reviewJobs": [
