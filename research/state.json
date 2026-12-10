@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T14:19:31.502Z",
-  "sequence": 546,
+  "updatedAt": "2026-12-10T15:17:21.201Z",
+  "sequence": 547,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -25081,6 +25081,20 @@
       "packet": "research/packets/research-000546-fe310ee880.json",
       "packetDigest": "0c8c6efd97426fef032915ce12c991067f39154851fcfda7bc834f2f9aa7d135",
       "finishedAt": "2026-12-10T14:19:31.502Z"
+    },
+    {
+      "id": "research-000547-8d33bb8117",
+      "role": "game-mechanic-researcher",
+      "topic": "Agetec",
+      "day": "2026-12-10",
+      "runId": "48578324499",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T15:17:21.201Z",
+      "expiresAt": "2026-12-10T15:32:21.201Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
