@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000304-267ecaf73f-review-8a640bd3d9",
+  "parentJobId": "research-000304-267ecaf73f",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "75735cdf900fc96cd08c4adeb3400eed39cf10c4c7d03a56275f8c50dae4be14",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Apache Kafka",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382882648",
+    "revision": "1382882648",
+    "observedAt": "2026-11-28T10:13:40.192Z",
+    "sourceTimestamp": "2026-10-30T20:29:07Z",
+    "sha256": "44ee22809ad7e8a32c9f96c85382314acf4ebb7c2c79ceb94c12b58f4a92b9a1",
+    "excerptSha256": "44ee22809ad7e8a32c9f96c85382314acf4ebb7c2c79ceb94c12b58f4a92b9a1",
+    "inspectedCharacters": 9058,
+    "totalCharacters": 9058,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on Kafka's architecture, protocols, and APIs",
+      "Mechanisms correctly describe append-only partitioned log and message set TCP protocol with proper qualifiers",
+      "Unknowns appropriately identify genuine gaps not addressed in source (share group partition logic, state migration, RocksDB write amplification, KIP-932 tradeoffs)",
+      "No unsupported mechanisms or invented execution details present",
+      "All claims traceable to provided source text with appropriate may/often qualifiers preserved"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-719be29b-d3a1-4fb7-bc11-36537d6238a6",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3011,
+    "outputTokens": 110
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
