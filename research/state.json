@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T06:30:07.967Z",
-  "sequence": 539,
+  "updatedAt": "2026-12-10T07:21:52.028Z",
+  "sequence": 540,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24754,6 +24754,20 @@
       "packet": "research/packets/research-000539-f0fbf8a8cc.json",
       "packetDigest": "6549fa75603bf92fa26fa2e946a9a0b29f4846cc8ad33821a29c5cc30676fd61",
       "finishedAt": "2026-12-10T06:30:07.967Z"
+    },
+    {
+      "id": "research-000540-697dc583ac",
+      "role": "market-data-researcher",
+      "topic": "Computing platform",
+      "day": "2026-12-10",
+      "runId": "48494971708",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T07:21:52.028Z",
+      "expiresAt": "2026-12-10T07:36:52.028Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
