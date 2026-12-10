@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000534-1ad97ac9a9",
+  "topic": "Behavioral analytics",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Behavioral analytics is an advancement in business analytics that reveals new insights into consumer behavior on digital platforms beyond traditional demographics. It focuses on how and why consumers act, using unique, non-identifiable factors such as mouse movement and typing habits for background user authentication. The methodology analyzes aggregated raw event data—including navigation paths, clicks, and purchasing decisions—to predict future actions and trends. However, the collection and trade of large amounts of personal data, including highly sensitive information, raises significant privacy violation concerns. While business analytics addresses the who, what, where, and when, behavioral analytics narrows this scope to extrapolate and predict future trends from seemingly unrelated data points.",
+    "mechanisms": [
+      {
+        "title": "User Authentication via Unique Behavioral Factors",
+        "explanation": "Behavioral analytics uses non-identifiable but individually unique factors—such as mouse movement, typing speed and habits, login history, IP address, and browser type—to authenticate user identity in the background for security purposes.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Prediction of Future Actions from Event Data",
+        "explanation": "The methodology analyzes massive volumes of raw user event data captured during sessions, including navigation paths, clicks, social media interactions, and purchasing decisions, to predict future actions and trends based on the collection and analysis of such data.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Complete implementation details of how behavioral data is aggregated and analyzed in real-time",
+      "Specific technical methods for ensuring privacy compliance during data trade between parties",
+      "Exact technical mechanisms behind advanced in-store tracking systems using IoT",
+      "Detailed technical processes for how recommendation engines translate behavioral data into product suggestions"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Behavioral analytics",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380649709",
+    "revision": "1380649709",
+    "observedAt": "2026-12-10T00:40:21.116Z",
+    "sourceTimestamp": "2026-10-17T01:45:23Z",
+    "sha256": "3e833801fbcb55020b5f91d4b1669416825431868de4831123ab0da2079932e1",
+    "excerptSha256": "3e833801fbcb55020b5f91d4b1669416825431868de4831123ab0da2079932e1",
+    "inspectedCharacters": 9972,
+    "totalCharacters": 9972,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-32b7e418-67d1-4af0-b9ec-68a6ecdda97e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2653,
+    "outputTokens": 373
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "235dd27f71ccd0536415b7c78ac59cfe997eb818598b3a15fee7455d24a348ab",
+  "artifactDigest": "3fce34dfb393ff023d5e544e95faac1aa741ba8b4522a694e3a4b4e13f8733c5"
+}
