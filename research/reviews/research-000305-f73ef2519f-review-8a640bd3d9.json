@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000305-f73ef2519f-review-8a640bd3d9",
+  "parentJobId": "research-000305-f73ef2519f",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "9fb1833606e592f9addaf99176e370e24c8105bb96ae74f814552202e3c15bd1",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Chain of trust",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1347902033",
+    "revision": "1347902033",
+    "observedAt": "2026-11-28T12:19:37.366Z",
+    "sourceTimestamp": "2026-04-09T14:20:07Z",
+    "sha256": "a925831c0ac4aa2d8ac7308eab0ceff1d550521e5ef9526bfd4402005bf354a3",
+    "excerptSha256": "a925831c0ac4aa2d8ac7308eab0ceff1d550521e5ef9526bfd4402005bf354a3",
+    "inspectedCharacters": 3842,
+    "totalCharacters": 3842,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source description of chain of trust from end entity to root certificate",
+      "Mechanisms correctly capture layered signature validation and certificate hierarchy verification as described in source",
+      "Unknowns appropriately identify details not covered in source such as hardware enforcement specifics and cryptographic algorithms",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'may continue' and 'analogous to' preserved appropriately"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-e26040e7-e61f-4e2f-b66c-0e9cf662da7f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1307,
+    "outputTokens": 95
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
