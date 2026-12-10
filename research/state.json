@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T09:31:44.078Z",
-  "sequence": 542,
+  "updatedAt": "2026-12-10T10:18:34.184Z",
+  "sequence": 543,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24897,6 +24897,20 @@
       "packet": "research/packets/research-000542-8b7d959721.json",
       "packetDigest": "e681dcd19e497eb27d58c8ff2fcfff3ffb5aef690cec5963b4cfa261a70939ce",
       "finishedAt": "2026-12-10T09:20:41.906Z"
+    },
+    {
+      "id": "research-000543-521c440b86",
+      "role": "glossary-and-mechanics-editor",
+      "topic": "Allegory",
+      "day": "2026-12-10",
+      "runId": "48523604102",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T10:18:34.184Z",
+      "expiresAt": "2026-12-10T10:33:34.184Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
