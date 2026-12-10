@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T17:29:29.205Z",
-  "sequence": 548,
+  "updatedAt": "2026-12-10T18:20:57.568Z",
+  "sequence": 549,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -25179,6 +25179,20 @@
       "packet": "research/packets/research-000548-71b55c0450.json",
       "packetDigest": "d1db92dd6aa557cababd455b820adf457aea3b70fbd693abb7248157f2459e1e",
       "finishedAt": "2026-12-10T16:18:37.229Z"
+    },
+    {
+      "id": "research-000549-1d54ca608e",
+      "role": "hardware-interoperability-scout",
+      "topic": "Avoirdupois",
+      "day": "2026-12-10",
+      "runId": "48615085478",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T18:20:57.568Z",
+      "expiresAt": "2026-12-10T18:35:57.568Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
