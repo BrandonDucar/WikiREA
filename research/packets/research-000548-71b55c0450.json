@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000548-71b55c0450",
+  "topic": "Ab initio quantum chemistry methods",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Ab initio quantum chemistry methods solve the electronic Schrödinger equation from first principles using only physical constants and electron positions as input. They expand the many-electron wavefunction as a linear combination of simpler functions, approximated via one-electron functions expanded in a finite basis set. Accuracy improves toward the exact solution as the basis set approaches completeness (Full CI), but practical calculations truncate this expansion. The Hartree-Fock method provides a variational mean-field reference; post-Hartree-Fock corrections account for electron correlation. Computational cost scales systematically with system size, ranging from nominal N⁴ for Hartree-Fock to N⁷ for fourth-order Møller–Plesset perturbation theory, with local and density-fitting approximations reducing expense for larger systems.",
+    "mechanisms": [
+      {
+        "title": "Wavefunction expansion via basis sets",
+        "explanation": "The many-electron function is represented as a linear combination of simpler electron functions. Each simple function is approximated using one-electron functions, which are expanded as a linear combination of a finite set of basis functions. Convergence to the exact solution is possible when the basis set approaches completeness and all configurations are included (Full CI), though practical calculations are truncated.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Hartree-Fock mean-field approximation",
+        "explanation": "The simplest ab initio scheme treats electron-electron repulsion only as an average mean field, not instantaneously. The procedure is variational, yielding energies always equal to or greater than the exact energy. It serves as the reference point for post-Hartree-Fock methods that correct for electronic correlation.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How basis set truncation errors propagate in correlated methods beyond MP2",
+      "Exact conditions under which local orbital approximations preserve chemical accuracy for bond-breaking processes",
+      "Whether density-fitting approximations introduce systematic bias in property predictions",
+      "The practical convergence behavior of multi-reference methods when starting from a single-determinant Hartree-Fock reference"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Ab initio quantum chemistry methods",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1355960101",
+    "revision": "1355960101",
+    "observedAt": "2026-12-10T16:18:32.250Z",
+    "sourceTimestamp": "2026-05-24T22:59:17Z",
+    "sha256": "17ac64a83fdc8c948bd29f4d317d3d900e5cb8ee53ef38578f1316f247cc97cd",
+    "excerptSha256": "8ef9eb4f4710af70ca47349d5b2776e822979020499835d0b353693d311845ab",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 21475,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-7551f8b5-60e8-4cd1-b206-2f63b057898e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4412,
+    "outputTokens": 447
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "cdc0272d95597ca646f3ca13e9bbebad5b2457d005e8ee4206ffa8353a28ba54",
+  "artifactDigest": "d1db92dd6aa557cababd455b820adf457aea3b70fbd693abb7248157f2459e1e"
+}

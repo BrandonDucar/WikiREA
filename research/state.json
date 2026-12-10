@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T16:18:29.784Z",
+  "updatedAt": "2026-12-10T16:18:37.229Z",
   "sequence": 548,
   "jobs": [
     {
@@ -25137,13 +25137,44 @@
       "topic": "Ab initio quantum chemistry methods",
       "day": "2026-12-10",
       "runId": "48591025556",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T16:18:29.784Z",
       "expiresAt": "2026-12-10T16:33:29.784Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Ab initio quantum chemistry methods",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1355960101",
+        "revision": "1355960101",
+        "observedAt": "2026-12-10T16:18:32.250Z",
+        "sourceTimestamp": "2026-05-24T22:59:17Z",
+        "sha256": "17ac64a83fdc8c948bd29f4d317d3d900e5cb8ee53ef38578f1316f247cc97cd",
+        "excerptSha256": "8ef9eb4f4710af70ca47349d5b2776e822979020499835d0b353693d311845ab",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 21475,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-7551f8b5-60e8-4cd1-b206-2f63b057898e",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4412,
+        "outputTokens": 447
+      },
+      "packet": "research/packets/research-000548-71b55c0450.json",
+      "packetDigest": "d1db92dd6aa557cababd455b820adf457aea3b70fbd693abb7248157f2459e1e",
+      "finishedAt": "2026-12-10T16:18:37.229Z"
     }
   ],
   "discovered": [
@@ -25236,11 +25267,6 @@
       "title": "Agile software development",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000049-10bfbc3df7"
-    },
-    {
-      "title": "Ab initio quantum chemistry methods",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000050-821df7a864"
     },
     {
       "title": "Amsterdam Density Functional",
@@ -35146,6 +35172,11 @@
       "title": "Armored Core: Formula Front",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000547-8d33bb8117"
+    },
+    {
+      "title": "Ab initio",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000548-71b55c0450"
     }
   ],
   "reviewJobs": [
