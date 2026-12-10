@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T20:17:04.091Z",
+  "updatedAt": "2026-12-10T20:17:06.682Z",
   "sequence": 551,
   "jobs": [
     {
@@ -25280,13 +25280,21 @@
       "topic": "6502",
       "day": "2026-12-10",
       "runId": "48638086430",
-      "status": "RESERVED",
+      "status": "FAILED",
       "reservedAt": "2026-12-10T20:17:04.091Z",
       "expiresAt": "2026-12-10T20:32:04.091Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "writer",
+      "error": "HTTP_403",
+      "diagnostic": {
+        "httpStatus": 403,
+        "retryAfter": null,
+        "message": ""
+      },
+      "finishedAt": "2026-12-10T20:17:06.682Z"
     }
   ],
   "discovered": [
@@ -39745,10 +39753,10 @@
   ],
   "providerHold": {
     "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
-    "httpStatus": 503,
-    "reason": "HTTP_503",
-    "until": "2026-12-07T02:51:29.329Z",
-    "observedAt": "2026-12-07T02:21:29.329Z",
-    "requiresConfigurationReview": false
+    "httpStatus": 403,
+    "reason": "HTTP_403",
+    "until": null,
+    "observedAt": "2026-12-10T20:17:06.682Z",
+    "requiresConfigurationReview": true
   }
 }
