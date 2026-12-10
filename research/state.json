@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T08:23:58.233Z",
-  "sequence": 541,
+  "updatedAt": "2026-12-10T09:20:36.292Z",
+  "sequence": 542,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24848,6 +24848,20 @@
       "packet": "research/packets/research-000541-4fe2ef4535.json",
       "packetDigest": "591d4eff1b9a1ad98808bcc16f2d12eff607077d4e0482dd8aa9d83dc057b6ae",
       "finishedAt": "2026-12-10T08:23:58.233Z"
+    },
+    {
+      "id": "research-000542-8b7d959721",
+      "role": "adversarial-reviewer",
+      "topic": "Arrowhead matrix",
+      "day": "2026-12-10",
+      "runId": "48513508922",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T09:20:36.292Z",
+      "expiresAt": "2026-12-10T09:35:36.292Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
