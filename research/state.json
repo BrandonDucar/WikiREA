@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T01:23:18.456Z",
+  "updatedAt": "2026-12-10T01:23:23.849Z",
   "sequence": 535,
   "jobs": [
     {
@@ -24524,13 +24524,44 @@
       "topic": "ARM Cortex-A34",
       "day": "2026-12-10",
       "runId": "48447930089",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T01:23:18.456Z",
       "expiresAt": "2026-12-10T01:38:18.456Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ARM Cortex-A34",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381019529",
+        "revision": "1381019529",
+        "observedAt": "2026-12-10T01:23:21.065Z",
+        "sourceTimestamp": "2026-10-19T13:56:06Z",
+        "sha256": "17d7cb99a24e2455f55e55c28dbbc3f0151835e7eeb5a28017e24d657bf93ecf",
+        "excerptSha256": "17d7cb99a24e2455f55e55c28dbbc3f0151835e7eeb5a28017e24d657bf93ecf",
+        "inspectedCharacters": 4143,
+        "totalCharacters": 4143,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-8718f0d4-418b-4701-aab0-68d4e1d57eda",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1654,
+        "outputTokens": 345
+      },
+      "packet": "research/packets/research-000535-9511cd7f63.json",
+      "packetDigest": "bd88e8a2107213478f336731c184a343ecc8a541c40fc5a514ac0b692bf4a234",
+      "finishedAt": "2026-12-10T01:23:23.849Z"
     }
   ],
   "discovered": [
@@ -25393,11 +25424,6 @@
       "title": "Afflatus",
       "role": "source-curator",
       "discoveredFrom": "research-000115-3a9bfdcc26"
-    },
-    {
-      "title": "ARM Cortex-A34",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000116-ad048b955e"
     },
     {
       "title": "ARM Cortex-A53",
@@ -34533,6 +34559,11 @@
       "title": "Amazon.com",
       "role": "source-curator",
       "discoveredFrom": "research-000534-1ad97ac9a9"
+    },
+    {
+      "title": "ARM C-series",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000535-9511cd7f63"
     }
   ],
   "reviewJobs": [

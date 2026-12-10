@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000535-9511cd7f63",
+  "topic": "ARM Cortex-A34",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The ARM Cortex-A34 is a 64-bit, low-power microprocessor core implementing the ARMv8.2-A instruction set, designed for mobile, network infrastructure, automotive, and server applications. It features a partial superscalar in-order pipeline microarchitecture, configurable L1 caches (8-64KB I/D) and L2 cache (128KB-1MB), and supports ARM NEON, VFPv4, and TrustZone. It is delivered as a SIP core for integration into system-on-chip designs alongside GPU, display, and DSP components.",
+    "mechanisms": [
+      {
+        "title": "In-order Superscalar Pipeline",
+        "explanation": "The core employs a partial superscalar in-order pipeline, similar to the Cortex-A53 and A55, allowing multiple instructions to be issued per cycle while maintaining strict program order to simplify power efficiency and verification.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Configurable Cache Hierarchy",
+        "explanation": "Each core includes configurable L1 caches (8-64KB I-cache with parity and 8-64KB D-cache) and a shared L2 cache (128KB-1MB), providing flexible memory subsystem tuning for the target application domain.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Full pipeline depth and stage details",
+      "Specific superscalar issue width and dispatch logic",
+      "Exact L2 cache associativity and replacement policy",
+      "Integration topology and interconnect topology with companion SIP cores"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ARM Cortex-A34",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381019529",
+    "revision": "1381019529",
+    "observedAt": "2026-12-10T01:23:21.065Z",
+    "sourceTimestamp": "2026-10-19T13:56:06Z",
+    "sha256": "17d7cb99a24e2455f55e55c28dbbc3f0151835e7eeb5a28017e24d657bf93ecf",
+    "excerptSha256": "17d7cb99a24e2455f55e55c28dbbc3f0151835e7eeb5a28017e24d657bf93ecf",
+    "inspectedCharacters": 4143,
+    "totalCharacters": 4143,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-8718f0d4-418b-4701-aab0-68d4e1d57eda",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1654,
+    "outputTokens": 345
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "f28caaf5cada5a26a3d1788c82597498e4859dbf4e1b983f2e65935bb734fb9b",
+  "artifactDigest": "bd88e8a2107213478f336731c184a343ecc8a541c40fc5a514ac0b692bf4a234"
+}
