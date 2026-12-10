@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000537-123db160fb",
+  "topic": "Acquire (company)",
+  "role": "game-mechanic-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Acquire Corp. is a Japanese video game developer and publisher founded in 1994, best known for the Tenchu, Way of the Samurai, Akiba's Trip, and Octopath Traveler series. The studio transitioned from independent developer to subsidiary under GungHo Online Entertainment (2011–2024) and Kadokawa Corporation (2024–present). Acquire has co-developed major titles with Square Enix and other partners, and maintains a focus on action and role-playing genres across console and portable platforms.",
+    "mechanisms": [
+      {
+        "title": "Sandbox level design philosophy",
+        "explanation": "Acquire emphasized open, interactive level design in titles such as Tenchu and Way of the Samurai, allowing player choice in approach rather than linear progression. This design direction influenced subsequent internal projects and co-developed works.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Partner-driven pixel-art development",
+        "explanation": "Acquire was selected as a development partner for Octopath Traveler due to its established affinity with pixel-art aesthetics and prior experience with the What Did I Do to Deserve This, My Lord? series, resulting in a co-developed role with Square Enix.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal workflows governing level design decisions",
+      "Details of Acquire's proprietary motion capture service pipeline",
+      "Specifics of the co-development governance structure with Square Enix on Octopath Traveler",
+      "Post-acquisition integration plans under Kadokawa Corporation ownership"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Acquire (company)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388203699",
+    "revision": "1388203699",
+    "observedAt": "2026-12-10T03:22:47.378Z",
+    "sourceTimestamp": "2026-11-27T01:32:33Z",
+    "sha256": "cd4ae7b0bee96d642db1328bbedd28f9de6f52fa31904d7b8afd66bb4a423623",
+    "excerptSha256": "7a7d2e0d0ef80f4de4c209869a9504ce5d23c85189d5cd1445d6c8b85e651f19",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 17869,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-222a9aad-f024-40f3-9f1c-02abbc5e5f82",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 5229,
+    "outputTokens": 354
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "3ad684e0d599ba62ff23dcd1cd87a80f3c6e532d408818ca18db8161fbe59ff1",
+  "artifactDigest": "f53afbbf735973a7333d5291ec394c85447db6336fc9c5b15b3f9094c6c20f4a"
+}

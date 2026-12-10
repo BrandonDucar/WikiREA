@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T03:22:45.276Z",
+  "updatedAt": "2026-12-10T03:22:49.959Z",
   "sequence": 537,
   "jobs": [
     {
@@ -24618,13 +24618,44 @@
       "topic": "Acquire (company)",
       "day": "2026-12-10",
       "runId": "48463860993",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T03:22:45.276Z",
       "expiresAt": "2026-12-10T03:37:45.276Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Acquire (company)",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388203699",
+        "revision": "1388203699",
+        "observedAt": "2026-12-10T03:22:47.378Z",
+        "sourceTimestamp": "2026-11-27T01:32:33Z",
+        "sha256": "cd4ae7b0bee96d642db1328bbedd28f9de6f52fa31904d7b8afd66bb4a423623",
+        "excerptSha256": "7a7d2e0d0ef80f4de4c209869a9504ce5d23c85189d5cd1445d6c8b85e651f19",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 17869,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-222a9aad-f024-40f3-9f1c-02abbc5e5f82",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 5229,
+        "outputTokens": 354
+      },
+      "packet": "research/packets/research-000537-123db160fb.json",
+      "packetDigest": "f53afbbf735973a7333d5291ec394c85447db6336fc9c5b15b3f9094c6c20f4a",
+      "finishedAt": "2026-12-10T03:22:49.959Z"
     }
   ],
   "discovered": [
@@ -24647,11 +24678,6 @@
       "title": "Belden Incorporated",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000043-81b5d14c30"
-    },
-    {
-      "title": "Acquire (company)",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000045-2c63cde39a"
     },
     {
       "title": "Agetec",
@@ -34617,6 +34643,21 @@
       "title": "ACM Multimedia",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000536-1d9b76bb5f"
+    },
+    {
+      "title": "Aegis of Earth: Protonovus Assault",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000537-123db160fb"
+    },
+    {
+      "title": "Akiba's Beat",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000537-123db160fb"
+    },
+    {
+      "title": "Akiba's Trip: Undead & Undressed",
+      "role": "game-mechanic-researcher",
+      "discoveredFrom": "research-000537-123db160fb"
     }
   ],
   "reviewJobs": [
