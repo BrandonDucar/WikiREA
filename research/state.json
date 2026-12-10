@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T02:26:21.582Z",
+  "updatedAt": "2026-12-10T02:26:26.621Z",
   "sequence": 536,
   "jobs": [
     {
@@ -24573,13 +24573,44 @@
       "topic": "ACM/IEEE Virtual Reality International Conference",
       "day": "2026-12-10",
       "runId": "48456446818",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T02:26:21.582Z",
       "expiresAt": "2026-12-10T02:41:21.582Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ACM/IEEE Virtual Reality International Conference",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1328653959",
+        "revision": "1328653959",
+        "observedAt": "2026-12-10T02:26:23.971Z",
+        "sourceTimestamp": "2025-12-21T02:23:27Z",
+        "sha256": "9026f0470dc64756e2c48e621ba404b5b8354295961f2b13ba1f0508985ffcfd",
+        "excerptSha256": "9026f0470dc64756e2c48e621ba404b5b8354295961f2b13ba1f0508985ffcfd",
+        "inspectedCharacters": 1487,
+        "totalCharacters": 1487,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-22b2d841-3546-45e2-92b8-247659dd625e",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 615,
+        "outputTokens": 286
+      },
+      "packet": "research/packets/research-000536-1d9b76bb5f.json",
+      "packetDigest": "b432d996bb973f50b7d40ba2520dde7fb78dd54d399ba169640f5160ca7c7fc4",
+      "finishedAt": "2026-12-10T02:26:26.621Z"
     }
   ],
   "discovered": [
@@ -25932,11 +25963,6 @@
       "title": "Closed system",
       "role": "source-curator",
       "discoveredFrom": "research-000135-b475a168df"
-    },
-    {
-      "title": "ACM/IEEE Virtual Reality International Conference",
-      "role": "runtime-researcher",
-      "discoveredFrom": "research-000137-4b03a99ab9"
     },
     {
       "title": "ACM Conference on Fairness, Accountability, and Transparency",
@@ -31719,11 +31745,6 @@
       "discoveredFrom": "research-000342-a49b874917"
     },
     {
-      "title": "ACM/IEEE Virtual Reality International Conference",
-      "role": "adversarial-reviewer",
-      "discoveredFrom": "research-000343-51beb6110a"
-    },
-    {
       "title": "ACM Computing Reviews",
       "role": "adversarial-reviewer",
       "discoveredFrom": "research-000343-51beb6110a"
@@ -33634,11 +33655,6 @@
       "discoveredFrom": "research-000408-d03f056bea"
     },
     {
-      "title": "ACM/IEEE Virtual Reality International Conference",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000409-929374dc42"
-    },
-    {
       "title": "ACM Conference on Fairness, Accountability, and Transparency",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000409-929374dc42"
@@ -34582,6 +34598,11 @@
       "title": "ARM C-series",
       "role": "application-tracer",
       "discoveredFrom": "research-000535-9511cd7f63"
+    },
+    {
+      "title": "ACM Multimedia",
+      "role": "runtime-researcher",
+      "discoveredFrom": "research-000536-1d9b76bb5f"
     }
   ],
   "reviewJobs": [

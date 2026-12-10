@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000536-1d9b76bb5f",
+  "topic": "ACM/IEEE Virtual Reality International Conference",
+  "role": "runtime-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The ACM Virtual Reality International Conference (VRIC) is an annual event organized by the Association for Computing Machinery, focusing on virtual reality topics including mixed reality, human-computer interaction, 3D interaction evaluation, and image analysis. Its proceedings are published in the ACM Digital Library. The conference is hosted and sponsored by ACM SIGGRAPH, the Association française de réalité virtuelle, and Laval Virtual, typically in Laval, France.",
+    "mechanisms": [
+      {
+        "title": "Conference organization and sponsorship",
+        "explanation": "VRIC is organized by the ACM and hosted/sponsored by ACM SIGGRAPH, the Association française de réalité virtuelle, and Laval Virtual. This collaborative sponsorship structure supports the conference's international scope and venue in Laval, France.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Publication and proceedings",
+        "explanation": "Accepted papers are published in the ACM Digital Library, providing a formal record of presented research on virtual reality topics.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact submission and review process details",
+      "Specific annual attendance figures",
+      "Precise geographic variation in hosting locations beyond Laval, France",
+      "Detailed financial sponsorship breakdowns"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ACM/IEEE Virtual Reality International Conference",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1328653959",
+    "revision": "1328653959",
+    "observedAt": "2026-12-10T02:26:23.971Z",
+    "sourceTimestamp": "2025-12-21T02:23:27Z",
+    "sha256": "9026f0470dc64756e2c48e621ba404b5b8354295961f2b13ba1f0508985ffcfd",
+    "excerptSha256": "9026f0470dc64756e2c48e621ba404b5b8354295961f2b13ba1f0508985ffcfd",
+    "inspectedCharacters": 1487,
+    "totalCharacters": 1487,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-22b2d841-3546-45e2-92b8-247659dd625e",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 615,
+    "outputTokens": 286
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "9b2b5eff7bbccb152b09593d3cc4f12499bd35ec32b6c45faac54563e399215e",
+  "artifactDigest": "b432d996bb973f50b7d40ba2520dde7fb78dd54d399ba169640f5160ca7c7fc4"
+}
