@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000544-7790023ffc",
+  "topic": "9P (protocol)",
+  "role": "source-curator",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "9P is a network protocol originally created for Plan 9 from Bell Labs to connect system components, treating files as the primary abstraction for resources like windows, processes, and network connections. It was revised as 9P2000, adding metadata fields and authentication. The protocol has been ported to Unix (u9fs), Linux (v9fs), macOS (Mac9P), and embedded systems. Outside Plan 9, it is used by NixOS, GNU Guix, Windows Subsystem for Linux, Chrome OS Crostini, and QEMU VirtFS for lightweight remote filesystem access.",
+    "mechanisms": [
+      {
+        "title": "File-as-Abstraction Mechanism",
+        "explanation": "9P represents all operating system resources—windows, processes, network connections—as files, allowing standard file operations to access diverse system components across a network.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "9P2000 Protocol Revision",
+        "explanation": "The 4th edition of Plan 9 revised 9P as 9P2000, removing filename restrictions, adding a 'last modifier' metadata field for directories, and introducing authentication files to improve functionality and security.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact wire format and message sequencing for all 9P2000 variant extensions",
+      "Details of authentication file implementation beyond stated existence",
+      "Specific kernel driver integration points for v9fs and Mac9P portings",
+      "Mechanisms of 9P usage in NixOS, GNU Guix, WSL, and Crostini beyond stated filesystem mounting"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "9P (protocol)",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388739574",
+    "revision": "1388739574",
+    "observedAt": "2026-12-10T12:26:21.385Z",
+    "sourceTimestamp": "2026-11-29T21:34:52Z",
+    "sha256": "59cabfc2e0dcead3f4f556115bc4b9f80fae08b4729fbde5b90d6ddfb8af9b1d",
+    "excerptSha256": "59cabfc2e0dcead3f4f556115bc4b9f80fae08b4729fbde5b90d6ddfb8af9b1d",
+    "inspectedCharacters": 6187,
+    "totalCharacters": 6187,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-86c0838e-a6f0-4f1c-9d6d-c5caa433544f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 2032,
+    "outputTokens": 372
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "6f4542b6f8697900b3a11da02045a67fa57f27fd2a1b31421398e26d9b18d924",
+  "artifactDigest": "e5a7bbaf9ced4a2fce8f86b031b288e5fb0cd0df7e2aef255b46ed1d8ea05243"
+}
