@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T01:33:04.338Z",
-  "sequence": 535,
+  "updatedAt": "2026-12-10T02:26:21.582Z",
+  "sequence": 536,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24566,6 +24566,20 @@
       "packet": "research/packets/research-000535-9511cd7f63.json",
       "packetDigest": "bd88e8a2107213478f336731c184a343ecc8a541c40fc5a514ac0b692bf4a234",
       "finishedAt": "2026-12-10T01:23:23.849Z"
+    },
+    {
+      "id": "research-000536-1d9b76bb5f",
+      "role": "runtime-researcher",
+      "topic": "ACM/IEEE Virtual Reality International Conference",
+      "day": "2026-12-10",
+      "runId": "48456446818",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T02:26:21.582Z",
+      "expiresAt": "2026-12-10T02:41:21.582Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
