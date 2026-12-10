@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000539-f0fbf8a8cc",
+  "topic": "Area",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Area quantifies the extent of a two-dimensional surface as a real number, defined axiomatically for measurable planar figures. The SI standard unit is the square metre, derived from a square with one-metre sides. Simple polygon areas are computed via triangulation; curved shapes require calculus. Surface area extends this concept to the boundaries of three-dimensional solids. Area serves as a foundational concept across geometry, linear algebra, differential geometry, and analysis, where it is formalized via Lebesgue measure or axiomatic functions mapping measurable sets to real numbers.",
+    "mechanisms": [
+      {
+        "title": "Axiomatic definition via measurable sets",
+        "explanation": "Area is defined as a function from a collection of measurable plane figures to real numbers, satisfying non-negativity, additivity over unions and intersections, invariance under congruence, and rectangle area as product of side lengths. Such a function is provably existent.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Computational methods for specific shapes",
+        "explanation": "Areas of simple polygons are obtained by triangulation or standard formulas (triangle, rectangle, circle). Regions with curved boundaries typically require calculus. Surface area of solid boundaries likewise often demands multivariable calculus.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "How area is algorithmically mapped onto physical hardware-interoperability-scout contexts",
+      "Whether the axiomatic area function directly corresponds to measurable physical material quantities",
+      "The extent to which surface area of complex solids can be computed without multivariable calculus",
+      "Conversion reliability between SI area units and traditional South Asian land measurement units"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Area",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386491061",
+    "revision": "1386491061",
+    "observedAt": "2026-12-10T06:30:02.646Z",
+    "sourceTimestamp": "2026-11-18T21:17:12Z",
+    "sha256": "fbc9af0e144828e819d1263b412de75535dbe77902cbf937867db8d974e5847a",
+    "excerptSha256": "e8955a8db88e90f8b41c4abf8c5091c95326563b6ca51da0e02d335a886384fe",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 43723,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-7335507d-587e-4f41-87d4-71bdad3f8807",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4613,
+    "outputTokens": 357
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "c411e43c9b08ceb57d5c244352d4e4f09f5a4d0e6c3b99a05213f2f5bbfa69a2",
+  "artifactDigest": "6549fa75603bf92fa26fa2e946a9a0b29f4846cc8ad33821a29c5cc30676fd61"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T06:29:59.810Z",
+  "updatedAt": "2026-12-10T06:30:07.967Z",
   "sequence": 539,
   "jobs": [
     {
@@ -24716,21 +24716,47 @@
       "topic": "Area",
       "day": "2026-12-10",
       "runId": "48487807820",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T06:29:59.810Z",
       "expiresAt": "2026-12-10T06:44:59.810Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Area",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386491061",
+        "revision": "1386491061",
+        "observedAt": "2026-12-10T06:30:02.646Z",
+        "sourceTimestamp": "2026-11-18T21:17:12Z",
+        "sha256": "fbc9af0e144828e819d1263b412de75535dbe77902cbf937867db8d974e5847a",
+        "excerptSha256": "e8955a8db88e90f8b41c4abf8c5091c95326563b6ca51da0e02d335a886384fe",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 43723,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-7335507d-587e-4f41-87d4-71bdad3f8807",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4613,
+        "outputTokens": 357
+      },
+      "packet": "research/packets/research-000539-f0fbf8a8cc.json",
+      "packetDigest": "6549fa75603bf92fa26fa2e946a9a0b29f4846cc8ad33821a29c5cc30676fd61",
+      "finishedAt": "2026-12-10T06:30:07.967Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Area",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000043-81b5d14c30"
-    },
     {
       "title": "Avoirdupois",
       "role": "hardware-interoperability-scout",
@@ -34725,6 +34751,11 @@
       "title": "40-bit computing",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000538-304fc0706e"
+    },
+    {
+      "title": "10000 (number)",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000539-f0fbf8a8cc"
     }
   ],
   "reviewJobs": [
