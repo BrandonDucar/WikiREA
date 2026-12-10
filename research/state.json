@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T07:21:52.028Z",
+  "updatedAt": "2026-12-10T07:22:05.289Z",
   "sequence": 540,
   "jobs": [
     {
@@ -24761,13 +24761,44 @@
       "topic": "Computing platform",
       "day": "2026-12-10",
       "runId": "48494971708",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T07:21:52.028Z",
       "expiresAt": "2026-12-10T07:36:52.028Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Computing platform",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1371896952",
+        "revision": "1371896952",
+        "observedAt": "2026-12-10T07:21:54.550Z",
+        "sourceTimestamp": "2026-08-29T04:39:20Z",
+        "sha256": "515bc2e38afa3a0f251adcb8b1051f24e10611f7f6ed19dcb39262f209993b76",
+        "excerptSha256": "515bc2e38afa3a0f251adcb8b1051f24e10611f7f6ed19dcb39262f209993b76",
+        "inspectedCharacters": 10330,
+        "totalCharacters": 10330,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-aa75716c-3d08-47d9-a4da-293c354da218",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3039,
+        "outputTokens": 363
+      },
+      "packet": "research/packets/research-000540-697dc583ac.json",
+      "packetDigest": "cd0bbbbe1c8092bb411bb0f45ae1c1bf28d4153cc093f16ae35205384f251624",
+      "finishedAt": "2026-12-10T07:22:05.289Z"
     }
   ],
   "discovered": [
@@ -25700,11 +25731,6 @@
       "title": "CC-BY-ND",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000120-692efd4cd9"
-    },
-    {
-      "title": "Computing platform",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000121-cf18ac6385"
     },
     {
       "title": "Data store",
@@ -32882,11 +32908,6 @@
       "discoveredFrom": "research-000378-1ec5c92cf6"
     },
     {
-      "title": "Computing platform",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000378-1ec5c92cf6"
-    },
-    {
       "title": "Engadget",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000378-1ec5c92cf6"
@@ -34770,6 +34791,16 @@
       "title": "10000 (number)",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000539-f0fbf8a8cc"
+    },
+    {
+      "title": "3DO Interactive Multiplayer",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000540-697dc583ac"
+    },
+    {
+      "title": "A/UX",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000540-697dc583ac"
     }
   ],
   "reviewJobs": [
