@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000550-26066bb163",
+  "topic": "Data store",
+  "role": "market-data-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "A data store is a generic repository for persistently storing and managing collections of data, encompassing everything from simple files and spreadsheets to databases and distributed systems. It abstracts the underlying storage mechanism, whether a file system, database management system, or cloud service, allowing applications to save and retrieve information regardless of format. Types include relational and NoSQL databases, file systems, email storage, and specialized stores like VMware datastores for virtual machines. The term applies across contexts, from MATLAB and Firefox OS to traditional server and client email systems.",
+    "mechanisms": [
+      {
+        "title": "Persistence and Abstraction Layer",
+        "explanation": "Data stores provide a persistent layer that abstracts the physical storage details, allowing applications to save and retrieve data via a consistent interface. This mechanism supports diverse storage types, from simple files and spreadsheets to structured databases, by managing how data is written, read, and organized over time.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Categorization by Storage Type",
+        "explanation": "Data stores are classified into broad categories such as file systems, databases (relational, NoSQL, object-oriented), distributed stores, and directory services. Each category employs distinct organizational structures—such as the relational model for databases or key-value pairing for NoSQL—to optimize data access and management for specific use cases.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact internal algorithms used by specific DBMS products for query optimization",
+      "Proprietary implementations of cloud storage systems like VMware or Firefox OS datastores",
+      "Detailed mechanisms of distributed data store consistency and partitioning strategies",
+      "Specific file system structures underlying simple file and email storage management"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Data store",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1344817071",
+    "revision": "1344817071",
+    "observedAt": "2026-12-10T19:16:01.407Z",
+    "sourceTimestamp": "2026-03-22T18:42:01Z",
+    "sha256": "774337d8dbc08c7de5231ac37a20918478f94f74c5a9349a19399666fcf95e75",
+    "excerptSha256": "774337d8dbc08c7de5231ac37a20918478f94f74c5a9349a19399666fcf95e75",
+    "inspectedCharacters": 3630,
+    "totalCharacters": 3630,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-2f391378-4773-4675-8f6a-89d8617228b8",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 1291,
+    "outputTokens": 378
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "de566a2ef221f53aa725d9713b64b753ff3fb19a91f754c11b5ddeed0245418f",
+  "artifactDigest": "41352ef2169d283465db1e94a7df128b5f37b8f2bb3ba2b56ee1d75e95d27bbe"
+}

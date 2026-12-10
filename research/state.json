@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T19:15:58.708Z",
+  "updatedAt": "2026-12-10T19:16:08.548Z",
   "sequence": 550,
   "jobs": [
     {
@@ -25231,13 +25231,44 @@
       "topic": "Data store",
       "day": "2026-12-10",
       "runId": "48626024143",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T19:15:58.708Z",
       "expiresAt": "2026-12-10T19:30:58.708Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Data store",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1344817071",
+        "revision": "1344817071",
+        "observedAt": "2026-12-10T19:16:01.407Z",
+        "sourceTimestamp": "2026-03-22T18:42:01Z",
+        "sha256": "774337d8dbc08c7de5231ac37a20918478f94f74c5a9349a19399666fcf95e75",
+        "excerptSha256": "774337d8dbc08c7de5231ac37a20918478f94f74c5a9349a19399666fcf95e75",
+        "inspectedCharacters": 3630,
+        "totalCharacters": 3630,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-2f391378-4773-4675-8f6a-89d8617228b8",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 1291,
+        "outputTokens": 378
+      },
+      "packet": "research/packets/research-000550-26066bb163.json",
+      "packetDigest": "41352ef2169d283465db1e94a7df128b5f37b8f2bb3ba2b56ee1d75e95d27bbe",
+      "finishedAt": "2026-12-10T19:16:08.548Z"
     }
   ],
   "discovered": [
@@ -26135,11 +26166,6 @@
       "title": "CC-BY-ND",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000120-692efd4cd9"
-    },
-    {
-      "title": "Data store",
-      "role": "market-data-researcher",
-      "discoveredFrom": "research-000121-cf18ac6385"
     },
     {
       "title": "Distributed database",
@@ -35240,6 +35266,11 @@
       "title": "4 bore",
       "role": "hardware-interoperability-scout",
       "discoveredFrom": "research-000549-1d54ca608e"
+    },
+    {
+      "title": "Client (computing)",
+      "role": "market-data-researcher",
+      "discoveredFrom": "research-000550-26066bb163"
     }
   ],
   "reviewJobs": [
