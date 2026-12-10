@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T13:30:25.230Z",
-  "sequence": 545,
+  "updatedAt": "2026-12-10T14:19:22.257Z",
+  "sequence": 546,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -25036,6 +25036,20 @@
       "packet": "research/packets/research-000545-7c0acad6bd.json",
       "packetDigest": "50b27647af4a899e5cd7cae7a355624146d5f54b143410cb43c5662edcf6f645",
       "finishedAt": "2026-12-10T13:19:19.217Z"
+    },
+    {
+      "id": "research-000546-fe310ee880",
+      "role": "runtime-researcher",
+      "topic": "ACM Conference on Fairness, Accountability, and Transparency",
+      "day": "2026-12-10",
+      "runId": "48566317018",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T14:19:22.257Z",
+      "expiresAt": "2026-12-10T14:34:22.257Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
