@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000310-7f93ab0150",
+  "title": "Airframe",
+  "role": "hardware-interoperability-scout",
+  "createdAt": "2026-12-10T19:28:07.454Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "The airframe constitutes the mechanical structure of an aircraft, encompassing the fuselage, undercarriage, empennage and wings while excluding the propulsion system. It is assembled from separately manufactured aerostructures such as fuselage barrels, wing boxes and tail surfaces, often produced in different countries. Historical development spans from early wood and fabric truss constructions through monocoque and semi-monocoque innovations to all-metal stressed-skin designs using duralumin, with geodesic and composite methods also featured in military and commercial variants.",
+  "mechanisms": [
+    {
+      "title": "Aerostructure assembly",
+      "explanation": "The complete airframe is built by joining separately manufactured aerostructures—such as fuselage barrels, wing boxes, tail surfaces and nacelles—on a final assembly line, often across international supply chains.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "Structural construction methods",
+      "explanation": "Airframes employ diverse construction types including truss, monocoque, semi-monocoque and geodesic methods, using materials ranging from wood and fabric to duralumin and stressed-skin metal panels, chosen for weight, strength and drag considerations.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Precise material specifications for individual modern airliner components",
+    "Detailed manufacturing tolerances and joint engineering for composite aerostructures",
+    "Specific reliability engineering metrics and failure-rate data for airframe sections",
+    "Complete global supply-chain mapping for current-generation aerostructure production"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Airframe",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384534254",
+      "revision": "1384534254",
+      "observedAt": "2026-11-28T18:16:38.543Z",
+      "sourceTimestamp": "2026-11-08T18:56:36Z",
+      "sha256": "8932b5a7da67043bc68e9e96a3d23fe4d48665a00e33c651e6141af1314c8c89",
+      "excerptSha256": "97197997a2f0154278f57dd49e4f1592b91557bfb04c654906fecad2991c3f6c",
+      "inspectedCharacters": 14000,
+      "totalCharacters": 31168,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source definition and scope of airframe components",
+      "Mechanisms correctly capture aerostructure assembly and construction method diversity from source",
+      "Unknowns appropriately identify gaps not covered in source material",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'typically' and 'often' preserved from source language"
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-7a6f3760-7842-4d2b-a865-dff2bd15ad03",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4334,
+      "outputTokens": 340
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-dd704ed3-3cb5-43d5-ab3f-1f69612fb7f9",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4636,
+      "outputTokens": 80
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "49b134728972d4037bb9d40041c9287c0d1af7092f3cf6a0a7628271397e6aca",
+    "artifactDigest": "07a3cddc444ee120e646b57c2d80fdfc852606ae4c71e9192d7a128cdf9901b1",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000310-7f93ab0150.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}
