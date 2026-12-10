@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T18:21:04.357Z",
-  "sequence": 549,
+  "updatedAt": "2026-12-10T19:15:58.708Z",
+  "sequence": 550,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -25224,6 +25224,20 @@
       "packet": "research/packets/research-000549-1d54ca608e.json",
       "packetDigest": "558a36ee1d59e5db1b356f395cbe636a47411fbd1a3f50bb9383b4f04e0caf3e",
       "finishedAt": "2026-12-10T18:21:04.357Z"
+    },
+    {
+      "id": "research-000550-26066bb163",
+      "role": "market-data-researcher",
+      "topic": "Data store",
+      "day": "2026-12-10",
+      "runId": "48626024143",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T19:15:58.708Z",
+      "expiresAt": "2026-12-10T19:30:58.708Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
