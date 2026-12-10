@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000308-178fb632b8-review-8a640bd3d9",
+  "parentJobId": "research-000308-178fb632b8",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "fcf7c899a99601a569c36ddec56ae9907d75e26f6df00c4e3e70a201e22119ef",
+  "sourcePin": {
+    "id": "S1",
+    "title": "3D computer graphics",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383142832",
+    "revision": "1383142832",
+    "observedAt": "2026-11-28T15:13:38.787Z",
+    "sourceTimestamp": "2026-11-01T05:29:17Z",
+    "sha256": "73b075c4eff4c8a35107d62269b5052ed4280a6f7c39373e26c356794e48100a",
+    "excerptSha256": "78ede8003fcdaa7529e955593fac379306cc18cf9075114e0335286f9ece70e1",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 50193,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects the three-phase workflow (modeling, layout/animation, rendering) described in the source",
+      "Mechanism 1 correctly describes polygonal mesh construction from vertices and polygons as stated in the Modeling section",
+      "Mechanism 2 correctly captures light transport and scattering calculation from the Rendering section",
+      "Unknowns appropriately identify gaps not covered in the source text",
+      "No unsupported mechanisms or invented execution details present"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-d63ea73b-9d2a-4b7e-affd-29038ceaeb4f",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4446,
+    "outputTokens": 100
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "wikirea.automated-entry.v1",
+  "id": "research-000308-178fb632b8",
+  "title": "3-D computer graphics software",
+  "role": "game-mechanic-researcher",
+  "createdAt": "2026-12-10T15:27:19.945Z",
+  "stage": "MODEL_REVIEWED_RESEARCH",
+  "summary": "3D computer graphics software converts a mathematical model of a three-dimensional object into a two-dimensional image through a three-phase workflow: modeling, layout/animation, and rendering. Modeling constructs objects from polygonal meshes of vertices. Layout positions and animates those objects within a virtual scene using techniques like keyframing or motion capture. Rendering calculates light transport and surface scattering to produce the final image, supporting effects such as shadows, reflections, and depth of field.",
+  "mechanisms": [
+    {
+      "title": "Polygonal Mesh Construction",
+      "explanation": "Objects are formed from vertices that define polygons, typically triangles. The polygon structure determines model integrity and suitability for animation.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "title": "Light Transport and Scattering Calculation",
+      "explanation": "Rendering simulates how light travels from sources, interacts with surface properties, and scatters to form an image. This includes calculating shadows, reflections, refractions, and depth-based effects.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "unknowns": [
+    "Exact internal pipeline architecture of specific software products",
+    "Procedural generation methods beyond those explicitly cited",
+    "Real-time rasterization techniques not detailed in the source",
+    "Physical simulation integration beyond motion capture description"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "3D computer graphics",
+      "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383142832",
+      "revision": "1383142832",
+      "observedAt": "2026-11-28T15:13:38.787Z",
+      "sourceTimestamp": "2026-11-01T05:29:17Z",
+      "sha256": "73b075c4eff4c8a35107d62269b5052ed4280a6f7c39373e26c356794e48100a",
+      "excerptSha256": "78ede8003fcdaa7529e955593fac379306cc18cf9075114e0335286f9ece70e1",
+      "inspectedCharacters": 14000,
+      "totalCharacters": 50193,
+      "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+      "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+    }
+  ],
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects the three-phase workflow (modeling, layout/animation, rendering) described in the source",
+      "Mechanism 1 correctly describes polygonal mesh construction from vertices and polygons as stated in the Modeling section",
+      "Mechanism 2 correctly captures light transport and scattering calculation from the Rendering section",
+      "Unknowns appropriately identify gaps not covered in the source text",
+      "No unsupported mechanisms or invented execution details present"
+    ],
+    "independentHumanReview": false,
+    "limitation": "Separate model check; shared provider, not independent human verification"
+  },
+  "inferenceReceipts": [
+    {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "generationId": "chatcmpl-b688439c-20cd-45b9-845b-bf7866b0c4eb",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4188,
+      "outputTokens": 289
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "generationId": "chatcmpl-d63ea73b-9d2a-4b7e-affd-29038ceaeb4f",
+      "provider": "nvidia-nim-research",
+      "purpose": "RESEARCH_AND_TESTING",
+      "endpoint": "https://integrate.api.nvidia.com/v1",
+      "costUsdReported": null,
+      "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+      "productionLicenseClaimed": false,
+      "inputTokens": 4446,
+      "outputTokens": 100
+    }
+  ],
+  "targetExecuted": false,
+  "compilerRef": {
+    "artifactId": "927cfe5216221e23394071cace8e1d47fe7ce99cb2d0faeae72db2eeb7ce12a1",
+    "artifactDigest": "fcf7c899a99601a569c36ddec56ae9907d75e26f6df00c4e3e70a201e22119ef",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d",
+    "packet": "research/packets/research-000308-178fb632b8.json",
+    "readbackVerified": true
+  },
+  "incrementalCostUsdReported": null,
+  "incrementalCostPolicyUsd": 0,
+  "sourceTextRepublished": false
+}
