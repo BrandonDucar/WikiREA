@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T05:31:09.410Z",
-  "sequence": 538,
+  "updatedAt": "2026-12-10T06:29:59.810Z",
+  "sequence": 539,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24709,6 +24709,20 @@
       "packet": "research/packets/research-000538-304fc0706e.json",
       "packetDigest": "672fcf8a7732a8e3fcadeedfa6e3bc543aff6547b28e0d3879fdaa7b2d6d9d41",
       "finishedAt": "2026-12-10T04:21:17.032Z"
+    },
+    {
+      "id": "research-000539-f0fbf8a8cc",
+      "role": "hardware-interoperability-scout",
+      "topic": "Area",
+      "day": "2026-12-10",
+      "runId": "48487807820",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T06:29:59.810Z",
+      "expiresAt": "2026-12-10T06:44:59.810Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
