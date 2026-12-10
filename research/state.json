@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T10:18:45.546Z",
-  "sequence": 543,
+  "updatedAt": "2026-12-10T12:26:18.625Z",
+  "sequence": 544,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24942,6 +24942,20 @@
       "packet": "research/packets/research-000543-521c440b86.json",
       "packetDigest": "94aab16be32c590c7ac47321b805d704f2686690dc600856fd0e08c93ef79294",
       "finishedAt": "2026-12-10T10:18:45.546Z"
+    },
+    {
+      "id": "research-000544-7790023ffc",
+      "role": "source-curator",
+      "topic": "9P (protocol)",
+      "day": "2026-12-10",
+      "runId": "48545539002",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T12:26:18.625Z",
+      "expiresAt": "2026-12-10T12:41:18.625Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
