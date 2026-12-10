@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000538-304fc0706e",
+  "topic": "64-bit",
+  "role": "simulation-researcher",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "64-bit refers to processor registers, memory addresses, and data units that are 64 bits wide, enabling direct support for 64-bit data types and larger address spaces. While 64-bit CPUs have existed in supercomputers since the 1970s, they entered the mainstream PC market around 2003. A 64-bit register can hold 2^64 distinct values, allowing direct access to 2^64 bytes of memory, though practical implementations often support fewer bits. The width of integer and address registers generally limits directly addressable memory, even if other register types are wider.",
+    "mechanisms": [
+      {
+        "title": "Register width and addressability",
+        "explanation": "The width of integer and address registers determines the amount of directly addressable memory. A 64-bit register can reference 2^64 bytes, but many instruction sets, such as x86-64 and AArch64, implement only 48 bits of virtual address, with the remaining bits required to be uniform (all zeros or all ones).",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Data path and integer range",
+        "explanation": "A 64-bit register can store 2^64 distinct values. With unsigned binary representation, the range is 0 to 2^64−1; with two's complement signed representation, the range is −2^63 to 2^63−1. The actual range of integer values stored depends on the representation used.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Full 64-bit virtual memory support across all instruction sets",
+      "Exact external bus or address bus sizes relative to internal registers",
+      "Complete compatibility of 64-bit data types with all floating-point formats",
+      "Why the full 64-bit address space is unlikely to be used in practice"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "64-bit computing",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384996448",
+    "revision": "1384996448",
+    "observedAt": "2026-12-10T04:21:13.811Z",
+    "sourceTimestamp": "2026-11-11T08:12:45Z",
+    "sha256": "d8c32c2b688a5d4ec8d4d0dd94fa2df14855393fa483ba6ae098723c86dd1f02",
+    "excerptSha256": "b84642dd7a195a4c77e77d447e1d9b920d4c27d492f534f92ef6e5dd03142073",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 61056,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-b77e1dc1-423c-4d06-87b6-bc4678f43965",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4328,
+    "outputTokens": 430
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "e92bdc95097bf8b8eedf546f59b513fc354e15da70f482961c692cd651e2593e",
+  "artifactDigest": "672fcf8a7732a8e3fcadeedfa6e3bc543aff6547b28e0d3879fdaa7b2d6d9d41"
+}

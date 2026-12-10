@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T04:21:11.582Z",
+  "updatedAt": "2026-12-10T04:21:17.032Z",
   "sequence": 538,
   "jobs": [
     {
@@ -24667,13 +24667,44 @@
       "topic": "64-bit",
       "day": "2026-12-10",
       "runId": "48471287489",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T04:21:11.582Z",
       "expiresAt": "2026-12-10T04:36:11.582Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "64-bit computing",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384996448",
+        "revision": "1384996448",
+        "observedAt": "2026-12-10T04:21:13.811Z",
+        "sourceTimestamp": "2026-11-11T08:12:45Z",
+        "sha256": "d8c32c2b688a5d4ec8d4d0dd94fa2df14855393fa483ba6ae098723c86dd1f02",
+        "excerptSha256": "b84642dd7a195a4c77e77d447e1d9b920d4c27d492f534f92ef6e5dd03142073",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 61056,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-b77e1dc1-423c-4d06-87b6-bc4678f43965",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4328,
+        "outputTokens": 430
+      },
+      "packet": "research/packets/research-000538-304fc0706e.json",
+      "packetDigest": "672fcf8a7732a8e3fcadeedfa6e3bc543aff6547b28e0d3879fdaa7b2d6d9d41",
+      "finishedAt": "2026-12-10T04:21:17.032Z"
     }
   ],
   "discovered": [
@@ -24776,11 +24807,6 @@
       "title": "Agile software development",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000049-10bfbc3df7"
-    },
-    {
-      "title": "64-bit",
-      "role": "simulation-researcher",
-      "discoveredFrom": "research-000050-821df7a864"
     },
     {
       "title": "Ab initio quantum chemistry methods",
@@ -26031,11 +26057,6 @@
       "title": "ACM Conference on Recommender Systems",
       "role": "runtime-researcher",
       "discoveredFrom": "research-000137-4b03a99ab9"
-    },
-    {
-      "title": "64-bit",
-      "role": "game-mechanic-researcher",
-      "discoveredFrom": "research-000138-9f2e3471d1"
     },
     {
       "title": "ADO.NET Data Services",
@@ -27478,11 +27499,6 @@
       "discoveredFrom": "research-000191-a45ba03b47"
     },
     {
-      "title": "64-bit",
-      "role": "music-events",
-      "discoveredFrom": "research-000192-28ec315b3a"
-    },
-    {
       "title": "Adobe AIR",
       "role": "music-events",
       "discoveredFrom": "research-000192-28ec315b3a"
@@ -28506,11 +28522,6 @@
       "title": "List of ad hoc routing protocols",
       "role": "glossary-and-mechanics-editor",
       "discoveredFrom": "research-000234-c96ded1401"
-    },
-    {
-      "title": "64-bit",
-      "role": "source-curator",
-      "discoveredFrom": "research-000235-7c4c1dc700"
     },
     {
       "title": "Address space",
@@ -30554,11 +30565,6 @@
     },
     {
       "title": "32-bit application",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000306-3d6aa2fb02"
-    },
-    {
-      "title": "64-bit",
       "role": "application-tracer",
       "discoveredFrom": "research-000306-3d6aa2fb02"
     },
@@ -34676,6 +34682,31 @@
       "title": "Akiba's Trip: Undead & Undressed",
       "role": "game-mechanic-researcher",
       "discoveredFrom": "research-000537-123db160fb"
+    },
+    {
+      "title": "32-bit application",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000538-304fc0706e"
+    },
+    {
+      "title": "36-bit computing",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000538-304fc0706e"
+    },
+    {
+      "title": "3 GB barrier",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000538-304fc0706e"
+    },
+    {
+      "title": "4-bit computing",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000538-304fc0706e"
+    },
+    {
+      "title": "40-bit computing",
+      "role": "simulation-researcher",
+      "discoveredFrom": "research-000538-304fc0706e"
     }
   ],
   "reviewJobs": [
