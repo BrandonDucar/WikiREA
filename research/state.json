@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T00:40:24.662Z",
-  "sequence": 534,
+  "updatedAt": "2026-12-10T01:23:18.456Z",
+  "sequence": 535,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24517,6 +24517,20 @@
       "packet": "research/packets/research-000534-1ad97ac9a9.json",
       "packetDigest": "3fce34dfb393ff023d5e544e95faac1aa741ba8b4522a694e3a4b4e13f8733c5",
       "finishedAt": "2026-12-10T00:40:24.662Z"
+    },
+    {
+      "id": "research-000535-9511cd7f63",
+      "role": "application-tracer",
+      "topic": "ARM Cortex-A34",
+      "day": "2026-12-10",
+      "runId": "48447930089",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T01:23:18.456Z",
+      "expiresAt": "2026-12-10T01:38:18.456Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
