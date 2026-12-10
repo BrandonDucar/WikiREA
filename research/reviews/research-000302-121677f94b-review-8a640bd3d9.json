@@ -1,0 +1,46 @@
+{
+  "schema": "wikirea.senior-review.v1",
+  "id": "research-000302-121677f94b-review-8a640bd3d9",
+  "parentJobId": "research-000302-121677f94b",
+  "binding": "8a640bd3d9181be57b7c2ad5607151489eb07edcd4cb4423451653ae62af7235",
+  "packetDigest": "fa4d1ea443b6919be114b0af4f33efef0794c4e39f55ee2e113b73941652c723",
+  "sourcePin": {
+    "id": "S1",
+    "title": "Wolfgang Amadeus Mozart",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387407355",
+    "revision": "1387407355",
+    "observedAt": "2026-11-28T08:17:49.940Z",
+    "sourceTimestamp": "2026-11-23T20:43:33Z",
+    "sha256": "182d441f93160c036ea7debfdefe6a7e52a3ff99c26f12afb7432d00d7be4ad9",
+    "excerptSha256": "13e648640a99d816cb50765aaabe3e686864c98c13ad9605bd0abd298187c263",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 111715,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "review": {
+    "accepted": true,
+    "reasons": [
+      "Summary accurately reflects source content on Mozart's output, biography, and career trajectory",
+      "Mechanisms correctly capture father's pedagogical role and Vienna period achievements with proper attribution",
+      "Unknowns appropriately identify genuine gaps in source material regarding compositional method, prodigy development details, dismissal specifics, and Requiem circumstances",
+      "No unsupported mechanisms or invented execution details present",
+      "Qualifiers like 'some financial success' and 'more than a dozen' preserved from source"
+    ]
+  },
+  "receipt": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "generationId": "chatcmpl-8e05485e-5690-438f-b83d-5f1f33de3f48",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4540,
+    "outputTokens": 107
+  },
+  "targetExecuted": false,
+  "independentHumanReview": false
+}
