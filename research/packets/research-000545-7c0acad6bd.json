@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000545-7c0acad6bd",
+  "topic": "ARM Cortex-A53",
+  "role": "application-tracer",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "The ARM Cortex-A53 is a widely deployed 64-bit, in-order superscalar microarchitecture from 2012, marketed as an energy-efficient core or in big.LITTLE pairs with stronger cores. It features an 8-stage pipeline, mandatory NEON SIMD, VFPv4 FPU, hardware virtualization, TrustZone security, 64-byte cache lines, and small L1/L2 caches. It powers entry-level and lower mid-range mobile SoCs, Raspberry Pi 3/Zero 2 W, Roku streamers, Amazon Fire tablets, Echo Show models, and automotive network processors, often alongside Cortex-A72 or Kryo-derived cores.",
+    "mechanisms": [
+      {
+        "title": "In-order superscalar pipeline",
+        "explanation": "The core implements an 8-stage pipeline with 2-way superscalar in-order execution, allowing multiple instructions to be processed each cycle while maintaining simple, predictable scheduling without out-of-order complexity.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "big.LITTLE heterogeneous multiprocessing",
+        "explanation": "The Cortex-A53 is designed to pair with more powerful cores (e.g., Cortex-A57, A72) in big.LITTLE configurations, enabling dynamic task migration between high-performance and energy-efficient cores based on workload demand.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact pipeline depth and stage details beyond the stated 8-stage design",
+      "Specific cache latency and associativity numbers not listed in the source",
+      "Precise branch predictor configuration beyond the 4 KiB conditional and 256-entry indirect predictor",
+      "Implementation-specific power management and clock gating behaviors in various SoC integrations"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "ARM Cortex-A53",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386056064",
+    "revision": "1386056064",
+    "observedAt": "2026-12-10T13:19:15.066Z",
+    "sourceTimestamp": "2026-11-16T17:39:02Z",
+    "sha256": "f5217bd8bb112bf9b7b83659ebc73285e751ddf1ed7ba117b9b3fb4a9f89973c",
+    "excerptSha256": "f5217bd8bb112bf9b7b83659ebc73285e751ddf1ed7ba117b9b3fb4a9f89973c",
+    "inspectedCharacters": 9489,
+    "totalCharacters": 9489,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-69f18467-1441-4bae-b2e2-688bfd0c2fd8",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 3267,
+    "outputTokens": 396
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "1ecae8363fc899a04b105a63bd3717667444c5c6dc4e094d6457a16655fb5fbb",
+  "artifactDigest": "50b27647af4a899e5cd7cae7a355624146d5f54b143410cb43c5662edcf6f645"
+}

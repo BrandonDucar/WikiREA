@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T13:19:12.493Z",
+  "updatedAt": "2026-12-10T13:19:19.217Z",
   "sequence": 545,
   "jobs": [
     {
@@ -24994,13 +24994,44 @@
       "topic": "ARM Cortex-A53",
       "day": "2026-12-10",
       "runId": "48554914968",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T13:19:12.493Z",
       "expiresAt": "2026-12-10T13:34:12.493Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "ARM Cortex-A53",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386056064",
+        "revision": "1386056064",
+        "observedAt": "2026-12-10T13:19:15.066Z",
+        "sourceTimestamp": "2026-11-16T17:39:02Z",
+        "sha256": "f5217bd8bb112bf9b7b83659ebc73285e751ddf1ed7ba117b9b3fb4a9f89973c",
+        "excerptSha256": "f5217bd8bb112bf9b7b83659ebc73285e751ddf1ed7ba117b9b3fb4a9f89973c",
+        "inspectedCharacters": 9489,
+        "totalCharacters": 9489,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-69f18467-1441-4bae-b2e2-688bfd0c2fd8",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 3267,
+        "outputTokens": 396
+      },
+      "packet": "research/packets/research-000545-7c0acad6bd.json",
+      "packetDigest": "50b27647af4a899e5cd7cae7a355624146d5f54b143410cb43c5662edcf6f645",
+      "finishedAt": "2026-12-10T13:19:19.217Z"
     }
   ],
   "discovered": [
@@ -25833,11 +25864,6 @@
       "title": "Afflatus",
       "role": "source-curator",
       "discoveredFrom": "research-000115-3a9bfdcc26"
-    },
-    {
-      "title": "ARM Cortex-A53",
-      "role": "application-tracer",
-      "discoveredFrom": "research-000116-ad048b955e"
     },
     {
       "title": "ARM Cortex-A57",
@@ -35003,6 +35029,11 @@
       "title": "Acme (text editor)",
       "role": "source-curator",
       "discoveredFrom": "research-000544-7790023ffc"
+    },
+    {
+      "title": "ARM C1",
+      "role": "application-tracer",
+      "discoveredFrom": "research-000545-7c0acad6bd"
     }
   ],
   "reviewJobs": [
