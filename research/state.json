@@ -1,7 +1,7 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-09T22:16:17.776Z",
-  "sequence": 533,
+  "updatedAt": "2026-12-10T00:40:18.572Z",
+  "sequence": 534,
   "jobs": [
     {
       "id": "research-000001-07e600e22d",
@@ -24472,6 +24472,20 @@
       "packet": "research/packets/research-000533-2fe023baae.json",
       "packetDigest": "9479247f918626dbb747cd0eac7e3313c7cf0956149e04d6d3a487a765aa9106",
       "finishedAt": "2026-12-09T22:16:17.776Z"
+    },
+    {
+      "id": "research-000534-1ad97ac9a9",
+      "role": "source-curator",
+      "topic": "Behavioral analytics",
+      "day": "2026-12-10",
+      "runId": "48441767996",
+      "status": "RESERVED",
+      "reservedAt": "2026-12-10T00:40:18.572Z",
+      "expiresAt": "2026-12-10T00:55:18.572Z",
+      "callsReserved": 2,
+      "callsAttempted": 0,
+      "targetExecuted": false,
+      "costUsdReported": null
     }
   ],
   "discovered": [
