@@ -1,6 +1,6 @@
 {
   "schema": "wikirea.research-state.v1",
-  "updatedAt": "2026-12-10T18:20:57.568Z",
+  "updatedAt": "2026-12-10T18:21:04.357Z",
   "sequence": 549,
   "jobs": [
     {
@@ -25186,21 +25186,47 @@
       "topic": "Avoirdupois",
       "day": "2026-12-10",
       "runId": "48615085478",
-      "status": "RESERVED",
+      "status": "COMPILED",
       "reservedAt": "2026-12-10T18:20:57.568Z",
       "expiresAt": "2026-12-10T18:35:57.568Z",
       "callsReserved": 2,
-      "callsAttempted": 0,
+      "callsAttempted": 1,
       "targetExecuted": false,
-      "costUsdReported": null
+      "costUsdReported": null,
+      "lastStage": "compiler",
+      "sourcePin": {
+        "id": "S1",
+        "title": "Avoirdupois",
+        "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390405467",
+        "revision": "1390405467",
+        "observedAt": "2026-12-10T18:21:00.543Z",
+        "sourceTimestamp": "2026-12-09T06:23:15Z",
+        "sha256": "f5d8bee3153cd751d0493f37331936153cc06d50592c80ab2a4409d16912598d",
+        "excerptSha256": "8c9add6026eb660e1d67b269549665c8accab4d75851f35bf6e5c7dc919013bd",
+        "inspectedCharacters": 14000,
+        "totalCharacters": 23375,
+        "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+        "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+      },
+      "writerReceipt": {
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "generationId": "chatcmpl-ec62eb32-8e43-4071-a962-29951769f7e3",
+        "provider": "nvidia-nim-research",
+        "purpose": "RESEARCH_AND_TESTING",
+        "endpoint": "https://integrate.api.nvidia.com/v1",
+        "costUsdReported": null,
+        "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+        "productionLicenseClaimed": false,
+        "inputTokens": 4307,
+        "outputTokens": 402
+      },
+      "packet": "research/packets/research-000549-1d54ca608e.json",
+      "packetDigest": "558a36ee1d59e5db1b356f395cbe636a47411fbd1a3f50bb9383b4f04e0caf3e",
+      "finishedAt": "2026-12-10T18:21:04.357Z"
     }
   ],
   "discovered": [
-    {
-      "title": "Avoirdupois",
-      "role": "hardware-interoperability-scout",
-      "discoveredFrom": "research-000043-81b5d14c30"
-    },
     {
       "title": "Barrel (unit)",
       "role": "hardware-interoperability-scout",
@@ -35195,6 +35221,11 @@
       "title": "Ab initio",
       "role": "simulation-researcher",
       "discoveredFrom": "research-000548-71b55c0450"
+    },
+    {
+      "title": "4 bore",
+      "role": "hardware-interoperability-scout",
+      "discoveredFrom": "research-000549-1d54ca608e"
     }
   ],
   "reviewJobs": [

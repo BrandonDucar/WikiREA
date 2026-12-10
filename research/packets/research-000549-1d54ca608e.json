@@ -1,0 +1,74 @@
+{
+  "schema": "wikirea.research-packet.v1",
+  "id": "research-000549-1d54ca608e",
+  "topic": "Avoirdupois",
+  "role": "hardware-interoperability-scout",
+  "stage": "UNREVIEWED_RESEARCH",
+  "proofLevel": "P0",
+  "findings": {
+    "summary": "Avoirdupois is a measurement system of weights using pounds and ounces, originally developed for the international wool trade in the Late Middle Ages. It was historically based on a physical standardized pound divided into 16 ounces. The 1959 international agreement fixed the Avoirdupois Pound at exactly 0.45359237 kilograms. The system gradually became the everyday standard in the United States and remains in varying use in the UK and former British colonies. Its popularity is attributed to the divisibility of the pound into 16 parts, offering three even divisors (half, quarter, eighth). The term originates from Anglo-Norman French meaning 'goods of weight', referring to bulk merchandise weighed on steelyards.",
+    "mechanisms": [
+      {
+        "title": "Physical standardized pound",
+        "explanation": "The system was historically based on a physical standardized pound or 'prototype weight' that could be divided into 16 ounces, serving as the foundational unit for mass measurement.",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Divisibility into 16 ounces",
+        "explanation": "The avoirdupois pound was divided into 16 ounces, a structure that provided three even divisors (half, quarter, eighth), which may have contributed to its popularity over systems with 12, 10, or 15 subdivisions.",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Exact origins of the system (whether French or Florentine origin)",
+      "Details of the early prototype weight's actual mass over time",
+      "Precise reasons for the system's stabilization and evolution",
+      "Specific ratios chosen by different governments when redefining base standards in the 19th century"
+    ]
+  },
+  "sourcePin": {
+    "id": "S1",
+    "title": "Avoirdupois",
+    "kind": "PINNED_ENCYCLOPEDIA_REVISION",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390405467",
+    "revision": "1390405467",
+    "observedAt": "2026-12-10T18:21:00.543Z",
+    "sourceTimestamp": "2026-12-09T06:23:15Z",
+    "sha256": "f5d8bee3153cd751d0493f37331936153cc06d50592c80ab2a4409d16912598d",
+    "excerptSha256": "8c9add6026eb660e1d67b269549665c8accab4d75851f35bf6e5c7dc919013bd",
+    "inspectedCharacters": 14000,
+    "totalCharacters": 23375,
+    "license": "CC BY-SA; original synthesis with attribution; no source text republished",
+    "limitation": "Documented architecture and explanations, not proprietary implementation access or a physical teardown"
+  },
+  "writerReceipt": {
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "generationId": "chatcmpl-ec62eb32-8e43-4071-a962-29951769f7e3",
+    "provider": "nvidia-nim-research",
+    "purpose": "RESEARCH_AND_TESTING",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "costUsdReported": null,
+    "costBasis": "EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS",
+    "productionLicenseClaimed": false,
+    "inputTokens": 4307,
+    "outputTokens": 402
+  },
+  "tests": {
+    "targetExecuted": false,
+    "runtimeTests": [],
+    "scope": "Source research only; no target execution or physical teardown"
+  },
+  "compiler": {
+    "id": "wikirea-research-packet",
+    "version": "1.0.0",
+    "sourceDigest": "8e9c95ec1f73737bcd881827c6302ad142c314d7dd5883c8f0bd797801fa754d"
+  },
+  "consumerAcceptance": false,
+  "publicationApproved": false,
+  "artifactId": "944e2eae415a70b59753bf222b8b5bcca7348cc667f6e80d9b286a443583e898",
+  "artifactDigest": "558a36ee1d59e5db1b356f395cbe636a47411fbd1a3f50bb9383b4f04e0caf3e"
+}
