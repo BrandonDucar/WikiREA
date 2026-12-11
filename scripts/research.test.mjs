@@ -160,6 +160,60 @@ test('senior review resumes a compiled packet on a changed route, preserves fail
   } finally { await fs.rm(dir, { recursive: true, force: true }); }
 });
 
+test('senior review failures retain phase and category without publishing provider or assertion text', async t => {
+  const original = 'A toaster uses electrical resistance to heat bread. A timer controls its spring-loaded carriage. '.repeat(10);
+  const privateMarker = 'PRIVATE_FIXTURE_VALUE';
+  const sourcePin = { id: 'S1', kind: 'PINNED_ENCYCLOPEDIA_REVISION', revision: '12345', url: 'https://en.wikipedia.org/w/index.php?oldid=12345', sha256: sha(original), excerptSha256: sha(original), inspectedCharacters: original.length, totalCharacters: original.length, observedAt: new Date().toISOString(), sourceTimestamp: '2026-11-10T00:00:00Z' };
+  const writerReceipt = { model: config.writerModel, provider: 'nvidia-nim-research', generationId: 'original-writer', costUsdReported: null, costBasis: 'EXISTING_FREE_DEVELOPER_RESEARCH_ACCESS', purpose: 'RESEARCH_AND_TESTING', productionLicenseClaimed: false };
+  const responseWith = content => reply({ id: 'fixture', choices: [{ finish_reason: 'stop', message: { content } }] });
+  const cases = [
+    ['timeout', () => { throw new DOMException(privateMarker, 'TimeoutError'); }, 'REVIEW_REQUEST', 'TIMEOUT', 'SENIOR_REVIEW_TIMEOUT', true],
+    ['opaque failure', () => { throw new Error(privateMarker); }, 'REVIEW_REQUEST', 'UNCLASSIFIED', 'SENIOR_REVIEW_FAILED', false],
+    ['invalid provider JSON', () => responseWith('{'+privateMarker), 'REVIEW_REQUEST', 'INVALID_JSON', 'MODEL_JSON_INVALID', false],
+    ['invalid verdict', () => responseWith(JSON.stringify({ [privateMarker]: true })), 'REVIEW_VALIDATION', 'VALIDATION', 'INVALID_SENIOR_REVIEW', false],
+    ['provider HTTP', () => new Response(JSON.stringify({ error: { message: privateMarker } }), { status: 429 }), 'REVIEW_REQUEST', 'HTTP', 'HTTP_429', true],
+    ['qualification HTTP', () => new Response(JSON.stringify({ error: { message: privateMarker } }), { status: 403 }), 'PROVIDER_QUALIFICATION', 'HTTP', 'HTTP_403', true]
+  ];
+  for (const [label, failure, phase, category, error, held] of cases) await t.test(label, async () => {
+    const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'wikirea-review-diagnostic-'));
+    const runId = 'diagnostic-run';
+    const qualification = phase === 'PROVIDER_QUALIFICATION';
+    let modelCalls = 0;
+    try {
+      const state = reserveJobs(blank(), config, roles, 1, Date.now(), 'previous-run').state;
+      const j = state.jobs[0]; Object.assign(j, { status: 'COMPILED', callsAttempted: 1 });
+      const packet = await compileResearchPacket(j, article, sourcePin, writerReceipt);
+      Object.assign(j, { sourcePin, writerReceipt, packet: `research/packets/${j.id}.json`, packetDigest: packet.artifactDigest });
+      await save(dir, j.packet, packet); await save(dir, 'research/config.json', config);
+      await save(dir, 'research/state.json', reserveSeniorReviews(state, config, 1, Date.now(), runId).state);
+      const fetchImpl = async url => {
+        if (url.endsWith('/models')) return qualification ? failure() : reply({ data: [{ id: config.reviewerModel }] });
+        if (url.includes('/w/api.php')) return reply({ query: { pages: { '1': { revisions: [{ revid: 12345, slots: { main: { '*': original } } }] } } } });
+        assert(url.endsWith('/chat/completions')); modelCalls++;
+        const persisted = JSON.parse(await fs.readFile(path.join(dir, 'research/state.json'), 'utf8'));
+        assert.equal(persisted.reviewJobs[0].callsAttempted, 1);
+        return failure();
+      };
+      const after = await runSeniorReviews(dir, { nimKey: 'fixture-nim-key-123', fetchImpl, runId });
+      const saved = JSON.parse(await fs.readFile(path.join(dir, 'research/state.json'), 'utf8'));
+      assert.deepEqual(saved, after);
+      const record = saved.reviewJobs[0];
+      assert.equal(record.status, 'FAILED');
+      assert.equal(record.error, error);
+      assert.deepEqual(record.diagnostic, { phase, category, ...(category === 'HTTP' ? { httpStatus: Number(error.slice(5)) } : {}) });
+      assert.equal(record.callsAttempted, qualification ? 0 : 1);
+      assert.equal(modelCalls, record.callsAttempted);
+      assert.equal(record.artifact, undefined);
+      assert.equal(saved.jobs[0].publication, undefined);
+      assert(!JSON.stringify(saved).includes(privateMarker));
+      assert.equal(Boolean(saved.providerHold), held);
+      if (held) assert.equal(saved.providerHold.requiresConfigurationReview, qualification);
+      assert.equal(reserveSeniorReviews(saved, config, 1, Date.now(), 'later').reserved.length, 0);
+      await validateArchive(dir);
+    } finally { await fs.rm(dir, { recursive: true, force: true }); }
+  });
+});
+
 test('compiler-first production worker durably retains one research generation without depending on senior review', async () => {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'wikirea-compiler-first-'));
   let calls = 0;

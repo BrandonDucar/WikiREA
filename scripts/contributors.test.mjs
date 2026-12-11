@@ -63,3 +63,44 @@ test('source substitution and private-path findings fail closed', () => {
   const secret = ['C:', 'Users', 'person', 'private.txt'].join('/');
   assert.throws(() => validateWorkerDraft(task, { ...draft(task), findings: [secret] }));
 });
+test('ADV-WK-01: roleBindingDigest isolates unaffected lanes when unrelated entries are added or changed', () => {
+  const baseline = plan();
+  const expanded = structuredClone(catalog);
+  expanded.entries.push({
+    id: 'unrelated-new-entry',
+    title: 'Unrelated New Target',
+    stage: 'OFFICIAL_DOCUMENTATION_REVIEWED',
+    article: 'wiki/index.md',
+    repository: 'https://example.org/unrelated',
+    targetExecuted: false,
+  });
+  const updated = buildContributorPlan(expanded);
+  assert.notEqual(updated.planDigest, baseline.planDigest);
+
+  const musicBefore = taskForRole(baseline, 'music-events');
+  const musicAfter = taskForRole(updated, 'music-events');
+  assert.match(musicBefore.roleBindingDigest, /^[a-f0-9]{64}$/);
+  assert.equal(musicAfter.roleBindingDigest, musicBefore.roleBindingDigest);
+  assert.equal(musicAfter.id, musicBefore.id);
+
+  const roleBoundDraft = { ...draft(musicBefore), roleBindingDigest: musicBefore.roleBindingDigest };
+  assert.equal(
+    validateWorkerDraft(musicAfter, roleBoundDraft).status,
+    'DRAFT_BINDING_CHECKED_NOT_INDEPENDENTLY_VERIFIED',
+  );
+
+  // Modifying the bound entry itself MUST invalidate that lane while leaving other lanes intact.
+  const mutatedBound = structuredClone(catalog);
+  const target = mutatedBound.entries.find(e => e.id === 'wavewarz-public-api');
+  target.commit = 'b'.repeat(40);
+  const mutatedPlan = buildContributorPlan(mutatedBound);
+  const musicMutated = taskForRole(mutatedPlan, 'music-events');
+  assert.notEqual(musicMutated.roleBindingDigest, musicBefore.roleBindingDigest);
+  assert.notEqual(musicMutated.id, musicBefore.id);
+  assert.throws(() => validateWorkerDraft(musicMutated, roleBoundDraft));
+
+  const curatorBefore = taskForRole(baseline, 'source-curator');
+  const curatorAfter = taskForRole(mutatedPlan, 'source-curator');
+  assert.equal(curatorAfter.roleBindingDigest, curatorBefore.roleBindingDigest);
+  assert.throws(() => validateWorkerDraft(musicBefore, { ...roleBoundDraft, roleBindingDigest: '0'.repeat(64) }));
+});

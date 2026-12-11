@@ -8,12 +8,13 @@ export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 export const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 const rootFiles = new Set(['README.md', 'LICENSE', 'LICENSE-DOCS.md', 'PROVENANCE.md',
   'CONTRIBUTING.md', 'ATTRIBUTION.md', 'ENTRY_TEMPLATE.md', 'TARGETS.md', '.gitignore', '.gitattributes',
-  'library.json', 'mechanics.json', 'release-manifest.json']);
+  'library.json', 'mechanics.json', 'release-manifest.json', 'package.json']);
 export function allowed(name) {
   return rootFiles.has(name) || /^wiki\/[a-z0-9-]+\.md$/.test(name) ||
     /^provenance\/[a-z0-9-]+\.json$/.test(name) ||
+    name === 'bin/wikirea-mcp.mjs' ||
     /^scripts\/(verify\.mjs|verify\.test\.mjs|fetch-source\.mjs|contributors\.mjs|contributors\.test\.mjs|events-probe\.test\.mjs|runtime-probe\.test\.mjs|portable-probe\.js|portable\.test\.mjs|run-portable\.mjs|quickjs\.Dockerfile|mirofish-probe\.py)$/.test(name) ||
-    /^scripts\/(research\.mjs|research\.test\.mjs|build-site\.mjs|site\.test\.mjs)$/.test(name) ||
+    /^scripts\/(research\.mjs|research\.test\.mjs|build-site\.mjs|site\.test\.mjs|self-choosing-swarm\.mjs|self-choosing-swarm\.test\.mjs)$/.test(name) ||
     /^web\/(index\.html|app\.js|styles\.css)$/.test(name) ||
     /^research\/(config\.json|state\.json|(?:entries|packets)\/research-\d{6}-[a-f0-9]{10}\.json)$/.test(name) ||
     /^research\/reviews\/research-\d{6}-[a-f0-9]{10}-review-[a-f0-9]{10}\.json$/.test(name) ||

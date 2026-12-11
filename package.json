@@ -1,0 +1,45 @@
+{
+  "name": "@dreamnet/wikirea",
+  "version": "1.0.0",
+  "description": "Standalone zero-spend source-pinned WikiREA MCP server and 10-lane teardown swarm.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "wikirea-mcp": "./bin/wikirea-mcp.mjs"
+  },
+  "exports": {
+    ".": "./scripts/self-choosing-swarm.mjs",
+    "./contributors": "./scripts/contributors.mjs",
+    "./research": "./scripts/research.mjs",
+    "./verify": "./scripts/verify.mjs"
+  },
+  "files": [
+    "LICENSE",
+    "LICENSE-DOCS.md",
+    "ATTRIBUTION.md",
+    "PROVENANCE.md",
+    "README.md",
+    "library.json",
+    "mechanics.json",
+    "bin/",
+    "scripts/",
+    "wiki/",
+    "provenance/",
+    "research/"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test scripts/*.test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "preflight": "node scripts/contributors.mjs --preflight",
+    "research:verify": "node scripts/research.mjs --verify",
+    "mcp": "node bin/wikirea-mcp.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BrandonDucar/WikiREA.git"
+  },
+  "dependencies": {}
+}

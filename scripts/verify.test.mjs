@@ -7,7 +7,10 @@ import { root, allowed, safeRelative, checkText, validateSource, validateFishExe
 test('public catalog, files, links, source bindings and release hashes validate', async () => {
   const result = await verify(); assert(result.investigations >= 16); assert(result.reaParsedFiles >= 57);
 });
-for (const name of ['HANDOFF.md', '.env', 'evidence/raw.json', 'source/lib.js', 'scripts/unknown.mjs', 'assets/private.jpg']) {
+for (const name of ['package.json', 'bin/wikirea-mcp.mjs']) {
+  test(`admits standalone package/MCP file ${name}`, () => assert.equal(allowed(name), true));
+}
+for (const name of ['HANDOFF.md', '.env', 'evidence/raw.json', 'source/lib.js', 'scripts/unknown.mjs', 'assets/private.jpg', 'bin/unknown.mjs', 'package-lock.json']) {
   test(`rejects non-allowlisted file ${name}`, () => assert.equal(allowed(name), false));
 }
 for (const name of ['../escape', '/absolute', 'a/../b', 'a\\b', 'a:b', 'a//b']) {
